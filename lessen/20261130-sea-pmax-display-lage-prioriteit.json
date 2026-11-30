@@ -1,0 +1,43 @@
+{
+  "id": "20261130-sea-pmax-display-lage-prioriteit",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Inventaris in Performance Max beheersen met kanaalprioritering",
+  "matrix": ["sea:1.1.7"],
+  "cel": "ecom",
+  "titel": "Performance Max geeft te veel uit aan Display: hoe rem je dat af?",
+  "intro": "Een webshop in badkameraccessoires heeft één Performance Max-campagne met een dagbudget van €400 en Maximaliseer conversiewaarde. De campagne is beperkt door budget. In de kanaalrapportage gaat bijna een kwart van de kosten naar het Display Netwerk, met weinig omzet. De klant wil Display niet helemaal kwijt, maar er hooguit zo'n €20 per dag aan kwijt zijn.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke instelling past het best bij die wens?",
+    "opties": [
+      "Display op lage prioriteit zetten zonder toewijzing, zodat alleen restbudget van zo'n €20 per dag naar Display gaat.",
+      "Display op lage prioriteit zetten met een toewijzing van 5%, zodat Google daar rond de €20 per dag aan besteedt.",
+      "Display op lage prioriteit zetten met een toewijzing van 0%, zodat Google daar alleen nog kleine bedragen aan besteedt.",
+      "Display op hoge prioriteit laten en apps uitsluiten als plaatsing, zodat Google er minder vaak voor kiest."
+    ],
+    "juist": 1
+  },
+  "kern": "Met lage prioriteit en een toewijzing van 5% van €400 mikt Google op ongeveer €20 per dag voor Display. Zo blijft Display aan, maar klein.",
+  "afleiders": [
+    "**Lage prioriteit zonder toewijzing:** Google besteedt dan eerst aan de kanalen met hoge prioriteit. Maar er is geen grens: blijft er budget over, dan kan Display nog veel krijgen.",
+    "",
+    "**Toewijzing van 0%:** dat klinkt als 'bijna niets'. Maar bij 0% besteedt Google helemaal niets meer aan Display, en dat wil de klant niet.",
+    "**Apps uitsluiten:** dat haalt één soort plaatsing weg, maar zet geen grens op het bedrag dat naar de rest van Display gaat."
+  ],
+  "kort": "Denk aan een gezin met een vast weekgeld. Eerst gaat het geld naar boodschappen en vaste lasten, en wat overblijft mag naar uitjes. Wil je de uitjes ook echt klein houden, dan spreek je er een vast bedrag voor af. Lage prioriteit is 'pas als er geld over is', de toewijzing is het vaste bedrag.",
+  "begrippen": [
+    { "term": "Performance Max", "uitleg": "een campagnetype dat met één budget advertenties toont op alle kanalen van Google: Zoeken, YouTube, Display, Gmail, Discover en Maps." },
+    { "term": "Kanaalprioritering", "uitleg": "een instelling waarmee je per kanaal kiest of Google het eerst (hoog) of pas daarna (laag) budget geeft." },
+    { "term": "Budgettoewijzing", "uitleg": "een percentage van het gemiddelde dagbudget dat Google per dag ongeveer mag besteden aan een kanaal met lage prioriteit." },
+    { "term": "Beperkt door budget", "uitleg": "een status die aangeeft dat de campagne meer had kunnen uitgeven als het budget hoger was." }
+  ],
+  "uitleg": "Kanaalprioritering wordt sinds 15 oktober 2026 stap voor stap uitgerold; niet elk account heeft het al.\n\n- **Hoog** is de standaard voor alle kanalen. Google besteedt eerst daar.\n- **Laag** betekent: pas daarna. In Performance Max zijn de Google-kanalen één groep; zoekpartners en Display stel je apart in.\n- **Toewijzing:** een percentage van het gemiddelde dagbudget, niet van de echte uitgave. Het is een streven, geen garantie, en het reset dagelijks.\n- **0%:** Google besteedt niets aan dat kanaal.\n\nLet op: bij doel-CPA, doel-ROAS of doel-CPC zonder budgetbeperking verandert de prioriteit niets aan de besteding; de toewijzing geldt dan wel. Met een totaalbudget voor de campagne negeert Performance Max deze instellingen. Instellen via een managersaccount kan niet.\n\nControleer na een week in de kanaalrapportage of Display rond het doel uitkomt.",
+  "kernpunt": "Wil je een kanaal klein houden maar niet uitzetten, gebruik dan lage prioriteit mét een toewijzing; alleen lage prioriteit zet geen grens.",
+  "toepassing": "Open vandaag de kanaalrapportage van één Performance Max-campagne en noteer welk deel van de kosten naar Display gaat. Kijk of de instelling kanaalprioritering al in het account staat.",
+  "bron": {
+    "titel": "About channel prioritization and budget allocation | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/18385152"
+  }
+}

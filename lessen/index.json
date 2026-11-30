@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-11-27T05:32:20",
+    "bijgewerkt":  "2026-11-30T05:27:51",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -1382,7 +1382,7 @@
                                       "1.5.1",
                                       "1.5.3"
                                   ],
-                       "kernpunt":  "Gevonden = Google heeft de URL nog niet gecrawld, vaak uit zorg voor de server. Gecrawld = bezocht, maar (nog) niet waardevol genoeg bevonden. Opnieuw indienen lost geen van beide op.",
+                       "kernpunt":  "Staan er veel URL\u0027s op \u0027niet geïndexeerd\u0027, vraag dan eerst of je die pagina\u0027s wel in Google wilt, voordat je iets indient.",
                        "bron":  {
                                     "titel":  "Page indexing report - Search Console Help",
                                     "url":  "https://support.google.com/webmasters/answer/7440203"
@@ -1394,7 +1394,8 @@
                                  },
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-11-30"
                    },
                    {
                        "id":  "20261023-javascript-inhoud-na-klik",
@@ -7379,6 +7380,439 @@
                        "bron":  {
                                     "titel":  "AI capabilities and limitations | Claude Academy",
                                     "url":  "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-410-minder-vaak-gecrawld",
+                       "titel":  "3.000 artikelen offline: blokkeren in robots.txt of een 410?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Verwijderde pagina\u0027s: 404, 410 en robots.txt na de nieuwe uitleg van Google (november 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.1.2",
+                                      "1.1.1"
+                                  ],
+                       "kernpunt":  "Haal je pagina\u0027s definitief weg, kies dan per URL: een 301 bij een echte vervanger, anders een 410 en weg uit de sitemap.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Troubleshoot Google Search crawling errors",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261130-claude-p-json-schema-producttypes",
+                       "titel":  "Het nachtscript crasht als Claude \u0027Hier is de indeling:\u0027 schrijft",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Betrouwbare uitvoer uit claude -p voor een volgend script",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.2",
+                                      "coderen-met-ai:7.1.2"
+                                  ],
+                       "kernpunt":  "Leest een ander script de uitvoer van claude -p, gebruik dan een schema en controleer of structured_output er is.",
+                       "bron":  {
+                                    "titel":  "Run Claude Code programmatically | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/headless"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261130-clear-tussen-losse-taken",
+                       "titel":  "Twee uur aan het feedscript gewerkt, nu de redirectlijst. Wat eerst?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Contextbeheer: /clear tussen taken die niets met elkaar te maken hebben",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:1.1.3"
+                                  ],
+                       "kernpunt":  "Nieuwe klus die los staat van de vorige? Eerst /clear, dan pas je opdracht.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-env-al-gevolgd-door-git",
+                       "titel":  ".env staat in .gitignore, en toch zegt Git \u0027modified: .env\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een .env-bestand buiten Git houden met .gitignore",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.1",
+                                      "coderen-met-ai:2.2.1"
+                                  ],
+                       "kernpunt":  "Zie je een geheim bestand als \u0027modified\u0027 in git status, dan volgt Git het al: eerst git rm --cached, dan pas werkt .gitignore.",
+                       "bron":  {
+                                    "titel":  "Ignoring files | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/get-started/git-basics/ignoring-files"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-gsc-regex-dakje-prijsvragen",
+                       "titel":  "Een regex voor prijsvragen vindt er maar 41. Waar blijft de rest?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Search Console: zoekopdrachten filteren met een regex",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Vindt een regex-filter verdacht weinig, kijk dan eerst naar ^ en $: die maken van \u0027bevat\u0027 ineens \u0027begint met\u0027 of \u0027eindigt op\u0027.",
+                       "bron":  {
+                                    "titel":  "Search Console Help: Performance report (Search results): Advanced filtering and comparison",
+                                    "url":  "https://support.google.com/webmasters/answer/17011165"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261130-kannibalisatiemeldingen-welke-echt",
+                       "titel":  "38 kannibalisatiemeldingen, tijd voor één: welke pak je aan?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Keyword-kannibalisatie: echte gevallen scheiden van vals alarm in een toolrapport",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "1.2.3"
+                                  ],
+                       "kernpunt":  "Behandel een kannibalisatielijst uit een tool als een lijst verdachten, niet als takenlijst. Pas na de rankinggeschiedenis en de SERP weet je of er iets te doen is.",
+                       "bron":  {
+                                    "titel":  "Ahrefs: Keyword Cannibalization: What It Is (And Isn\u0027t) and How to Fix It",
+                                    "url":  "https://ahrefs.com/blog/keyword-cannibalization/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-koppeling-ids-naast-elkaar",
+                       "titel":  "1.900 producten zonder match, terwijl de ID\u0027s er precies hetzelfde uitzien",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Twee exports koppelen: als ID\u0027s niet matchen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.1.1"
+                                  ],
+                       "kernpunt":  "Koppelen twee bestanden slecht, laat dan eerst een paar ID\u0027s naast elkaar zien zoals het script ze leest, voordat je iets aan de koppeling verandert.",
+                       "bron":  {
+                                    "titel":  "pandas.read_csv | pandas documentation",
+                                    "url":  "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261130-mcp-koppeling-in-al-je-projecten",
+                       "titel":  "De GA4-koppeling werkt bij klant A, maar bij klant B niet",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een MCP-server koppelen: voor één project, het team of al je projecten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.4.2",
+                                      "coderen-met-ai:4.4.1"
+                                  ],
+                       "kernpunt":  "Koppel een MCP-server met --scope user als je hem in al je eigen projecten wilt, en met --scope project als je team hem moet krijgen.",
+                       "bron":  {
+                                    "titel":  "Connect Claude Code to tools via MCP | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/mcp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-ranking-doel-past-bij-serp",
+                       "titel":  "Vier zoekwoorden voor de loungesets: op welk zet je het doel?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Zoekwoordonderzoek: een haalbaar ranking-doel kiezen dat past bij de SERP",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.1.1",
+                                      "2.1.4"
+                                  ],
+                       "kernpunt":  "Spreek pas een ranking-doel af als je de top 10 hebt bekeken. Staat daar niet jouw soort pagina, kies dan een ander zoekwoord of een andere pagina.",
+                       "bron":  {
+                                    "titel":  "Ahrefs: What Is Search Intent? How to Identify It, and Optimize for It",
+                                    "url":  "https://ahrefs.com/blog/search-intent/"
+                                },
+                       "video":  {
+                                     "titel":  "Keyword Research for 2026: 3-Step Tutorial To Research Like A Pro",
+                                     "kanaal":  "Ahrefs Tutorials",
+                                     "url":  "https://www.youtube.com/watch?v=XfO6lmlxh0M"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-reviewsterren-dienstverlener-widget",
+                       "titel":  "9,4 uit 860 reviews, en toch geen sterren in Google",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Ratings markup: waarom een dienstverlener geen sterren krijgt voor eigen reviews",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.2.3",
+                                      "2.2.5"
+                                  ],
+                       "kernpunt":  "Vraagt een dienstverlener om sterren in Google, stuur dan op reviews in het Bedrijfsprofiel, niet op markup op de eigen site.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Review snippet (Review, AggregateRating) structured data",
+                                    "url":  "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261130-sea-bigquery-leads-eerste-bron",
+                       "titel":  "BigQuery geeft Google Ads minder leads dan GA4: wie heeft gelijk?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Leads per kanaal uit de GA4-export in BigQuery",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:5.3.6"
+                                  ],
+                       "kernpunt":  "Wil je weten welk kanaal de aanvraag opleverde, groepeer dan nooit op traffic_source maar op de bron van de sessie.",
+                       "bron":  {
+                                    "titel":  "[GA4] BigQuery Export schema | Analytics Help",
+                                    "url":  "https://support.google.com/analytics/answer/7029846"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261130-sea-break-even-roas-marge",
+                       "titel":  "ROAS 250% voelt als winst, maar is het dat ook?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Break-even ROAS berekenen op basis van marge",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.7.1"
+                                  ],
+                       "kernpunt":  "Reken eerst de break-even ROAS uit de marge uit, en zet het doel daar pas boven. Een ROAS boven 100% is nog geen winst.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-dagbudget-dubbel-uitgegeven",
+                       "titel":  "Dagbudget €100, maar gisteren €190 uitgegeven: is er iets mis?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Budget bewaken: dagbudget en overlevering",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.6.6"
+                                  ],
+                       "kernpunt":  "Beoordeel budgetbesteding per maand, niet per dag: een dag op het dubbele is normaal, een maand boven 30,4x niet.",
+                       "bron":  {
+                                    "titel":  "About overdelivery and your average daily budget | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2375423"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-demand-gen-video-te-kort",
+                       "titel":  "Demand Gen-video draait wel in Shorts, maar nooit in in-stream",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Videocreatives voor Demand Gen beoordelen",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:6.1.3"
+                                  ],
+                       "kernpunt":  "Controleer bij geen enkele vertoning op een plaatsing eerst of je assets aan de specificaties van die plaatsing voldoen, vóór je aan budget of biedingen draait.",
+                       "bron":  {
+                                    "titel":  "Demand Gen campaign creative: Asset specifications and guidelines | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13704860"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261130-sea-kwaliteitsscore-landingspagina",
+                       "titel":  "Kwaliteitsscore 4: waar begin je met verbeteren?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De onderdelen van de kwaliteitsscore analyseren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.5.3"
+                                  ],
+                       "kernpunt":  "Kijk bij een lage kwaliteitsscore eerst welk van de drie onderdelen \u0027Onder gemiddeld\u0027 is, en pak alleen dat aan.",
+                       "bron":  {
+                                    "titel":  "About Quality Score for Search campaigns | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2454010"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-leerfase-wat-reset",
+                       "titel":  "Vier wijzigingen in december: welke zet de biedstrategie in de leerfase?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De leerfase van een biedstrategie",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.6.4"
+                                  ],
+                       "kernpunt":  "Wijzig in drukke weken niet de samenstelling of de conversiedoelen van een biedstrategie; budget en doel bijstellen mag wel.",
+                       "bron":  {
+                                    "titel":  "About bid strategy statuses | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6263057"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-nieuwe-klanten-offertes",
+                       "titel":  "Offertes van bestaande klanten: welk klantdoel kies je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het doel voor nieuwe klanten bij leadgeneratie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.7.3"
+                                  ],
+                       "kernpunt":  "Wil een leadgenklant geen geld meer kwijt aan bekende klanten, koppel dan een actuele klantenlijst en kies New Customer Only.",
+                       "bron":  {
+                                    "titel":  "About customer lifecycle goals | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/12080169"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261130-sea-pmax-display-lage-prioriteit",
+                       "titel":  "Performance Max geeft te veel uit aan Display: hoe rem je dat af?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Inventaris in Performance Max beheersen met kanaalprioritering",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.1.7"
+                                  ],
+                       "kernpunt":  "Wil je een kanaal klein houden maar niet uitzetten, gebruik dan lage prioriteit mét een toewijzing; alleen lage prioriteit zet geen grens.",
+                       "bron":  {
+                                    "titel":  "About channel prioritization and budget allocation | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/18385152"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-seizoensaanpassing-flashsale",
+                       "titel":  "Een flashsale van 48 uur: hoe vertel je het aan Smart Bidding?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Seizoensaanpassingen en Smart Bidding",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.6.5"
+                                  ],
+                       "kernpunt":  "Weet je vooraf dat de conversieratio een paar dagen flink afwijkt, zet dan een seizoensaanpassing. Kapotte meting los je op met een gegevensuitsluiting.",
+                       "bron":  {
+                                    "titel":  "About seasonality adjustments | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10369906"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-sea-uitsluiting-meervoud-lekt",
+                       "titel":  "\u0027gebruikte telefoon\u0027 uitgesloten, toch klikken op \u0027gebruikte telefoons\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Uitsluitingszoekwoorden structureel beheren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.4.5"
+                                  ],
+                       "kernpunt":  "Zet bij elke uitsluiting meteen het meervoud, het enkelvoud en de synoniemen erbij; tikfouten hoeven niet.",
+                       "bron":  {
+                                    "titel":  "About negative keywords | Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2453972"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261130-terugspoelen-code-en-gesprek",
+                       "titel":  "Alle prijzen naar beneden afgerond, terwijl de klant ,95 wil",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Terugspoelen (rewind) als Claude de verkeerde kant op ging",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.3"
+                                  ],
+                       "kernpunt":  "Ging alleen de laatste opdracht mis, spoel dan terug naar vlak daarvoor in plaats van opnieuw te beginnen.",
+                       "bron":  {
+                                    "titel":  "Checkpointing | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/checkpointing"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

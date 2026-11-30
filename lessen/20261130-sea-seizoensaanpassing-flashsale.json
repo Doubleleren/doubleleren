@@ -1,0 +1,43 @@
+{
+  "id": "20261130-sea-seizoensaanpassing-flashsale",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Seizoensaanpassingen en Smart Bidding",
+  "matrix": ["sea:1.6.5"],
+  "cel": "ecom",
+  "titel": "Een flashsale van 48 uur: hoe vertel je het aan Smart Bidding?",
+  "intro": "Een webshop in sportkleding houdt over twee weken een flashsale van 48 uur met 30% korting op alles. Vorig jaar verdubbelde de conversieratio tijdens zo'n actie. De Search- en Shopping-campagnes bieden met doel-ROAS. De klant is bang dat Google pas reageert als de actie al voorbij is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je klaar voor die twee dagen?",
+    "opties": [
+      "Een gegevensuitsluiting voor de 48 uur, zodat de afwijkende dagen het leren later niet verstoren.",
+      "Een seizoensaanpassing voor de 48 uur, zodat Smart Bidding vooraf rekent op een hogere conversieratio.",
+      "Een overstap naar handmatige CPC voor de 48 uur, zodat je zelf de biedingen per uur kunt verhogen.",
+      "Een seizoensaanpassing voor heel december, zodat Smart Bidding de hele drukke maand hoger biedt."
+    ],
+    "juist": 1
+  },
+  "kern": "Een seizoensaanpassing vertelt Smart Bidding vooraf dat de conversieratio in een korte periode veel hoger ligt. Google raadt dat aan voor acties van 1 tot 7 dagen.",
+  "afleiders": [
+    "**Gegevensuitsluiting:** die is voor dagen met kapotte meting, zoals een uitgevallen tag. Een geslaagde actie wil je juist niet weggooien.",
+    "",
+    "**Handmatige CPC:** dan verlies je de signalen die Smart Bidding per veiling gebruikt, en na de actie moet de strategie opnieuw leren.",
+    "**Heel december:** voor lange periodes werkt een seizoensaanpassing minder goed. Terugkerende drukte, zoals december, verwerkt Smart Bidding al zelf."
+  ],
+  "kort": "Denk aan een bakker die weet dat er zaterdag een braderie is. Hij bakt vooraf meer, in plaats van pas zaterdagmiddag te merken dat het brood op is. Smart Bidding leert van wat er al gebeurd is, dus een korte actie is voorbij voordat het zich heeft aangepast. Met een seizoensaanpassing geef je die verwachting vooraf door.",
+  "begrippen": [
+    { "term": "Smart Bidding", "uitleg": "de biedstrategieën waarbij Google per veiling zelf het bod bepaalt, zoals doel-ROAS en doel-CPA." },
+    { "term": "Seizoensaanpassing", "uitleg": "een instelling waarmee je Smart Bidding vertelt dat de conversieratio in een bepaalde periode hoger of lager zal zijn." },
+    { "term": "Gegevensuitsluiting", "uitleg": "een instelling waarmee je Smart Bidding vertelt dat de conversiegegevens van een periode niet kloppen en genegeerd moeten worden." },
+    { "term": "Conversieratio", "uitleg": "het deel van de klikken dat tot een bestelling leidt." }
+  ],
+  "uitleg": "Seizoensaanpassingen zijn een geavanceerd hulpmiddel voor verwachte, grote veranderingen in conversieratio:\n- **Duur:** ideaal voor korte events van 1 tot 7 dagen. Boven de 14 dagen werken ze minder goed.\n- **Campagnes:** Search, Shopping, Demand Gen en Display met doel-ROAS of doel-CPA, en Performance Max met elke biedstrategie.\n- **Na afloop:** geen tegencorrectie nodig. De campagnes gaan vanzelf terug naar hun normale prestaties.\n\nGebruik ze alleen bij een echte schok. Smart Bidding houdt al rekening met gewone seizoenspatronen en weekdagen.\n\nSchat de verandering in op basis van eerdere acties: verdubbelde de conversieratio vorig jaar, dan is een aanpassing van ongeveer +100% een redelijk vertrekpunt. Controleer ook of het budget de piek aankan.",
+  "kernpunt": "Weet je vooraf dat de conversieratio een paar dagen flink afwijkt, zet dan een seizoensaanpassing. Kapotte meting los je op met een gegevensuitsluiting.",
+  "toepassing": "Vraag bij één webshopklant vandaag naar acties van 1 tot 7 dagen in de komende maand, en noteer bij elke actie hoe de conversieratio vorig jaar veranderde.",
+  "bron": {
+    "titel": "About seasonality adjustments | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10369906"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "20261130-sea-nieuwe-klanten-offertes",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Het doel voor nieuwe klanten bij leadgeneratie",
+  "matrix": ["sea:1.7.3"],
+  "cel": "leadgen",
+  "titel": "Offertes van bestaande klanten: welk klantdoel kies je?",
+  "intro": "Een verzekeraar voor zzp'ers adverteert in Google Ads op offerteaanvragen. Uit het CRM blijkt dat bijna een derde van de aanvragen via de advertenties van mensen komt die al klant zijn. Die hadden de verzekeraar ook zonder advertentie gevonden. De klant wil het budget alleen nog besteden aan nieuwe klanten. Er is een actuele klantenlijst met e-mailadressen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke instelling voor het klantdoel past hier het best?",
+    "opties": [
+      "New Customer Value, want dat biedt hoger op nieuwe klanten en blijft ook bieden op bestaande klanten.",
+      "High Value New Customer, want dat geeft waardevolle nieuwe klanten een eigen, hogere biedprioriteit.",
+      "New Customer Only, want dat biedt alleen op nieuwe klanten en past bij doelen zonder aankopen.",
+      "Geen klantdoel, maar het uitsluitingszoekwoord 'inloggen', want zo vallen bestaande klanten weg."
+    ],
+    "juist": 2,
+    "hint": "Let op wat de verzekeraar meet: geen aankopen, maar aanvragen."
+  },
+  "kern": "De verzekeraar wil alleen nieuwe klanten en meet aanvragen, geen aankopen. Daar is New Customer Only voor bedoeld.",
+  "afleiders": [
+    "**New Customer Value:** het klinkt als de zachte versie die past. Maar het werkt alleen met bieden op waarde en een aankoopdoel, en een offerteaanvraag is geen aankoop.",
+    "**High Value New Customer:** ook deze variant vraagt om bieden op waarde met een aankoopdoel. Bovendien wil de klant helemaal niet meer bieden op bestaande klanten.",
+    "",
+    "**Uitsluitingszoekwoord 'inloggen':** dat houdt een deel van de inlogzoekopdrachten tegen. Maar een klant die 'aansprakelijkheidsverzekering zzp' zoekt, herken je er niet mee."
+  ],
+  "kort": "Denk aan een sportschool die een folder laat bezorgen met 'eerste maand gratis'. Stuur je die ook naar de eigen leden, dan betaal je voor mensen die toch al komen. Google kan bestaande klanten herkennen als jij zegt wie dat zijn, met een klantenlijst. Daarna kun je kiezen: niet meer op hen bieden, of minder. Welke keuzes werken, hangt af van wat je meet.",
+  "begrippen": [
+    { "term": "Klantdoel (customer acquisition)", "uitleg": "een instelling in Google Ads die vertelt of je vooral nieuwe klanten wilt, of nieuwe én bestaande." },
+    { "term": "Klantenlijst", "uitleg": "een lijst met gegevens van je bestaande klanten, zoals e-mailadressen, die je veilig uploadt zodat Google ze kan herkennen." },
+    { "term": "Bieden op waarde", "uitleg": "Google stuurt op de opbrengst van een conversie (doel-ROAS of Maximaliseer conversiewaarde), niet alleen op het aantal." },
+    { "term": "CRM", "uitleg": "het systeem waarin het bedrijf zijn klanten en aanvragen bijhoudt." }
+  ],
+  "uitleg": "Google Ads kent drie varianten van het klantdoel:\n- **New Customer Value:** hoger bieden op nieuwe klanten, maar bestaande klanten blijven in beeld. Vraagt bieden op waarde en minstens één aankoopdoel.\n- **High Value New Customer:** aparte prioriteit voor waardevolle nieuwe klanten, gewone nieuwe klanten en bestaande klanten. Ook op basis van aankopen.\n- **New Customer Only:** alleen bieden op nieuwe klanten. Google raadt dit aan bij strakke budgetten voor nieuwe klanten en bij doelen zonder aankoop, zoals leadgeneratie.\n\nWie een bestaande klant is, bepaal je zelf met first-party data: een klantenlijst en eventueel een lijst op basis van de websitetag. Houd die lijst actueel, anders ziet Google nieuwe klanten van vorige maand nog als nieuw.\n\nWil de klant bestaande klanten toch bereiken (bijvoorbeeld voor een tweede polis), zet dan een aparte campagne op met een eigen budget en doel.",
+  "kernpunt": "Wil een leadgenklant geen geld meer kwijt aan bekende klanten, koppel dan een actuele klantenlijst en kies New Customer Only.",
+  "toepassing": "Vraag bij één leadgenklant vandaag na hoeveel aanvragen van bestaande klanten komen. Kijk daarna of er al een klantenlijst in Google Ads staat en hoe oud die is.",
+  "bron": {
+    "titel": "About customer lifecycle goals | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/12080169"
+  }
+}

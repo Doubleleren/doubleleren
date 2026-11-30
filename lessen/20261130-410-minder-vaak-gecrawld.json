@@ -1,0 +1,43 @@
+{
+  "id": "20261130-410-minder-vaak-gecrawld",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Verwijderde pagina's: 404, 410 en robots.txt na de nieuwe uitleg van Google (november 2026)",
+  "matrix": ["5.1.2", "1.1.1"],
+  "cel": "alle",
+  "titel": "3.000 artikelen offline: blokkeren in robots.txt of een 410?",
+  "intro": "Een klant ruimt een oude kennisbank op: 3.000 artikelen gaan offline, zonder vervanger. De developer stelt voor om alle oude URL's in robots.txt te blokkeren, 'zodat Google er geen tijd meer aan verspilt'. Op 27 november 2026 heeft Google zijn uitleg over 404-fouten vernieuwd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je voor de 3.000 verwijderde URL's?",
+    "opties": [
+      "Ze in robots.txt blokkeren, want dan crawlt Google ze niet meer en blijft er meer crawltijd over voor de rest.",
+      "Ze een 410 geven, want dan verdwijnen ze sneller uit de index dan met een 404 en komt Google ook minder vaak terug.",
+      "Ze naar de homepage doorsturen, want dan stopt Google met crawlen en blijft de waarde van oude links behouden.",
+      "Ze een 410 geven en uit de sitemap halen, want Google moet de code zien en komt bij 410 meestal minder terug."
+    ],
+    "juist": 3
+  },
+  "kern": "Google moet de foutcode kunnen lezen om te weten dat een pagina weg is. Een 410 zegt 'definitief weg', en dan komt Google volgens de nieuwe uitleg meestal minder vaak kijken.",
+  "afleiders": [
+    "**Blokkeren in robots.txt:** dat lijkt crawltijd te sparen. Maar dan kan Google de foutcode niet zien, en weet het dus niet dat de pagina's weg zijn. Google zegt bovendien dat 404's en 410's je crawlcapaciteit niet verlagen.",
+    "**410 voor snellere verwijdering:** een 410 klinkt definitiever, en dat klopt deels. Maar voor de index behandelt Google 404 en 410 hetzelfde. Het verschil zit alleen in hoe vaak Google nog terugkomt.",
+    "**Naar de homepage:** dat lijkt linkwaarde te redden. Maar Google ziet een doorverwijzing naar een pagina die geen vervanger is als soft 404. De oude links leveren dan niets op.",
+    ""
+  ],
+  "kort": "Vergelijk het met een winkel die sluit. Hang je alleen een gordijn voor het raam, dan weet niemand of je dicht bent of verbouwt, en blijven mensen langskomen. Een bordje 'niet gevonden' laat ze af en toe terugkomen om te kijken. Een bordje 'definitief gesloten' maakt het het duidelijkst. Google moet wel bij de deur kunnen komen om het bordje te lezen.",
+  "begrippen": [
+    { "term": "404", "uitleg": "de statuscode voor 'niet gevonden': de pagina bestaat niet (meer)." },
+    { "term": "410", "uitleg": "de statuscode voor 'gone': de pagina is bewust en definitief verwijderd." },
+    { "term": "robots.txt", "uitleg": "een bestand op de site dat zoekmachines vertelt welke adressen ze niet mogen bezoeken." },
+    { "term": "Soft 404", "uitleg": "een pagina die eigenlijk weg is, maar waarbij de server geen foutcode geeft, bijvoorbeeld door naar de homepage door te sturen." }
+  ],
+  "uitleg": "**Wat er veranderde**\nOp 27 november 2026 verhuisde Google de uitleg over 404-fouten van de Search Console Help naar de Search Central-documentatie. Nieuw is één zin: een 410 leidt 'meestal tot minder vaak crawlen'. Een URL met een 404 kan Google af en toe blijven controleren. Hoeveel minder vaak, zegt Google niet.\n\n**Wat hetzelfde bleef**\n- Voor de index zijn 404 en 410 gelijk.\n- 404-meldingen zijn normaal en schaden de rest van de site niet.\n- 404's en 410's verlagen je crawlcapaciteit niet, anders dan 5xx-fouten en 429.\n\n**Zo pak je het aan**\n- Is er een echte vervanger, stuur dan door met een 301.\n- Geen vervanger: een 404 of 410, met een nuttige foutpagina.\n- Haal de URL's uit de sitemap.\n- Blokkeer ze niet in robots.txt.\n\nWil je het verschil zelf zien, geef dan een deel een 410 en een deel een 404, en vergelijk de crawls in je serverlogs.",
+  "kernpunt": "Haal je pagina's definitief weg, kies dan per URL: een 301 bij een echte vervanger, anders een 410 en weg uit de sitemap.",
+  "toepassing": "Open vandaag bij één klant de robots.txt en kijk of er Disallow-regels staan voor pagina's die al verwijderd zijn. Noteer ze voor de developer, zodat Google daar de foutcode weer kan zien.",
+  "bron": {
+    "titel": "Google Search Central: Troubleshoot Google Search crawling errors",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
+  }
+}

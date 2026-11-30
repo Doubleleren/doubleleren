@@ -1,0 +1,42 @@
+{
+  "id": "20261130-terugspoelen-code-en-gesprek",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Terugspoelen (rewind) als Claude de verkeerde kant op ging",
+  "matrix": ["coderen-met-ai:3.2.3"],
+  "cel": "ecom",
+  "titel": "Alle prijzen naar beneden afgerond, terwijl de klant ,95 wil",
+  "intro": "Je werkt sinds vanochtend met Claude Code aan het feedscript van een webshop. De eerste aanpassingen zijn goed, maar nog niet gecommit. Je laatste opdracht was 'rond de prijzen af'. Claude paste daarvoor feed.py en prijzen.py aan. Nu is elke prijs naar beneden afgerond op hele euro's, terwijl de klant prijzen op ,95 wil.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Je wilt terug naar vlak vóór die opdracht en hem beter formuleren. Wat doe je?",
+    "opties": [
+      "Claude vragen 'zet terug wat je net deed', want Claude weet zelf het best welke regels hij veranderde.",
+      "Met git de twee bestanden terugzetten naar de laatste commit, want git is het betrouwbaarste vangnet.",
+      "/clear typen en de opdracht opnieuw geven, want dan begint Claude zonder de mislukte poging erbij.",
+      "Met /rewind code en gesprek terugzetten naar vóór die opdracht, want het eerdere werk blijft staan."
+    ],
+    "juist": 3
+  },
+  "kern": "Terugspoelen zet de bestanden en het gesprek precies terug naar vóór die ene opdracht. Het goede werk van eerder blijft staan.",
+  "afleiders": [
+    "**Claude laten terugdraaien:** dat kan werken. Maar Claude moet de oude versie dan zelf reconstrueren, en de mislukte poging blijft in het gesprek staan.",
+    "**Git terugzetten:** git is een goed vangnet. Maar je laatste commit is van vóór vanochtend. Dan ben je ook het goede werk van vandaag kwijt.",
+    "**/clear:** dan begint het gesprek opnieuw. Maar je bestanden blijven zoals ze zijn, dus de afgeronde prijzen staan er nog.",
+    ""
+  ],
+  "kort": "Vergelijk het met een spel met opslagpunten. Ga je bij de laatste stap de mist in, dan laad je het opslagpunt van net daarvoor. Je hoeft niet terug naar het begin van het level. Claude Code maakt bij elke opdracht zo'n opslagpunt. Je kiest het punt vlak voor de misser en probeert het opnieuw.",
+  "begrippen": [
+    { "term": "/rewind", "uitleg": "opent het menu om terug te gaan naar een eerdere opdracht. Twee keer Esc op een lege invoerregel doet hetzelfde." },
+    { "term": "Commit", "uitleg": "een vastgelegd moment in git waar je later altijd naar terug kunt." },
+    { "term": "/clear", "uitleg": "maakt het gesprek leeg, maar laat je bestanden zoals ze zijn." }
+  ],
+  "uitleg": "Claude Code maakt bij elke opdracht een checkpoint van de bestanden die Claude met zijn eigen bewerkfunctie aanpast. In het menu van /rewind kies je de opdracht en dan wat er terug moet:\n- **Code en gesprek:** alles terug naar vóór die opdracht. De oude opdracht staat weer in je invoerveld, zodat je hem kunt verbeteren.\n- **Alleen gesprek:** handig als de code goed is, maar het gesprek een verkeerde kant op ging.\n- **Alleen code:** de bestanden terug, het gesprek blijft.\n\n**Grenzen:** wat een terminalcommando deed (zoals bestanden verwijderen) komt niet altijd terug. Wijzigingen die jij zelf of een andere sessie in die bestanden maakte, kun je kwijtraken. Checkpoints vervangen git dus niet: commit na elk stuk werk dat goed is.",
+  "kernpunt": "Ging alleen de laatste opdracht mis, spoel dan terug naar vlak daarvoor in plaats van opnieuw te beginnen.",
+  "toepassing": "Open vandaag een Claude Code-sessie, druk twee keer op Esc op een lege invoerregel en bekijk het menu. Kies 'Never mind' om terug te gaan.",
+  "bron": {
+    "titel": "Checkpointing | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/checkpointing"
+  }
+}

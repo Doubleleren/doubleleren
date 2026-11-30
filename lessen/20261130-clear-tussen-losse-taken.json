@@ -1,0 +1,42 @@
+{
+  "id": "20261130-clear-tussen-losse-taken",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Contextbeheer: /clear tussen taken die niets met elkaar te maken hebben",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:1.1.3"],
+  "cel": "ecom",
+  "titel": "Twee uur aan het feedscript gewerkt, nu de redirectlijst. Wat eerst?",
+  "intro": "Je hebt de hele ochtend met Claude Code het productfeedscript van een webshop verbeterd. Dat is klaar en gecommit. Nu wil je in dezelfde projectmap een heel andere klus doen: een lijst met redirects maken voor 300 producten die uit het assortiment gaan. De sessie van vanochtend staat nog open.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat je de opdracht voor de redirects geeft?",
+    "opties": [
+      "Typ /compact, zodat de feedkennis bewaard blijft en er ruimte vrijkomt voor de redirects.",
+      "Typ /clear, zodat de redirectklus niet bij elke beurt de hele feedgeschiedenis meestuurt.",
+      "Gewoon doorgaan, want Claude kent de webshop nu al en hoeft dan niets opnieuw te lezen.",
+      "Een subagent de redirects laten doen, zodat de feedgeschiedenis in je sessie blijft staan."
+    ],
+    "juist": 1
+  },
+  "kern": "Bij een nieuwe taak die niets met de vorige te maken heeft, begin je met een leeg gesprek. Dat kost niets en Claude blijft bij de nieuwe klus.",
+  "afleiders": [
+    "**/compact:** samenvatten klinkt zuinig. Maar je bewaart dan een samenvatting die je voor de redirects niet nodig hebt. En op een lange sessie is samenvatten zelf een flinke klus.",
+    "",
+    "**Gewoon doorgaan:** het voelt handig dat Claude de webshop al kent. Maar Claude leest bij elke beurt het hele gesprek opnieuw, ook alles over de feed. Wat hij over de site moet weten, vindt hij snel terug in de bestanden.",
+    "**Subagent:** een hulpje lijkt een nette oplossing. Maar je hebt de feedgeschiedenis niet meer nodig. Een subagent kost extra en lost niets op wat /clear niet gratis doet."
+  ],
+  "kort": "Vergelijk het met een whiteboard na een vergadering. Begint er een nieuwe vergadering over iets anders, dan veeg je het bord schoon. Anders kijkt iedereen steeds naar aantekeningen die niet meer gaan over waar je het nu over hebt. Claude leest bij elke beurt het hele bord. Een schoon bord houdt hem bij de nieuwe klus en scheelt kosten.",
+  "begrippen": [
+    { "term": "/clear", "uitleg": "een opdracht in Claude Code die het gesprek leegmaakt. Je bestanden blijven zoals ze zijn." },
+    { "term": "/compact", "uitleg": "een opdracht die het gesprek tot nu toe samenvat, zodat je verder kunt met minder tekst." },
+    { "term": "Subagent", "uitleg": "een aparte Claude-sessie die een deeltaak doet en het resultaat teruggeeft aan je hoofdgesprek." }
+  ],
+  "uitleg": "**Waarom dit telt:** bij elk verzoek stuurt Claude Code het hele gesprek mee. Een sessie met drie losse taken leest bij de vierde taak alle drie opnieuw. Volgens de documentatie is dat goedkoper zolang de cache warm is, maar je betaalt er wel voor. En een gerichte context geeft betere antwoorden.\n\n**Wanneer wat:**\n- **/clear:** een nieuwe taak die los staat van de vorige. Met /clear feedscript geef je de oude sessie een naam, zodat je er later naar terug kunt.\n- **/compact met focus:** je gaat door met dezelfde taak, maar het gesprek is lang. Zeg erbij wat moet blijven, bijvoorbeeld '/compact houd de veldnamen en het testcommando'.\n- **/clear na twee mislukte correcties:** ook dan helpt een schone start.\n\nVol raken is met de huidige modellen zelden het probleem. Het gaat om focus en kosten.",
+  "kernpunt": "Nieuwe klus die los staat van de vorige? Eerst /clear, dan pas je opdracht.",
+  "toepassing": "Kijk vandaag bij je volgende Claude Code-sessie of er nog een oude klus in het gesprek staat. Zo ja, typ /clear met een korte naam voordat je de nieuwe opdracht geeft.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

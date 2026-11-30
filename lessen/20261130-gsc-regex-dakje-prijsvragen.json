@@ -1,0 +1,43 @@
+{
+  "id": "20261130-gsc-regex-dakje-prijsvragen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Search Console: zoekopdrachten filteren met een regex",
+  "matrix": ["4.1.2"],
+  "cel": "leadgen",
+  "titel": "Een regex voor prijsvragen vindt er maar 41. Waar blijft de rest?",
+  "intro": "Een bouwer van dakkapellen met vijf vestigingen wil weten hoeveel zoekverkeer komt van mensen die naar de prijs zoeken. Een collega zet in Search Console een regex-filter op Zoekopdrachten: ^(kosten|prijs|tarief). Er komen maar 41 zoekopdrachten uit. Zoekopdrachten zoals 'dakkapel plaatsen kosten' staan er niet bij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "Een regex in Search Console let op hoofdletters, dus valt 'Kosten' weg tenzij je die schrijfwijze apart toevoegt.",
+      "Het teken ^ laat alleen zoekopdrachten door die met een van deze drie woorden beginnen, dus valt de rest weg.",
+      "Een regex moet de hele zoekopdracht beschrijven, dus heb je .* voor en na de woorden nodig om ze te vinden.",
+      "De haakjes maken van de drie woorden één reeks, dus zoekt het filter naar alle drie de woorden achter elkaar."
+    ],
+    "juist": 1
+  },
+  "kern": "Een ^ vooraan betekent 'begint met'. Zonder ^ zoekt Search Console de woorden overal in de zoekopdracht.",
+  "afleiders": [
+    "**Hoofdletters:** sommige tools letten daar wel op. Maar in Search Console is een regex standaard niet hoofdlettergevoelig. 'Kosten' en 'kosten' vallen dus allebei onder het filter.",
+    "",
+    "**.* nodig:** in sommige tools moet een regex de hele tekst beschrijven. Search Console zoekt standaard naar een stukje van de tekst, dus .* voegt hier niets toe.",
+    "**Haakjes als reeks:** haakjes groeperen inderdaad. Maar het teken | binnen de haakjes betekent 'of'. Het filter zoekt dus naar één van de drie woorden, niet naar alle drie."
+  ],
+  "kort": "Vergelijk het met zoeken in de contacten op je telefoon. Typ je 'jan', dan vind je ook 'Marjan' en 'Jansen'. Zeg je 'begint met jan', dan valt Marjan af. Het teken ^ is zo'n 'begint met'. Zonder dat teken zoekt Search Console de woorden gewoon overal in de zoekopdracht.",
+  "begrippen": [
+    { "term": "Regex", "uitleg": "een zoekpatroon met speciale tekens, waarmee je veel varianten tegelijk kunt vinden." },
+    { "term": "^ (dakje)", "uitleg": "in een regex: het patroon moet aan het begin van de tekst staan." },
+    { "term": "| (verticale streep)", "uitleg": "in een regex: 'of'. kosten|prijs vindt zoekopdrachten met kosten of prijs." },
+    { "term": "Hoofdlettergevoelig", "uitleg": "of 'Kosten' en 'kosten' als verschillend worden gezien." }
+  ],
+  "uitleg": "**Zo werkt het regex-filter in Search Console**\n- De syntaxis is RE2.\n- Standaard is het een *gedeeltelijke match*: het patroon mag overal in de zoekopdracht of URL staan. Alleen ^ (begin) en $ (eind) beperken dat.\n- Standaard niet hoofdlettergevoelig. Zet (?-i) vooraan als je dat wel wilt.\n- Meerdere woorden: scheid ze met | en zet haakjes om het geheel.\n- Iets uitsluiten? Kies dan 'Doesn't match regex' in plaats van 'Matches regex'.\n\n**Handige patronen voor leadgen**\n- (kosten|prijs|tarief) voor prijsvragen.\n- (amsterdam|utrecht|zwolle) voor zoekopdrachten met een vestigingsplaats.\n- 'Doesn't match regex' met (vacature|salaris) om sollicitanten eruit te halen.\n\nLet op: zeldzame zoekopdrachten laat Search Console om privacyredenen weg. Een filter vindt dus nooit álle zoekopdrachten.",
+  "kernpunt": "Vindt een regex-filter verdacht weinig, kijk dan eerst naar ^ en $: die maken van 'bevat' ineens 'begint met' of 'eindigt op'.",
+  "toepassing": "Zet vandaag bij één leadgenklant in Search Console een regex-filter op Zoekopdrachten met (kosten|prijs|tarief). Noteer welk deel van de klikken van prijsvragen komt, en bij welke dienst die het vaakst horen.",
+  "bron": {
+    "titel": "Search Console Help: Performance report (Search results): Advanced filtering and comparison",
+    "url": "https://support.google.com/webmasters/answer/17011165"
+  }
+}

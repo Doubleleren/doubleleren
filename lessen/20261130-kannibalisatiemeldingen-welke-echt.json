@@ -1,0 +1,43 @@
+{
+  "id": "20261130-kannibalisatiemeldingen-welke-echt",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Keyword-kannibalisatie: echte gevallen scheiden van vals alarm in een toolrapport",
+  "matrix": ["1.2.3"],
+  "cel": "ecom",
+  "titel": "38 kannibalisatiemeldingen, tijd voor één: welke pak je aan?",
+  "intro": "Een webshop in hardloopartikelen laat een SEO-tool zoeken naar kannibalisatie. De tool meldt 38 zoekwoorden waarvoor twee URL's van de shop ranken. Je hebt dit kwartaal tijd om er één aan te pakken. Je bekijkt vier meldingen, met de rankinggeschiedenis van de afgelopen acht weken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Bij welke melding is er echt sprake van kannibalisatie die je aanpakt?",
+    "opties": [
+      "'hardloopschoenen dames': de categorie staat al weken op plek 4 en een koopgids over pasvorm tegelijk op plek 9.",
+      "'asics gel-nimbus': de productpagina staat stabiel op plek 2 en de merkpagina schommelt eronder tussen plek 5 en 8.",
+      "'trailschoenen': de categorie en een landingspagina met dezelfde schoenen wisselen elkaar af, steeds rond plek 12.",
+      "'hardloopschoenen': de categorie staat stabiel op plek 3, de homepage duikt soms op plek 11 op met &filter=0."
+    ],
+    "juist": 2
+  },
+  "kern": "Twee pagina's met hetzelfde antwoord die elkaar afwisselen, houden elkaar allebei onder de top. Dat is kannibalisatie.",
+  "afleiders": [
+    "**Categorie en koopgids:** twee URL's op één zoekwoord lijkt verdacht. Maar de ene verkoopt en de andere helpt kiezen. Ze staan tegelijk op pagina 1 en vullen elkaar aan.",
+    "**Product en merkpagina:** dat de merkpagina schommelt, lijkt op getrek. Maar het zoekwoord gaat over één model, en het product staat stabiel bovenaan. De merkpagina haalt zijn bezoek uit bredere zoekwoorden.",
+    "",
+    "**Homepage met &filter=0:** met die toevoeging toont Google ook zwakke extra URL's van dezelfde site. Dat de homepage daar soms opduikt, kost de categorie niets: die staat stabiel op 3."
+  ],
+  "kort": "Vergelijk het met twee verkopers van dezelfde winkel die bij één klant aanbellen met precies hetzelfde aanbod. De klant weet niet wie hij moet hebben, en geen van beiden komt echt binnen. Twee verkopers met een ander aanbod, de een met schoenen en de ander met advies, zitten elkaar niet in de weg. Het probleem is dus niet dat er twee pagina's ranken. Het probleem is dat Google blijft twijfelen tussen twee pagina's die hetzelfde zeggen.",
+  "begrippen": [
+    { "term": "Kannibalisatie", "uitleg": "twee of meer pagina's van dezelfde site die op hetzelfde zoekwoord met dezelfde bedoeling concurreren, waardoor ze elkaar afremmen." },
+    { "term": "Zoekintentie", "uitleg": "wat iemand met een zoekopdracht wil: kopen, vergelijken, iets leren of een bepaalde site vinden." },
+    { "term": "Rankinggeschiedenis", "uitleg": "een overzicht in een SEO-tool van welke URL op welke dag op welke positie stond voor een zoekwoord." },
+    { "term": "&filter=0", "uitleg": "een toevoeging aan het adres van een Google-zoekopdracht. Je ziet dan ook extra resultaten van dezelfde site die Google normaal weglaat." }
+  ],
+  "uitleg": "**De toets**\nKannibalisatie vraagt twee dingen tegelijk: hetzelfde zoekwoord én (bijna) dezelfde zoekintentie. Een tool die alleen 'meerdere URL's per zoekwoord' telt, geeft dus veel vals alarm. Pagina's ranken elk voor honderden zoekwoorden; wat overlap is normaal.\n\n**Zo controleer je een melding**\n- Rankinggeschiedenis: wisselen de URL's elkaar af, of staan ze er tegelijk?\n- SERP: welk soort pagina wil Google bij dit zoekwoord zien?\n- Opbrengst: wat levert elke pagina verder op aan andere zoekwoorden en omzet?\n\n**Oplossen**\nBij echte kannibalisatie voeg je meestal samen. Houd de sterkste URL, neem over wat nuttig is en stuur de andere met een 301 door. Pas daarna de interne links aan. Een canonical is geen oplossing voor kannibalisatie, en noindex haalt de pagina ook weg voor al zijn andere zoekwoorden.",
+  "kernpunt": "Behandel een kannibalisatielijst uit een tool als een lijst verdachten, niet als takenlijst. Pas na de rankinggeschiedenis en de SERP weet je of er iets te doen is.",
+  "toepassing": "Filter vandaag bij één webshopklant in Search Console op één belangrijk categoriezoekwoord en open het tabblad Pagina's. Staan er twee URL's met klikken, zoek het zoekwoord dan zelf op en kijk of beide pagina's hetzelfde antwoord geven.",
+  "bron": {
+    "titel": "Ahrefs: Keyword Cannibalization: What It Is (And Isn't) and How to Fix It",
+    "url": "https://ahrefs.com/blog/keyword-cannibalization/"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261130-sea-bigquery-leads-eerste-bron",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Leads per kanaal uit de GA4-export in BigQuery",
+  "matrix": ["sea:5.3.6"],
+  "cel": "leadgen",
+  "titel": "BigQuery geeft Google Ads minder leads dan GA4: wie heeft gelijk?",
+  "intro": "Een B2B-softwarebedrijf wil demo-aanvragen per kanaal uit BigQuery halen. De analist telt de generate_lead-events in de dagtabellen en groepeert op traffic_source.source en traffic_source.medium. Het totaal aantal leads klopt precies met GA4. Toch krijgt google / cpc in BigQuery 40% minder leads dan in het GA4-rapport per sessiebron. Veel aanvragen staan in BigQuery op google / organic.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke verklaring, en wat doe je?",
+    "opties": [
+      "De export mist gemodelleerde conversies uit Consent Mode, dus je telt die leads er zelf bij op.",
+      "traffic_source is de bron waarmee de gebruiker binnenkwam, dus je groepeert op de bron per sessie.",
+      "De dagtabellen missen traffic_source, dus je haalt de bron uit de intraday-tabellen van die dag.",
+      "BigQuery gebruikt last click en GA4 datagestuurde attributie, dus je zet GA4 ook op last click."
+    ],
+    "juist": 1
+  },
+  "kern": "traffic_source laat de bron zien waarmee iemand voor het eerst binnenkwam, niet de bron van de sessie met de aanvraag. Groepeer op session_traffic_source_last_click.",
+  "afleiders": [
+    "**Gemodelleerde conversies:** die ontbreken inderdaad in de export. Maar dan zou ook het totaal lager zijn, en dat klopt hier precies.",
+    "",
+    "**Intraday-tabellen:** het is net andersom. Juist in de intraday-tabellen is traffic_source nog niet gevuld.",
+    "**Attributiemodel:** het rapport per sessiebron kijkt per sessie, niet met datagestuurde attributie. En de exportvelden worden niet anders door een instelling in GA4."
+  ],
+  "kort": "Denk aan een klant die jaren geleden via een vriend bij de kapper kwam. Nu boekt hij via een advertentie, maar de kapper noteert nog steeds 'via een vriend'. Zo werkt traffic_source: het onthoudt alleen hoe iemand de allereerste keer kwam. Veel B2B-bezoekers vonden je ooit via Google zonder advertentie en vragen later via een advertentie een demo aan.",
+  "begrippen": [
+    { "term": "BigQuery-export", "uitleg": "een dagelijkse kopie van alle ruwe GA4-events in een database van Google Cloud, waar je zelf SQL op draait." },
+    { "term": "traffic_source", "uitleg": "een veld in de export met de campagne, bron en medium waarmee de gebruiker voor het eerst binnenkwam." },
+    { "term": "session_traffic_source_last_click", "uitleg": "een veld in de export met de bron van de sessie, met last click en inclusief Google Ads-gegevens waar die er zijn." },
+    { "term": "Intraday-tabel", "uitleg": "de tabel die gedurende de dag wordt gevuld, voordat de definitieve dagtabel klaarstaat." }
+  ],
+  "uitleg": "De GA4-export heeft drie soorten bronvelden:\n- **traffic_source:** first user. De waarden veranderen niet als de gebruiker later via andere campagnes komt. Niet gevuld in intraday-tabellen.\n- **collected_traffic_source:** de bronwaarden die met het event zelf zijn verzameld, zoals UTM-parameters en gclid.\n- **session_traffic_source_last_click:** de bron per sessie, met last click en waar mogelijk aangevuld met Google Ads-campagnegegevens.\n\nVoor leads per kanaal wil je meestal de sessie waarin de aanvraag viel. Bij een lange B2B-klantreis is het verschil met first user groot: de eerste bron is vaak organisch of direct.\n\nControleer na de wijziging of de verdeling dicht bij het GA4-rapport per sessiebron komt. Kleine verschillen blijven: drempels en (other)-rijen in de GA4-interface bestaan niet in de ruwe export.",
+  "kernpunt": "Wil je weten welk kanaal de aanvraag opleverde, groepeer dan nooit op traffic_source maar op de bron van de sessie.",
+  "toepassing": "Open vandaag één opgeslagen BigQuery-query of Looker Studio-bron van een leadgenklant. Kijk op welk bronveld de leads per kanaal gegroepeerd worden.",
+  "bron": {
+    "titel": "[GA4] BigQuery Export schema | Analytics Help",
+    "url": "https://support.google.com/analytics/answer/7029846"
+  }
+}

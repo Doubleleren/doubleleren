@@ -1,0 +1,42 @@
+{
+  "id": "20261130-sea-demand-gen-video-te-kort",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Videocreatives voor Demand Gen beoordelen",
+  "matrix": ["sea:6.1.3"],
+  "cel": "leadgen",
+  "titel": "Demand Gen-video draait wel in Shorts, maar nooit in in-stream",
+  "intro": "Een kozijnenbedrijf wil meer aanvragen voor een gratis inmeetafspraak. Je draait een Demand Gen-campagne met één staande video (9:16) van 6 seconden, een paar afbeeldingen en een logo. Na drie weken zie je bij de plaatsingen veel vertoningen in YouTube Shorts en de feeds, maar geen enkele in YouTube in-stream. De klant had juist daar op gerekend.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "Het budget is laag, dus Google besteedt alles eerst aan de goedkopere plaatsingen in Shorts.",
+      "De video duurt korter dan 10 seconden, dus hij komt voor YouTube in-stream niet in aanmerking.",
+      "De campagne zit nog in de leerfase, dus Google opent de in-stream-plaatsingen pas later.",
+      "Er staat geen eigen logo in de video zelf, dus YouTube keurt hem af voor de in-stream-plaatsing."
+    ],
+    "juist": 1
+  },
+  "kern": "Voor YouTube in-stream moet een video minstens 10 seconden duren. Een video van 6 seconden mag daar dus nooit draaien, hoe goed hij ook is.",
+  "afleiders": [
+    "**Laag budget:** dat kan de verdeling scheef maken. Maar na drie weken zou je dan toch wat in-stream-vertoningen zien, en hier is het precies nul.",
+    "",
+    "**Leerfase:** die gaat over hoe Google biedt, niet over welke plaatsingen meedoen. Bovendien duurt de leerfase geen drie weken.",
+    "**Logo in de video:** het logo lever je als apart asset aan. Een video zonder logo erin wordt daarom niet afgekeurd voor in-stream."
+  ],
+  "kort": "Denk aan een postbus die alleen brieven van een bepaald formaat aanneemt. Past je envelop niet, dan komt hij er niet in, hoeveel postzegels je ook plakt. Google vult elke plek met assets die aan de eisen voldoen. Ontbreekt een geschikte video, dan blijft die plek leeg, zonder foutmelding.",
+  "begrippen": [
+    { "term": "Demand Gen", "uitleg": "een campagnetype van Google Ads met beeld en video op YouTube, Discover, Gmail en het Display Netwerk, om nieuwe vraag te wekken." },
+    { "term": "In-stream", "uitleg": "een advertentie die vóór, tijdens of na een YouTube-video wordt afgespeeld." },
+    { "term": "Asset", "uitleg": "een los onderdeel van een advertentie, zoals een video, afbeelding, kop of logo, waaruit Google de advertentie samenstelt." }
+  ],
+  "uitleg": "De specificaties voor video in Demand Gen:\n- **Formaten:** 16:9 liggend (1920x1080), 1:1 vierkant (1080x1080), 4:5 staand (1080x1350) en 9:16 staand (1080x1920). 9:16 wordt aangeraden voor Shorts.\n- **Lengte:** minimaal 5 seconden. Video's korter dan 10 seconden komen niet in aanmerking voor YouTube in-stream.\n\nBrief daarom bij een nieuwe campagne minstens twee versies: een staande voor Shorts en een liggende van 10 seconden of langer. Controleer bij een nieuwe creative ook de safe zones, zodat tekst en logo niet onder knoppen van YouTube vallen.\n\nBeoordeel de inhoud daarna met Googles ABCD-richtlijn: trek meteen aandacht (Attract), laat het merk vroeg zien (Brand), vertel iets wat raakt (Connect) en sluit af met een duidelijke vervolgstap (Direct), zoals 'plan een gratis inmeetafspraak'.",
+  "kernpunt": "Controleer bij geen enkele vertoning op een plaatsing eerst of je assets aan de specificaties van die plaatsing voldoen, vóór je aan budget of biedingen draait.",
+  "toepassing": "Bekijk vandaag in één Demand Gen-campagne de lengte en verhouding van de video's. Mist er een liggende versie van 10 seconden of langer, zet die dan op de briefing.",
+  "bron": {
+    "titel": "Demand Gen campaign creative: Asset specifications and guidelines | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13704860"
+  }
+}

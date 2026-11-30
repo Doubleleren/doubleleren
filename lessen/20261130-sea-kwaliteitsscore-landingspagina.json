@@ -1,0 +1,43 @@
+{
+  "id": "20261130-sea-kwaliteitsscore-landingspagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De onderdelen van de kwaliteitsscore analyseren",
+  "matrix": ["sea:1.5.3"],
+  "cel": "ecom",
+  "titel": "Kwaliteitsscore 4: waar begin je met verbeteren?",
+  "intro": "Een schoenenwebshop adverteert op het zoekwoord [waterdichte wandelschoenen dames]. De kwaliteitsscore is 4 van 10. De onderdelen: verwachte CTR 'Gemiddeld', advertentierelevantie 'Boven gemiddeld' en ervaring met de landingspagina 'Onder gemiddeld'. De advertentie linkt naar de homepage, met bovenaan een banner over herenschoenen in de sale.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke actie pakt het zwakste onderdeel het meest direct aan?",
+    "opties": [
+      "De koppen herschrijven met het hele zoekwoord erin, zodat de advertentie nog beter aansluit.",
+      "Het bod verhogen, zodat de advertentie hoger staat en de verwachte CTR vanzelf meestijgt.",
+      "Linken naar de categorie met waterdichte damesschoenen, zodat de bezoeker vindt wat ze zocht.",
+      "Sitelinks naar de populairste merken toevoegen, zodat de advertentie groter en opvallender wordt."
+    ],
+    "juist": 2
+  },
+  "kern": "Het zwakste onderdeel is de ervaring met de landingspagina. Een pagina met precies die schoenen lost dat op; de homepage met een herenbanner niet.",
+  "afleiders": [
+    "**Koppen herschrijven:** de advertentierelevantie staat al op 'Boven gemiddeld'. Daar valt het minst te winnen.",
+    "**Bod verhogen:** een hogere positie kan meer klikken geven, maar verandert niets aan de pagina waar de bezoeker landt. En je betaalt meer per klik.",
+    "",
+    "**Sitelinks toevoegen:** die kunnen de CTR helpen, maar de bezoeker die op de hoofdlink klikt, komt nog steeds op de homepage."
+  ],
+  "kort": "Denk aan een bord langs de weg naar 'Bakkerij'. Het bord is duidelijk, maar je komt uit bij een supermarkt waar het brood achterin ligt. Volgende keer volg je dat bord minder snel. De kwaliteitsscore werkt als zo'n rapportcijfer per onderdeel. Het cijfer geeft aan welk onderdeel je eerst aanpakt.",
+  "begrippen": [
+    { "term": "Kwaliteitsscore", "uitleg": "een cijfer van 1 tot 10 per zoekwoord dat aangeeft hoe goed je advertentie en pagina passen, vergeleken met andere adverteerders." },
+    { "term": "Verwachte CTR", "uitleg": "hoe waarschijnlijk het is dat iemand op je advertentie klikt als die verschijnt." },
+    { "term": "Advertentierelevantie", "uitleg": "hoe goed de tekst van je advertentie past bij waar iemand op zoekt." },
+    { "term": "Ervaring met de landingspagina", "uitleg": "hoe nuttig en relevant de pagina achter de advertentie is voor wie klikt." }
+  ],
+  "uitleg": "De kwaliteitsscore bestaat uit drie onderdelen, elk beoordeeld als 'Boven gemiddeld', 'Gemiddeld' of 'Onder gemiddeld'. Google vergelijkt je met adverteerders die de afgelopen 90 dagen op dezelfde zoekopdracht verschenen.\n\nBelangrijk: de kwaliteitsscore is een diagnosehulpmiddel, **geen** input in de veiling. In de veiling kijkt Google per zoekopdracht naar de actuele kwaliteit. De score helpt je alleen te zien waar het zwakke punt zit.\n\nWerk dus per onderdeel:\n- **Verwachte CTR:** sterkere, specifiekere koppen en assets.\n- **Advertentierelevantie:** de zoekwoorden in kleinere, strakkere advertentiegroepen.\n- **Landingspagina:** een pagina die precies het gezochte aanbod toont, snel laadt en makkelijk werkt op mobiel.\n\nControleer na een paar weken of het onderdeel verbetert. Stuur niet op het cijfer zelf, maar op kosten en conversies.",
+  "kernpunt": "Kijk bij een lage kwaliteitsscore eerst welk van de drie onderdelen 'Onder gemiddeld' is, en pak alleen dat aan.",
+  "toepassing": "Zet vandaag bij één klant de drie kolommen van de kwaliteitsscore aan in het zoekwoordenoverzicht. Zoek de vijf duurste zoekwoorden met een landingspagina 'Onder gemiddeld'.",
+  "bron": {
+    "titel": "About Quality Score for Search campaigns | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2454010"
+  }
+}

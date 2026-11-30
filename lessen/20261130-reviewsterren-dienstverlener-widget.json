@@ -1,0 +1,43 @@
+{
+  "id": "20261130-reviewsterren-dienstverlener-widget",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Ratings markup: waarom een dienstverlener geen sterren krijgt voor eigen reviews",
+  "matrix": ["2.2.3", "2.2.5"],
+  "cel": "leadgen",
+  "titel": "9,4 uit 860 reviews, en toch geen sterren in Google",
+  "intro": "Een installateur van warmtepompen heeft op een onafhankelijk reviewplatform een 9,4 uit 860 beoordelingen. Een widget van dat platform toont de score op elke dienstpagina. De developer heeft er AggregateRating-markup bij gezet, onder het type LocalBusiness. Na twee maanden toont Google nog geen sterren. De Rich Results Test vindt de markup en geeft geen fouten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke verklaring?",
+    "opties": [
+      "De reviews komen van een extern platform, dus moet de markup naar het type Service, want dat type mag wel sterren tonen.",
+      "Het bedrijf toont reviews over zichzelf op de eigen site, dus krijgt LocalBusiness geen sterren, ook niet via een widget.",
+      "De widget laadt de score met JavaScript, dus ziet Google de beoordelingen niet en moet de score als tekst in de HTML staan.",
+      "Google toont sterren pas na een tijd vertrouwen, dus moet de markup blijven staan tot de site meer autoriteit heeft."
+    ],
+    "juist": 1
+  },
+  "kern": "Zet een bedrijf reviews over zichzelf op de eigen site, dan geeft Google bij LocalBusiness en Organization geen sterren. Ook niet als die reviews van een onafhankelijk platform komen.",
+  "afleiders": [
+    "**Type Service:** het lijkt een slimme omweg. Maar Service staat niet in de lijst van typen waarvoor Google reviewsterren toont. Een ander label verandert niets aan wie de reviews laat zien.",
+    "",
+    "**JavaScript-widget:** dat kan bij sommige sites een probleem zijn. Maar de Rich Results Test vindt de markup zonder fouten, dus Google leest hem wel. Het probleem zit niet in het lezen.",
+    "**Wachten op vertrouwen:** sterren voelen als iets wat je verdient. Maar Google zegt vooraf dat zulke pagina's niet in aanmerking komen. Wachten verandert daar niets aan."
+  ],
+  "kort": "Vergelijk het met een sollicitant die zijn eigen aanbevelingsbrieven meeneemt. Ook als die brieven echt van oud-werkgevers komen, koos hij zelf welke hij laat zien. Daarom toont Google geen sterren als een bedrijf reviews over zichzelf op de eigen site zet. De sterren in Google zijn bedoeld als oordeel van buiten, niet als etalage van het bedrijf zelf.",
+  "begrippen": [
+    { "term": "AggregateRating", "uitleg": "structured data voor een gemiddelde score, zoals 9,4 uit 860 beoordelingen." },
+    { "term": "LocalBusiness", "uitleg": "het type structured data voor een bedrijf met een fysieke vestiging, zoals een installateur of tandarts." },
+    { "term": "Rich Results Test", "uitleg": "een tool van Google die laat zien welke structured data op een pagina staat en of die technisch klopt." },
+    { "term": "Widget", "uitleg": "een blokje van een andere partij dat je op je site plaatst, zoals een reviewscore die automatisch wordt bijgewerkt." }
+  ],
+  "uitleg": "**De regel**\nGoogle noemt dit *self-serving reviews*: reviews over een bedrijf die dat bedrijf zelf op zijn site zet. Pagina's met LocalBusiness- of Organization-markup komen dan niet in aanmerking voor sterren. Volgens Google geldt dat ook als de reviews via een widget van een extern platform op de site staan.\n\n**Nog een probleem in deze case**\nGoogle vraagt ook om geen reviews of scores van andere websites samen te voegen in je eigen markup. De score van het platform hoort dus niet in de AggregateRating van de installateur.\n\n**Wat wel werkt**\n- De reviews gewoon op de site tonen: goed voor vertrouwen en aanvragen, alleen zonder sterren in Google.\n- Klanten vragen om een review in het Google Bedrijfsprofiel. Daar staan de sterren in de lokale resultaten.\n\nDe Rich Results Test controleert alleen of de code klopt. Of een pagina sterren mag krijgen, toetst hij niet.",
+  "kernpunt": "Vraagt een dienstverlener om sterren in Google, stuur dan op reviews in het Bedrijfsprofiel, niet op markup op de eigen site.",
+  "toepassing": "Open vandaag bij één leadgenklant een dienstpagina in de Rich Results Test. Staat er AggregateRating onder LocalBusiness of Organization, noteer dan voor de developer dat die markup weg kan en waarom.",
+  "bron": {
+    "titel": "Google Search Central: Review snippet (Review, AggregateRating) structured data",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+  }
+}

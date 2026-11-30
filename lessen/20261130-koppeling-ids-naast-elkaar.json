@@ -1,0 +1,42 @@
+{
+  "id": "20261130-koppeling-ids-naast-elkaar",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Twee exports koppelen: als ID's niet matchen",
+  "matrix": ["coderen-met-ai:7.1.1"],
+  "cel": "ecom",
+  "titel": "1.900 producten zonder match, terwijl de ID's er precies hetzelfde uitzien",
+  "intro": "Je laat Claude Code een script maken dat de omzet per item-ID uit een GA4-export koppelt aan de productfeed van een webshop. Claude meldt: 1.900 van de 4.800 producten hebben geen match. Je opent beide bestanden in Excel en zoekt er een paar op. De ID's lijken in beide bestanden precies hetzelfde.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vraag je Claude als eerste?",
+    "opties": [
+      "Een outer join gebruiken in plaats van een inner join, zodat er geen product meer uit het overzicht valt.",
+      "Van tien producten zonder match beide ID's tonen zoals het script ze inleest, met het datatype erbij.",
+      "Voortaan koppelen op producttitel in plaats van ID, zodat kleine verschillen in de codes niet uitmaken.",
+      "De omzet van producten zonder match op nul zetten, zodat het totaal per categorie toch klopt voor de klant."
+    ],
+    "juist": 1
+  },
+  "kern": "Kijk eerst wat het script echt ziet. Vaak leest het een ID als getal in, en dan verdwijnt bijvoorbeeld een nul aan het begin.",
+  "afleiders": [
+    "**Outer join:** dan verdwijnt er geen product uit beeld. Maar de 1.900 producten staan er dan zonder omzet bij. Het koppelen zelf gaat nog steeds mis.",
+    "",
+    "**Op titel koppelen:** dat lijkt soepeler. Maar titels verschillen nog vaker tussen GA4 en de feed, door hoofdletters, maten of kleuren. Dan krijg je meer missers.",
+    "**Omzet op nul zetten:** het totaal ziet er dan netjes uit. Maar het is niet waar: die producten hadden wel omzet. Je verstopt de fout in plaats van hem op te lossen."
+  ],
+  "kort": "Vergelijk het met twee gastenlijsten die je naast elkaar legt. Op de ene lijst staat 06-12345678, op de andere 612345678, omdat iemand de nul als overbodig zag. Voor jou is het hetzelfde nummer. Voor een computer niet. Daarom kijk je eerst naar de nummers zoals de computer ze leest, niet zoals jij ze ziet.",
+  "begrippen": [
+    { "term": "Koppelen (join)", "uitleg": "twee tabellen samenvoegen op een kolom die in allebei staat, zoals het product-ID." },
+    { "term": "Inner en outer join", "uitleg": "bij een inner join blijven alleen rijen over die in beide tabellen staan; bij een outer join blijven ook de rijen zonder match staan." },
+    { "term": "Datatype", "uitleg": "hoe een script een waarde opslaat: als tekst of als getal. Een getal kan geen nul aan het begin hebben." }
+  ],
+  "uitleg": "**Veelvoorkomende oorzaken als ID's 'gelijk' lijken maar niet matchen:**\n- het ene bestand wordt als getal ingelezen: 0871234567890 wordt 871234567890;\n- een kolom met lege cellen wordt een kommagetal: 1234 wordt 1234.0;\n- spaties of hoofdletters, zoals 'SKU-12 ' tegenover 'sku-12'.\n\n**Waarom Excel je misleidt:** ook Excel zet zulke codes bij het openen van een CSV om naar getallen. Daardoor zie je in beide bestanden dezelfde waarde, terwijl het bestand iets anders bevat.\n\n**De oplossing in pandas:** lees ID-kolommen als tekst in met dtype, bijvoorbeeld dtype={'id': str}. Laat Claude daarna tellen hoeveel producten er nog zonder match zijn.\n\n**Daarom eerst bekijken:** een paar voorbeelden naast elkaar wijzen de oorzaak meestal direct aan. Daarna is de oplossing één regel.",
+  "kernpunt": "Koppelen twee bestanden slecht, laat dan eerst een paar ID's naast elkaar zien zoals het script ze leest, voordat je iets aan de koppeling verandert.",
+  "toepassing": "Neem vandaag een script dat twee exports koppelt. Vraag Claude hoeveel rijen er zonder match zijn en laat er vijf van naast elkaar zien.",
+  "bron": {
+    "titel": "pandas.read_csv | pandas documentation",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+  }
+}

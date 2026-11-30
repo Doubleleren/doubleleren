@@ -1,0 +1,48 @@
+{
+  "id": "20261130-ranking-doel-past-bij-serp",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Zoekwoordonderzoek: een haalbaar ranking-doel kiezen dat past bij de SERP",
+  "matrix": ["2.1.1", "2.1.4"],
+  "cel": "ecom",
+  "titel": "Vier zoekwoorden voor de loungesets: op welk zet je het doel?",
+  "intro": "Een webshop in tuinmeubelen wil voor het komende voorjaar één ranking-doel afspreken voor de categorie Loungesets en de subcategorieën daaronder. Je hebt vier zoekwoorden onderzocht. Per zoekwoord heb je het zoekvolume genoteerd, gekeken wat voor pagina's in de top 10 staan en waar de shop nu staat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Op welk zoekwoord zet je het ranking-doel voor de categoriepagina's?",
+    "opties": [
+      "'loungeset', 33.100 per maand: in de top 10 staan categoriepagina's van grote ketens. De shop staat op 24.",
+      "'loungeset aluminium', 2.900 per maand: in de top 10 staan categoriepagina's van webshops. De shop staat op 11.",
+      "'beste loungeset', 2.400 per maand: in de top 10 staan testartikelen en vergelijkingen. De shop staat op 38.",
+      "'loungeset kopen tips', 1.300 per maand: in de top 10 staan koopgidsen en blogs. De shop staat op 52."
+    ],
+    "juist": 1
+  },
+  "kern": "Een goed ranking-doel past bij het soort pagina dat Google al laat zien, en ligt binnen bereik. Hier zijn dat categoriepagina's, en de shop staat er net onder.",
+  "afleiders": [
+    "**'loungeset':** het grote volume trekt, en het soort pagina klopt. Maar van plek 24 tussen grote ketens naar de top lukt zelden in één voorjaar. Een doel dat je niet haalt, zegt de klant weinig.",
+    "",
+    "**'beste loungeset':** het klinkt als een koper die bijna beslist. Maar wie dit zoekt, wil een vergelijking lezen. Een categoriepagina met producten past niet in die top 10, hoe goed hij ook is.",
+    "**'loungeset kopen tips':** het woord 'kopen' lijkt commercieel. De top 10 laat zien dat mensen hier uitleg willen. Daar hoort een gids bij, geen productoverzicht."
+  ],
+  "kort": "Vergelijk het met solliciteren. Je kunt reageren op de mooiste baan van het land, maar als ze tien jaar ervaring vragen, maak je weinig kans. En op een vacature voor een kok reageer je niet als timmerman, hoe goed je ook bent. Google kiest net zo: eerst het soort pagina dat bij de vraag past, dan de sterkste daarvan. Een doel is pas zinvol als je pagina in dat rijtje past en er al dicht bij staat.",
+  "begrippen": [
+    { "term": "Ranking-doel", "uitleg": "een afspraak met de klant over welke positie je voor welk zoekwoord wilt halen, en wanneer." },
+    { "term": "Zoekvolume", "uitleg": "hoe vaak per maand op een zoekwoord wordt gezocht, volgens een tool zoals Ahrefs of Semrush." },
+    { "term": "SERP", "uitleg": "de pagina met zoekresultaten die Google toont na een zoekopdracht." },
+    { "term": "Zoekintentie", "uitleg": "wat iemand met een zoekopdracht wil: kopen, vergelijken, iets leren of een bepaalde site vinden." }
+  ],
+  "uitleg": "**De SERP lezen met de drie C's** (Ahrefs)\n- *Content type*: wat voor pagina's staan er? Categorie, product, blog?\n- *Content format*: welke vorm? Gids, lijst, vergelijking?\n- *Content angle*: welke invalshoek? Actueel, goedkoop, voor beginners?\n\nPast jouw pagina niet bij het type dat de top 10 domineert, dan is ranken erg lastig. Een categoriepagina 'beste' noemen, maakt er nog geen vergelijking van.\n\n**Zo stel je het doel**\n- Begin bij zoekwoorden waar het paginatype klopt.\n- Kies daaruit wat binnen bereik ligt: ongeveer plek 5 tot 20, tussen concurrenten van vergelijkbare sterkte.\n- Spreek het doel af in posities én in klikken, zodat je ziet of het iets oplevert.\n\nHet grote zoekwoord verdwijnt niet: dat wordt het doel voor later, als de subcategorieën sterker staan. Voor de informatieve zoekwoorden plan je een koopgids die naar de categorie linkt.",
+  "kernpunt": "Spreek pas een ranking-doel af als je de top 10 hebt bekeken. Staat daar niet jouw soort pagina, kies dan een ander zoekwoord of een andere pagina.",
+  "toepassing": "Zoek vandaag het belangrijkste doelzoekwoord van één webshopklant op in Google. Tel in de top 10 hoeveel categoriepagina's, productpagina's en artikelen er staan, en vergelijk dat met de pagina die je erop wilt laten ranken.",
+  "bron": {
+    "titel": "Ahrefs: What Is Search Intent? How to Identify It, and Optimize for It",
+    "url": "https://ahrefs.com/blog/search-intent/"
+  },
+  "video": {
+    "titel": "Keyword Research for 2026: 3-Step Tutorial To Research Like A Pro",
+    "kanaal": "Ahrefs Tutorials",
+    "url": "https://www.youtube.com/watch?v=XfO6lmlxh0M"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261130-sea-dagbudget-dubbel-uitgegeven",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Budget bewaken: dagbudget en overlevering",
+  "matrix": ["sea:1.6.6"],
+  "cel": "ecom",
+  "titel": "Dagbudget €100, maar gisteren €190 uitgegeven: is er iets mis?",
+  "intro": "Een webshop in tuinmeubels heeft een Shopping-campagne met een gemiddeld dagbudget van €100. Op een zonnige zaterdag liep het verkeer flink op en gaf de campagne €190 uit. De klant mailt geschrokken: 'We hadden €100 per dag afgesproken. Krijgen we die €90 terug?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Dit mag: op één dag kan Google tot 2x het dagbudget uitgeven, maar over de maand nooit meer dan 30,4x.",
+      "Dit mag niet: Google rekent hooguit het dagbudget af, dus de €90 extra wordt automatisch gecrediteerd.",
+      "Dit mag: Google mag op een drukke dag ongelimiteerd uitgeven, zolang de ROAS van die dag goed blijft.",
+      "Dit mag niet: een hogere uitgave komt door een fout in de instellingen, dus zet het budget lager."
+    ],
+    "juist": 0
+  },
+  "kern": "Het dagbudget is een gemiddelde. Op een drukke dag mag Google tot het dubbele uitgeven, maar over de hele maand betaal je niet meer dan 30,4 keer het dagbudget.",
+  "afleiders": [
+    "",
+    "**Automatisch crediteren:** Google crediteert alleen wat boven het maandplafond uitkomt. Een dag van €190 binnen een gewone maand is dus geen overschrijding.",
+    "**Ongelimiteerd uitgeven:** er is wel een grens per dag: twee keer het gemiddelde dagbudget. De ROAS speelt bij die grens geen rol.",
+    "**Fout in de instellingen:** het klinkt logisch dat €190 bij €100 een fout is. Maar dit is gewoon hoe het dagbudget werkt. Een lager budget zou op rustige dagen omzet kosten."
+  ],
+  "kort": "Zie het dagbudget als een maandabonnement voor boodschappen, omgerekend per dag. Op zaterdag doe je meer boodschappen, op dinsdag bijna niets. Google doet hetzelfde met verkeer: het geeft meer uit als er veel gezocht wordt, en minder als het stil is. Zo pak je de drukke momenten mee, zonder dat de maand duurder wordt.",
+  "begrippen": [
+    { "term": "Gemiddeld dagbudget", "uitleg": "het bedrag dat je gemiddeld per dag wilt uitgeven aan een campagne. Het is geen harde grens per dag." },
+    { "term": "Overlevering", "uitleg": "als Google op een dag meer uitgeeft dan het gemiddelde dagbudget, om drukte op te vangen." }
+  ],
+  "uitleg": "Google Ads werkt met twee grenzen:\n- **Per dag:** tot 2x het gemiddelde dagbudget, om pieken in het verkeer mee te nemen.\n- **Per maand:** nooit meer dan 30,4x het gemiddelde dagbudget (30,4 is het gemiddelde aantal dagen in een maand). Kom je daarboven, dan krijg je het verschil terug.\n\nBij €100 per dag is het maandplafond dus €3.040. Pas je het budget halverwege de maand aan, dan rekent Google met een aangepaste grens; lees daarvoor het artikel over uitgavenlimieten.\n\nLeg dit uit vóór de piek, bijvoorbeeld bij het afspreken van het budget. Wil de klant echt een hard maandbedrag, kijk dan naar een totaalbudget voor de campagne of naar een accountbudget, en bewaak de besteding wekelijks.",
+  "kernpunt": "Beoordeel budgetbesteding per maand, niet per dag: een dag op het dubbele is normaal, een maand boven 30,4x niet.",
+  "toepassing": "Zet vandaag bij één klant de besteding van deze maand naast 30,4x het dagbudget, en kijk of je op koers ligt.",
+  "bron": {
+    "titel": "About overdelivery and your average daily budget | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2375423"
+  }
+}

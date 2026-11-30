@@ -1,0 +1,42 @@
+{
+  "id": "20261130-sea-break-even-roas-marge",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Break-even ROAS berekenen op basis van marge",
+  "matrix": ["sea:1.7.1"],
+  "cel": "ecom",
+  "titel": "ROAS 250% voelt als winst, maar is het dat ook?",
+  "intro": "Een webshop in koffiebonen verkoopt een pakket voor gemiddeld €80 exclusief btw. Inkoop, verpakking en verzending kosten samen €60, dus per bestelling blijft €20 over. Advertentiekosten zitten daar nog niet in. De eigenaar wil een doel-ROAS van 250%: 'Dan krijg ik toch 2,5 keer terug wat ik uitgeef?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Vanaf welke ROAS verdient de webshop geld aan een bestelling via Google Ads?",
+    "opties": [
+      "Vanaf 133%, want de omzet van €80 moet de kosten van €60 voor het product dekken.",
+      "Vanaf 250%, want bij die ROAS levert elke euro advertentie al €2,50 omzet op.",
+      "Vanaf 400%, want van elke €80 omzet blijft maar €20 over voor de advertentie.",
+      "Vanaf 100%, want dan is de omzet gelijk aan de advertentiekosten van die maand."
+    ],
+    "juist": 2
+  },
+  "kern": "Er blijft €20 per bestelling over, dus je mag hooguit €20 aan advertenties per bestelling kwijt zijn. €80 omzet gedeeld door €20 kosten is een ROAS van 400%.",
+  "afleiders": [
+    "**133%:** dat is €80 gedeeld door €60. Maar dat zegt hoeveel omzet er per euro product is, niet per euro advertentie.",
+    "**250%:** de omzet is dan wel 2,5 keer de advertentiekosten. Maar van die €80 gaat €60 naar het product, dus je houdt per €32 advertentie maar €20 over: verlies.",
+    "",
+    "**100%:** dan gaat alle omzet naar Google, en de €60 voor het product heb je dan nog niet betaald."
+  ],
+  "kort": "Stel dat je op de markt kaas verkoopt voor €8 en de kaas €6 kost. Je mag dan hooguit €2 per verkoop kwijt zijn aan je kraam. ROAS meet alleen omzet, niet wat er overblijft. Daarom deel je de omzet door de marge: zoveel omzet heb je minimaal nodig per euro advertentie.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "return on ad spend: de omzet uit advertenties gedeeld door de advertentiekosten, keer 100%. €5 omzet op €1 kosten is 500%." },
+    { "term": "Break-even ROAS", "uitleg": "de ROAS waarbij je precies quitte speelt: de marge dekt de advertentiekosten, maar er blijft niets over." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij Google probeert gemiddeld de ROAS te halen die jij instelt." }
+  ],
+  "uitleg": "**Rekenregel:** break-even ROAS = 1 / margepercentage. Hier is de marge €20 / €80 = 25%, dus break-even is 1 / 0,25 = 400%.\n\nLet op wat je meetelt:\n- **Btw:** reken met omzet exclusief btw, net als de conversiewaarde in Google Ads.\n- **Variabele kosten:** inkoop, verzending, verpakking en betaalkosten horen in de marge. Retouren ook, als die vaak voorkomen.\n- **Doel boven break-even:** een doel-ROAS van precies 400% levert niets op. Wil de klant winst, dan moet het doel hoger. Wil hij groeien met nieuwe klanten die terugkomen, dan kan een lager doel tijdelijk bewust zijn.\n\nVerschilt de marge sterk per product, dan is één ROAS voor alles te grof. Dan splits je op marge, bijvoorbeeld met custom labels in de feed.",
+  "kernpunt": "Reken eerst de break-even ROAS uit de marge uit, en zet het doel daar pas boven. Een ROAS boven 100% is nog geen winst.",
+  "toepassing": "Vraag bij één webshopklant vandaag de gemiddelde marge op en reken de break-even ROAS uit. Ligt de ingestelde doel-ROAS erboven?",
+  "bron": {
+    "titel": "About Target ROAS bidding | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637"
+  }
+}

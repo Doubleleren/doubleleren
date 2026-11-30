@@ -1,0 +1,42 @@
+{
+  "id": "20261130-sea-leerfase-wat-reset",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "De leerfase van een biedstrategie",
+  "matrix": ["sea:1.6.4"],
+  "cel": "ecom",
+  "titel": "Vier wijzigingen in december: welke zet de biedstrategie in de leerfase?",
+  "intro": "Een webshop in speelgoed gebruikt één portfoliostrategie met doel-ROAS voor drie Shopping-campagnes. Het loopt goed, en de klant wil in de drukke decembermaand geen terugval. Je collega heeft vier wijzigingen klaarstaan en vraagt welke de strategie opnieuw laat leren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke van deze wijzigingen zet de biedstrategie in de status 'Leerfase'?",
+    "opties": [
+      "Het dagbudget van alle drie de campagnes met 30% verhogen, omdat de vraag in december stijgt.",
+      "De doel-ROAS van 500% naar 450% verlagen, omdat er dan meer bestellingen binnenkomen.",
+      "Een vierde campagne voor bordspellen aan de portfoliostrategie toevoegen, omdat die goed verkoopt.",
+      "Alle productafbeeldingen in de feed vervangen door sfeerfoto's, omdat die vaker aangeklikt worden."
+    ],
+    "juist": 2
+  },
+  "kern": "Een campagne toevoegen aan een portfoliostrategie verandert waar die strategie over gaat. Dat zet hem in de leerfase; budget, doel en creatives doen dat niet.",
+  "afleiders": [
+    "**Budget verhogen:** veel collega's denken dat dit de leerfase reset. Volgens Google wissen budgetwijzigingen geen historie en starten ze geen leerfase.",
+    "**Doel-ROAS verlagen:** ook een nieuw doel start geen leerfase. Wel heeft de strategie 1 à 2 conversiecycli nodig om op het nieuwe doel uit te komen.",
+    "",
+    "**Andere afbeeldingen:** dat kan de prestaties veranderen, maar creatives starten geen leerfase."
+  ],
+  "kort": "Denk aan een navigatiesysteem dat je route kent. Rijd je harder of kies je een andere bestemming in dezelfde stad, dan rekent het snel bij. Zet je er een extra stop bij in een andere stad, dan moet het de route opnieuw opbouwen. Zo werkt een biedstrategie ook: alleen als de inhoud verandert, leert hij opnieuw.",
+  "begrippen": [
+    { "term": "Portfoliostrategie", "uitleg": "één biedstrategie die je deelt tussen meerdere campagnes, zodat Google ze samen op één doel stuurt." },
+    { "term": "Leerfase", "uitleg": "een status waarin de biedstrategie nieuwe gegevens verzamelt en de prestaties tijdelijk kunnen schommelen." },
+    { "term": "Conversiecyclus", "uitleg": "de tijd tussen een klik en de bestelling die daaruit volgt." }
+  ],
+  "uitleg": "Google noemt drie oorzaken van de status 'Leerfase':\n- **Nieuwe strategie:** net aangemaakt of opnieuw aangezet.\n- **Samenstelling:** campagnes, advertentiegroepen of zoekwoorden toegevoegd aan of verwijderd uit de strategie.\n- **Doel:** de conversiedoelen of -acties waarop je stuurt, zijn flink veranderd.\n\nWijzigingen in budget, doel-CPA of doel-ROAS, creatives en targeting wissen geen historie en starten geen leerfase. Ze hebben wel effect: geef een nieuw doel 1 à 2 conversiecycli voordat je oordeelt. De leerfase zelf duurt volgens Google nooit langer dan 7 dagen.\n\nIn een drukke periode plan je wijzigingen aan de samenstelling of de conversiedoelen dus liever vóór of na de piek. Een nieuwe campagne kun je ook eerst met een eigen strategie laten draaien.",
+  "kernpunt": "Wijzig in drukke weken niet de samenstelling of de conversiedoelen van een biedstrategie; budget en doel bijstellen mag wel.",
+  "toepassing": "Kijk vandaag bij één klant in de kolom 'Status biedstrategie' of er een campagne in de leerfase staat, en zoek in de wijzigingsgeschiedenis welke wijziging dat veroorzaakte.",
+  "bron": {
+    "titel": "About bid strategy statuses | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6263057"
+  }
+}

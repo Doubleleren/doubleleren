@@ -1,0 +1,43 @@
+{
+  "id": "20261130-env-al-gevolgd-door-git",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een .env-bestand buiten Git houden met .gitignore",
+  "matrix": ["coderen-met-ai:6.2.1", "coderen-met-ai:2.2.1"],
+  "cel": "ecom",
+  "titel": ".env staat in .gitignore, en toch zegt Git 'modified: .env'",
+  "intro": "Je script haalt elke nacht de bestellingen van een webshop op via de API van Shopify. Op advies van Claude staat de toegangstoken in een bestand .env. Vandaag zet je .env in .gitignore. Na een nieuwe wijziging in .env toont git status nog steeds: 'modified: .env'. Je hebt nog niets gepusht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is hier aan de hand?",
+    "opties": [
+      "Git volgt .env al sinds een eerdere commit, en .gitignore geldt alleen voor bestanden die Git niet volgt.",
+      "De regel in .gitignore werkt pas na de volgende push, want GitHub past het bestand toe bij het uploaden.",
+      "De regel moet *.env zijn in plaats van .env, want .gitignore herkent alleen patronen met een sterretje.",
+      "Git toont genegeerde bestanden gewoon in de status, maar laat ze bij de volgende commit vanzelf weg."
+    ],
+    "juist": 0
+  },
+  "kern": "'Modified' betekent dat Git het bestand al volgt. Een regel in .gitignore houdt alleen nieuwe bestanden buiten Git, niet bestanden die al zijn vastgelegd.",
+  "afleiders": [
+    "",
+    "**Pas na de push:** het lijkt alsof GitHub de regels toepast. Maar .gitignore werkt op je eigen computer, bij elke commit. Pushen verandert daar niets aan.",
+    "**Sterretje nodig:** patronen met een sterretje bestaan wel. Maar .env zonder sterretje is een geldige regel voor precies dat bestand.",
+    "**Vanzelf weggelaten:** dat zou handig zijn. Maar een genegeerd bestand verschijnt helemaal niet in de status. Staat het er wel, dan gaat het ook mee in de volgende commit."
+  ],
+  "kort": "Vergelijk het met een bordje 'geen folders' op je brievenbus. Nieuwe folders blijven weg. Maar een abonnement dat al loopt, stopt niet vanzelf: dat moet je eerst opzeggen. Git werkt net zo. Een bestand dat Git al volgt, moet je eerst afmelden. Pas daarna houdt .gitignore het buiten de deur.",
+  "begrippen": [
+    { "term": ".env", "uitleg": "een bestand met geheime instellingen, zoals een toegangstoken, dat je script inleest maar dat niet in de repository hoort." },
+    { "term": ".gitignore", "uitleg": "een lijst met bestanden die Git moet negeren, zodat ze niet in een commit belanden." },
+    { "term": "Commit", "uitleg": "een vastgelegd moment in Git, met alle bestanden die Git volgt." },
+    { "term": "Toegangstoken", "uitleg": "een geheime code waarmee een script namens jou bij een dienst inlogt." }
+  ],
+  "uitleg": "**Wat GitHub Docs zegt:** wil je een bestand negeren dat al is vastgelegd, dan moet je het eerst laten 'untracken'. Dat doe je met git rm --cached .env. Het bestand blijft op je computer staan, maar Git volgt het niet meer. Commit die wijziging.\n\n**Maar let op de geschiedenis:** de token staat nog in de oude commit. Zolang je niets gepusht hebt, staat hij alleen op je eigen computer. Heb je wel gepusht, behandel de token dan als gelekt: intrekken en een nieuwe aanmaken.\n\n**Zo voorkom je het:**\n- Zet .env in .gitignore vóórdat je het bestand maakt.\n- Zet een .env.example zonder echte waarden in de repo, zodat collega's weten welke instellingen nodig zijn.\n- Wil je ook dat Claude .env nooit leest, zet dan een deny-regel in de instellingen.",
+  "kernpunt": "Zie je een geheim bestand als 'modified' in git status, dan volgt Git het al: eerst git rm --cached, dan pas werkt .gitignore.",
+  "toepassing": "Draai vandaag in een eigen project git ls-files en kijk of daar een .env of een ander bestand met sleutels tussen staat.",
+  "bron": {
+    "titel": "Ignoring files | GitHub Docs",
+    "url": "https://docs.github.com/en/get-started/git-basics/ignoring-files"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261130-mcp-koppeling-in-al-je-projecten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een MCP-server koppelen: voor één project, het team of al je projecten",
+  "matrix": ["coderen-met-ai:4.4.2", "coderen-met-ai:4.4.1"],
+  "cel": "ecom",
+  "titel": "De GA4-koppeling werkt bij klant A, maar bij klant B niet",
+  "intro": "Je beheert vier webshopklanten, elk in een eigen projectmap. In de map van klant A heb je een MCP-server voor Google Analytics gekoppeld met claude mcp add, zonder extra opties. Dat werkt goed. Maar in de map van klant B kent Claude de koppeling niet. Je collega's gebruiken hem niet: het gaat alleen om je eigen projecten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat de koppeling in al je eigen projecten werkt?",
+    "opties": [
+      "Opnieuw toevoegen met --scope project, zodat hij in .mcp.json komt en overal beschikbaar is.",
+      "Opnieuw toevoegen met --scope user, zodat hij in al jouw projecten laadt en alleen bij jou.",
+      "De koppeling in CLAUDE.md van elke map beschrijven, zodat Claude weet dat hij hem mag gebruiken.",
+      "Claude Code opnieuw installeren, zodat het bij het opstarten alle koppelingen opnieuw inleest."
+    ],
+    "juist": 1
+  },
+  "kern": "Zonder opties geldt een koppeling alleen voor de map waar je hem toevoegde. Met --scope user werkt hij in al je projecten, alleen voor jou.",
+  "afleiders": [
+    "**--scope project:** de naam klinkt breed. Maar dan komt de koppeling in .mcp.json van die ene projectmap. Dat is bedoeld om hem via de repo met je team te delen, niet voor je andere mappen.",
+    "",
+    "**Beschrijven in CLAUDE.md:** Claude weet dan dat de koppeling bestaat. Maar een beschrijving is geen koppeling. Zonder de server kan Claude de gegevens niet ophalen.",
+    "**Opnieuw installeren:** het lijkt alsof er iets kapot is. Maar alles werkt zoals bedoeld: de koppeling is gewoon aan één map verbonden."
+  ],
+  "kort": "Vergelijk het met een wifi-wachtwoord. Je kunt het opslaan voor één kantoor, het delen met iedereen op dat kantoor, of het opslaan op je eigen laptop, zodat je overal waar jij komt meteen online bent. Een MCP-koppeling heeft dezelfde drie keuzes. Zonder keuze krijg je de eerste: alleen deze plek.",
+  "begrippen": [
+    { "term": "MCP-server", "uitleg": "een koppeling die Claude toegang geeft tot een andere dienst, zoals Google Analytics of Search Console." },
+    { "term": "Scope", "uitleg": "waar een koppeling geldt: alleen in deze map (local), voor het team in deze repo (project) of in al jouw projecten (user)." },
+    { "term": ".mcp.json", "uitleg": "een bestand in een projectmap met de koppelingen die het team deelt via de repo." }
+  ],
+  "uitleg": "**De drie scopes volgens de documentatie:**\n- **local** (standaard): alleen in de map waar je hem toevoegde, alleen voor jou. Opgeslagen in ~/.claude.json.\n- **project:** in .mcp.json in de hoofdmap van het project. Commit je dat bestand, dan krijgt het team dezelfde koppeling. Claude Code vraagt eerst toestemming voordat het zo'n gedeelde server gebruikt.\n- **user:** in al je projecten op deze computer, alleen voor jou. Ook opgeslagen in ~/.claude.json.\n\n**Zo doe je het:** voeg de server opnieuw toe met --scope user (of -s user). Haal daarna de lokale versie bij klant A weg met claude mcp remove, anders staan er twee met dezelfde naam.\n\n**Bij gelijke namen** wint local van project, en project van user.\n\n**Let op:** een koppeling met klantdata hoort niet in een gedeelde .mcp.json als niet iedereen die toegang mag hebben.",
+  "kernpunt": "Koppel een MCP-server met --scope user als je hem in al je eigen projecten wilt, en met --scope project als je team hem moet krijgen.",
+  "toepassing": "Typ vandaag in een projectmap claude mcp list. Bekijk welke koppelingen je hebt en of ze in de map horen waar ze nu staan.",
+  "bron": {
+    "titel": "Connect Claude Code to tools via MCP | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/mcp"
+  }
+}

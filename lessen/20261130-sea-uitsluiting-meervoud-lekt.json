@@ -1,0 +1,42 @@
+{
+  "id": "20261130-sea-uitsluiting-meervoud-lekt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Uitsluitingszoekwoorden structureel beheren",
+  "matrix": ["sea:1.4.5"],
+  "cel": "ecom",
+  "titel": "'gebruikte telefoon' uitgesloten, toch klikken op 'gebruikte telefoons'",
+  "intro": "Een webshop verkoopt alleen nieuwe smartphones. Op de uitsluitingslijst van het account staat de woordgroep \"gebruikte telefoon\". Toch zie je in het zoektermenrapport nog klikken op 'gebruikte telefoons kopen' en 'goedkope gebruikte telefoons'. De klant vraagt waarom de uitsluiting niet werkt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verklaart deze klikken, en wat doe je?",
+    "opties": [
+      "Uitsluitingen gelden ook voor varianten, dus hier is iets anders mis; controleer of de lijst is gekoppeld.",
+      "Uitsluitingen gelden niet voor extra woorden, dus je zet de uitsluiting om van woordgroep naar breed.",
+      "Uitsluitingen gelden niet voor meervouden, dus je voegt 'gebruikte telefoons' toe als extra uitsluiting.",
+      "Uitsluitingen werken pas na enkele weken, dus je wacht af en controleert het zoektermenrapport later."
+    ],
+    "juist": 2
+  },
+  "kern": "Uitsluitingszoekwoorden pakken geen meervouden, synoniemen of andere varianten mee. Die voeg je zelf toe. Tikfouten en hoofdletters pakt Google wel automatisch mee.",
+  "afleiders": [
+    "**Lijst niet gekoppeld:** controleren kan geen kwaad. Maar de stelling klopt niet: anders dan gewone zoekwoorden pakken uitsluitingen geen varianten mee.",
+    "**Omzetten naar breed:** een woordgroep laat extra woorden er al omheen toe, zoals 'kopen'. Ook breed pakt 'telefoons' niet als je 'telefoon' uitsluit.",
+    "",
+    "**Weken wachten:** een uitsluiting werkt meteen voor nieuwe zoekopdrachten. Afwachten kost alleen geld."
+  ],
+  "kort": "Denk aan een uitsmijter met een lijst van namen die niet naar binnen mogen. Hij kijkt alleen naar precies die namen. Komt iemand met een bijnaam, dan laat hij hem binnen. Gewone zoekwoorden zijn ruimhartig en pakken varianten mee, maar uitsluitingen zijn streng en letterlijk. Daarom moet je de varianten zelf op de lijst zetten.",
+  "begrippen": [
+    { "term": "Uitsluitingszoekwoord", "uitleg": "een woord of woordgroep waarvoor je advertentie juist niet mag verschijnen." },
+    { "term": "Zoektermenrapport", "uitleg": "een overzicht in Google Ads van de echte zoekopdrachten waarop je advertenties zijn getoond." },
+    { "term": "Woordgroep", "uitleg": "het matchtype tussen aanhalingstekens: de woorden moeten in die volgorde in de zoekopdracht staan, extra woorden mogen erbij." }
+  ],
+  "uitleg": "Volgens Google werken uitsluitingen anders dan gewone zoekwoorden:\n- **Geen close variants:** meervouden, enkelvouden en synoniemen moet je zelf toevoegen.\n- **Wel tikfouten en hoofdletters:** die pakt Google automatisch mee.\n\nDe drie matchtypes voor uitsluitingen:\n- **Breed:** geen advertentie als alle woorden in de zoekopdracht staan, in elke volgorde.\n- **Woordgroep:** geen advertentie als de woorden in dezelfde volgorde staan, met eventueel extra woorden.\n- **Exact:** geen advertentie alleen bij precies die zoekopdracht, zonder extra woorden.\n\nBeheer ze structureel: één gedeelde lijst per thema (bijvoorbeeld 'tweedehands') op accountniveau, met alle varianten erin ('gebruikt', 'gebruikte', 'tweedehands', 'refurbished'). Loop het zoektermenrapport vast elke week of twee weken door en vul de lijst aan.",
+  "kernpunt": "Zet bij elke uitsluiting meteen het meervoud, het enkelvoud en de synoniemen erbij; tikfouten hoeven niet.",
+  "toepassing": "Open vandaag de uitsluitingslijst van één klant en zoek drie uitsluitingen waarvan het meervoud of enkelvoud ontbreekt. Voeg ze toe.",
+  "bron": {
+    "titel": "About negative keywords | Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2453972"
+  }
+}

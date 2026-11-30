@@ -1,0 +1,43 @@
+{
+  "id": "20261130-claude-p-json-schema-producttypes",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Betrouwbare uitvoer uit claude -p voor een volgend script",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:7.1.2"],
+  "cel": "ecom",
+  "titel": "Het nachtscript crasht als Claude 'Hier is de indeling:' schrijft",
+  "intro": "Elke nacht deelt een script met claude -p de nieuwe producttitels van een webshop in naar producttype. Een tweede script zet die types daarna in de productfeed. Meestal gaat dat goed. Maar soms begint het antwoord met 'Hier is de indeling:', of staat het in een tabel. Dan crasht het tweede script en blijft de feed oud.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe maak je dit betrouwbaar?",
+    "opties": [
+      "In de prompt zetten 'antwoord alleen met JSON, zonder uitleg', zodat Claude de inleidende zin weglaat.",
+      "--output-format json met --json-schema gebruiken, en eerst checken of structured_output er is.",
+      "--output-format json gebruiken en het veld result inlezen, want dat bevat dan altijd geldige JSON.",
+      "Het tweede script de tekst laten opschonen met zoeken en vervangen, zodat 'Hier is' verdwijnt."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een schema dwing je de vorm van het antwoord af, en het resultaat staat in een vast veld. Ontbreekt dat veld, dan weet je script dat de run mislukte.",
+  "afleiders": [
+    "**Alleen JSON vragen:** dat helpt vaak. Maar het blijft een verzoek in gewone tekst. Eén keer op de duizend nachten gaat het toch mis, en dan crasht je script weer.",
+    "",
+    "**Het veld result:** de verpakking is dan wel JSON. Maar result bevat gewoon de tekst van het antwoord, inclusief een eventuele inleidende zin.",
+    "**Zoeken en vervangen:** dat vangt de fouten die je al zag. Maar morgen schrijft Claude 'Dit is de lijst:' of een tabel, en dan klopt je opschoonregel niet meer."
+  ],
+  "kort": "Vergelijk het met een formulier tegenover een brief. Vraag je iemand een brief te schrijven met zijn adres, dan staat het adres elke keer ergens anders. Geef je een formulier met vaste vakjes, dan weet je altijd waar je moet kijken. Een schema is dat formulier. En een leeg vakje zie je meteen.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code zonder venster draaien: één opdracht, één antwoord, handig in scripts." },
+    { "term": "JSON", "uitleg": "een vaste tekstvorm voor gegevens die een script makkelijk kan inlezen, met namen en waarden." },
+    { "term": "Schema", "uitleg": "een beschrijving van welke velden het antwoord moet hebben en wat erin mag, bijvoorbeeld een lijst met titel en type." },
+    { "term": "structured_output", "uitleg": "het veld in de JSON-uitvoer waarin het antwoord volgens jouw schema staat." }
+  ],
+  "uitleg": "**Volgens de documentatie** geeft --output-format json een antwoord met metadata (zoals sessie-ID en kosten) en de tekst in result. Voeg je --json-schema toe, dan staat de uitvoer volgens dat schema in structured_output.\n\n**Controleer altijd of dat veld er is.** Eindigt een run zonder geldige uitvoer, bijvoorbeeld omdat Claude weigerde, dan ontbreekt structured_output. Laat je script dan stoppen en een melding geven, in plaats van een lege feed weg te schrijven.\n\n**Verder voor een nachtscript:**\n- Controleer ook de exitcode: 0 is gelukt, iets anders is mislukt.\n- Geef alleen de tools die nodig zijn, met --allowedTools.\n- Gebruik --bare als het script je hooks, skills en CLAUDE.md niet nodig heeft.\n- Let op: het schema dwingt de vorm af, niet de juistheid. Of 'tuinstoel' echt onder 'meubels' hoort, controleer je met een steekproef.",
+  "kernpunt": "Leest een ander script de uitvoer van claude -p, gebruik dan een schema en controleer of structured_output er is.",
+  "toepassing": "Kies vandaag één script met claude -p dat een ander script voedt. Schrijf in tien regels op welke velden het antwoord moet hebben: dat is je schema.",
+  "bron": {
+    "titel": "Run Claude Code programmatically | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/headless"
+  }
+}
