@@ -13,7 +13,7 @@
     "vraag": "Hoe bepaal je of die verschuiving werkt?",
     "opties": [
       "Na een maand de leads uit Demand Gen naast die uit Search leggen, want het kanaal met de laagste kosten per lead krijgt het budget.",
-      "Een geo-test met regio's met en zonder advertenties, gemeten op offertes uit het CRM, met een looptijd die bij de cyclus past.",
+      "Een geo-test op offertes uit het CRM over de hele cyclus, want alleen regio's zonder advertenties tonen wat er extra bijkomt.",
       "De ondersteunde conversies in Google Ads volgen, want die tellen alle leads waarbij Demand Gen ergens in de klantreis voorkwam.",
       "De groei van merkzoekopdrachten na een week bekijken, want die reageren direct en bewijzen of het upperfunnel-budget rendeert."
     ],
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Set up Conversion Lift based on geography - Google Ads Help",
     "url": "https://support.google.com/google-ads/answer/14097193"
-  }
+  },
+  "herzien": "2026-12-01",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

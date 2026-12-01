@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-microsoft-import-updatetelling",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Na een import uit Google Ads controleren wat er is overgekomen",
+  "matrix": ["sea:2.1.2"],
+  "cel": "leadgen",
+  "titel": "'1.140 items bijgewerkt' na de import: is alles overschreven?",
+  "intro": "Een advocatenkantoor importeert elke week de Google Ads-campagnes in Microsoft Advertising. Deze week veranderde je in Google alleen twee budgetten. Toch meldt het importoverzicht in de kolom Summary: 1.140 items bijgewerkt. Je collega schrikt: zijn de aanpassingen in Microsoft nu allemaal weg?",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat klopt?",
+    "opties": [
+      "Het getal telt ook ongewijzigde items die de import ophaalde, dus de wijzigingsgeschiedenis toont wat echt veranderde.",
+      "Er zijn 1.140 items overschreven, dus alle aanpassingen die je in Microsoft deed zijn weg en moet je opnieuw invoeren.",
+      "Er ging iets mis bij de import, want zonder fouten is het aantal updates altijd gelijk aan het aantal echte wijzigingen.",
+      "Het getal telt alle accounts onder de manager-account, dus de 1.140 updates gaan vooral over campagnes van andere klanten."
+    ],
+    "juist": 0
+  },
+  "kern": "De update-telling is geen lijst van wijzigingen. Microsoft telt alles wat het ophaalde; de wijzigingsgeschiedenis laat zien wat echt anders werd.",
+  "afleiders": [
+    "",
+    "**Alles overschreven:** het getal zegt niet wat er veranderde. Of de import iets in Microsoft overschreef, hangt af van de update-instellingen. Dat zie je in de wijzigingsgeschiedenis.",
+    "**Import mislukt:** fouten staan apart in de Summary, met een foutbestand om te downloaden. Een hoge update-telling is normaal.",
+    "**Hele manager-account:** de telling hoort bij deze import. Imports kunnen wel op account- en op managerniveau staan; controleer beide als je ze aanpast."
+  ],
+  "kort": "Denk aan een bibliothecaris die elke week alle boeken op de plank afstoft. Hij noteert: 1.140 boeken behandeld. Dat betekent niet dat er 1.140 boeken veranderden. Alleen het uitleenregister laat zien wat er echt gebeurde. Bij de import werkt het net zo: de telling is wat er langskwam, de wijzigingsgeschiedenis is wat er veranderde.",
+  "begrippen": [
+    { "term": "Geplande import", "uitleg": "een import van Google Ads naar Microsoft Advertising die vanzelf elke dag, week of maand draait." },
+    { "term": "Summary", "uitleg": "de kolom in het importoverzicht met hoeveel items gelukt zijn en hoeveel een fout gaven." },
+    { "term": "Foutbestand", "uitleg": "een download met de items die niet geïmporteerd konden worden, en waarom." },
+    { "term": "Wijzigingsgeschiedenis", "uitleg": "het overzicht in Microsoft Advertising van alle echte aanpassingen in het account." }
+  ],
+  "uitleg": "Je vindt de resultaten via **Import** > **Import schedule & history**, onder **Logs**:\n- **Summary:** hoeveel items gelukt zijn en hoeveel fouten gaven. Via het menu met drie puntjes zie je de details.\n- **Download error file:** welke items niet zijn overgekomen. Begin daar na elke import met fouten.\n\nVolgens Microsoft:\n- De update-telling bevat alle bestaande items die uit de bron zijn opgehaald. Hij kan hoger zijn dan het aantal echte updates.\n- De wijzigingsgeschiedenis telt alleen echte updates en valt dus vaak lager uit.\n- Een geplande import haalt items op die in Google veranderden. Wil je items opnieuw importeren die alleen in Microsoft veranderden, gebruik dan **Run now**.\n\nWat een import mag bijwerken, regel je met opties als **Update bids**, **Update bid strategies** en **Update existing campaign budgets**.",
+  "kernpunt": "Lees na een import eerst de fouten en de wijzigingsgeschiedenis; de update-telling zegt weinig.",
+  "toepassing": "Open vandaag bij één klant met Microsoft Ads de pagina Import schedule & history en bekijk de Summary van de laatste import. Zijn er fouten, download dan het foutbestand.",
+  "bron": {
+    "titel": "Edit your scheduled imports and review import history and results - Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_importschedulehistory"
+  }
+}

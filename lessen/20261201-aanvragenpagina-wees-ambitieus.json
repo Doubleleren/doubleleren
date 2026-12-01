@@ -1,0 +1,42 @@
+{
+  "id": "20261201-aanvragenpagina-wees-ambitieus",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een goede opdracht: zeg hoe groot het mag worden",
+  "matrix": ["coderen-met-ai:3.1.2", "coderen-met-ai:6.1.2"],
+  "cel": "leadgen",
+  "titel": "Je vroeg om een aanvragenpagina en kreeg een kale tabel",
+  "intro": "Je vraagt Claude Code: 'maak een pagina waarop de vestigingsmanagers van een makelaar hun aanvragen zien'. Je krijgt een kale tabel met alle aanvragen. Er is geen filter per week, geen sortering op datum en geen melding als er niets binnenkwam. Dat had je wel in gedachten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe vraag je het de volgende keer, zodat je meteen de vollere versie krijgt?",
+    "opties": [
+      "'Denk heel goed na en wees grondig' erbij zetten, want met die woorden zet Claude extra denkkracht in op de taak.",
+      "IMPORTANT in hoofdletters voor de opdracht zetten, zodat Claude snapt dat dit belangrijk is en niets weglaat.",
+      "Erbij zetten 'wees ambitieus: weekfilter, lege staat, sorteren op datum', want alleen jij weet wat erbij hoort.",
+      "De klus aan een subagent geven, want een verse sessie zonder voorgeschiedenis levert vanzelf een vollere pagina op."
+    ],
+    "juist": 2
+  },
+  "kern": "Claude leest een opdracht voorzichtig en bouwt het kleinste dat werkt. Zeg daarom zelf dat het groter mag, en noem wat erbij hoort.",
+  "afleiders": [
+    "**Wees grondig:** dat klinkt als een knop voor meer moeite. Maar het zijn gewone woorden. Ze zeggen ook niet wélke onderdelen je wilt.",
+    "**Hoofdletters:** dat hielp bij oudere modellen soms. Nu leidt nadruk eerder tot overdrijven. En Claude weet nog steeds niet wat 'niets weglaten' is.",
+    "",
+    "**Subagent:** een verse sessie krijgt dezelfde vage opdracht. Volgens de documentatie levert een subagent geen beter antwoord op, alleen een frisse blik."
+  ],
+  "kort": "Vergelijk het met een timmerman aan wie je vraagt: 'maak een plank voor de boeken'. Je krijgt een plank. Wil je er ook steunen, een rand en een lampje bij, dan moet je dat zeggen. Hij kan niet in je hoofd kijken. Claude kiest net zo voor het kleinste dat klopt, omdat het niet ziet hoeveel jij hoopte.",
+  "begrippen": [
+    { "term": "Lege staat", "uitleg": "wat een pagina laat zien als er niets te tonen is, bijvoorbeeld 'deze week geen aanvragen'." },
+    { "term": "Effort-niveau", "uitleg": "de instelling in Claude Code die bepaalt hoeveel Claude nadenkt voordat het antwoordt." },
+    { "term": "Subagent", "uitleg": "een hulpsessie die Claude een deeltaak laat doen in een eigen, lege context, en daarna een samenvatting teruggeeft." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** Claude leest een verzoek liever voorzichtig en bouwt het kleinste dat eraan voldoet. Het kan niet zien hoeveel je verwachtte. 'Be ambitious' (wees ambitieus) helpt volgens de documentatie wél, omdat het iets zegt over de omvang. Dat weet alleen jij.\n\n**Wat níet helpt:**\n- 'Think hard' of 'wees grondig' is gewone tekst. Hoe hard Claude nadenkt, stel je in met het effort-niveau.\n- Hoofdletters of IMPORTANT: bij huidige modellen leidt dat eerder tot overdrijven.\n\n**Een goede opdracht noemt:**\n- wat er moet komen, inclusief randgevallen, zoals een week zonder aanvragen;\n- welk bestaand voorbeeld Claude kan volgen;\n- wanneer het klaar is.\n\nVerken je nog, dan is een vage vraag prima. Dan stuur je onderweg bij.",
+  "kernpunt": "Heb je een vollere versie in gedachten, zeg dan 'wees ambitieus' en noem de onderdelen die je verwacht.",
+  "toepassing": "Pak vandaag een opdracht die je Claude wilt geven. Schrijf eronder drie dingen die er volgens jou vanzelf bij horen, en zet ze in de opdracht.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

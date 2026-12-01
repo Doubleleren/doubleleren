@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-chatgpt-budget-land-platform",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: budget, locaties en platforms instellen",
+  "matrix": ["sea:3.2.4"],
+  "cel": "leadgen",
+  "titel": "€2.000 testbudget, alleen Nederland, alleen pc: klopt de opzet?",
+  "intro": "Een leverancier van planningssoftware voor Windows-pc's test ChatGPT Ads met een conversiecampagne op demo-aanvragen. De klant stelt drie eisen: hooguit €2.000 in totaal, alleen bedrijven in Nederland, en alleen mensen achter een computer. Een collega zette: dagbudget €70, België en Duitsland uitgesloten, alle vijf platforms aan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet past bij de drie eisen?",
+    "opties": [
+      "Dagbudget houden, Nederland opnemen en alleen Desktop web aanzetten, want een dagbudget wordt op geen enkele dag overschreden.",
+      "Campagnebudget €2.000, Nederland opnemen en alleen Desktop web aanzetten, want alleen zo begrens je bedrag, land en apparaat echt.",
+      "Campagnebudget €2.000 en alleen Desktop web aanzetten, want het uitsluiten van België en Duitsland houdt de advertenties al in Nederland.",
+      "Campagnebudget €2.000 en Nederland opnemen, en alle platforms aan laten, want conversiegericht bieden kiest vanzelf alleen computers."
+    ],
+    "juist": 1
+  },
+  "kern": "Een campagnebudget is de strengste grens voor de totale uitgave. Een land moet je zelf opnemen. En Desktop web is een eigen platformkeuze.",
+  "afleiders": [
+    "**Dagbudget houden:** de uitgave per dag mag oplopen tot twee keer het dagbudget. Over de hele test heb je dan geen harde grens van €2.000.",
+    "",
+    "**Alleen uitsluiten:** OpenAI zegt het letterlijk: andere landen uitsluiten beperkt de vertoning niet tot jouw land. Je moet Nederland zelf opnemen.",
+    "**Alle platforms aan:** het systeem zoekt conversies, maar sluit telefoons niet uit. Je betaalt dan ook voor klikken of vertoningen van mensen die de demo niet kunnen draaien."
+  ],
+  "kort": "Denk aan een tankpas. Een daglimiet zegt hoeveel je per dag ongeveer mag tanken, maar niet wat de hele maand kost. Een totaallimiet stopt echt bij het bedrag. Met landen werkt het net zo: 'niet naar België' is geen routebeschrijving naar Nederland. Zeg dus waar je wél heen wilt.",
+  "begrippen": [
+    { "term": "Campagnebudget", "uitleg": "een budget voor de hele looptijd van de campagne: de strengste grens voor de totale uitgave." },
+    { "term": "Dagbudget", "uitleg": "een gemiddeld bedrag per dag over zeven dagen. Op één dag kan de uitgave oplopen tot het dubbele." },
+    { "term": "Platformtargeting", "uitleg": "kiezen op welke apparaten de advertentie verschijnt: Android app, Android web, Desktop web, iOS app of iOS web." },
+    { "term": "Conversiegericht bieden", "uitleg": "het systeem stuurt op conversies, maar je betaalt per klik of per vertoning, niet per conversie." }
+  ],
+  "uitleg": "Wat OpenAI zegt over deze instellingen:\n- **Budget:** een dagbudget is een gemiddelde over 7 dagen. Op één dag kan de uitgave oplopen tot twee keer het dagbudget, per week tot zeven keer. Een campagnebudget is de strengere grens. Zet je een campagnebudget om naar een dagbudget, dan kun je niet meer terug.\n- **Locaties:** landen en, waar beschikbaar, regio's, steden en postcodes. Neem het land expliciet op.\n- **Nieuwe accounts:** sommige nieuwe self-serve accounts kunnen eerst alleen in hun eigen land adverteren.\n- **Platforms:** kies uit Android app, Android web, Desktop web, iOS app en iOS web. De resultaten per platform zie je in de uitsplitsing onder Insights.\n- **Doel:** het campagnedoel ligt vast na het aanmaken. Bij Conversions betaal je per klik of per vertoning, niet per conversie.\n\nControleer deze drie instellingen vóór de start: achteraf corrigeren kost testbudget.",
+  "kernpunt": "Stel bij een test met een vast bedrag een campagnebudget in, en neem het land altijd zelf op.",
+  "toepassing": "Open vandaag een ChatGPT Ads-campagne van één klant en noteer het budgettype, de opgenomen landen en de aangezette platforms. Kloppen ze met de afspraak?",
+  "bron": {
+    "titel": "Creating campaigns for ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261201-eigen-voorkeur-claude-local-md",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Teamafspraken en eigen voorkeuren: CLAUDE.md of CLAUDE.local.md",
+  "matrix": ["coderen-met-ai:4.1.2", "coderen-met-ai:4.1.1"],
+  "cel": "leadgen",
+  "titel": "Jij wilt korte Nederlandse antwoorden, je collega Engelse. Waar regel je dat?",
+  "intro": "Het team deelt een repository met scripts voor de maandrapporten van leadgen-klanten: aanvragen per kanaal, kosten per lead. In de CLAUDE.md staan de teamafspraken, zoals het testcommando. Jij wilt dat Claude jou kort en in het Nederlands antwoordt. Een collega werkt liever in het Engels.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar zet je jouw voorkeur?",
+    "opties": [
+      "Onderaan de gedeelde CLAUDE.md, want dan staat alles wat Claude over het project moet weten bij elkaar op één plek.",
+      "In een eigen CLAUDE.local.md die in .gitignore staat, zodat alleen jouw sessies hem lezen en de repo schoon blijft.",
+      "Aan het begin van elke sessie in je eerste bericht, want dan geldt het alleen voor jou en hoeft er niets in de repo.",
+      "In een hook die controleert of Claude Nederlands schrijft, want een hook voert Claude Code elke keer uit."
+    ],
+    "juist": 1
+  },
+  "kern": "Persoonlijke voorkeuren horen in CLAUDE.local.md. Claude leest hem in jouw sessies, en door .gitignore komt hij niet in de gedeelde repo.",
+  "afleiders": [
+    "**Gedeelde CLAUDE.md:** één plek klinkt overzichtelijk. Maar dat bestand geldt voor iedereen. Je collega krijgt dan ook korte Nederlandse antwoorden.",
+    "",
+    "**Elke sessie typen:** dat werkt voor die ene sessie. Maar je moet het steeds herhalen. Vergeet je het, dan antwoordt Claude weer anders.",
+    "**Hook:** een hook is voor regels die nooit mogen wijken. Een taalvoorkeur is geen harde regel. Volgens de documentatie hoort die niet in een hook."
+  ],
+  "kort": "Vergelijk het met een gedeelde keuken op kantoor. Op het briefje op de koelkast staan de afspraken voor iedereen, zoals 'afwas meteen in de machine'. Dat jij je koffie zwart drinkt, hoort daar niet bij. Dat zeg je alleen tegen wie jouw koffie zet. CLAUDE.md is het koelkastbriefje, CLAUDE.local.md is jouw eigen afspraak.",
+  "begrippen": [
+    { "term": "CLAUDE.md", "uitleg": "het bestand met projectafspraken dat Claude Code aan het begin van elke sessie leest, voor iedereen die in het project werkt." },
+    { "term": "CLAUDE.local.md", "uitleg": "een bestand naast CLAUDE.md voor je eigen voorkeuren in dat project. Het hoort niet in de gedeelde repository." },
+    { "term": ".gitignore", "uitleg": "een lijst met bestanden die Git moet overslaan. Wat erin staat, gaat niet mee naar GitHub." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** CLAUDE.md laadt in elke sessie, voor iedereen die in de repository werkt. Elke regel kost daar bij elke taak een beetje aandacht, ook als hij niet relevant is. Zet er daarom alleen in wat het team nodig heeft en wat Claude niet zelf uit de code haalt: testcommando's, valkuilen en besluiten die nergens anders staan.\n\n**Persoonlijke voorkeuren** zet je in CLAUDE.local.md in de projectmap. Voeg dat bestand toe aan .gitignore, zodat het niet mee gaat naar GitHub.\n\n**Twijfel je?** Stel twee vragen:\n- Geldt dit voor iedereen in het team? Dan CLAUDE.md.\n- Mag deze regel nooit wijken? Dan een hook of een deny-regel, geen tekst.\n\nWat alleen jou aangaat, blijft lokaal.",
+  "kernpunt": "Vraag bij elke regel: geldt dit voor het hele team? Zo niet, dan hoort hij in CLAUDE.local.md.",
+  "toepassing": "Open vandaag de CLAUDE.md van een project dat je deelt. Staat er iets in wat alleen voor jou geldt? Verplaats het naar CLAUDE.local.md en zet dat bestand in .gitignore.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-ai-max-url-uitsluiting-meervoud",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "AI Max: landingspagina's uitsluiten bij Final URL expansion",
+  "matrix": ["sea:1.3.2"],
+  "cel": "leadgen",
+  "titel": "URL-uitsluiting 'vacature' ingesteld, toch klikken naar /vacatures/",
+  "intro": "Een installatiebedrijf voor warmtepompen zette AI Max aan in de zoekcampagne. Final URL expansion stuurt nu ook klikken naar vacaturepagina's, zoals /vacatures/monteur-warmtepompen. Je collega voegde een URL-uitsluiting toe: URL contains 'vacature'. Een week later gaan er nog steeds klikken naar die pagina's.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste volgende stap?",
+    "opties": [
+      "Tekstaanpassing uitzetten en Final URL expansion aan laten, want dan schrijft Google geen teksten meer bij de vacaturepagina's.",
+      "Elke vacaturepagina als exacte URL uitsluiten, want 'URL contains'-regels werken in AI Max alleen op het domein, niet op paden.",
+      "De regel wijzigen in 'URL contains vacatures', want de regel vergelijkt hele woorden uit de URL en vangt geen meervoud af.",
+      "AI Max voor de hele campagne uitzetten, want URL-uitsluitingen werken pas na een nieuwe leerperiode van minstens vier weken."
+    ],
+    "juist": 2
+  },
+  "kern": "'URL contains' zoekt naar hele woorden tussen streepjes, punten en schuine strepen. 'vacature' is een ander woord dan 'vacatures', dus de regel greep nooit.",
+  "afleiders": [
+    "**Tekstaanpassing uit:** Final URL expansion werkt alleen als tekstaanpassing aan staat. Zet je die uit, dan gaat Final URL expansion automatisch ook uit, voor alle pagina's.",
+    "**Alles los uitsluiten:** 'URL contains' werkt juist op de hele URL, ook op paden. Losse URL's missen bovendien elke nieuwe vacature die erbij komt.",
+    "",
+    "**AI Max uit:** dan gooi je ook de goede zoektermen en teksten weg. Het probleem is één verkeerd woord in een regel, geen leerperiode."
+  ],
+  "kort": "Denk aan een postsorteerder die alleen naar complete woorden op het adres kijkt. Staat er 'Vacatures', dan ziet hij dat niet als 'Vacature'. Zo werkt de regel ook. De URL wordt opgeknipt bij streepjes, punten en schuine strepen. Alleen een stukje dat precies overeenkomt, telt.",
+  "begrippen": [
+    { "term": "AI Max", "uitleg": "een instelling voor zoekcampagnes waarmee Google zelf extra zoektermen, teksten en landingspagina's zoekt." },
+    { "term": "Final URL expansion", "uitleg": "AI Max kiest zelf een passende pagina van je site als landingspagina, in plaats van alleen de pagina die jij opgaf." },
+    { "term": "URL-uitsluiting", "uitleg": "een regel die pagina's uitsluit als landingspagina bij Final URL expansion." },
+    { "term": "Tekstaanpassing", "uitleg": "AI Max schrijft zelf koppen en beschrijvingen op basis van je site en advertenties." }
+  ],
+  "uitleg": "Er zijn drie manieren om pagina's uit te sluiten bij Final URL expansion:\n- **Exacte URL's.**\n- **Custom labels uit een paginafeed:** handig als je al een paginafeed gebruikt.\n- **'URL contains'-regels.**\n\nZo matcht 'URL contains':\n- De URL wordt opgeknipt in woorden bij koppeltekens, punten en schuine strepen. Een underscore knipt niet: 'promo_page' is één woord.\n- Meervouden en woorden met een getal erachter tellen niet mee. 'faq' sluit /faq/ uit, maar niet /faqs of /faq11.\n- Een spatie in de regel werkt als EN: alle delen moeten voorkomen. Vermijd spaties.\n\nVoor URL-uitsluitingen moeten tekstaanpassing én Final URL expansion aan staan. Bij een leadgenklant sluit je vaak uit: vacatures, blog, over ons, inloggen en privacy. Kijk daarna welke landingspagina's nog klikken krijgen.",
+  "kernpunt": "Schrijf een 'URL contains'-regel precies zoals het woord in de URL staat, inclusief meervoud.",
+  "toepassing": "Bekijk vandaag bij één leadgenklant met AI Max de landingspagina's van de laatste 30 dagen en noteer pagina's die nooit een aanvraag kunnen opleveren.",
+  "bron": {
+    "titel": "About URL exclusions in AI Max for Search campaigns - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/18788711"
+  }
+}

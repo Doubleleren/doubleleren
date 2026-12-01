@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-beleid-gezondheid-geen-eigen-lijsten",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads-beleid: gepersonaliseerd adverteren bij gezondheid",
+  "matrix": ["sea:1.10.1"],
+  "cel": "leadgen",
+  "titel": "Psychologenpraktijk wil remarketing op bezoekers van 'angstklachten'",
+  "intro": "Een psychologenpraktijk biedt behandeling bij angst- en depressieklachten en adverteert met zoekcampagnes. De eigenaar wil meer aanmeldingen en heeft twee ideeën: remarketing naar bezoekers van de pagina 'angstklachten', en een Customer Match-lijst van oud-cliënten uploaden om vergelijkbare mensen te vinden. Het budget is er.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Remarketing mag wel, mits de advertentietekst de klacht niet noemt, want het beleid kijkt alleen naar wat er in de advertentie zelf staat.",
+      "Customer Match mag wel, want oud-cliënten gaven bij de intake toestemming en eigen klantdata valt daardoor buiten het beleid.",
+      "Geen remarketing of Customer Match, wel zoeken en Googles eigen doelgroepen, want eigen lijsten mogen niet bij gezondheid.",
+      "Overal 'welzijn' schrijven in plaats van 'angst', want dan valt de praktijk buiten de gevoelige categorie Gezondheid."
+    ],
+    "juist": 2
+  },
+  "kern": "Begeleiding bij angst en depressie valt onder Gezondheid, een gevoelige categorie. Dan mag je geen doelgroepen gebruiken die je zelf samenstelt; die van Google wel.",
+  "afleiders": [
+    "**Remarketing zonder de klacht te noemen:** het gaat om wat je aanbiedt, niet alleen om de tekst. Wie psychologische behandeling promoot, mag geen eigen lijsten gebruiken.",
+    "**Customer Match met toestemming:** toestemming verandert niets aan deze regel. Customer Match wordt bij gevoelige categorieën niet ondersteund.",
+    "",
+    "**Ander woord gebruiken:** de categorie hangt af van de dienst en de landingspagina, niet van één woord. De praktijk blijft gewoon psychologische hulp aanbieden."
+  ],
+  "kort": "Denk aan een apotheek. Die mag een bord ophangen met 'hier kunt u terecht voor medicijnen'. Maar de apotheker loopt je niet achterna op straat omdat je gisteren iets tegen angst kocht. Zo werkt het hier ook. Adverteren voor de dienst mag. Mensen volgen op basis van wat je over hun gezondheid weet, mag niet.",
+  "begrippen": [
+    { "term": "Remarketing", "uitleg": "advertenties tonen aan mensen die eerder je website bezochten." },
+    { "term": "Customer Match", "uitleg": "een eigen lijst met e-mailadressen van klanten uploaden om die mensen, of mensen die op hen lijken, te bereiken." },
+    { "term": "Gevoelige categorie", "uitleg": "een onderwerp, zoals gezondheid, waarbij Google het personaliseren van advertenties beperkt." },
+    { "term": "Vooraf gedefinieerde doelgroepen", "uitleg": "doelgroepen die Google zelf samenstelt, zoals in-market. Google haalt daar gevoelige signalen al uit." }
+  ],
+  "uitleg": "Het beleid *Health in personalized advertising* noemt onder meer:\n- lichamelijke of psychische aandoeningen, met als voorbeeld begeleiding bij depressie, angst en verslaving;\n- invasieve ingrepen, zoals cosmetische chirurgie en injecties;\n- behandelingen bij zwangerschap en vruchtbaarheid.\n\nPromoot je zoiets, dan mag je geen doelgroepen gebruiken die je als adverteerder zelf samenstelt. Niet ondersteund: Customer Match, je eigen datasegmenten (remarketing), doelgroepuitbreiding en lookalike-segmenten.\n\nWel mogelijk: in-market, affiniteit, levensgebeurtenissen, locatie en demografie (met uitzonderingen). Aangepaste segmenten met gevoelige advertenties of landingspagina's draaien alleen in Display, voor niet-gevoelige doelgroepen of contextueel.\n\nLet op bij Demand Gen: die campagnes gebruiken standaard eigen doelgroepen van de adverteerder en kunnen daardoor beperkt draaien. Voor deze praktijk zijn zoekcampagnes op klachten en behandelingen de sterkste route.",
+  "kernpunt": "Gaat de dienst over gezondheid, bouw dan op zoekwoorden en Googles eigen doelgroepen, nooit op eigen lijsten.",
+  "toepassing": "Kijk vandaag bij één leadgenklant in de zorg of er remarketing- of Customer Match-lijsten aan campagnes hangen, en noteer welke je moet loskoppelen.",
+  "bron": {
+    "titel": "Health in personalized advertising - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/16701855"
+  }
+}

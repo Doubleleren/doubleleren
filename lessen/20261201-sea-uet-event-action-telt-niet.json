@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-uet-event-action-telt-niet",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "UET-conversiedoel via GTM controleren: tag en doel laten aansluiten",
+  "matrix": ["sea:2.4.1"],
+  "cel": "leadgen",
+  "titel": "UET Tag Helper ziet het event, Microsoft Ads telt nul aanvragen",
+  "intro": "Een accountantskantoor krijgt aanvragen via een formulier dat na verzenden geen nieuwe pagina laadt. Je collega maakte in Microsoft Ads een Event-doel 'Offerte' en in GTM een UET-tag met tracktype Custom conversion. Na vijf dagen staat het doel op nul, terwijl het CRM 14 aanvragen uit Microsoft-verkeer telt. UET Tag Helper toont bij een testverzending wel een Custom Event.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat controleer je als eerste?",
+    "opties": [
+      "De Parameter details in UET Tag Helper naast de voorwaarden van het doel leggen, want het doel telt alleen events waarvan de action precies klopt.",
+      "Het doel omzetten naar een bestemmings-URL-doel, want een Event-doel kan geen conversies tellen als de tag via Google Tag Manager wordt geplaatst.",
+      "De Microsoft Consent Mode uit de tag halen, want zodra Consent Mode actief is, telt Microsoft Ads in de EU helemaal geen conversies meer.",
+      "Nog een week wachten met ingrijpen, want een nieuw Event-doel laat in Microsoft Ads pas na ongeveer twee weken de eerste conversies zien."
+    ],
+    "juist": 0
+  },
+  "kern": "Ziet de Tag Helper het event wel en telt het doel niets, dan sluiten tag en doel niet op elkaar aan. Meestal staat de event action in GTM anders dan in het doel.",
+  "afleiders": [
+    "",
+    "**Bestemmings-URL-doel:** het formulier laadt geen nieuwe pagina, dus er is geen URL om op te meten. Een Event-doel via GTM is hier juist de gewone route.",
+    "**Consent Mode eruit:** Microsoft vraagt Consent Mode juist van adverteerders in de EU, het VK en Zwitserland. Uitzetten lost niets op en negeert de keuze van bezoekers.",
+    "**Wachten:** Analytics Mania raadt aan de data na 24 uur te controleren. Na vijf dagen nul is het een fout, geen vertraging."
+  ],
+  "kort": "Denk aan een pakketje met het verkeerde huisnummer. De bezorger rijdt wel door je straat, maar het pakket komt niet bij jou aan. Zo gaat het hier ook. De tag verstuurt het event netjes, maar het doel wacht op een ander 'adres'. Het doel telt alleen wat precies klopt met de voorwaarde die erin staat.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website, die bezoeken en acties doorgeeft." },
+    { "term": "Event-doel", "uitleg": "een conversiedoel in Microsoft Ads dat telt zodra de tag een bepaalde actie meldt, zoals een verstuurd formulier." },
+    { "term": "Event action", "uitleg": "de naam van de actie die de tag meestuurt, zoals 'offerte_aanvraag'. Het doel vergelijkt die naam met zijn voorwaarde." },
+    { "term": "UET Tag Helper", "uitleg": "een browserextensie van Microsoft die laat zien welke UET-events een pagina verstuurt." }
+  ],
+  "uitleg": "Een Event-doel in Microsoft Ads heeft voorwaarden, zoals 'Action equals offerte_aanvraag'. In GTM vul je bij de UET-tag (tracktype Custom conversion) dezelfde waarde in bij *Define your own event action*. Gebruik dezelfde UET-tag-ID als in de page view-tag.\n\nControle in stappen:\n- **GTM Preview:** vuurt de Microsoft-tag bij een testverzending?\n- **UET Tag Helper** op de live site: zie je Page Load én Custom Event?\n- **Parameter details:** welke action, category en label gaan er mee? Vergelijk ze teken voor teken met de voorwaarden van het doel.\n- **Timing:** laadt er geen nieuwe pagina, kies dan *Track event on inline action*.\n\nVeelgemaakte fouten: een andere naam in GTM dan in het doel ('lead' tegenover 'offerte_aanvraag'), voorwaarden in het doel die de tag niet zo meestuurt, of alleen de basistag zonder conversietag.\n\nKijk een dag na het publiceren of er conversies binnenkomen. Adverteer je in de EU, zet dan ook Microsoft Consent Mode goed.",
+  "kernpunt": "Telt een doel niets terwijl de tag wel vuurt, vergelijk dan eerst wat de tag meestuurt met wat het doel verwacht.",
+  "toepassing": "Open vandaag bij één leadgenklant met Microsoft Ads de UET Tag Helper, verstuur een afgesproken testaanvraag en vergelijk de event action met de voorwaarde van het doel.",
+  "bron": {
+    "titel": "Microsoft Ads conversion tracking with Google Tag Manager - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
+  }
+}

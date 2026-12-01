@@ -1,0 +1,42 @@
+{
+  "id": "20261201-melding-als-claude-wacht",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een hook voor een melding als Claude op je wacht",
+  "matrix": ["coderen-met-ai:4.5.1", "coderen-met-ai:4.5.2"],
+  "cel": "leadgen",
+  "titel": "Claude was na tien minuten klaar. Jij keek pas na drie kwartier",
+  "intro": "Je laat Claude Code de teksten van 25 vestigingspagina's van een rijschool nalopen op oude openingstijden. Dat duurt even, dus je beantwoordt intussen mail. Als je na drie kwartier terugkijkt, blijkt Claude al na tien minuten op jou te wachten. Het is deze week de derde keer.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat je voortaan meteen weet dat Claude op je wacht?",
+    "opties": [
+      "In CLAUDE.md zetten dat Claude je een melding stuurt, want die afspraken leest Claude aan het begin van elke sessie.",
+      "Een Notification-hook met een bureaubladmelding instellen, want Claude Code start die zelf zodra Claude op je wacht.",
+      "Bypass permissions aanzetten, want als Claude nergens meer toestemming voor vraagt, hoeft het ook nooit te wachten.",
+      "Alleen kleine taken van een paar minuten geven, want dan zit je nog bij het venster als Claude zijn antwoord geeft."
+    ],
+    "juist": 1
+  },
+  "kern": "Een hook draait elke keer, wat het model ook besluit. De Notification-hook gaat af als Claude op je antwoord of toestemming wacht.",
+  "afleiders": [
+    "**Regel in CLAUDE.md:** Claude volgt zo'n regel meestal. Maar het blijft Claudes keuze. En wacht Claude op jouw toestemming, dan kan het zelf niets meer uitvoeren.",
+    "",
+    "**Bypass permissions:** dan haal je alle remmen eraf. En als Claude gewoon klaar is, wacht het ook. Een seintje krijg je dan nog steeds niet.",
+    "**Kleine taken:** dat werkt, maar dan blijf je naast het venster zitten. Je wilde juist ander werk doen terwijl Claude bezig is."
+  ],
+  "kort": "Vergelijk het met de piep van een wasmachine. Je hoeft niet steeds te gaan kijken: hij piept vanzelf als hij klaar is. Een briefje 'vergeet niet te piepen' werkt niet op een machine. Een hook is die ingebouwde piep. Claude Code laat hem altijd gaan, het model hoeft er niet aan te denken.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "een commando dat Claude Code zelf uitvoert op een vast moment, bijvoorbeeld na elke bewerking of als Claude op je wacht." },
+    { "term": "Notification-hook", "uitleg": "een hook die afgaat als Claude Code een melding geeft, bijvoorbeeld omdat het op jouw antwoord of toestemming wacht." },
+    { "term": "Bypass permissions", "uitleg": "een permissiestand waarin Claude niets meer vraagt en alles mag uitvoeren." }
+  ],
+  "uitleg": "**Zo stel je het in:** open ~/.claude/settings.json en voeg een Notification-hook toe met het meldingscommando van je systeem. Op een Mac is dat osascript, op Linux notify-send, op Windows een PowerShell-commando. De documentatie geeft voor alle drie een voorbeeld. Typ daarna /hooks in Claude Code om te zien of de hook in de lijst staat.\n\n**Alleen op sommige momenten:** met een matcher kies je wanneer hij afgaat.\n- **permission_prompt:** Claude wacht al een paar seconden op toestemming.\n- **idle_prompt:** Claude is ongeveer een minuut klaar en je hebt nog niets getypt.\n\nLaat je de matcher leeg, dan gaat hij bij elke melding af.\n\n**Waarom een hook:** CLAUDE.md is een instructie die Claude meestal volgt. Een hook voert Claude Code elke keer uit.",
+  "kernpunt": "Moet iets elke keer gebeuren, ook als niemand eraan denkt? Maak er dan een hook van.",
+  "toepassing": "Voeg vandaag de Notification-hook voor je eigen systeem toe aan ~/.claude/settings.json. Test hem met een kleine taak en wissel dan naar je mail.",
+  "bron": {
+    "titel": "Automate actions with hooks | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/hooks-guide"
+  }
+}

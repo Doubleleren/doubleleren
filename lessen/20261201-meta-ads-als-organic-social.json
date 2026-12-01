@@ -1,0 +1,42 @@
+{
+  "id": "20261201-meta-ads-als-organic-social",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Paid social opzetten: advertentieverkeer herkenbaar maken in GA4 met UTM-codes",
+  "matrix": ["9.1.1", "3.1.2"],
+  "cel": "leadgen",
+  "titel": "Organic Social +300% sinds de Meta-campagne: knap of een meetfout?",
+  "intro": "Een hoveniersbedrijf startte drie weken geleden een advertentiecampagne op Facebook en Instagram voor tuinontwerp. In GA4 is het kanaal Organic Social sindsdien verviervoudigd, Paid Social staat op nul. De eigenaar is blij: 'Onze eigen posts doen het ineens geweldig.' De advertenties linken naar de gewone dienstpagina, zonder extra's in de URL.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste verklaring, en wat pas je aan?",
+    "opties": [
+      "De advertenties maken het merk bekender, dus mensen gaan ook de gewone posts bekijken. Laat de campagne zo staan en meet verder.",
+      "GA4 ziet alleen dat het bezoek van Facebook komt, niet dat het betaald is. Zet in elke advertentie-URL UTM-codes met medium paid_social.",
+      "Meta houdt advertentieklikken voor de privacy uit GA4, dus Paid Social blijft altijd leeg. Lees de resultaten alleen in Ads Manager af.",
+      "Het Paid Social-kanaal werkt pas na een koppeling tussen GA4 en Meta Ads Manager. Leg die koppeling aan in de beheerinstellingen."
+    ],
+    "juist": 1
+  },
+  "kern": "Zonder UTM-codes ziet GA4 alleen een bezoek dat van Facebook of Instagram komt. Dat belandt bij Organic Social, ook als iemand op een advertentie klikte.",
+  "afleiders": [
+    "**Meer bekendheid:** dat kan een beetje helpen. Maar een verviervoudiging precies vanaf de start van de ads, met Paid Social op nul, wijst op een meetfout.",
+    "",
+    "**Meta houdt klikken achter:** de klik zelf komt gewoon in GA4 binnen. Hij krijgt alleen het verkeerde kanaal, omdat de URL niet zegt dat hij betaald is.",
+    "**Koppeling met Meta:** GA4 heeft geen koppeling met Meta die het kanaal regelt. Het kanaal hangt alleen af van de bron en het medium van het bezoek."
+  ],
+  "kort": "Vergelijk het met post zonder afzender. De postbode weet uit welke stad een brief komt, maar niet of het een betaalde reclamefolder is of een kaartje van een vriend. GA4 ziet aan de verwijzing alleen dat iemand van Facebook kwam. Met een UTM-code zet je er zelf 'reclame' op. Pas dan sorteert GA4 het bezoek in het goede vak.",
+  "begrippen": [
+    { "term": "UTM-code", "uitleg": "een stukje extra tekst achter een URL, zoals ?utm_source=facebook, dat GA4 vertelt waar een bezoek vandaan komt." },
+    { "term": "Kanaal", "uitleg": "de groep waarin GA4 bezoek indeelt, zoals Organic Search, Paid Social of Direct." },
+    { "term": "Medium", "uitleg": "het soort verkeer, bijvoorbeeld organisch, betaald of e-mail. GA4 gebruikt het samen met de bron om het kanaal te kiezen." }
+  ],
+  "uitleg": "**Hoe GA4 indeelt**\nGA4 kiest het kanaal op basis van bron en medium:\n- **Paid Social**: bron is een sociaal netwerk én het medium past bij betaald, zoals iets met 'cp' (cpc), ppc, retargeting of een medium dat met 'paid' begint.\n- **Organic Social**: bron is een sociaal netwerk, of het medium is bijvoorbeeld social.\n\nZonder UTM-codes is de bron facebook.com of instagram.com en het medium referral. Dat wordt Organic Social.\n\n**Wat je instelt**\nGebruik in Ads Manager het veld voor URL-parameters op advertentieniveau, bijvoorbeeld utm_source=facebook, utm_medium=paid_social en utm_campaign=tuinontwerp. Spreek één vaste schrijfwijze af met de klant, want hoofdletters en spelling tellen.\n\n**Voor de SEO-rapportage**\nZo blijft Organic Social zuiver. En je ziet of advertentiebezoekers later via Google terugkomen, wat je anders niet kunt scheiden.",
+  "kernpunt": "Start er een social-campagne, zet dan vóór de livegang UTM-codes met een betaald medium in elke advertentie-URL.",
+  "toepassing": "Open vandaag bij één klant met social ads in GA4 het rapport Verkeersacquisitie. Kijk of Paid Social bezoek heeft, of dat al het social-verkeer bij Organic Social staat.",
+  "bron": {
+    "titel": "[GA4] Default channel group - Analytics Help",
+    "url": "https://support.google.com/analytics/answer/9756891?hl=en"
+  }
+}

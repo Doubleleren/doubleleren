@@ -1,0 +1,43 @@
+{
+  "id": "20261201-codex-begon-claude-bouwt-verder",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Het verschil tussen Claude Code en andere agents zoals Codex",
+  "matrix": ["coderen-met-ai:1.1.5"],
+  "cel": "leadgen",
+  "titel": "Codex bouwde het aanvragenscript. Kun jij met Claude Code verder?",
+  "intro": "Een collega bouwde met Codex een script dat de offerteaanvragen van een installatiebedrijf elke ochtend per vestiging telt. Het staat in een GitHub-repository met een AGENTS.md. De collega is drie weken weg, en jij moet er een nieuwe vestiging aan toevoegen. Jij werkt met Claude Code.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe ga je verder met het script?",
+    "opties": [
+      "Het script eerst laten omzetten voor Claude Code, want elke agent schrijft code in een eigen formaat dat alleen hij goed leest.",
+      "Het gesprek met Codex opvragen en in Claude plakken, want zonder die chat kan Claude niet begrijpen hoe het script werkt.",
+      "De repository clonen en Claude Code daarin starten, want het script bestaat uit gewone bestanden die elke agent kan lezen.",
+      "Wachten tot de collega terug is, want een agent kan alleen goed verder bouwen aan code die hij zelf heeft geschreven."
+    ],
+    "juist": 2
+  },
+  "kern": "Codex en Claude Code werken allebei op gewone bestanden in je project. Wat Codex maakte, kan Claude lezen, uitleggen en aanpassen.",
+  "afleiders": [
+    "**Eerst omzetten:** het voelt alsof elke tool zijn eigen taal spreekt. Maar de code is gewoon Python of JavaScript. Een Codex-formaat bestaat niet.",
+    "**Het Codex-gesprek:** een oud gesprek lijkt de uitleg te bevatten. Maar Claude leest de bestanden en de commits zelf. Die laten zien wat er nu echt staat.",
+    "",
+    "**Wachten:** dat voelt veilig. Maar de code hoort bij het project, niet bij de agent. Ook Codex zelf leest hem bij elke nieuwe sessie opnieuw."
+  ],
+  "kort": "Vergelijk het met twee aannemers. De eerste bouwde de schuur, de tweede zet er later een raam in. Hij heeft de bouwtekening en het logboek nodig, niet het telefoongesprek met de eerste. Codex en Claude Code zijn zulke aannemers. Ze verschillen in maker en werkwijze, maar ze werken aan hetzelfde gebouw.",
+  "begrippen": [
+    { "term": "Codeeragent", "uitleg": "een AI-hulp die zelf bestanden in je project leest, aanpast en commando's uitvoert, in plaats van alleen in een chat te antwoorden." },
+    { "term": "Codex", "uitleg": "de codeeragent van OpenAI. Net als Claude Code werkt hij in je projectmap." },
+    { "term": "AGENTS.md", "uitleg": "een bestand met projectafspraken dat agents zoals Codex aan het begin van hun werk lezen." },
+    { "term": "Commit", "uitleg": "een opgeslagen stap in de geschiedenis van een project, met een bericht over wat er veranderde." }
+  ],
+  "uitleg": "**Wat hetzelfde is:** Claude Code en Codex zijn allebei agents. Ze lezen je project, passen bestanden aan en voeren commando's uit. Je kunt ze allebei gebruiken in de terminal, in een editor en in de cloud.\n\n**Wat verschilt:**\n- **Maker en model:** Claude Code werkt met de Claude-modellen van Anthropic, Codex met de modellen van OpenAI.\n- **Instructiebestand:** Codex leest AGENTS.md. Claude Code leest CLAUDE.md, en AGENTS.md alleen als er geen CLAUDE.md is of als je hem importeert met @AGENTS.md.\n- **Instellingen:** permissies, skills en koppelingen stel je per tool apart in.\n\n**Zo begin je:** clone de repository, start Claude Code in die map en vraag eerst om uitleg: hoe werkt dit script, en waar voeg ik een vestiging toe? De commits laten zien wat er eerder veranderde en waarom.",
+  "kernpunt": "Neem je werk van een andere agent over, begin dan bij de repository en de commits, niet bij het oude gesprek.",
+  "toepassing": "Open vandaag een project dat een collega bouwde. Start Claude Code in die map en vraag in vijf zinnen wat het project doet en waar de afspraken staan.",
+  "bron": {
+    "titel": "Claude Code overview | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/overview"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261201-klant-belt-minder-aanvragen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Telefonisch meedenken: het echte probleem achter een vraag herkennen",
+  "matrix": ["6.1.2"],
+  "cel": "leadgen",
+  "titel": "'De helft minder aanvragen. Moeten we meer blogs schrijven?'",
+  "intro": "Een klant met een dakdekkersbedrijf belt je onverwacht. Sinds ongeveer twee weken komen er via de site de helft minder offerteaanvragen binnen. Het bezoek uit Google is volgens zijn eigen dashboard gelijk gebleven. 'Moeten we niet snel meer blogs gaan schrijven?' Je hebt zijn gegevens nu niet open.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je in dit telefoongesprek?",
+    "opties": [
+      "Vragen welke zoekwoorden gedaald zijn en drie nieuwe blogs voorstellen, want minder aanvragen komt meestal door lagere posities.",
+      "Toezeggen dat je deze week een volledige SEO-audit draait en dan terugbelt, want zonder data kun je aan de telefoon niets zeggen.",
+      "Vragen wat er twee weken geleden aan de site veranderde en samen een testaanvraag doen, want het formulier kan het probleem zijn.",
+      "Uitleggen dat aanvragen per maand schommelen en over vier weken opnieuw kijken, want twee weken is te kort voor een conclusie."
+    ],
+    "juist": 2
+  },
+  "kern": "Bezoek gelijk en aanvragen gehalveerd wijst eerder op een probleem op de site dan in Google. Door gericht door te vragen en het formulier samen te testen, vind je dat vaak nog tijdens het gesprek.",
+  "afleiders": [
+    "**Meer blogs:** de klant vraagt erom, dus het voelt behulpzaam. Maar het bezoek is niet gedaald, dus extra blogs lossen deze daling niet op.",
+    "**Eerst een volledige audit:** grondig, maar je laat de klant een week wachten. Twee gerichte vragen en een testaanvraag kosten twee minuten en vinden de grootste oorzaken.",
+    "",
+    "**Schommelingen afwachten:** een halvering in twee weken is te groot om af te doen als toeval. Elke week wachten kost de klant aanvragen."
+  ],
+  "kort": "Het lijkt op een monteur die gebeld wordt omdat de verwarming koud blijft. De klant vraagt om een grotere ketel. Een goede monteur vraagt eerst of de thermostaat nog aan staat. Hier geldt hetzelfde: er komen evenveel mensen binnen, maar minder mensen vragen iets aan. Dan zit het lek waarschijnlijk tussen de pagina en de inbox, niet in Google.",
+  "begrippen": [
+    { "term": "Testaanvraag", "uitleg": "zelf het formulier op de site invullen en kijken of de aanvraag aankomt en de bedankpagina verschijnt." },
+    { "term": "Organisch bezoek", "uitleg": "bezoekers die via de gewone, onbetaalde zoekresultaten van Google binnenkomen." }
+  ],
+  "uitleg": "**Eerst het patroon, dan de oplossing**\nGoogle raadt bij een daling aan om eerst vast te stellen wát er daalde en sinds wanneer, voordat je oorzaken zoekt. Daalt het bezoek niet, dan ligt het probleem meestal na de klik.\n\n**Vragen die in twee minuten veel opleveren**\n- Sinds welke dag precies? Valt dat samen met een update van de site, een nieuw thema, een plugin of een nieuwe cookiebanner?\n- Dalen alle kanalen (formulier, telefoon, mail) of alleen het formulier?\n- Komen de aanvragen nog binnen, maar bij een ander adres of in de spam?\n\n**Wat je samen doet**\nVul tijdens het gesprek het formulier in, op mobiel én desktop. Valt dat goed uit, spreek dan af dat je GA4 en Search Console bekijkt en vandaag terugkoppelt.\n\n**Na het gesprek**\nZet in een korte mail wat je hoorde, wat je gaat controleren en wanneer je terugkomt.",
+  "kernpunt": "Vraagt een klant aan de telefoon om een oplossing, vraag dan eerst door naar wat er precies daalde en sinds wanneer.",
+  "toepassing": "Doe vandaag bij één leadgenklant een testaanvraag via het belangrijkste formulier, op je telefoon. Controleer of de bedankpagina verschijnt en of de aanvraag aankomt.",
+  "bron": {
+    "titel": "Debugging drops in Google Search traffic | Google Search Central",
+    "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  }
+}

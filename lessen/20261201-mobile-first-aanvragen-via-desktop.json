@@ -1,0 +1,47 @@
+{
+  "id": "20261201-mobile-first-aanvragen-via-desktop",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Mobile-first indexing uitleggen en controleren bij een dienstverlener",
+  "matrix": ["8.1.3", "8.1.1"],
+  "cel": "leadgen",
+  "titel": "80% van de aanvragen komt via desktop: welke versie ziet Google?",
+  "intro": "Een installateur van warmtepompen krijgt 80% van zijn offerteaanvragen via desktop. Zijn webbouwer wil de mobiele dienstpagina's inkorten: minder tekst, geen reviews. 'Google kijkt bij ons toch naar desktop. We hebben nooit een melding gehad dat we over zijn op mobiel.' De klant vraagt of dat klopt en hoe je dat nagaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitleg en controle geef je de klant?",
+    "opties": [
+      "Dat klopt, want Google kijkt naar het apparaat van de meeste bezoekers. Bij 80% desktop telt de desktopversie, dus inkorten kan.",
+      "Dat klopt nog, want zonder de melding in Search Console dat mobile-first aan staat, gebruikt Google voor deze site de desktopversie.",
+      "Dat is niet zeker, want dat toont alleen de Mobile-Friendly Test van Google. Die laat per pagina zien welke versie Google indexeert.",
+      "Dat klopt niet, want Google gebruikt voor elke site de mobiele versie. Kijk bij 'Gecrawld als' in de URL-inspectie van een dienstpagina."
+    ],
+    "juist": 3
+  },
+  "kern": "Sinds juli 2024 crawlt en indexeert Google alle sites met de smartphonecrawler. Wat je op mobiel weghaalt, telt dus niet meer mee in Google, hoe de aanvragen ook binnenkomen.",
+  "afleiders": [
+    "**Apparaat van de bezoekers:** het klinkt logisch dat Google kijkt waar je klanten zitten. Maar de keuze voor mobiel geldt voor elke site, los van de bezoekers.",
+    "**Wachten op een melding:** zulke meldingen stuurde Google tijdens de overstap, site voor site. Die overstap is klaar, dus een melding komt niet meer.",
+    "**Mobile-Friendly Test:** die tool bestaat sinds december 2023 niet meer. En hij liet nooit zien welke versie Google indexeerde.",
+    ""
+  ],
+  "kort": "Vergelijk het met een winkel die maar één etalage heeft voor de keurmeester. De keurmeester kijkt altijd naar de etalage aan de straatkant, ook als de meeste klanten achterom komen. Haal je daar de helft weg, dan keurt hij de halve winkel. Google bekijkt je site zoals een telefoon hem ziet. Wat daar ontbreekt, bestaat voor Google niet, ook al ziet de desktopbezoeker het wel.",
+  "begrippen": [
+    { "term": "Mobile-first indexing", "uitleg": "Google gebruikt de mobiele versie van een pagina om die op te nemen in de zoekresultaten en te rangschikken." },
+    { "term": "URL-inspectie", "uitleg": "de tool in Search Console die laat zien wat Google van één URL weet, zoals wanneer en hoe hij is gecrawld." },
+    { "term": "Crawlen", "uitleg": "het bezoeken en ophalen van een pagina door het programma van Google (Googlebot)." }
+  ],
+  "uitleg": "**De overstap**\nGoogle zette sites vanaf 2016 stap voor stap over naar mobile-first indexing en stuurde per site een melding in Search Console. In juni 2024 meldde Google dat het laatste groepje volgde: na 5 juli 2024 worden ook die sites alleen nog met Googlebot Smartphone gecrawld en geïndexeerd. Is een site op mobiel helemaal niet bereikbaar, dan wordt hij niet meer geïndexeerd.\n\n**Googlebot Desktop in de logs?**\nDat kan nog. Google gebruikt de desktopcrawler soms voor productvermeldingen en Google for Jobs. Het zegt niets over de indexering van de dienstpagina's.\n\n**Waar kijk je**\n- URL-inspectie: 'Gecrawld als' bij de geïndexeerde versie.\n- Crawlstatistieken (Instellingen): verzoeken per type Googlebot.\n\n**Het echte advies**\nInkorten op mobiel kost zichtbaarheid. Wil de webbouwer de mobiele pagina rustiger maken, gebruik dan uitklapblokken: tekst die in de HTML staat, telt mee.",
+  "kernpunt": "Wil iemand op mobiel content weglaten, reken dan altijd met de mobiele versie als de versie die Google indexeert.",
+  "toepassing": "Inspecteer vandaag bij één leadgenklant de drukst bezochte dienstpagina in Search Console. Noteer wat er bij 'Gecrawld als' staat en bekijk in de live test of de reviews en prijsinformatie in de mobiele HTML staan.",
+  "bron": {
+    "titel": "Mobile-indexing vLast final final | Google Search Central Blog",
+    "url": "https://developers.google.com/search/blog/2024/06/mobile-indexing-vlast-final-final.doc"
+  },
+  "video": {
+    "titel": "Mobile-First Indexing",
+    "kanaal": "Google Search Central",
+    "url": "https://www.youtube.com/watch?v=TTUzxHdx2jY"
+  }
+}

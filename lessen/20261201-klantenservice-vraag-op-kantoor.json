@@ -1,0 +1,41 @@
+{
+  "id": "20261201-klantenservice-vraag-op-kantoor",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Meedenken in persoon: een terloopse opmerking herkennen als kans",
+  "matrix": ["6.1.3", "2.1.5"],
+  "cel": "ecom",
+  "titel": "'Mensen bellen steeds of de accu op hun fiets past'",
+  "intro": "Je bent op kantoor bij een webshop in e-bikeaccu's voor de kwartaalbespreking. Bij de koffie zegt een medewerker van de klantenservice terloops: 'We krijgen elke dag telefoontjes of een accu op een bepaald fietsmodel past. Vaak bestellen ze daarna niets.' De marketeer wil verder met de agenda: de linkbuilding van volgend kwartaal.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met deze opmerking?",
+    "opties": [
+      "Je laat het rusten, want vragen over fietsmodellen horen bij de klantenservice en de bespreking gaat over SEO en linkbuilding.",
+      "Je stelt voor om een chatbot op de productpagina's te zetten, want dan kan de klantenservice de vragen niet meer missen.",
+      "Je vraagt door welke modellen en vragen het vaakst terugkomen, want die informatie mist waarschijnlijk op de productpagina's.",
+      "Je stelt een blog voor over alle accu's en fietsmodellen samen, want één lange pagina met alles erop rankt meestal het best."
+    ],
+    "juist": 2
+  },
+  "kern": "Vragen die steeds terugkomen bij de klantenservice wijzen op informatie die mist op de site. Juist in een gesprek op kantoor hoor je zulke signalen, als je doorvraagt.",
+  "afleiders": [
+    "**Laten rusten:** het klinkt als iets voor een andere afdeling. Maar wat klanten niet op de pagina vinden, zoeken ze elders, en dan koopt de concurrent.",
+    "**Een chatbot:** die beantwoordt de vraag pas als iemand al twijfelt. Het antwoord hoort zichtbaar op de productpagina, waar zoekers en Google het lezen.",
+    "",
+    "**Eén grote blog:** de vraag ontstaat op de productpagina. Een losse blog met alles erop helpt die bezoeker niet en is lastig bij te houden."
+  ],
+  "kort": "Een klantenservice is net een brievenbus met klachten over je routebeschrijving. Bellen steeds mensen dat ze de ingang niet vinden, dan ligt het niet aan de bellers. Dan mist er een bord. Op een webshop werkt het net zo. Een vraag die elke dag terugkomt, is een vraag die de pagina niet beantwoordt. Wie toch belt, had geluk. De rest is al weg.",
+  "begrippen": [
+    { "term": "Productpagina", "uitleg": "de pagina van één product in een webshop, met foto, prijs, specificaties en de bestelknop." },
+    { "term": "Compatibiliteit", "uitleg": "of een onderdeel past bij of werkt met iets anders, zoals een accu bij een fietsmodel." }
+  ],
+  "uitleg": "**Waarom dit SEO is**\nGoogle vraagt in de richtlijnen voor nuttige content onder meer: moet een lezer na je pagina opnieuw zoeken om betere informatie te vinden? Bellen klanten om te vragen of een accu past, dan is het antwoord ja.\n\n**Doorvragen op kantoor**\n- Welke fietsmodellen en merken komen het vaakst langs?\n- Welke vraag precies: past hij, welke aansluiting, welke spanning?\n- Is er een lijst waar de klantenservice zelf in kijkt?\n\n**Wat je daarna doet**\n- Zoek in Search Console naar zoekopdrachten met 'past op', 'geschikt voor' of modelnamen.\n- Stel voor om per accu een lijst met passende fietsmodellen op de productpagina te zetten, als tekst.\n- Spreek met de klantenservice af dat ze terugkerende vragen elke maand doorgeven.\n\nZo wordt een praatje bij de koffie een concrete verbetering die verkeer én bestellingen kan opleveren.",
+  "kernpunt": "Hoor je in een gesprek een vraag die klanten steeds stellen, vraag dan door. Het is vaak informatie die op de pagina hoort.",
+  "toepassing": "Vraag vandaag bij één ecomklant de klantenservice per mail naar de drie vragen die het vaakst binnenkomen. Kijk of de antwoorden op de productpagina's staan.",
+  "bron": {
+    "titel": "Creating helpful, reliable, people-first content | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  }
+}

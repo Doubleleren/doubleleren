@@ -1,0 +1,42 @@
+{
+  "id": "20261201-claude-p-eerst-drie-paginas",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een script met claude -p eerst klein proberen",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:3.3.4"],
+  "cel": "leadgen",
+  "titel": "60 vestigingspagina's in één nacht herschrijven: wat doe je eerst?",
+  "intro": "Een schoonmaakbedrijf heeft 60 vestigingspagina's als losse bestanden. Elke pagina krijgt een nieuwe intro met de plaatsnaam en de openingstijden uit vestigingen.csv. Je hebt een script dat claude -p voor elke pagina één keer aanroept. Het script is klaar, maar heeft nog niet gedraaid. Je wilt het vanavond laten lopen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat je alle 60 pagina's laat aanpassen?",
+    "opties": [
+      "Het script eerst op drie pagina's draaien en die zelf lezen, zodat je de opdracht kunt verbeteren voor de rest.",
+      "--max-turns op 20 zetten voor elke pagina, zodat het script vanzelf stopt als er iets misgaat met een pagina.",
+      "Auto mode aanzetten voor de run, zodat Claude alleen veilige acties uitvoert en dus niets kapot kan maken.",
+      "In de opdracht 'controleer je werk goed' zetten, zodat Claude elke pagina zelf nakijkt voor het verdergaat."
+    ],
+    "juist": 0
+  },
+  "kern": "Een fout in de opdracht komt straks in alle 60 pagina's terecht. Drie pagina's laten zien wat er misgaat, nu het nog weinig kost.",
+  "afleiders": [
+    "",
+    "**--max-turns:** een goede rem tegen eindeloos doorgaan. Maar een pagina met een verkeerde intro is snel klaar. Die rem gaat dan niet af.",
+    "**Auto mode:** die blokkeert riskante acties, zoals een force push. Een intro met verkeerde openingstijden ziet er voor die controle niet riskant uit.",
+    "**Controleer je werk:** dat is gewone tekst. Claude weet daarmee nog steeds niet wat 'goed' is. Dat zie jij pas aan een paar echte uitkomsten."
+  ],
+  "kort": "Vergelijk het met 60 brieven die je laat drukken. Je drukt er eerst drie en leest ze. Staat de aanhef verkeerd, dan pas je het sjabloon aan. Zo gaan er geen 57 brieven de papierbak in. Met een script werkt het net zo: een fout in de opdracht herhaalt zich op elke pagina.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code zonder venster: het voert één opdracht uit en stopt, zodat je het vanuit een script kunt aanroepen." },
+    { "term": "--max-turns", "uitleg": "een instelling die het aantal stappen per opdracht begrenst, zodat een run niet eindeloos doorloopt." },
+    { "term": "Auto mode", "uitleg": "een permissiestand waarin Claude zonder te vragen werkt, terwijl een controle riskante acties tegenhoudt." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** probeer een script eerst op drie bestanden, kijk wat er misgaat, verbeter de opdracht en draai dan de rest.\n\n**Daarna, voor de grote run:**\n- **Wanneer is het klaar?** Laat Claude per pagina OK of FAIL antwoorden, zodat je ziet welke misgingen.\n- **Wat mag het aanraken?** Geef met --allowedTools alleen de tools die nodig zijn. Met --permission-mode dontAsk wordt de rest geweigerd.\n- **Wat stopt het?** --max-turns per pagina.\n- **Wie keurt het?** Laat de wijzigingen op een eigen branch landen en lees de diff voordat ze live gaan.\n\n**Tip:** neem in je drie proefpagina's een lastig geval op, zoals een vestiging die op zaterdag dicht is.",
+  "kernpunt": "Laat een script dat veel bestanden aanpast eerst op drie draaien. Lees ze, verbeter de opdracht en doe dan pas de rest.",
+  "toepassing": "Heb je een script dat veel bestanden of regels verwerkt? Draai het vandaag op drie stuks en lees de uitkomst regel voor regel.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261201-markupvoorstellen-dienstverlener",
+  "type": "herhaling",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Structured data voor een dienstverlener: welke markup levert in 2026 nog iets op?",
+  "matrix": ["2.2.4", "2.2.3", "2.2.5"],
+  "cel": "leadgen",
+  "titel": "Vier markupvoorstellen voor een fysiotherapeut: welke heeft nog zin?",
+  "intro": "Een fysiotherapiepraktijk met zes vestigingen vraagt om een second opinion. Hun webbouwer stelt vier soorten structured data voor, om 'meer op te vallen in Google'. Er is budget voor één voorstel. De praktijk heeft op elke dienstpagina een vragenblok, een stappenplan 'Zo verloopt je eerste afspraak' en een eigen reviewwidget met een gemiddelde van 4,8.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk voorstel adviseer je?",
+    "opties": [
+      "FAQPage-markup op de vragenblokken, want als zorgsite krijgt de praktijk de uitklapbare vragen nog wel in de zoekresultaten.",
+      "LocalBusiness-markup per vestigingspagina met adres en openingstijden, want daarmee kan Google die gegevens tonen in Search en Maps.",
+      "HowTo-markup op het stappenplan, want dan toont Google de stappen van de eerste afspraak als uitklapbaar blok onder het resultaat.",
+      "AggregateRating met de eigen reviews op elke dienstpagina, want dan krijgt de praktijk sterren bij de resultaten van die pagina's."
+    ],
+    "juist": 1
+  },
+  "kern": "Van deze vier ondersteunt Google alleen LocalBusiness nog voor wat de praktijk wil. Het helpt Google om per vestiging adres en openingstijden goed te tonen, al geeft Google geen garantie.",
+  "afleiders": [
+    "**FAQ als zorgsite:** tussen 2023 en mei 2026 kregen alleen bekende overheids- en zorgsites deze rich result. Sinds 7 mei 2026 toont Google hem bij niemand meer.",
+    "",
+    "**HowTo op het stappenplan:** de uitklapbare stappen verdwenen in september 2023, eerst op mobiel en daarna ook op desktop.",
+    "**Sterren met eigen reviews:** een bedrijf dat de reviews over zichzelf beheert, komt met LocalBusiness- of Organization-markup niet in aanmerking voor sterren."
+  ],
+  "kort": "Zie structured data als een formulier dat je invult voor een gids. Sommige vakjes leest de gids nog, andere heeft hij geschrapt. Vul je een geschrapt vakje in, dan gebeurt er niets, hoe netjes je het ook doet. Het vakje voor adres en openingstijden per vestiging leest Google nog steeds. Kijk daarom eerst welke vakjes nog gelezen worden, en pas dan wat je invult.",
+  "begrippen": [
+    { "term": "Structured data", "uitleg": "extra code op een pagina die in een vaste vorm vertelt wat erop staat, zoals een adres of een review." },
+    { "term": "Rich result", "uitleg": "een zoekresultaat met extra's, zoals sterren, uitklapbare vragen of openingstijden." },
+    { "term": "LocalBusiness", "uitleg": "het type markup voor een bedrijf met een fysieke vestiging, met onder meer adres, telefoon en openingstijden." },
+    { "term": "Self-serving reviews", "uitleg": "reviews die een bedrijf zelf verzamelt en op de eigen site toont, over zichzelf." }
+  ],
+  "uitleg": "**Wat Google de laatste jaren schrapte**\n- HowTo-rich results: weg sinds 13 september 2023.\n- FAQ-rich results: vanaf augustus 2023 alleen voor bekende overheids- en zorgsites, sinds 7 mei 2026 voor niemand. In juni 2026 verdween ook de documentatie.\n- In 2025 en januari 2026 volgden onder meer course info, estimated salary, vehicle listing en practice problem.\n\n**Wat nog werkt voor leadgen**\n- **LocalBusiness**: één blok per vestiging, met het meest specifieke subtype en de URL van die vestigingspagina. Afdelingen kunnen met de eigenschap department.\n- **Organization**: logo en bedrijfsgegevens voor het merk.\n- **Review-sterren**: alleen voor ondersteunde typen (zoals Product), en nooit voor LocalBusiness- of Organization-pagina's met reviews die het bedrijf over zichzelf beheert. Een dienst (Service) staat niet in de lijst met ondersteunde typen.\n\n**Advies**\nCheck vóór elke markupofferte de pagina 'Latest Google Search Documentation Updates'. Wat daar als verwijderd staat, levert geen zichtbaar resultaat meer op.",
+  "kernpunt": "Beoordeel een markupvoorstel op wat Google er nu nog mee doet, niet op wat het een paar jaar geleden opleverde.",
+  "toepassing": "Open vandaag de Rich Results Test met één vestigingspagina van een leadgenklant. Kijk of er LocalBusiness-markup gevonden wordt en of adres en openingstijden kloppen met de pagina.",
+  "bron": {
+    "titel": "Local Business (LocalBusiness) Structured Data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+  }
+}

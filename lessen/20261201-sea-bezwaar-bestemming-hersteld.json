@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-bezwaar-bestemming-hersteld",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Bezwaar maken tegen een afgekeurde advertentie",
+  "matrix": ["sea:1.10.3"],
+  "cel": "leadgen",
+  "titel": "Site een dag offline, advertenties afgekeurd: welk bezwaar?",
+  "intro": "Bij een verhuizing naar een nieuwe server lag de offertepagina van een dakdekker een dag plat. Google keurde zes advertenties af omdat de bestemming niet werkte. De pagina werkt nu alweer twee dagen. Aan de advertenties zelf heb je niets veranderd. De status is nog steeds Afgekeurd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Bezwaar maken met 'Dispute decision', want de pagina werkt weer en dus was de afkeuring vanaf het begin een vergissing van Google.",
+      "Contact opnemen met Google Ads-support, want bezwaar maken tegen een afkeuring kan alleen via een formulier buiten het account.",
+      "Elke dag opnieuw bezwaar maken tot het lukt, want het aantal bezwaren per advertentie is onbeperkt zolang je een dag ertussen laat.",
+      "Bezwaar maken met 'Made changes to comply with policy', want je hebt de bestemming hersteld en dat vraagt een nieuwe beoordeling."
+    ],
+    "juist": 3
+  },
+  "kern": "De afkeuring klopte toen de pagina plat lag. Je hebt het probleem opgelost, dus vraag je met 'Made changes to comply with policy' om een nieuwe beoordeling.",
+  "afleiders": [
+    "**Dispute decision:** die reden kies je als Google zich vergiste. Hier lag de pagina echt plat, dus de beslissing klopte op dat moment.",
+    "**Support bellen:** bezwaar maken kan gewoon in het account, via Beleidsbeheer of bij de advertenties zelf. Alleen bij beslissingen ouder dan 6 maanden ga je via support.",
+    "**Elke dag opnieuw:** per advertentie kun je maar 3 keer bezwaar maken. Blijft het misgaan terwijl het probleem echt is opgelost, wijzig dan iets kleins in de tekst of eind-URL en sla op.",
+    ""
+  ],
+  "kort": "Denk aan een restaurant dat een slechte hygiënecontrole kreeg omdat de koeling kapot was. Het heeft geen zin te zeggen dat de inspecteur zich vergiste. Je zegt: 'De koeling is gerepareerd, komt u opnieuw kijken?' Bij Google werkt het net zo. Je kiest de reden die past bij wat er echt gebeurde.",
+  "begrippen": [
+    { "term": "Bezwaar (appeal)", "uitleg": "een verzoek aan Google om een afgekeurde advertentie opnieuw te beoordelen." },
+    { "term": "Beleidsbeheer (Policy manager)", "uitleg": "de plek in Google Ads met alle beleidsproblemen en bezwaren van het account." },
+    { "term": "Bestemming", "uitleg": "de pagina waar je na een klik op de advertentie terechtkomt." }
+  ],
+  "uitleg": "Twee routes bij een afkeuring:\n- **Aanpassen:** wijzig de advertentie of laat hem naar een andere pagina linken. Een opgeslagen wijziging wordt automatisch opnieuw beoordeeld.\n- **Bezwaar maken:** als je advertentie en bestemming al hebt hersteld, of als je denkt dat Google zich vergiste.\n\nBezwaar maken gaat via **Beleidsbeheer** > tabblad Beleidsproblemen, of door de advertenties aan te vinken en via Bewerken te kiezen voor bezwaar. Kies daarna de reden:\n- **Dispute decision:** de beslissing klopte niet.\n- **Made changes to comply with policy:** je hebt het probleem opgelost.\n\nLet op:\n- Per advertentie kun je 3 keer bezwaar maken.\n- Mislukt een bezwaar terwijl het probleem echt is opgelost, dien het dan niet steeds opnieuw in. Wijzig iets kleins in de tekst of de eind-URL en sla op; dan bekijkt Google de pagina opnieuw.\n- Sinds 21 juli 2026 kun je in het account geen bezwaar meer maken tegen beslissingen van meer dan 6 maanden geleden.",
+  "kernpunt": "Kies 'Dispute decision' alleen als Google zich vergiste; heb je iets hersteld, kies dan 'Made changes to comply with policy'.",
+  "toepassing": "Open vandaag Beleidsbeheer bij één leadgenklant en kijk of er afkeuringen openstaan die al opgelost zijn maar nooit opnieuw zijn beoordeeld.",
+  "bron": {
+    "titel": "Fix a disapproved ad or appeal a policy decision - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/9338593?hl=en"
+  }
+}

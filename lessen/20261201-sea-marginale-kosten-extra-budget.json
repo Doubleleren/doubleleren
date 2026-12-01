@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-marginale-kosten-extra-budget",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Beoordelen of extra budget nog rendeert (marginale kosten per aanvraag)",
+  "matrix": ["sea:1.7.4"],
+  "cel": "leadgen",
+  "titel": "€200 per week extra levert 2 aanvragen op: rendeert dat nog?",
+  "intro": "Een makelaar betaalt nu €800 per week voor 20 aanvragen voor een waardebepaling: €40 per aanvraag. De klant wil hooguit €60 per aanvraag betalen. De budgetsimulator schat bij €1.000 per week 22 aanvragen. De klant zegt: 'Gemiddeld €45, ruim onder de €60. Doen!'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Niet verhogen, want de 2 extra aanvragen kosten samen €200, dus €100 per stuk, en dat ligt ver boven de grens van €60 per aanvraag.",
+      "Verhogen, want de gemiddelde kosten per aanvraag blijven met €45 ruim onder de grens van €60 die de klant zelf heeft gekozen.",
+      "Verhogen, want meer budget verlaagt bij Smart Bidding altijd de kosten per aanvraag, dus over een paar weken zakt het gemiddelde weer.",
+      "Niet verhogen, want de gemiddelde kosten per aanvraag stijgen van €40 naar €45, en elke stijging van het gemiddelde betekent verlies."
+    ],
+    "juist": 0
+  },
+  "kern": "Kijk bij extra budget naar wat de extra aanvragen kosten, niet naar het nieuwe gemiddelde. Die laatste 2 aanvragen kosten €100 per stuk.",
+  "afleiders": [
+    "",
+    "**Gemiddelde onder €60:** het gemiddelde verstopt de dure extra aanvragen achter de goedkope die je al had. Je betaalt €200 voor iets wat de klant €120 waard is.",
+    "**Smart Bidding maakt het goedkoper:** met meer budget gaat het systeem juist ook duurdere veilingen in. 'Altijd goedkoper' klopt niet.",
+    "**Elke stijging is verlies:** een hoger gemiddelde kan prima, zolang elke extra aanvraag onder de €60 blijft. Het gaat om de extra kosten, niet om het gemiddelde."
+  ],
+  "kort": "Denk aan een ijscokar op een warme dag. De eerste honderd ijsjes verkoop je vlak bij het strand. Voor de volgende tien moet je naar een rustige straat rijden, met extra benzine. Dan vraag je je af of je aan die laatste tien nog verdient. Met advertenties werkt het net zo: de goedkoopste aanvragen heb je al, elke extra aanvraag kost meer.",
+  "begrippen": [
+    { "term": "Marginale kosten per aanvraag", "uitleg": "wat één extra aanvraag kost als je meer uitgeeft: extra kosten gedeeld door extra aanvragen." },
+    { "term": "Budgetsimulator", "uitleg": "een hulpmiddel in Google Ads dat schat wat een ander budget had opgeleverd, op basis van de afgelopen 7 dagen." },
+    { "term": "Smart Bidding", "uitleg": "biedstrategieën waarbij Google per veiling zelf het bod bepaalt, zoals Maximaliseer conversies." }
+  ],
+  "uitleg": "Rekenregel voor extra budget:\n- **Marginale kosten** = extra kosten / extra aanvragen = (€1.000 − €800) / (22 − 20) = €100.\n- Vergelijk dat met wat één aanvraag de klant waard is, niet met het gemiddelde.\n\nBij een webshop werkt het net zo met de marginale ROAS: extra omzet gedeeld door extra kosten.\n\nWaar komt de schatting vandaan?\n- De **simulators** in Google Ads schatten op basis van de laatste 7 dagen wat een ander bod, budget of doel had opgeleverd. Voor Search tellen ze ook conversies mee die nog moeten binnenkomen.\n- Ze zijn niet altijd beschikbaar: niet bij gedeelde budgetten, en vaak niet bij nieuwe campagnes, weinig klikken of rond experimenten.\n- Een schatting is geen garantie. Test een verhoging een paar weken en reken daarna opnieuw.\n\nKijk ook naar de kwaliteit: worden de extra aanvragen net zo vaak klant?",
+  "kernpunt": "Beoordeel extra budget op de kosten van de extra aanvragen, nooit op het nieuwe gemiddelde.",
+  "toepassing": "Open vandaag bij één leadgenklant de simulator van een campagne en reken voor de eerstvolgende budgetstap de marginale kosten per aanvraag uit.",
+  "bron": {
+    "titel": "Estimate your results with bid, budget, and target simulators - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2470105?hl=en"
+  }
+}

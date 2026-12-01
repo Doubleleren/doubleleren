@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-wijzigingsgeschiedenis-effect-doel-roas",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Het effect van een wijziging beoordelen met de wijzigingsgeschiedenis",
+  "matrix": ["sea:1.9.6"],
+  "cel": "ecom",
+  "titel": "ROAS daalt sinds half november: kwam het door de nieuwe doel-ROAS?",
+  "intro": "Een webshop in sportschoenen heeft tien Shopping-campagnes. Sinds half november daalde de ROAS van het account van 520% naar 450%. De klant vraagt of een verlaging van de doel-ROAS door een collega de oorzaak is. Niemand weet meer precies wanneer en in welke campagnes dat was. Eind november was het Black Friday.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe beoordeel je het effect van die wijziging het best?",
+    "opties": [
+      "De ROAS van het hele account vóór en na half november vergelijken, want zo zie je in één getal wat de wijziging heeft gedaan.",
+      "De wijziging meteen terugdraaien met Ongedaan maken, want als de ROAS daarna herstelt, weet je zeker dat de wijziging de oorzaak was.",
+      "Met de wijzigingsgeschiedenis de gewijzigde campagnes naast de ongewijzigde leggen, want Black Friday raakt ze allemaal.",
+      "Het biedstrategierapport van één gewijzigde campagne bekijken, want dat toont per dag hoeveel omzet het lagere doel heeft gekost."
+    ],
+    "juist": 2
+  },
+  "kern": "Een wijziging beoordeel je door gewijzigde campagnes te vergelijken met ongewijzigde in dezelfde weken. Zo valt het effect van Black Friday tegen elkaar weg.",
+  "afleiders": [
+    "**Hele account voor en na:** dan meet je Black Friday, de wijziging en alles wat er verder veranderde tegelijk. Je kunt ze niet uit elkaar halen.",
+    "**Meteen terugdraaien:** dan verander je opnieuw iets midden in een drukke periode. Een herstel kan net zo goed komen doordat Black Friday voorbij is.",
+    "",
+    "**Biedstrategierapport van één campagne:** dat laat zien hoe die ene campagne liep, niet wat er zonder de wijziging was gebeurd. Er ontbreekt een vergelijking."
+  ],
+  "kort": "Denk aan twee buren met dezelfde tomatenplanten. De een geeft extra water, de ander niet. Wordt het daarna heel heet, dan groeien beide minder. Alleen door de twee naast elkaar te leggen, zie je wat het water deed. Zo werkt het hier ook. Black Friday raakt alle campagnes, dus het verschil tussen gewijzigd en ongewijzigd laat zien wat de doel-ROAS deed.",
+  "begrippen": [
+    { "term": "Wijzigingsgeschiedenis", "uitleg": "het overzicht in Google Ads van alle aanpassingen, met datum, gebruiker en wat er veranderde." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij Google stuurt op een gekozen omzet per euro advertentiekosten." },
+    { "term": "Experiment", "uitleg": "een test waarin een deel van het budget naar een aangepaste campagne gaat en de rest naar het origineel." }
+  ],
+  "uitleg": "Zo vind je de wijziging:\n- Open **Wijzigingsgeschiedenis** en filter op **Change type** (biedstrategie) of op **User** (de collega).\n- Kies rechtsboven de periode.\n- Vink de gevonden wijzigingen aan en kies **Go to** campagne: dan zie je de cijfers van alleen die campagnes.\n- **Ongedaan maken** kan bij de meeste wijzigingen van de laatste 30 dagen. Wijzigingen in dezelfde rij gaan samen terug.\n\nZo beoordeel je het effect:\n- Vergelijk de verandering in ROAS en omzet van gewijzigde en ongewijzigde campagnes over dezelfde weken.\n- Kijk naar omzet én ROAS: een lager doel ruilt ROAS in voor volume.\n\nDit blijft een benadering, want campagnes verschillen ook onderling. Wil je het zeker weten, test de volgende wijziging dan in een **experiment**, met een vaste verdeling tussen origineel en test.",
+  "kernpunt": "Beoordeel een wijziging tegen campagnes die niet veranderden, en test grote wijzigingen voortaan in een experiment.",
+  "toepassing": "Open vandaag bij één webshopklant de wijzigingsgeschiedenis van de laatste 30 dagen en filter op biedstrategie. Noteer per wijziging de datum en de campagne.",
+  "bron": {
+    "titel": "Review your account history - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2454137?hl=en"
+  }
+}

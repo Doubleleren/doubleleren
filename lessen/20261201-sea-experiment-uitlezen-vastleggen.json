@@ -13,7 +13,7 @@
     "vraag": "Wat is de beste volgende stap?",
     "opties": [
       "Het experiment toepassen, want de ROAS ging 9% omhoog en dat is precies waar het hogere doel voor bedoeld was.",
-      "Niet toepassen op basis van deze cijfers, en in het leerbestand noteren wat je testte, de uitkomst en de vervolgstap.",
+      "Niet toepassen en de test in het leerbestand zetten, want het verschil kan toeval zijn en een vervolgtest bouwt erop.",
       "Het experiment beëindigen en de test vergeten, want een uitkomst zonder significantie levert geen bruikbare kennis op.",
       "Het experiment nog een jaar laten lopen, want na zo lang wordt elk verschil vanzelf significant en weet je het zeker."
     ],
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Set up a custom experiment - Google Ads Help",
     "url": "https://support.google.com/google-ads/answer/6261395"
-  }
+  },
+  "herzien": "2026-12-01",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

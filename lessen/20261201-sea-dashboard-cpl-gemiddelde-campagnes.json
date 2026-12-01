@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-dashboard-cpl-gemiddelde-campagnes",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een dashboard bouwen: kosten per lead goed berekenen",
+  "matrix": ["sea:5.4.2"],
+  "cel": "leadgen",
+  "titel": "Het dashboard zegt €41 per lead, Google Ads zegt €48",
+  "intro": "Je bouwt in Looker Studio een maanddashboard voor een schoonmaakbedrijf met drie campagnes. De totale kosten (€6.000) en het aantal leads (125) kloppen precies met Google Ads. Toch toont de scorecard 'Kosten per lead' €41, terwijl Google Ads €48 geeft. De merkcampagne haalde 30 leads voor €300, de generieke campagne 60 leads voor €4.200.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak van het verschil?",
+    "opties": [
+      "Looker Studio haalt de Google Ads-data met vertraging op, waardoor de laatste dagen met hoge kosten nog ontbreken in de scorecard.",
+      "De scorecard middelt de kosten per lead van de drie campagnes, waardoor de kleine merkcampagne even zwaar telt als de grote.",
+      "Het dashboard telt alle conversies mee in plaats van alleen de leads, waardoor het aantal leads hoger lijkt en de CPL lager.",
+      "Looker Studio rekent de kosten zonder btw en Google Ads met btw, waardoor elke euro in het dashboard ongeveer een vijfde lager uitvalt."
+    ],
+    "juist": 1
+  },
+  "kern": "Een gemiddelde van gemiddelden geeft elke campagne evenveel gewicht. De echte kosten per lead zijn alle kosten gedeeld door alle leads: €6.000 / 125 = €48.",
+  "afleiders": [
+    "**Vertraging:** dan zouden ook de totale kosten en het aantal leads afwijken. Die kloppen juist precies.",
+    "",
+    "**Alle conversies:** ook dan zou het aantal leads in het dashboard afwijken van Google Ads. Dat is hier niet zo.",
+    "**Btw:** beide halen de kosten uit dezelfde bron, en de totale kosten kloppen al. Een btw-verschil zou daar ook te zien zijn."
+  ],
+  "kort": "Stel: één leerling haalt een 2 en dertig leerlingen halen een 8. Neem je het gemiddelde van 'de groep van één' en 'de groep van dertig', dan kom je op een 5. Maar de klas scoorde bijna een 8. Met campagnes gaat het net zo. Een kleine campagne mag niet even zwaar tellen als een grote, dus deel je altijd het totaal door het totaal.",
+  "begrippen": [
+    { "term": "CPL", "uitleg": "kosten per lead: wat je gemiddeld aan advertenties uitgeeft voor één aanvraag." },
+    { "term": "Scorecard", "uitleg": "een blok in een Looker Studio-dashboard dat één getal laat zien, zoals de totale kosten." },
+    { "term": "Berekend veld", "uitleg": "een eigen formule in Looker Studio, bijvoorbeeld kosten gedeeld door leads." },
+    { "term": "Aggregatie", "uitleg": "de manier waarop Looker Studio veel rijen samenvat tot één getal, zoals optellen of middelen." }
+  ],
+  "uitleg": "In Looker Studio kun je een berekend veld op twee niveaus bouwen:\n- **Per rij:** 'Kosten / Conversies' wordt per campagnerij uitgerekend. In een scorecard vat Looker Studio die uitkomsten daarna samen, met bijvoorbeeld Gemiddelde of Som. Bij een verhouding geven beide een fout getal.\n- **Op het totaal:** 'SUM(Kosten) / SUM(Conversies)'. Zet je de aggregatie zo in de formule, dan staat de standaardaggregatie van het veld op Automatisch. Looker Studio rekent dan eerst de totalen uit en deelt daarna.\n\nDit geldt voor elke verhouding in een dashboard: CPL, CPA, CTR, conversieratio en ROAS. Bouw ze altijd als totaal gedeeld door totaal.\n\nControleer een nieuw dashboard één keer tegen het advertentieplatform zelf, met dezelfde periode. Klopt het totaal wel en een verhouding niet, dan zit de fout bijna altijd in de aggregatie.",
+  "kernpunt": "Bouw elke verhouding in een dashboard als totaal gedeeld door totaal, nooit als gemiddelde per campagne.",
+  "toepassing": "Open vandaag het dashboard van één leadgenklant en vergelijk de kosten per lead in de scorecard met die in Google Ads over dezelfde maand.",
+  "bron": {
+    "titel": "About calculated fields | Looker Studio",
+    "url": "https://docs.cloud.google.com/looker/docs/studio/about-calculated-fields"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261201-github-cli-in-plaats-van-mcp",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude laten werken met een ander systeem: CLI of MCP-server",
+  "matrix": ["coderen-met-ai:4.4.2", "coderen-met-ai:4.5.2"],
+  "cel": "leadgen",
+  "titel": "Claude moet de reviewopmerkingen lezen. Eerst een MCP-server koppelen?",
+  "intro": "Je werkt met Claude Code aan de offertecalculator van een zonnepanelenbedrijf. De code staat op GitHub. Je wilt dat Claude de reviewopmerkingen op je pull request leest en verwerkt. Een collega raadt aan eerst een GitHub-MCP-server te koppelen. Op je laptop staat de GitHub-CLI (gh) al, en je bent daarin ingelogd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de eenvoudigste route?",
+    "opties": [
+      "Eerst de GitHub-MCP-server koppelen, want zonder MCP kan Claude Code niet bij gegevens die buiten je projectmap staan.",
+      "De opmerkingen van GitHub kopiëren naar een bestand, want Claude kan alleen lezen wat in de projectmap zelf staat.",
+      "Claude gewoon vragen de opmerkingen te verwerken, want met gh kan het zelf pull requests en reviews ophalen.",
+      "Een skill schrijven die uitlegt hoe GitHub werkt, want anders kent Claude GitHub niet goed genoeg om het te gebruiken."
+    ],
+    "juist": 2
+  },
+  "kern": "Heeft een systeem een CLI en ben je ingelogd, dan gebruikt Claude die zelf. Een MCP-server is vooral voor systemen zonder CLI.",
+  "afleiders": [
+    "**MCP koppelen:** MCP is een nette manier om tools te koppelen. Maar het is niet de enige. Een CLI die al geïnstalleerd is, werkt meteen.",
+    "**Kopiëren:** dat werkt, maar het is handwerk. Claude kan commando's uitvoeren, dus ook gh, en haalt de opmerkingen zelf op.",
+    "",
+    "**Skill over GitHub:** GitHub en gh zijn heel bekend, Claude kent ze al. Een skill is voor hoe jóuw team iets doet, niet voor algemene kennis."
+  ],
+  "kort": "Vergelijk het met een collega die bij een klant langs moet. Heeft hij al een toegangspas voor het gebouw, dan vraagt hij geen nieuwe aan. Hij loopt gewoon naar binnen. gh is zo'n pas: geïnstalleerd en ingelogd. Claude kan er meteen mee bij je pull requests.",
+  "begrippen": [
+    { "term": "CLI", "uitleg": "een programma dat je met commando's in de terminal bedient, zoals gh voor GitHub." },
+    { "term": "gh", "uitleg": "de officiële command-line tool van GitHub, waarmee je pull requests, issues en reviews vanuit de terminal bekijkt en beheert." },
+    { "term": "MCP-server", "uitleg": "een koppeling die Claude Code toegang geeft tot gereedschap en gegevens van een ander systeem." },
+    { "term": "Pull request", "uitleg": "een voorstel om wijzigingen samen te voegen, waarop collega's kunnen reageren voordat het wordt samengevoegd." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** heeft een systeem een CLI, dan is dat meestal de makkelijkste weg. Met gh geïnstalleerd en ingelogd opent Claude pull requests en leest het reviewopmerkingen, zonder verdere uitleg van jou. Kent Claude een CLI niet, dan is een verwijzing naar --help genoeg.\n\n**Wanneer wel MCP?** Voor systemen zonder CLI. Let op: een gekoppelde MCP-server zet zijn toolnamen en instructies in elke sessie, ook als je hem niet gebruikt. Zet servers die je niet nodig hebt uit via /mcp.\n\n**Eerste keer gh?** Installeer de GitHub-CLI en log in met gh auth login. Claude werkt daarna met jouw rechten. Het kan dus alleen bij repositories waar jij ook bij kunt, en het kan ook alles wat jij daar mag.",
+  "kernpunt": "Kijk eerst of er een CLI is, voordat je een MCP-server koppelt.",
+  "toepassing": "Typ vandaag gh auth status in je terminal. Ben je ingelogd, vraag Claude dan in een project om de open pull requests met hun status te tonen.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

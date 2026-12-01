@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-hoofdletters-editorial-afgekeurd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Veelvoorkomende afkeuringen: hoofdletters en het Editorial-beleid",
+  "matrix": ["sea:1.10.2"],
+  "cel": "ecom",
+  "titel": "'GRATIS BEZORGING' afgekeurd, 'LED-lampen' niet: waarom?",
+  "intro": "Een webshop in verlichting maakte voor Black Friday nieuwe koppen. Twee zijn afgekeurd met de reden Editorial: 'GRATIS BEZORGING VANDAAG' en 'ALLES MOET WEG'. De kop 'LED-lampen tot 40% korting' is wel goedgekeurd. De eigenaar vraagt waarom LED in hoofdletters wel mag.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitleg klopt?",
+    "opties": [
+      "Hoofdletters mogen alleen in de eerste kop van een advertentie, dus de afgekeurde koppen stonden op een tweede of derde plek.",
+      "Hoofdletters mogen bij woorden tot drie letters, dus LED mag wel en woorden als GRATIS en BEZORGING zijn daarvoor te lang.",
+      "Hoofdletters mogen alleen buiten acties, dus rond Black Friday keurt Google elke kop met hoofdletters af om misleiding te voorkomen.",
+      "Hoofdletters mogen als ze een functie hebben, zoals bij de afkorting LED, dus niet om een boodschap harder te laten klinken."
+    ],
+    "juist": 3
+  },
+  "kern": "Het Editorial-beleid verbiedt hoofdletters die niet correct of niet voor hun doel worden gebruikt. LED is een afkorting en zo hoort het gespeld; schreeuwen is geen doel.",
+  "afleiders": [
+    "**Alleen in de eerste kop:** de plek maakt niet uit. Google kijkt of de hoofdletters een functie hebben, in elke kop en beschrijving.",
+    "**Woorden tot drie letters:** zo'n lengteregel bestaat niet. LED mag omdat het een afkorting is, niet omdat het kort is.",
+    "**Niet rond acties:** Black Friday verandert de regel niet. Ook in een rustige week wordt 'ALLES MOET WEG' afgekeurd.",
+    ""
+  ],
+  "kort": "Denk aan iemand die in een winkel door een megafoon gaat roepen. Hij mag zeggen wat hij wil, maar het geschreeuw stoort iedereen. Google wil dat advertenties er rustig en betrouwbaar uitzien. Hoofdletters horen alleen waar de spelling ze vraagt, zoals bij een afkorting of merknaam. Gebruik je ze om op te vallen, dan keurt Google de tekst af.",
+  "begrippen": [
+    { "term": "Editorial-beleid", "uitleg": "de regels van Google Ads voor stijl, spelling, leestekens, hoofdletters en spaties in advertenties." },
+    { "term": "Afgekeurd", "uitleg": "de advertentie of het onderdeel wordt niet getoond tot het probleem is opgelost." },
+    { "term": "Kop", "uitleg": "een van de korte titels in een responsieve zoekadvertentie. Google combineert er per vertoning een paar." }
+  ],
+  "uitleg": "Het Editorial-beleid van Google Ads verbiedt onder meer:\n- **Hoofdletters** die niet correct of niet voor hun doel worden gebruikt.\n- **Leestekens en symbolen** die niet correct of niet voor hun doel worden gebruikt, en tekens die het platform niet ondersteunt.\n- **Herhaling** van namen, woorden of zinnen die gimmicky of onnodig is.\n- **Spaties** die overdadig of gimmicky zijn.\n\nGoede oplossingen voor deze webshop:\n- 'Gratis bezorging vandaag' en 'Black Friday: alles moet weg'.\n- Laat de urgentie uit de woorden komen, niet uit de vorm: noem de einddatum of het kortingspercentage.\n\nSla de aangepaste kop op; een gewijzigde advertentie wordt automatisch opnieuw beoordeeld. Een Editorial-overtreding leidt niet direct tot schorsing van het account: Google waarschuwt minstens 7 dagen vooraf. Herhaalde overtredingen kunnen wel tot een schorsing leiden, dus pas het meteen aan.",
+  "kernpunt": "Gebruik hoofdletters alleen waar de spelling ze vraagt, zoals bij afkortingen en merknamen; urgentie zet je in de woorden.",
+  "toepassing": "Filter vandaag bij één webshopklant de advertenties en assets op status Afgekeurd en kijk of Editorial ertussen staat. Herschrijf er één.",
+  "bron": {
+    "titel": "Editorial - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6021546"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261201-aanvragen-vrije-tekst-persoonsgegevens",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Veilig werken met persoonsgegevens: ook in vrije tekst",
+  "matrix": ["coderen-met-ai:6.2.2"],
+  "cel": "leadgen",
+  "titel": "Naam, e-mail en telefoon zijn eruit. Mag Claude de aanvragen nu lezen?",
+  "intro": "Een hoveniersbedrijf stuurt een export van 900 offerteaanvragen. Je wilt met Claude Code per aanvraag bepalen om welke dienst het gaat: aanleg, onderhoud of bestrating. De kolommen naam, e-mail en telefoon heb je al verwijderd. Over zijn de datum, de vestiging en de kolom 'bericht' met de vrije tekst van de aanvrager.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat Claude het bestand leest?",
+    "opties": [
+      "Niets meer, want zonder de kolommen naam, e-mail en telefoon staan er geen persoonsgegevens meer in het bestand.",
+      "Een zakelijk Claude-account gebruiken, want dan wordt wat Claude leest nergens bewaard en is het bestand dus veilig.",
+      "In de opdracht zetten dat Claude namen in berichten moet negeren, zodat die gegevens niet in het resultaat komen.",
+      "Nummers, e-mailadressen en adressen in de berichten laten vervangen, zodat alleen de vraag zelf overblijft."
+    ],
+    "juist": 3
+  },
+  "kern": "Ook vrije tekst bevat persoonsgegevens: mensen typen zelf hun nummer of adres. Haal die eruit, want alles wat Claude leest, gaat mee.",
+  "afleiders": [
+    "**Niets meer:** de vaste kolommen zijn weg, dus het bestand lijkt schoon. Maar in een berichtveld typen mensen vaak zelf hun nummer, adres of naam.",
+    "**Zakelijk account:** dat helpt wel, want er wordt niet op getraind. Maar de gegevens worden standaard nog 30 dagen bewaard. Ze gaan dus wel mee.",
+    "**Verbod in de opdracht:** dat voelt als een afspraak. Maar om iets te negeren, moet Claude het eerst lezen. Dan is het al meegestuurd.",
+    ""
+  ],
+  "kort": "Vergelijk het met een stapel ingevulde formulieren die je laat sorteren. Je knipt de vakjes met naam en adres eraf. Maar in het vak 'opmerkingen' schreef iemand: 'bel me even, ik woon op nummer 12'. Wie de stapel sorteert, leest dat gewoon mee. Een vrij tekstveld is zo'n opmerkingenvak.",
+  "begrippen": [
+    { "term": "Persoonsgegevens", "uitleg": "alles waarmee je een persoon kunt herkennen, zoals naam, e-mailadres, adres of telefoonnummer." },
+    { "term": "Vrije tekst", "uitleg": "een veld waarin iemand zelf typt wat hij wil, zoals een berichtvak in een contactformulier." }
+  ],
+  "uitleg": "**Waarom dit telt:** Claude Code draait op je laptop, maar wat Claude leest, wordt naar het model bij Anthropic gestuurd. Bij zakelijke accounts (Team, Enterprise, API) wordt dat standaard 30 dagen bewaard en niet gebruikt voor training. Op je eigen computer bewaart Claude Code gesprekken ook 30 dagen.\n\n**Zo pak je het aan:**\n- Maak vijf nepregels met een verzonnen nummer, e-mailadres en adres in het bericht.\n- Laat Claude op die nepregels een script schrijven dat zulke gegevens vervangt door bijvoorbeeld [telefoon] of [adres].\n- Laat het script de echte export omzetten naar een nieuw bestand, zonder de inhoud te tonen.\n- Bekijk zelf twintig willekeurige berichten. Namen in lopende tekst vangt een script slecht.\n\n**Daarna** geef je Claude alleen het opgeschoonde bestand. En volg de afspraken van je bureau met de klant.",
+  "kernpunt": "Kijk bij elk tekstveld of mensen er zelf iets persoonlijks in kunnen typen. Zo ja, schoon het eerst op.",
+  "toepassing": "Open vandaag een export van een contactformulier. Lees twintig berichten en tel hoe vaak er een telefoonnummer, e-mailadres of adres in staat.",
+  "bron": {
+    "titel": "Data usage | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/data-usage"
+  }
+}

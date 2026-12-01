@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-editor-recente-wijzigingen-ophalen",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads Editor: veilig posten als anderen online ook wijzigen",
+  "matrix": ["sea:4.3.1"],
+  "cel": "leadgen",
+  "titel": "Een dag werk in Editor, en je collega paste online ook iets aan",
+  "intro": "Je downloadde gisterochtend het account van een uitzendbureau met 25 vestigingscampagnes in Google Ads Editor. Sindsdien herschreef je in 18 campagnes de advertenties. Je hebt nog niets gepost. Vanochtend hoor je dat een collega gisteren online in 3 van die 18 campagnes de eind-URL's van advertenties wijzigde.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je vóór het posten?",
+    "opties": [
+      "Meteen posten, want Editor vergelijkt bij het posten zelf met het online account en houdt dan automatisch de nieuwste versie aan.",
+      "Alleen de 3 campagnes van je collega ophalen, want dan blijven je wijzigingen in de andere 15 campagnes veilig buiten de download.",
+      "Alles in Editor weggooien en opnieuw downloaden, want zodra er online iets wijzigt, kan Editor je eigen wijzigingen niet meer posten.",
+      "Recente wijzigingen ophalen voor alle 18 campagnes, want anders kan jouw versie die van je collega ongemerkt overschrijven."
+    ],
+    "juist": 3
+  },
+  "kern": "Haal eerst de recente wijzigingen op voor álle campagnes waarin je werkte. Dan zie je waar jouw werk en dat van je collega botsen, en kies je per rij.",
+  "afleiders": [
+    "**Meteen posten:** Editor houdt niet vanzelf de online versie aan. Je niet-geposte wijziging wordt gewoon toegepast, of je krijgt eerst de melding dat je recente wijzigingen moet ophalen.",
+    "**Alleen 3 campagnes:** juist andersom. Laat je campagnes met niet-geposte wijzigingen buiten de download, dan raak je die wijzigingen kwijt. Editor waarschuwt je daar wel voor.",
+    "**Alles weggooien:** onnodig. Editor zet online en lokale wijzigingen naast elkaar; weggooien kost je alleen een dag werk.",
+    ""
+  ],
+  "kort": "Denk aan twee mensen die elk in een eigen print van hetzelfde document schrijven. Wie als laatste alles overtypt, wist ongemerkt het werk van de ander. Eerst de nieuwste versie ophalen is als de twee prints naast elkaar leggen. Dan zie je waar jullie allebei iets veranderden, en beslis je per zin wat blijft.",
+  "begrippen": [
+    { "term": "Google Ads Editor", "uitleg": "een gratis programma van Google om accounts offline in bulk te bewerken en daarna in één keer te versturen." },
+    { "term": "Posten", "uitleg": "je wijzigingen uit Editor naar het online account sturen." },
+    { "term": "Recente wijzigingen ophalen", "uitleg": "in Editor de aanpassingen downloaden die sinds je laatste download online zijn gedaan." },
+    { "term": "Conflict", "uitleg": "een onderdeel dat zowel online als in jouw Editor-versie is veranderd." }
+  ],
+  "uitleg": "Zo werkt *Get recent changes*:\n- Kies **Basic** (meestal sneller voor een paar campagnes) of **More data** (sneller voor veel campagnes, met ook biedschattingen en kwaliteitsscore).\n- Selecteer alle campagnes met niet-geposte wijzigingen. Laat je er een weg, dan verlies je die wijzigingen. Editor waarschuwt en je kunt annuleren.\n- Gedownloade wijzigingen worden gemarkeerd. Kies bij de weergavefilters **Account updates with unposted changes only** om alleen de conflicten te zien.\n\nPer conflict:\n- **Online versie houden:** rechtsklik op de rij en kies *Revert*.\n- **Jouw versie houden:** niets doen. Die wordt toegepast als je post.\n\nKlik daarna op *Done reviewing changes*. Werk je met meer mensen in één account, haal dan recente wijzigingen op bij de start van je sessie en vlak voor het posten.",
+  "kernpunt": "Haal vlak voor elke post de recente wijzigingen op voor alle campagnes waarin je werkte, en loop de conflicten na.",
+  "toepassing": "Open vandaag Google Ads Editor bij één klant, haal recente wijzigingen op en zet de weergavefilter op 'Account updates only'. Bekijk wat er online veranderde sinds je laatste download.",
+  "bron": {
+    "titel": "Review recent account changes - Google Ads Editor Help",
+    "url": "https://support.google.com/google-ads/editor/answer/30582?hl=en"
+  }
+}

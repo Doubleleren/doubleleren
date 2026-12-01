@@ -1,0 +1,41 @@
+{
+  "id": "20261201-audit-noindex-niet-wachten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Werk opleveren: een kritieke vondst halverwege een audit",
+  "matrix": ["6.3.4", "1.3.1"],
+  "cel": "leadgen",
+  "titel": "Dag 3 van de audit: alle vestigingspagina's staan op noindex",
+  "intro": "Je doet een technische audit voor een autoschadebedrijf met 18 vestigingen. De oplevering staat over twee weken gepland, als presentatie met de directie. Op dag drie zie je dat sinds een release van vorige week alle 18 vestigingspagina's een noindex hebben. Drie ervan zijn al uit Google verdwenen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met deze vondst?",
+    "opties": [
+      "Je zet hem bovenaan de presentatie over twee weken, want dan heeft de directie het volledige beeld en kan ze in één keer beslissen.",
+      "Je meldt hem vandaag apart aan klant en developer, met de URL's en een screenshot, want elke dag wachten kost de klant vindbaarheid.",
+      "Je stopt de audit en zoekt eerst uit welke release het veroorzaakte, want zonder de oorzaak kan de developer er nog niets mee doen.",
+      "Je verschuift de oplevering van de hele audit naar deze week, want met zo'n ernstige vondst wil de klant alles meteen weten."
+    ],
+    "juist": 1
+  },
+  "kern": "Een vondst die nu schade doet, meld je meteen en los van het rapport. De rest van de audit lever je op zoals afgesproken.",
+  "afleiders": [
+    "**Bewaren voor de presentatie:** één compleet verhaal klinkt professioneel. Maar in twee weken vallen ook de andere vestigingspagina's uit Google.",
+    "",
+    "**Eerst de oorzaak zoeken:** dat klinkt grondig. Maar de developer vindt de release sneller dan jij, en de noindex weghalen kan al zonder die kennis.",
+    "**Alles naar voren halen:** dan lever je een half werk op en schuift de rest. De klant heeft nu één ding nodig, niet de hele audit."
+  ],
+  "kort": "Denk aan een loodgieter die een keuring doet voor een huis. Ziet hij op dag drie een lekkende leiding, dan wacht hij niet tot het eindrapport. Hij draait de kraan dicht en belt de bewoner. Daarna maakt hij de keuring gewoon af. Bij een audit werkt het net zo: wat nu lekt, meld je nu.",
+  "begrippen": [
+    { "term": "Noindex", "uitleg": "een regel in de code van een pagina die Google vraagt de pagina niet in de zoekresultaten te tonen." },
+    { "term": "Release", "uitleg": "een nieuwe versie van de website die de developer live zet." }
+  ],
+  "uitleg": "**Waarom haast**\nZiet Googlebot bij een nieuwe crawl een noindex, dan haalt Google de pagina helemaal uit de zoekresultaten. Bij vestigingspagina's kost dat direct aanvragen en telefoontjes uit lokaal zoeken.\n\n**Hoe je meldt**\nEén korte mail of een bericht in het kanaal van de developer:\n- wat: noindex op 18 vestigingspagina's, sinds de release van vorige week;\n- bewijs: de URL's en een screenshot van de URL-inspectie of de broncode;\n- gevolg: drie al uit Google, de rest volgt bij de volgende crawl;\n- vraag: noindex weghalen en laten weten wanneer het live staat.\n\n**Daarna**\nControleer na de fix met de URL-inspectie of de noindex weg is en vraag indexering aan voor de belangrijkste pagina's. Neem de vondst in de audit op als 'opgelost', met een advies om noindex vóór elke release te controleren.",
+  "kernpunt": "Kost een vondst nu al verkeer, meld hem dan dezelfde dag apart. Laat de planning van de rest staan.",
+  "toepassing": "Spreek vandaag met een leadgenklant af via welk kanaal je urgente problemen meldt en bij wie, zodat je bij een kritieke vondst niet hoeft te zoeken.",
+  "bron": {
+    "titel": "Block Search indexing with noindex | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+  }
+}
