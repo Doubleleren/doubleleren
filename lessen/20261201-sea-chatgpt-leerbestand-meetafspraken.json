@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-chatgpt-leerbestand-meetafspraken",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Tests en learnings vastleggen in een leerbestand",
+  "matrix": ["sea:3.3.3"],
+  "cel": "leadgen",
+  "titel": "Elke test meer conversies: groei, of een andere meetlat?",
+  "intro": "Een uitzendbureau test sinds augustus advertentieteksten in ChatGPT Ads. Het leerbestand zegt: 'Test 1 (aug): vraag-kop wint, 42 vs 31 conversies.' en 'Test 2 (okt): korte kop wint, 58 vs 44.' Een nieuwe collega concludeert dat de teksten steeds beter converteren. Tussen beide tests is de rapportage-instelling in Ads Manager gewijzigd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat ontbreekt het meest in dit leerbestand om tests te kunnen vergelijken?",
+    "opties": [
+      "Per test het gebruikte klik- en view-through-venster, want dezelfde test kan met een ander venster andere aantallen tonen.",
+      "Per test de letterlijke advertentieteksten van beide varianten, want zonder de exacte tekst weet niemand meer wat er getest is.",
+      "Per test de naam van de collega die hem uitvoerde, want dan kun je bij vragen altijd navragen hoe de test is opgezet.",
+      "Per test een screenshot van de advertentie in ChatGPT, want de plek van de advertentie onder het antwoord bepaalt de uitkomst."
+    ],
+    "juist": 0
+  },
+  "kern": "Conversieaantallen zijn alleen vergelijkbaar met hetzelfde attributievenster. Leg dat per test vast, anders lijkt een meetwijziging op groei.",
+  "afleiders": [
+    "",
+    "**Letterlijke teksten:** zeker nuttig, en een korte omschrijving staat er al. Maar zonder het venster zijn de aantallen niet te vergelijken, hoe precies de tekst ook is.",
+    "**Naam van de collega:** mensen wisselen van klant of baan. Een leerbestand moet zonder navragen te begrijpen zijn.",
+    "**Screenshot van de plek:** een beeld helpt bij uitleg, maar verklaart niet waarom de aantallen tussen tests verschuiven."
+  ],
+  "kort": "Denk aan een hardloper die zijn tijden bijhoudt, maar niet noteert dat hij in oktober een kortere route liep. Op papier wordt hij steeds sneller. Een leerbestand zonder meetafspraken heeft hetzelfde probleem. Je leest vooruitgang die in werkelijkheid een andere meetlat is.",
+  "begrippen": [
+    { "term": "Leerbestand", "uitleg": "een document per klant waarin je elke test, de opzet, de uitkomst en het besluit bijhoudt." },
+    { "term": "Attributievenster", "uitleg": "de periode na een klik of vertoning waarin een conversie nog aan de advertentie wordt toegerekend." },
+    { "term": "View-through-conversie", "uitleg": "een conversie van iemand die de advertentie zag maar er niet op klikte." },
+    { "term": "A/B-test", "uitleg": "twee varianten tegelijk laten draaien om te zien welke beter werkt." }
+  ],
+  "uitleg": "In ChatGPT Ads kies je een klikvenster van 7, 14 of 30 dagen en een view-through-venster van 0 of 1 dag. Staat view-through op 1 dag, dan tellen geschikte view-through-conversies mee in het totaal. Verandert die instelling tussen twee tests, dan verschuift het totaal zonder dat de advertentie beter werd.\n\nEen leerbestand per klant bevat per test:\n- **Hypothese en varianten:** wat je verwacht, en de letterlijke teksten.\n- **Meetafspraken:** conversie-event, klik- en view-through-venster, periode.\n- **Resultaat:** per variant, en of het verschil groot genoeg is om op te bouwen.\n- **Besluit:** wat je toepast en wat je hierna test.\n\nVergelijk alleen tests met dezelfde meetafspraken. Is dat niet zo, zet het verschil in meetafspraak dan expliciet naast de cijfers, zodat niemand de verkeerde conclusie trekt.",
+  "kernpunt": "Schrijf bij elke test op hoe je meet, niet alleen wat je meet.",
+  "toepassing": "Voeg vandaag in het leerbestand van één klant een kolom 'meetafspraken' toe en vul hem in voor de laatste test.",
+  "bron": {
+    "titel": "Measure Results | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001214-measure-results"
+  }
+}

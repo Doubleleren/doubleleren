@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-chatgpt-attributievenster-vergelijken",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Attributievensters in ChatGPT Ads",
+  "matrix": ["sea:3.4.4"],
+  "cel": "leadgen",
+  "titel": "ChatGPT Ads lijkt goedkoper per aanmelding dan Google: echt?",
+  "intro": "Een opleidingsinstituut test ChatGPT Ads naast Google Ads. In ChatGPT Ads Manager staat het rapportagevenster op 30 dagen na een klik en 1 dag na een vertoning. De klant vindt ChatGPT Ads goedkoper per aanmelding en wil budget verschuiven. In Google Ads tellen alleen conversies na een klik.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "Het view-through-venster in ChatGPT Ads op 0 dagen zetten, zodat je alleen conversies na een klik naast elkaar legt.",
+      "Het klikvenster in ChatGPT Ads op 7 dagen zetten, zodat de biedstrategie minder conversies ziet en zuiniger gaat bieden.",
+      "Het budget meteen verschuiven, want ChatGPT Ads rekent per conversie af en de kosten per aanmelding liggen daardoor vast.",
+      "De vergelijking zo laten, want ChatGPT Ads telt conversies na een vertoning niet mee in het totaal, alleen in een losse kolom."
+    ],
+    "juist": 0
+  },
+  "kern": "Met een view-through-venster van 1 dag telt ChatGPT Ads ook conversies na alleen een vertoning mee. Zet dat op 0 om eerlijk met Google te vergelijken.",
+  "afleiders": [
+    "",
+    "**Klikvenster voor de biedstrategie:** het rapportagevenster verandert alleen de rapportage, niet het bieden, de optimalisatie of de facturering.",
+    "**Per conversie afgerekend:** ChatGPT Ads rekent af per klik of per 1.000 vertoningen, ook bij het doel Conversions. Je betaalt niet per conversie.",
+    "**Telt niet mee in het totaal:** staat het view-through-venster op 1 dag, dan tellen geschikte view-through-conversies juist wél mee in het totaal."
+  ],
+  "kort": "Denk aan twee verkopers die strijden om de meeste verkopen. De ene telt alleen klanten die hij zelf sprak. De andere telt ook klanten die hem alleen even zagen staan. De tweede lijkt beter, maar hij telt ruimer. Pas als ze op dezelfde manier tellen, weet je wie echt beter verkoopt.",
+  "begrippen": [
+    { "term": "Attributievenster", "uitleg": "de periode na een klik of vertoning waarin een conversie nog aan de advertentie wordt toegerekend." },
+    { "term": "View-through-conversie", "uitleg": "een conversie van iemand die de advertentie zag maar er niet op klikte." },
+    { "term": "Last-touch", "uitleg": "de conversie gaat naar de laatste advertentie waarmee iemand contact had." },
+    { "term": "Ads Manager", "uitleg": "de omgeving waarin je ChatGPT Ads-campagnes beheert en de resultaten ziet." }
+  ],
+  "uitleg": "In ChatGPT Ads kies je een rapportagevenster van 7, 14 of 30 dagen na een klik, en 0 of 1 dag na een vertoning. Staat view-through op 1 dag, dan tellen geschikte view-through-conversies mee in het totaal. Hebben een klik en een vertoning allebei recht op dezelfde conversie, dan krijgt de klik hem.\n\nBelangrijk:\n- **Alleen rapportage:** het venster verandert niets aan optimalisatie, bieden of facturering.\n- **Last-touch:** dit is geen multi-touch-attributie.\n- **Instellen:** via Edit columns bij Campaigns, Ad groups of Ads, onder Attribution windows.\n- **Vertraging:** toegerekende conversies kunnen 24 tot 48 uur later verschijnen.\n\nVergelijk kanalen alleen met gelijke vensters. Nog beter: leg beide naast de aanmeldingen in het eigen systeem van de klant.",
+  "kernpunt": "Vergelijk twee advertentiekanalen pas als ze conversies met hetzelfde venster tellen.",
+  "toepassing": "Zet vandaag voor één klant met meerdere advertentiekanalen in een tabel welk klik- en view-through-venster elk kanaal gebruikt.",
+  "bron": {
+    "titel": "Measure Results | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001214-measure-results"
+  }
+}

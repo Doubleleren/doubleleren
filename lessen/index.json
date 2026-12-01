@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-11-30T05:27:51",
+    "bijgewerkt":  "2026-12-01T05:36:26",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -2414,7 +2414,7 @@
                                       "2.1.4",
                                       "2.1.2"
                                   ],
-                       "kernpunt":  "Of twee zoekwoorden één of twee pagina\u0027s krijgen, bepaal je met de overlap in de zoekresultaten, niet met het zoekvolume of de woorden. Veel overlap: één pagina. Weinig overlap: twee pagina\u0027s met elk een eigen doel.",
+                       "kernpunt":  "Plan je een nieuwe pagina per zoekwoord, leg dan eerst de zoekresultaten naast elkaar voordat de briefing de deur uit gaat.",
                        "bron":  {
                                     "titel":  "Keyword Clustering | Ahrefs",
                                     "url":  "https://ahrefs.com/blog/keyword-clustering/"
@@ -2422,7 +2422,8 @@
                        "video":  null,
                        "soort":  "open",
                        "herkomst":  "generator",
-                       "cel":  "leadgen"
+                       "cel":  "leadgen",
+                       "herzien":  "2026-12-01"
                    },
                    {
                        "id":  "20261029-externe-links-naar-bronnen",
@@ -7427,7 +7428,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-01"
                    },
                    {
                        "id":  "20261130-clear-tussen-losse-taken",
@@ -7530,7 +7531,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-01"
                    },
                    {
                        "id":  "20261130-mcp-koppeling-in-al-je-projecten",
@@ -7818,6 +7819,704 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-ab-test-24-vergelijkingen",
+                       "titel":  "Geen winst op aanvragen, wel +14% belkliks: uitrollen?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "A/B-testen: veel varianten en doelen geven meer toevalstreffers",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "7.2.2",
+                                      "7.2.1"
+                                  ],
+                       "kernpunt":  "Beslis een test op het hoofddoel dat je vooraf koos. Een winst op een bijdoel is een idee voor de volgende test.",
+                       "bron":  {
+                                    "titel":  "False discovery rate control | Optimizely",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/false-discovery-rate-control"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-ai-vertoningen-zonder-extra-verkeer",
+                       "titel":  "AI-vertoningen +20%, klikken gelijk: is de test geslaagd?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "AI-vertoningen in Search Console: zichtbaarheid is geen verkeer (onderzoek SearchPilot, november 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "12.1.5"
+                                  ],
+                       "kernpunt":  "Stijgen de AI-vertoningen, meld het dan als zichtbaarheid en beslis pas over uitrollen op klikken en aanvragen.",
+                       "bron":  {
+                                    "titel":  "SearchPilot: Controlled Experiments on Google AI Search Visibility",
+                                    "url":  "https://www.searchpilot.com/ai-visibility-study"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261201-bfcache-terug-naar-categorie",
+                       "titel":  "Terug naar de categoriepagina duurt net zo lang als de eerste keer",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Snelheid: terugnavigaties direct maken met de back/forward cache",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "5.2.3",
+                                      "5.2.1"
+                                  ],
+                       "kernpunt":  "Gaan bezoekers vaak heen en weer, test dan eerst of de pagina uit de back/forward cache terugkomt, voordat je aan afbeeldingen gaat schaven.",
+                       "bron":  {
+                                    "titel":  "Back/forward cache | web.dev",
+                                    "url":  "https://web.dev/articles/bfcache"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-calculator-sleutel-secret-pages",
+                       "titel":  "De besparingscalculator gaat online. \u0027De sleutel zet ik in een secret\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Iets live zetten met GitHub Pages: een geheime sleutel in een statische site",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.3",
+                                      "coderen-met-ai:6.2.1"
+                                  ],
+                       "kernpunt":  "Heeft de browser een sleutel nodig, dan is hij openbaar. Een geheime sleutel hoort achter een server, nooit in een statische site.",
+                       "bron":  {
+                                    "titel":  "Creating a GitHub Pages site | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-diff-hernoemt-generate-lead",
+                       "titel":  "Je vroeg om één nieuw formulierveld. De diff laat meer zien",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Werk van de agent controleren: de diff lezen op wat je niet vroeg",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.3.1",
+                                      "coderen-met-ai:3.3.4"
+                                  ],
+                       "kernpunt":  "Lees bij elke diff eerst wat je niet vroeg. Raakt het een naam die buiten de code gebruikt wordt, draai het dan terug of overleg eerst.",
+                       "bron":  {
+                                    "titel":  "[GA4] Event naming rules | Analytics Help",
+                                    "url":  "https://support.google.com/analytics/answer/13316687"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-ga4-geen-inlog-geen-cross-device",
+                       "titel":  "Eerst op de telefoon, dan offerte op de laptop: ziet GA4 dat?",
+                       "vakgebied":  "Analytics",
+                       "onderwerp":  "GA4: cross-device meten bij een site zonder inlogfunctie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "3.1.5"
+                                  ],
+                       "kernpunt":  "Vraagt een klant zonder inlog om cross-device cijfers, leg dan uit dat GA4 per apparaat telt en kies een vraag die je per apparaat wél kunt beantwoorden.",
+                       "bron":  {
+                                    "titel":  "[GA4] Reporting identity - Analytics Help",
+                                    "url":  "https://support.google.com/analytics/answer/10976610"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-koopgids-data-nosnippet-ai-overview",
+                       "titel":  "Koopgids op plek 2, maar de AI Overview noemt alleen concurrenten",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Citeerbaar voor AI: afgeschermde tekst (data-nosnippet) kan geen bron zijn",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "12.1.4"
+                                  ],
+                       "kernpunt":  "Wordt een goede pagina niet geciteerd, zoek dan eerst naar snippet-beperkingen voordat je aan tekst of markup gaat sleutelen.",
+                       "bron":  {
+                                    "titel":  "Attribution and factuality in Search generative AI features | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-leadrapport-instructies-als-skill",
+                       "titel":  "Elke maandag dezelfde twaalf regels in de chat plakken",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een skill maken voor een taak die je vaak herhaalt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.2.1",
+                                      "coderen-met-ai:4.5.2"
+                                  ],
+                       "kernpunt":  "Typ je elke week dezelfde werkwijze, maak er dan een skill van. CLAUDE.md is voor wat bij elke klus geldt.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-logs-sorteer-urls-verlopen-vacatures",
+                       "titel":  "70% van de Googlebot-bezoeken gaat naar sorteerlijsten en oude vacatures",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Logfile-analyse: crawlverspilling door sorteervarianten en soft 404\u0027s aanpakken",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "1.1.3",
+                                      "1.3.6"
+                                  ],
+                       "kernpunt":  "Toont een log-analyse veel verspilde crawls, blokkeer dan dubbele varianten in robots.txt en laat weggehaalde pagina\u0027s een echte 404 of 410 geven.",
+                       "bron":  {
+                                    "titel":  "Crawl Budget Management For Large Sites | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
+                                },
+                       "video":  {
+                                     "titel":  "Screaming Frog Log File Analyser - 6.0",
+                                     "kanaal":  "Screaming Frog",
+                                     "url":  "https://www.youtube.com/watch?v=-Qgly4DRWeE"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-offerteformulier-verplichte-velden",
+                       "titel":  "Een op de drie aanvragers loopt vast op een foutmelding",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Formulieren: verplichte velden markeren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "7.1.1"
+                                  ],
+                       "kernpunt":  "Moet een bezoeker iets weten om een veld goed in te vullen, zet het dan bij dat veld en niet bovenaan het formulier.",
+                       "bron":  {
+                                    "titel":  "Marking Required Fields in Forms | Nielsen Norman Group",
+                                    "url":  "https://www.nngroup.com/articles/required-fields/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-proefset-aanvragen-indelen",
+                       "titel":  "200 aanvragen per week indelen per dienst: wat regel je vóór het bouwen?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Vooraf een test bedenken: een proefset met het juiste antwoord",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.1.3",
+                                      "coderen-met-ai:3.3.3"
+                                  ],
+                       "kernpunt":  "Bedenk vóór het bouwen hoe je ziet dat het goed is. Een paar voorbeelden met het juiste antwoord zijn de snelste test.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-advertentietekst-spoed-landingspagina",
+                       "titel":  "Iemand zoekt \u0027lekkage spoed\u0027, de advertentie biedt een offerte",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Advertentietekst laten aansluiten op zoekintentie en landingspagina",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.5.5"
+                                  ],
+                       "kernpunt":  "Lees het zoekwoord, dan de advertentie, dan de pagina: vertellen ze alle drie hetzelfde verhaal?",
+                       "bron":  {
+                                    "titel":  "About responsive search ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7684791"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-ai-max-testen-experiment",
+                       "titel":  "Google stelt AI Max voor: hoe test je dat eerlijk?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Nieuwe features gestructureerd testen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.1"
+                                  ],
+                       "kernpunt":  "Zet een nieuwe automatische functie eerst aan in een experiment binnen de campagne, niet meteen overal.",
+                       "bron":  {
+                                    "titel":  "About AI Max experiments - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/16450159"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-budgetdiscussie-twee-scenarios",
+                       "titel":  "De klant wil het budget halveren omdat de CPA steeg",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een budgetdiscussie voeren",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:8.1.4"
+                                  ],
+                       "kernpunt":  "Beantwoord een budgetverzoek nooit met alleen ja of nee, maar met twee doorgerekende scenario\u0027s.",
+                       "bron":  {
+                                    "titel":  "About Performance Planner - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9230124"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-chatgpt-attributievenster-vergelijken",
+                       "titel":  "ChatGPT Ads lijkt goedkoper per aanmelding dan Google: echt?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Attributievensters in ChatGPT Ads",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.4.4"
+                                  ],
+                       "kernpunt":  "Vergelijk twee advertentiekanalen pas als ze conversies met hetzelfde venster tellen.",
+                       "bron":  {
+                                    "titel":  "Measure Results | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001214-measure-results"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-chatgpt-campagnedoel-aanvragen",
+                       "titel":  "ChatGPT Ads voor aanvragen: welk campagnedoel kies je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het campagnedoel kiezen in ChatGPT Ads",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.1.3"
+                                  ],
+                       "kernpunt":  "Kies bij een leadcampagne meteen Conversions met het juiste event; achteraf omzetten kan niet.",
+                       "bron":  {
+                                    "titel":  "Creating campaigns for ChatGPT Ads | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-chatgpt-leerbestand-meetafspraken",
+                       "titel":  "Elke test meer conversies: groei, of een andere meetlat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Tests en learnings vastleggen in een leerbestand",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:3.3.3"
+                                  ],
+                       "kernpunt":  "Schrijf bij elke test op hoe je meet, niet alleen wat je meet.",
+                       "bron":  {
+                                    "titel":  "Measure Results | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001214-measure-results"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-chatgpt-rapport-per-product-api",
+                       "titel":  "Elke maandag een uur CSV\u0027s plakken: kan dat slimmer?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De Ads API gebruiken voor analyse",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.5.2"
+                                  ],
+                       "kernpunt":  "Doe je een rapport elke week met de hand, bouw het dan één keer via de API.",
+                       "bron":  {
+                                    "titel":  "Reporting - OpenAI Ads API",
+                                    "url":  "https://developers.openai.com/ads/reporting"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-consent-remarketinglijst-krimpt",
+                       "titel":  "Remarketinglijst groeit niet meer na de nieuwe cookiebanner",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De impact van consent uitleggen aan de klant",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:5.2.4"
+                                  ],
+                       "kernpunt":  "Leg bij consentvragen altijd uit welk signaal wat stuurt, en laat de echte afspraken naast de gemeten conversies zien.",
+                       "bron":  {
+                                    "titel":  "Consent mode overview - Google Tag Platform",
+                                    "url":  "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-cookiebanner-conversies-dalen",
+                       "titel":  "Nieuwe cookiebanner, 25% minder aankopen in Google Ads",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De impact van privacywijzigingen inschatten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Vergelijk na elke privacywijziging eerst gemeten conversies met echte bestellingen, vóór je aan biedingen draait.",
+                       "bron":  {
+                                    "titel":  "About consent mode modeling - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10548233"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-custom-labels-marge",
+                       "titel":  "Performance Max geeft alles aan laptops met 8% marge",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Custom labels voor marge",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.4"
+                                  ],
+                       "kernpunt":  "Wil je sturen op iets wat niet in de feed staat, zoals marge, zet het dan in een custom label.",
+                       "bron":  {
+                                    "titel":  "Custom label 0–4 [custom_label_0–4] - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/6324473"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-demand-gen-budget-eigen-doel",
+                       "titel":  "Demand Gen moet net zo\u0027n ROAS halen als Shopping: klopt dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Budget verdelen over de funnel",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:6.4.2"
+                                  ],
+                       "kernpunt":  "Beoordeel elke funnellaag op zijn eigen taak, en spreek die maatstaf af vóór je start.",
+                       "bron":  {
+                                    "titel":  "About Demand Gen campaigns - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13695777"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-experiment-uitlezen-vastleggen",
+                       "titel":  "Experiment zonder winnaar: wat doe je ermee?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Experimenten uitlezen en learnings vastleggen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.4.4"
+                                  ],
+                       "kernpunt":  "Elke test eindigt met een regel in het leerbestand, ook als er geen winnaar is.",
+                       "bron":  {
+                                    "titel":  "Set up a custom experiment - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6261395"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-full-funnel-b2b-geo-test",
+                       "titel":  "30% naar YouTube bij een salescyclus van negen maanden",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Budgetverdeling over de funnel bij een lange salescyclus",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:6.4.2"
+                                  ],
+                       "kernpunt":  "Beoordeel upperfunnel bij leadgen op extra offertes in het CRM, over een periode die de salescyclus dekt.",
+                       "bron":  {
+                                    "titel":  "Set up Conversion Lift based on geography - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14097193"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-impressieaandeel-uitleggen-klant",
+                       "titel":  "\u0027Zoek-IS 41%\u0027: hoe zeg je dat tegen een advocaat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Resultaten uitleggen zonder jargon",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.1.1"
+                                  ],
+                       "kernpunt":  "Geef een klant cijfers als \u0027zoveel van de tien\u0027, met één oorzaak en één keuze erbij.",
+                       "bron":  {
+                                    "titel":  "About impression share - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2497703"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-leadinfo-zakelijke-webshop",
+                       "titel":  "Twee campagnes, gelijke kosten per bestelling, ander publiek",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Leadinfo-data gebruiken om campagnes te beoordelen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.2.2"
+                                  ],
+                       "kernpunt":  "Beoordeel een campagne niet alleen op kosten per bestelling, maar ook op het soort klant dat hij binnenbrengt.",
+                       "bron":  {
+                                    "titel":  "Google Ads integration - Leadinfo Help",
+                                    "url":  "https://help.leadinfo.com/en/google-ads-integration"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-merkcampagne-incrementeel",
+                       "titel":  "120 aanvragen via de merkcampagne: komen die echt door de advertentie?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Gerapporteerde en incrementele impact",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.3.4"
+                                  ],
+                       "kernpunt":  "Vraag bij elk mooi conversiecijfer: hoeveel hiervan was er ook zonder advertentie gekomen?",
+                       "bron":  {
+                                    "titel":  "About Conversion Lift - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/12003020"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-microsoft-copilot-advertenties",
+                       "titel":  "De klant wil zeker in Copilot staan, met een eigen rapport",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Advertenties in Copilot",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.5.5"
+                                  ],
+                       "kernpunt":  "Wil een klant in Copilot zichtbaar zijn, check dan eerst het logo, en beloof geen aparte cijfers.",
+                       "bron":  {
+                                    "titel":  "About ads in Copilot - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_adsforcopilot"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-microsoft-import-overschrijft-budget",
+                       "titel":  "Budgetten in Microsoft verlaagd, een week later weer terug",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Geïmporteerde campagnes aanpassen op Microsoft",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.1.3"
+                                  ],
+                       "kernpunt":  "Beheer je iets apart in Microsoft, zet dan de bijbehorende update-optie in de geplande import uit.",
+                       "bron":  {
+                                    "titel":  "Edit your scheduled imports and review import history and results - Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_importschedulehistory"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-naamgeving-campagnes-vestigingen",
+                       "titel":  "14 campagnes, 14 soorten namen: welke afspraak maak je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een vaste naamgevingsconventie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.2.4"
+                                  ],
+                       "kernpunt":  "Spreek per klant één vaste volgorde voor campagnenamen af en hernoem afwijkers meteen.",
+                       "bron":  {
+                                    "titel":  "Organize your account with ad groups - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6372655"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261201-sea-producttitel-belangrijkste-eerst",
+                       "titel":  "\u0027Topkwaliteit voor elke tuinier!\u0027 als begin van een producttitel",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Producttitels optimaliseren op zoekgedrag",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.3"
+                                  ],
+                       "kernpunt":  "Begin een producttitel met de woorden waarop mensen zoeken, niet met reclame.",
+                       "bron":  {
+                                    "titel":  "Title [title] and structured title [structured_title] - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/6324415"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-roas-uitleggen-webshopeigenaar",
+                       "titel":  "\u0027ROAS 420%, dus ik verdien vier keer mijn geld terug?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Resultaten uitleggen zonder jargon",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.1.1"
+                                  ],
+                       "kernpunt":  "Vertaal ROAS voor een klant altijd naar \u0027zoveel omzet per euro, waarvan zoveel overblijft\u0027.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261201-sea-slecht-nieuws-leads-gedaald",
+                       "titel":  "35% minder aanvragen en de klant vraagt of alles goed gaat",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Tegenvallende resultaten melden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.1.4"
+                                  ],
+                       "kernpunt":  "Meld een daling zodra je hem ziet, met een plan en een tijdstip, ook als je de oorzaak nog niet weet.",
+                       "bron":  {
+                                    "titel":  "About explanations - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9000655"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261201-sea-uet-consent-mode-asc-d",
+                       "titel":  "Microsoft Ads ziet ineens minder aanvragen, het CRM niet",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "UET Consent Mode controleren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.4.3"
+                                  ],
+                       "kernpunt":  "Controleer na elke wijziging aan de cookiebanner of de UET-tag na akkoord van asc=D naar asc=G gaat.",
+                       "bron":  {
+                                    "titel":  "Microsoft Consent Mode. How to Configure it? - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/microsoft-consent-mode/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

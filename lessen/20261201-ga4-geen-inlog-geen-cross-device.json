@@ -1,0 +1,43 @@
+{
+  "id": "20261201-ga4-geen-inlog-geen-cross-device",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Analytics",
+  "onderwerp": "GA4: cross-device meten bij een site zonder inlogfunctie",
+  "matrix": ["3.1.5"],
+  "cel": "leadgen",
+  "titel": "Eerst op de telefoon, dan offerte op de laptop: ziet GA4 dat?",
+  "intro": "Een installateur van warmtepompen wil weten hoeveel aanvragers eerst op hun telefoon kwamen kijken en daarna op de laptop het offerteformulier invulden. De site heeft geen inlogfunctie. Na het verzenden maakt het CRM wel een klantnummer aan. Een collega stelt voor om Google signals aan te zetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat klopt over cross-device meten bij deze klant?",
+    "opties": [
+      "Google signals aanzetten werkt, want GA4 koppelt dan telefoon en laptop van bezoekers die bij Google zijn ingelogd.",
+      "Het klantnummer na verzenden als user_id sturen werkt, want GA4 koppelt dan ook het eerdere bezoek op de telefoon.",
+      "De rapportage-identiteit op Blended zetten werkt, want de modellering voegt dan apparaten van één aanvrager samen.",
+      "Zonder inlog lukt het niet betrouwbaar, want GA4 herkent een bezoeker dan alleen aan het apparaat waarop hij surft."
+    ],
+    "juist": 3
+  },
+  "kern": "GA4 koppelt apparaten alleen via een eigen ID van een ingelogde bezoeker. Zonder inlog blijven telefoon en laptop twee gebruikers.",
+  "afleiders": [
+    "**Google signals:** in het oude Universal Analytics koppelde dat ingelogde Google-gebruikers. In GA4 hoort het niet bij de manieren om gebruikers te herkennen: dat zijn alleen User-ID, apparaat-ID en modellering.",
+    "**Klantnummer na verzenden:** zo krijg je wel een user_id, maar alleen op de laptop. Het bezoek op de telefoon van dagen eerder kreeg nooit een ID en blijft los staan.",
+    "**Blended:** de naam klinkt alsof alles samenkomt. Maar de modellering schat het gedrag van bezoekers die cookies weigeren. Apparaten koppelt ze niet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een bibliotheek met twee vestigingen die bezoekers bij de deur telt. Zonder pasje weet niemand dat dezelfde persoon 's ochtends in de ene en 's avonds in de andere vestiging was. GA4 telt bezoekers per browser, dus telefoon en laptop zijn twee vestigingen. Alleen een vaste ID na het inloggen werkt als pasje. Die heeft deze site niet.",
+  "begrippen": [
+    { "term": "Cross-device", "uitleg": "het gedrag van één persoon volgen over meerdere apparaten, zoals telefoon en laptop." },
+    { "term": "User-ID", "uitleg": "een eigen, vaste ID die je na het inloggen naar GA4 stuurt, zodat bezoeken op verschillende apparaten bij één persoon horen." },
+    { "term": "Rapportage-identiteit", "uitleg": "de instelling in GA4 die bepaalt hoe gebruikers in rapporten worden herkend en geteld." },
+    { "term": "Google signals", "uitleg": "een GA4-instelling die extra gegevens toevoegt, zoals leeftijd en interesses, van bezoekers die bij Google zijn ingelogd." }
+  ],
+  "uitleg": "GA4 herkent gebruikers via drie **identity spaces**: User-ID, apparaat-ID en modellering. De rapportage-identiteit bepaalt welke GA4 gebruikt:\n- **Blended:** User-ID, dan apparaat-ID, dan modellering.\n- **Observed:** User-ID, dan apparaat-ID.\n- **Device-based:** alleen het apparaat-ID.\n\nZonder inlog is er dus alleen het apparaat-ID: een cookie per browser. Daarmee zie je per apparaat wat aanvragers deden, maar geen route van telefoon naar laptop.\n\n**Wat kun je wél?**\n- Vergelijk per apparaatcategorie welke kanalen en pagina's aan aanvragen voorafgaan.\n- Wil de klant de route echt weten, laat dan in het intakegesprek vragen hoe de aanvrager zich oriënteerde.\n- Komt er later een klantportaal met inlog, dan kan User-ID wel. Cross-device cijfers beginnen dan pas vanaf de dag van livegang.",
+  "kernpunt": "Vraagt een klant zonder inlog om cross-device cijfers, leg dan uit dat GA4 per apparaat telt en kies een vraag die je per apparaat wél kunt beantwoorden.",
+  "toepassing": "Open vandaag bij een leadgenklant in GA4 Beheer > Gegevensweergave > Rapportage-identiteit en noteer welke optie aanstaat en of er een user_id binnenkomt.",
+  "bron": {
+    "titel": "[GA4] Reporting identity - Analytics Help",
+    "url": "https://support.google.com/analytics/answer/10976610"
+  }
+}

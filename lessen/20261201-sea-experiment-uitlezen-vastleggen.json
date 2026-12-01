@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-experiment-uitlezen-vastleggen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Experimenten uitlezen en learnings vastleggen",
+  "matrix": ["sea:7.4.4"],
+  "cel": "ecom",
+  "titel": "Experiment zonder winnaar: wat doe je ermee?",
+  "intro": "Een webshop in tuinmeubelen testte vier weken een hoger doel-ROAS in een Google Ads-experiment, met het budget 50/50 verdeeld. De testarm had 6% minder omzet en 9% hogere ROAS. Google Ads meldt dat de resultaten niet statistisch significant zijn. De klant vraagt wat er nu gebeurt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste volgende stap?",
+    "opties": [
+      "Het experiment toepassen, want de ROAS ging 9% omhoog en dat is precies waar het hogere doel voor bedoeld was.",
+      "Niet toepassen op basis van deze cijfers, en in het leerbestand noteren wat je testte, de uitkomst en de vervolgstap.",
+      "Het experiment beëindigen en de test vergeten, want een uitkomst zonder significantie levert geen bruikbare kennis op.",
+      "Het experiment nog een jaar laten lopen, want na zo lang wordt elk verschil vanzelf significant en weet je het zeker."
+    ],
+    "juist": 1
+  },
+  "kern": "Een onbesliste test is ook een uitkomst. Pas niets toe op toeval, maar leg vast wat je testte en leerde, zodat niemand dezelfde test opnieuw doet.",
+  "afleiders": [
+    "**Toepassen om de ROAS:** de hogere ROAS kan toeval zijn, en hij kostte 6% omzet. Zonder significantie weet je niet of het hogere doel echt iets oplevert.",
+    "",
+    "**Vergeten:** juist een onbesliste test is waardevol om vast te leggen. Anders test een collega over drie maanden precies hetzelfde.",
+    "**Een jaar laten lopen:** dan blokkeer je de campagne voor andere tests en gaan seizoenen meetellen. Langer testen kan helpen, maar niet eindeloos."
+  ],
+  "kort": "Denk aan een kok die twee recepten laat proeven en geen duidelijke winnaar vindt. Hij gooit zijn aantekeningen niet weg, maar schrijft op: 'Extra zout maakte geen verschil, volgende keer kruiden testen.' Zo wordt elke proef een stap vooruit, ook als er niets uitkomt. Een experiment in Google Ads werkt net zo: zonder notitie is het werk verloren.",
+  "begrippen": [
+    { "term": "Experiment (custom experiment)", "uitleg": "een test in Google Ads waarbij een deel van het budget naar een aangepaste versie van de campagne gaat en de rest naar het origineel." },
+    { "term": "Statistisch significant", "uitleg": "het verschil is zo groot dat het waarschijnlijk geen toeval is." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij Google stuurt op een gekozen omzet per euro advertentiekosten." },
+    { "term": "Leerbestand", "uitleg": "een document per klant waarin je elke test, de uitkomst en het besluit bijhoudt." }
+  ],
+  "uitleg": "Een custom experiment in Google Ads verdeelt het budget gelijk over een controlearm en een testarm. Na afloop kun je de wijziging toepassen op de oorspronkelijke campagne, of het experiment omzetten naar een nieuwe campagne. Bij automatisch toepassen kies je of dat gebeurt op basis van de richting of pas bij statistische significantie.\n\nEen goed leerbestand bevat per test:\n- **Hypothese:** 'Een hoger doel-ROAS verhoogt de winst zonder veel omzetverlies.'\n- **Opzet:** campagne, verdeling, periode en vooraf gekozen succescriteria.\n- **Uitkomst:** de cijfers en of ze significant waren.\n- **Besluit en vervolg:** toegepast, niet toegepast of verlengd, en wat je hierna test.\n\nLeg vóór de start vast wanneer je een test winnend noemt. Zo voorkom je dat je achteraf het cijfer kiest dat het mooist uitkomt.",
+  "kernpunt": "Elke test eindigt met een regel in het leerbestand, ook als er geen winnaar is.",
+  "toepassing": "Open vandaag bij één webshopklant de experimentenlijst in Google Ads en zet de laatste afgeronde test met hypothese, uitkomst en besluit in het klantdossier.",
+  "bron": {
+    "titel": "Set up a custom experiment - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6261395"
+  }
+}

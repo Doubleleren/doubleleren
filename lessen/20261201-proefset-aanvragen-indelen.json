@@ -1,0 +1,41 @@
+{
+  "id": "20261201-proefset-aanvragen-indelen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Vooraf een test bedenken: een proefset met het juiste antwoord",
+  "matrix": ["coderen-met-ai:3.1.3", "coderen-met-ai:3.3.3"],
+  "cel": "leadgen",
+  "titel": "200 aanvragen per week indelen per dienst: wat regel je vóór het bouwen?",
+  "intro": "Een dakdekker met drie vestigingen krijgt elke week zo'n 200 aanvragen via het contactformulier. Je wilt dat Claude Code een script maakt dat elke aanvraag op basis van de berichttekst indeelt bij een dienst: dakreparatie, dakgoten of zonnepanelen. Daarna wil je per vestiging zien welke dienst het vaakst gevraagd wordt. Er is nog niets gebouwd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat regel je voordat Claude begint?",
+    "opties": [
+      "Een lijst met trefwoorden per dienst opstellen, zodat Claude precies weet welke woorden bij welke dienst horen.",
+      "Twintig aanvragen zelf indelen als proefset, zodat Claude het script ertegen draait en ziet wat er misgaat.",
+      "In de opdracht zetten dat Claude extra zorgvuldig moet zijn, zodat het script de berichten goed leert lezen.",
+      "Afspreken dat Claude na afloop de verdeling per dienst toont, zodat je zelf kunt zien of de cijfers logisch zijn."
+    ],
+    "juist": 1
+  },
+  "kern": "Met voorbeelden waarvan jij het goede antwoord al weet, kan Claude zelf zien of het script klopt. Het draait, vergelijkt en verbetert tot de uitkomst gelijk is.",
+  "afleiders": [
+    "**Trefwoordenlijst:** nuttige informatie, maar geen controle. Een bericht als 'lekkage bij de goot' past bij twee diensten. Zonder voorbeelden met het goede antwoord merkt niemand dat het misgaat.",
+    "",
+    "**Extra zorgvuldig:** dat klinkt als een kwaliteitsknop. Maar het zijn gewone woorden. Claude weet daarmee nog steeds niet wanneer een indeling goed is.",
+    "**Verdeling achteraf:** 40% dakreparatie kan logisch lijken en toch vol fouten zitten. Een totaal laat niet zien welke berichten verkeerd zijn ingedeeld."
+  ],
+  "kort": "Vergelijk het met een nieuwe collega die de post sorteert. Je kunt zeggen dat hij goed moet opletten. Beter geef je hem twintig brieven waarvan jij al weet in welk vak ze horen. Dan ziet hij zelf meteen waar hij het mis heeft. Zo'n proefstapel maakt van 'het lijkt goed' een 'het klopt'.",
+  "begrippen": [
+    { "term": "Proefset", "uitleg": "een klein aantal voorbeelden waarvan je zelf het juiste antwoord hebt vastgelegd, om een script mee te testen." },
+    { "term": "Klaar-criterium", "uitleg": "een concrete check waarmee jij en Claude allebei zien dat de taak af is, bijvoorbeeld '19 van de 20 goed'." }
+  ],
+  "uitleg": "**Wat de documentatie aanraadt:** geef Claude iets wat het kan draaien en dat 'goed' of 'fout' teruggeeft. Bijvoorbeeld een script dat de uitvoer vergelijkt met een vast bestand met de juiste antwoorden. Dan test Claude zelf, leest de fout en verbetert, zonder dat jij elke ronde nakijkt.\n\n**Zo maak je een goede proefset:**\n- Kies aanvragen van alle drie de diensten en van alle vestigingen.\n- Neem bewust lastige gevallen mee: twee diensten in één bericht, of een bericht zonder duidelijke vraag.\n- Leg vast wat er bij twijfel gebeurt, bijvoorbeeld een categorie 'onbekend'.\n- Haal namen, e-mailadressen en telefoonnummers eruit; die heeft de indeling niet nodig.\n\n**In je opdracht:** schrijf bijvoorbeeld 'klaar is als 19 van de 20 goed zijn; laat de missers zien'. Vraag daarna om de uitvoer van die check, niet alleen om 'klaar'.",
+  "kernpunt": "Bedenk vóór het bouwen hoe je ziet dat het goed is. Een paar voorbeelden met het juiste antwoord zijn de snelste test.",
+  "toepassing": "Kies vandaag een script dat iets indeelt of opschoont. Leg tien regels vast met de uitkomst die jij verwacht, en laat Claude het script daartegen draaien.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-slecht-nieuws-leads-gedaald",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Tegenvallende resultaten melden",
+  "matrix": ["sea:8.1.4"],
+  "cel": "leadgen",
+  "titel": "35% minder aanvragen en de klant vraagt of alles goed gaat",
+  "intro": "Bij een hoveniersbedrijf daalde het aantal aanvragen via Google Ads in oktober met 35%. Je weet nog niet precies waarom. Over drie dagen is het maandoverleg. De eigenaar stuurde net een mail: 'Alles goed met de campagnes?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Wachten tot het maandoverleg, want dan heb je alle cijfers op een rij en kun je het verhaal meteen compleet vertellen.",
+      "Nu kort antwoorden dat de aanvragen dalen, dat je de oorzaak onderzoekt en wanneer je terugkomt met een verklaring.",
+      "Nu antwoorden dat alles goed loopt, want oktober is voor hoveniers altijd rustiger en de klant hoeft zich niet druk te maken.",
+      "Nu het budget verhogen en dan antwoorden dat je bijstuurt, want zo heb je al een oplossing klaar voordat de klant het merkt."
+    ],
+    "juist": 1
+  },
+  "kern": "Slecht nieuws breng je vroeg en eerlijk: wat je ziet, wat je doet en wanneer je terugkomt. Een klant vergeeft een daling eerder dan een verrassing.",
+  "afleiders": [
+    "**Wachten tot het overleg:** de klant vroeg er al naar. Ontdekt hij de daling zelf, dan gaat het gesprek over vertrouwen in plaats van over oplossingen.",
+    "",
+    "**Alles goed melden:** misschien is het seizoen de oorzaak, maar dat weet je nog niet. Blijkt het iets anders, dan heb je de klant verkeerd ingelicht.",
+    "**Eerst budget verhogen:** zonder oorzaak weet je niet of meer budget helpt. Je geeft dan geld van de klant uit aan een gok."
+  ],
+  "kort": "Denk aan een garage die bij een onderhoudsbeurt een kapotte remleiding vindt. Een goede monteur belt meteen: 'We vonden iets, we zoeken uit wat het kost, ik bel u vóór vier uur.' Hij wacht niet tot je de auto ophaalt. Wie vroeg en rustig meldt, blijft de deskundige. Wie stil blijft, wekt wantrouwen.",
+  "begrippen": [
+    { "term": "Verklaringen (Explanations)", "uitleg": "een functie in Google Ads die mogelijke oorzaken toont van een grote verandering in resultaten." },
+    { "term": "Seizoenseffect", "uitleg": "een verandering die elk jaar rond dezelfde tijd terugkomt, zoals minder tuinwerk in de herfst." },
+    { "term": "Wijzigingsgeschiedenis", "uitleg": "het overzicht in Google Ads van alle aanpassingen in een account, met datum en wie ze deed." }
+  ],
+  "uitleg": "Een goede slechtnieuwsboodschap heeft vier delen:\n- **Wat je ziet:** 'De aanvragen via Google Ads liggen in oktober 35% lager.'\n- **Wat je al weet:** alleen feiten, geen gissingen.\n- **Wat je doet:** de oorzaak onderzoeken.\n- **Wanneer:** 'Donderdag hoor je wat de oorzaak is en wat ik voorstel.'\n\nVoor het onderzoek helpt **Verklaringen** in Google Ads. Je vergelijkt twee even lange, aansluitende periodes binnen de laatste 90 dagen, zonder vandaag. Google toont dan mogelijke oorzaken, zoals wijzigingen in bod of budget, conversie-instellingen, concurrentie in de veiling of de leerfase van Smart Bidding. Verklaringen verschijnen alleen bij grote veranderingen in de cijfers waarop de campagne stuurt.\n\nControleer ook de meting zelf: soms dalen de aanvragen niet, maar is een formulier of tag kapot.",
+  "kernpunt": "Meld een daling zodra je hem ziet, met een plan en een tijdstip, ook als je de oorzaak nog niet weet.",
+  "toepassing": "Vergelijk vandaag bij één leadgenklant de laatste 14 dagen met de 14 dagen ervoor en open de verklaringen bij de grootste daling.",
+  "bron": {
+    "titel": "About explanations - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9000655"
+  }
+}

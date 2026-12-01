@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-cookiebanner-conversies-dalen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De impact van privacywijzigingen inschatten",
+  "matrix": ["sea:9.2.2"],
+  "cel": "ecom",
+  "titel": "Nieuwe cookiebanner, 25% minder aankopen in Google Ads",
+  "intro": "Een webshop in sieraden kreeg op 1 november een nieuwe cookiebanner met Consent Mode in geavanceerde modus. Sindsdien meldt Google Ads 25% minder aankopen. Het aantal bestellingen in het webshopsysteem bleef gelijk. De campagnes hebben ruim 2.000 advertentieklikken per week in Nederland. De klant wil de biedingen verlagen, omdat 'Google slechter presteert'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Biedingen verlagen, want minder gemeten aankopen betekent dat de advertenties minder opleveren en de klant te veel betaalt.",
+      "Niet ingrijpen op de biedingen, want de daling is vooral minder meten; gemodelleerde conversies vullen het gat deels in.",
+      "De cookiebanner terugzetten naar de oude versie, want een banner die tot minder gemeten aankopen leidt, is fout ingericht.",
+      "Overstappen naar handmatige CPC, want Smart Bidding kan niet werken als bezoekers geen toestemming geven voor cookies."
+    ],
+    "juist": 1
+  },
+  "kern": "Sinds de banner wordt een deel van de aankopen niet meer aan advertenties gekoppeld; de verkoop zelf bleef gelijk. Met dit aantal klikken kan Google het gat deels modelleren.",
+  "afleiders": [
+    "**Biedingen verlagen:** de bestellingen bleven gelijk, dus de advertenties leveren niet minder op. Lager bieden kost dan echte verkopen.",
+    "",
+    "**Banner terugzetten:** dat er minder gemeten wordt als bezoekers weigeren, is precies wat toestemming betekent. Het is geen fout in de banner.",
+    "**Handmatige CPC:** Smart Bidding werkt met de conversies die er zijn, ook de gemodelleerde. Overstappen kost leerdata en signalen."
+  ],
+  "kort": "Denk aan een winkel die een nieuwe deur krijgt, waarbij de bezoekersteller minder goed telt. Er komen evenveel klanten binnen, maar de teller wijst minder aan. Je ontslaat dan geen verkoper, maar je kijkt naar de kassa. Na een privacywijziging is de kassa, het webshopsysteem, de betrouwbare bron.",
+  "begrippen": [
+    { "term": "Consent Mode (geavanceerd)", "uitleg": "de Google-tags laden altijd, en sturen bij weigering alleen signalen zonder cookies." },
+    { "term": "Gemodelleerde conversies", "uitleg": "conversies die Google schat voor bezoekers die geen toestemming gaven." },
+    { "term": "Smart Bidding", "uitleg": "biedstrategieën waarbij Google per veiling zelf het bod bepaalt op basis van conversiedata." },
+    { "term": "Cookiebanner", "uitleg": "de melding op een website waarin bezoekers kiezen of cookies gebruikt mogen worden." }
+  ],
+  "uitleg": "Bij Consent Mode in geavanceerde modus sturen de tags bij weigering signalen zonder cookies. Google Ads gebruikt die om conversies te modelleren, met een model specifiek voor de adverteerder. Gemodelleerde conversies komen in de gewone kolom 'Conversies'.\n\nVoorwaarden voor modellering:\n- Consent Mode (of IAB TCF v2.0) is juist ingericht.\n- Minimaal 700 advertentieklikken in 7 dagen per land en domeingroep.\n\nZodra de drempel gehaald is, trainen de modellen eerst. Gemodelleerde conversies verschijnen daarna geleidelijk.\n\nZo schat je een privacywijziging in:\n- **Vergelijk met de bron:** de bestellingen in het webshopsysteem.\n- **Bereken de meetdekking:** gemeten conversies gedeeld door echte bestellingen, voor en na.\n- **Leg het vast** in het klantdossier met datum, zodat niemand later een 'daling' gaat repareren.",
+  "kernpunt": "Vergelijk na elke privacywijziging eerst gemeten conversies met echte bestellingen, vóór je aan biedingen draait.",
+  "toepassing": "Leg vandaag voor één webshopklant de conversies in Google Ads van vorige maand naast de bestellingen uit het webshopsysteem en noteer welk percentage gemeten wordt.",
+  "bron": {
+    "titel": "About consent mode modeling - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10548233"
+  }
+}

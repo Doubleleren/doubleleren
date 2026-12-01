@@ -13,7 +13,7 @@
     "vraag": "Hoe maak je dit betrouwbaar?",
     "opties": [
       "In de prompt zetten 'antwoord alleen met JSON, zonder uitleg', zodat Claude de inleidende zin weglaat.",
-      "--output-format json met --json-schema gebruiken, en eerst checken of structured_output er is.",
+      "--output-format json met --json-schema, zodat je het vaste veld structured_output eerst checkt.",
       "--output-format json gebruiken en het veld result inlezen, want dat bevat dan altijd geldige JSON.",
       "Het tweede script de tekst laten opschonen met zoeken en vervangen, zodat 'Hier is' verdwijnt."
     ],
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Run Claude Code programmatically | Claude Code Docs",
     "url": "https://code.claude.com/docs/en/headless"
-  }
+  },
+  "herzien": "2026-12-01",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

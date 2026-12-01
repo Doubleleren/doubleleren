@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-chatgpt-rapport-per-product-api",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De Ads API gebruiken voor analyse",
+  "matrix": ["sea:3.5.2"],
+  "cel": "ecom",
+  "titel": "Elke maandag een uur CSV's plakken: kan dat slimmer?",
+  "intro": "Een webshop in hardloopschoenen draait ChatGPT Ads met een productfeed. De klant wil elke maandag een overzicht per product: vertoningen, klikken, kosten en ROAS. Nu exporteert een collega elke week handmatig een CSV uit Ads Manager en plakt die in Excel. Dat kost een uur, en er gaat weleens iets mis.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste aanpak?",
+    "opties": [
+      "De Insights-API gebruiken met een uitsplitsing per product, zodat het weekrapport automatisch op dezelfde manier wordt opgehaald.",
+      "De CSV per uur exporteren in plaats van per week, zodat je per product meer detail hebt en fouten in Excel sneller opvallen.",
+      "Per product een aparte campagne maken, zodat het gewone campagneoverzicht in Ads Manager vanzelf de cijfers per product toont.",
+      "Het rapport schrappen en de klant naar GA4 verwijzen, want daar staan de cijfers per product al en is ChatGPT-data overbodig."
+    ],
+    "juist": 0
+  },
+  "kern": "De Insights-API haalt dezelfde cijfers op als Ads Manager en kan uitsplitsen per product. Zo wordt een handmatige export een vast rapport zonder plakfouten.",
+  "afleiders": [
+    "",
+    "**Per uur exporteren:** productrapporten ondersteunen geen uursplitsing. En meer handwerk maakt fouten juist waarschijnlijker.",
+    "**Campagne per product:** dat versnippert budget en leerdata, en het is veel beheer. Een uitsplitsing per product geeft hetzelfde inzicht zonder die nadelen.",
+    "**Alleen GA4:** GA4 ziet bezoeken en aankopen, maar niet de vertoningen en kosten in ChatGPT Ads. Voor ROAS per product heb je beide nodig."
+  ],
+  "kort": "Denk aan een boekhouder die elke maand alle bonnetjes overtikt. Koppel je de bank aan het boekhoudprogramma, dan komen de bedragen er vanzelf in, elke keer op dezelfde plek. Minder werk en minder tikfouten. Een API is zo'n koppeling: hij haalt de cijfers op zonder handwerk.",
+  "begrippen": [
+    { "term": "API", "uitleg": "een vaste manier waarop software gegevens bij een andere dienst kan ophalen of wijzigen, zonder dat iemand klikt." },
+    { "term": "Insights-API", "uitleg": "het deel van de Ads API van OpenAI dat resultaten van advertenties teruggeeft." },
+    { "term": "Uitsplitsing (segment)", "uitleg": "cijfers opgedeeld naar bijvoorbeeld land, apparaat of product." },
+    { "term": "ROAS", "uitleg": "omzet per euro advertentiekosten, als percentage." }
+  ],
+  "uitleg": "Via de Ads API van OpenAI haal je rapportcijfers op per account, campagne, advertentiegroep of advertentie. Je krijgt onder meer:\n- **Levering en kosten:** vertoningen, klikken, kosten, CTR, CPC en CPM.\n- **Conversies en omzet:** conversies, CPA, toegerekende omzet en ROAS.\n\nMet **segmenten** splits je de cijfers uit, bijvoorbeeld per land, apparaat of product. Een productsegment geeft feed-ID, item-ID en titel. Productrapporten hebben geen uursplitsing.\n\nLet op bij het bouwen:\n- **Leeg is niet nul:** 'null' betekent dat een cijfer niet beschikbaar is of niet te berekenen.\n- **Attributievenster:** gebruik in de API hetzelfde klik- en view-through-venster als in Ads Manager, anders kloppen de conversies niet met het scherm.\n\nVoor wijzigingen in bulk heeft Ads Manager ook een CSV-upload. Gebruik de API vooral voor terugkerende analyses.",
+  "kernpunt": "Doe je een rapport elke week met de hand, bouw het dan één keer via de API.",
+  "toepassing": "Noteer vandaag voor één webshopklant met ChatGPT Ads welke cijfers per product de klant elke week wil zien. Dat is je specificatie voor een API-rapport.",
+  "bron": {
+    "titel": "Reporting - OpenAI Ads API",
+    "url": "https://developers.openai.com/ads/reporting"
+  }
+}

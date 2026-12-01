@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-microsoft-import-overschrijft-budget",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Geïmporteerde campagnes aanpassen op Microsoft",
+  "matrix": ["sea:2.1.3"],
+  "cel": "ecom",
+  "titel": "Budgetten in Microsoft verlaagd, een week later weer terug",
+  "intro": "Een webshop in huisdierbenodigdheden importeert de Google Ads-campagnes elke week naar Microsoft Ads. Na de eerste import verlaagde je in Microsoft alle budgetten naar een kwart, omdat er minder zoekvolume is. Een week later zijn de budgetten weer gelijk aan die in Google Ads, en halverwege de maand is het Microsoft-budget al op.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "In de geplande import 'Update existing campaign budgets' uitzetten, zodat de import je eigen budgetten in Microsoft laat staan.",
+      "De geplande import verwijderen en elke week handmatig importeren, zodat je bij elke import zelf de budgetten kunt terugzetten.",
+      "In Google Ads de budgetten ook naar een kwart verlagen, zodat de import in Microsoft vanzelf op het juiste niveau uitkomt.",
+      "Een gedeeld budget in Microsoft aanmaken, zodat de import de afzonderlijke campagnebudgetten niet meer kan overschrijven."
+    ],
+    "juist": 0
+  },
+  "kern": "Een geplande import kan budgetten, biedingen en biedstrategieën gelijktrekken met Google Ads. Zet die update-opties uit voor alles wat je in Microsoft zelf beheert.",
+  "afleiders": [
+    "",
+    "**Import verwijderen:** dan ontkoppel je de campagnes van Google Ads en verlies je de automatische updates van zoekwoorden en advertenties. Dat is een dure omweg.",
+    "**Google ook verlagen:** dan beperk je juist het grootste kanaal. Het probleem zit in de importinstelling, niet in Google.",
+    "**Gedeeld budget:** dat pakt het probleem niet bij de bron aan. De importinstelling voor budgetten blijft gewoon aan staan."
+  ],
+  "kort": "Denk aan een gedeelde agenda die elke week wordt gesynchroniseerd met die van een collega. Verzet je zelf een afspraak, dan zet de synchronisatie hem terug. Je moet niet harder verzetten, maar instellen wat niet gesynchroniseerd mag worden. De import naar Microsoft werkt zo: hij volgt Google, tenzij je hem vertelt wat van jou is.",
+  "begrippen": [
+    { "term": "Geplande import", "uitleg": "een import uit Google Ads die Microsoft Ads automatisch dagelijks, wekelijks of maandelijks herhaalt." },
+    { "term": "Microsoft Ads", "uitleg": "het advertentieplatform van Microsoft, voor onder meer Bing en Copilot." },
+    { "term": "Campagnebudget", "uitleg": "het bedrag dat een campagne gemiddeld per dag mag uitgeven." },
+    { "term": "Biedstrategie", "uitleg": "de manier waarop het platform per veiling bepaalt hoeveel je biedt." }
+  ],
+  "uitleg": "Bij een geplande import uit Google Ads kunnen biedingen, biedstrategieën en campagnebudgetten worden bijgewerkt naar de waarden in Google Ads. Dat regel je met **Update bids**, **Update bid strategies** en **Update existing campaign budgets** onder **Bids and budgets**. Staat **Updates to existing items** aan, dan komen ook statuswijzigingen (gepauzeerd of actief) mee.\n\nAanpassen gaat via Import > Import schedule & history > Edit. In de logboeken zie je per import wat is toegevoegd, bijgewerkt of mislukt, met een foutbestand.\n\nMicrosoft raadt aan om na een import eerst budgetten, biedingen, locaties en meting te controleren. Bij een webshop ook:\n- **Biedingen:** klikprijzen in Microsoft wijken vaak af. Gebruik de geïmporteerde biedingen als start, niet als eindstand.\n- **Biedstrategie:** controleer of die is overgekomen zoals in Google.\n- **Meting:** conversies werken pas met een UET-tag op de site.",
+  "kernpunt": "Beheer je iets apart in Microsoft, zet dan de bijbehorende update-optie in de geplande import uit.",
+  "toepassing": "Open vandaag bij één webshopklant met Microsoft Ads Import schedule & history en controleer welke update-opties aanstaan.",
+  "bron": {
+    "titel": "Edit your scheduled imports and review import history and results - Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_importschedulehistory"
+  }
+}

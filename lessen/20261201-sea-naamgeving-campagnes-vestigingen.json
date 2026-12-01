@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-naamgeving-campagnes-vestigingen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een vaste naamgevingsconventie",
+  "matrix": ["sea:1.2.4"],
+  "cel": "leadgen",
+  "titel": "14 campagnes, 14 soorten namen: welke afspraak maak je?",
+  "intro": "Een schoonmaakbedrijf met vestigingen in Utrecht, Arnhem en Zwolle heeft 14 campagnes. Namen zijn onder meer 'Search nieuw', 'Kopie van Utrecht 2', 'ARN - kantoren' en 'zwolle generiek tCPA'. Je collega wil elke maandag snel alle campagnes voor kantoorschoonmaak per vestiging kunnen filteren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke afspraak over campagnenamen helpt hier het meest?",
+    "opties": [
+      "Elke naam begint met de vestiging, gevolgd door de dienst, zodat je op 'Utrecht' kunt filteren en de rest mag variëren.",
+      "Elke naam volgt dezelfde vaste volgorde, zoals 'Search | Utrecht | Kantoren | tCPA', zodat elk deel filterbaar is.",
+      "Elke naam krijgt de datum van livegang erachter, zodat je altijd ziet welke campagne het nieuwst is en kopieën herkent.",
+      "Elke naam blijft zoals hij is en je zet labels per vestiging, zodat je met labels filtert en niets hoeft te hernoemen."
+    ],
+    "juist": 1
+  },
+  "kern": "Een vaste volgorde van vaste onderdelen maakt elke naam voorspelbaar. Dan werkt een filter op vestiging, dienst of campagnetype altijd, ook in rapporten en scripts.",
+  "afleiders": [
+    "**Alleen de vestiging vooraan:** filteren op vestiging lukt dan, maar op dienst niet. Als 'de rest mag variëren', staat 'kantoren' overal anders geschreven.",
+    "",
+    "**Datum erachter:** handig om te zien wat nieuw is, maar het lost de chaos in de rest van de naam niet op. Op vestiging of dienst filteren blijft lastig.",
+    "**Alleen labels:** labels zijn een goede aanvulling, maar moeten per campagne met de hand gezet worden. De namen blijven onleesbaar in rapporten, exports en voor collega's."
+  ],
+  "kort": "Denk aan een archiefkast waarin elke map op dezelfde manier is beschreven: eerst het jaar, dan de klant, dan het onderwerp. Dan vind je alles in één greep, wat je ook zoekt. Schrijft iedereen er iets anders op, dan moet je elke map openen. Campagnenamen werken net zo: een filter zoekt naar een stukje tekst, en dat moet altijd op dezelfde manier geschreven zijn.",
+  "begrippen": [
+    { "term": "Naamgevingsconventie", "uitleg": "een vaste afspraak over hoe je campagnes en advertentiegroepen noemt, met vaste onderdelen in een vaste volgorde." },
+    { "term": "Filter op campagnenaam", "uitleg": "een filter in Google Ads dat alleen campagnes toont waarvan de naam een bepaald stukje tekst bevat." },
+    { "term": "tCPA (doel-CPA)", "uitleg": "een biedstrategie waarbij Google probeert conversies te halen tegen een gekozen gemiddelde prijs per conversie." },
+    { "term": "Label", "uitleg": "een zelfgekozen etiket dat je aan campagnes hangt om ze te groeperen; het verandert niets aan de vertoning." }
+  ],
+  "uitleg": "Een goede naamgevingsconventie heeft:\n- **Vaste onderdelen in een vaste volgorde:** bijvoorbeeld kanaal | vestiging | dienst | doelgroep of matchtype | biedstrategie.\n- **Eén scheidingsteken:** kies bijvoorbeeld ' | ' en gebruik het overal.\n- **Vaste schrijfwijze:** spreek af dat het altijd 'Utrecht' is, nooit afwisselend 'UTR' en 'utrecht'.\n- **Een vastgelegde afspraak** in het klantdossier, zodat elke collega hetzelfde doet.\n\nGoogle raadt aan je account meteen goed in te delen en een aparte campagne te maken als je andere instellingen nodig hebt, zoals budget of locatie. Dat past goed bij vestigingen. Een campagne hernoemen kost geen data; de structuur later omgooien wel.\n\nGebruik labels voor wat tijdelijk is, zoals een test of een actie. Ze vullen een duidelijke naam aan, maar vervangen hem niet.",
+  "kernpunt": "Spreek per klant één vaste volgorde voor campagnenamen af en hernoem afwijkers meteen.",
+  "toepassing": "Open vandaag bij één leadgenklant de campagnelijst. Schrijf de vaste volgorde op die het best past en hernoem de drie meest onduidelijke campagnes.",
+  "bron": {
+    "titel": "Organize your account with ad groups - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6372655"
+  }
+}

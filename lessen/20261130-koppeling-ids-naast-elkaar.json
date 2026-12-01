@@ -13,7 +13,7 @@
     "vraag": "Wat vraag je Claude als eerste?",
     "opties": [
       "Een outer join gebruiken in plaats van een inner join, zodat er geen product meer uit het overzicht valt.",
-      "Van tien producten zonder match beide ID's tonen zoals het script ze inleest, met het datatype erbij.",
+      "Tien producten zonder match tonen met beide ID's en hun datatype, zodat je ziet wat het script leest.",
       "Voortaan koppelen op producttitel in plaats van ID, zodat kleine verschillen in de codes niet uitmaken.",
       "De omzet van producten zonder match op nul zetten, zodat het totaal per categorie toch klopt voor de klant."
     ],
@@ -38,5 +38,7 @@
   "bron": {
     "titel": "pandas.read_csv | pandas documentation",
     "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
-  }
+  },
+  "herzien": "2026-12-01",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

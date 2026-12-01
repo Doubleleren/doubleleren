@@ -1,0 +1,42 @@
+{
+  "id": "20261201-offerteformulier-verplichte-velden",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Formulieren: verplichte velden markeren",
+  "matrix": ["7.1.1"],
+  "cel": "leadgen",
+  "titel": "Een op de drie aanvragers loopt vast op een foutmelding",
+  "intro": "Een glaszetter heeft een offerteformulier met negen velden. Bovenaan staat: 'Vul alle velden in, behalve bedrijfsnaam en opmerking.' Bij de velden zelf staat niets. Uit sessie-opnames blijkt dat een derde van de bezoekers na de eerste klik op 'Verstuur' een foutmelding krijgt over een leeg verplicht veld.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing pak je als eerste aan?",
+    "opties": [
+      "De zin bovenaan vet en rood maken, want dan lezen bezoekers eerst welke velden verplicht zijn voordat ze beginnen.",
+      "Elk verplicht veld een sterretje bij het label geven, want bezoekers lezen de uitleg boven een formulier meestal niet.",
+      "Verplichte velden een lichtgrijs sterretje geven, want een rustig formulier met weinig opvallende tekens vult prettiger in.",
+      "Verplichte velden pas na verzenden rood kleuren, want dan ziet de bezoeker alleen wat er nog ontbreekt en niet meer."
+    ],
+    "juist": 1
+  },
+  "kern": "Markeer elk verplicht veld bij het veld zelf. Een uitleg bovenaan slaan veel mensen over, of ze zijn hem halverwege vergeten.",
+  "afleiders": [
+    "**Vet en rood bovenaan:** opvallender lijkt beter. Maar het probleem is niet de opmaak: veel mensen slaan instructies boven een formulier over, en wie ze leest, vergeet ze onderweg.",
+    "",
+    "**Lichtgrijs sterretje:** het sterretje is goed, de kleur niet. Een bleek teken met weinig contrast is voor slechtziende bezoekers nauwelijks te zien.",
+    "**Pas na verzenden rood:** dan hoort de bezoeker het pas als hij denkt dat hij klaar is. Dat is precies de foutmelding die je wilt voorkomen."
+  ],
+  "kort": "Denk aan een parkeergarage met bij de ingang één bord: 'Plekken 1 tot 40 zijn voor vergunninghouders.' Bij de plekken zelf staat niets. Wie binnenrijdt, heeft het bord gemist of is het vergeten, en krijgt een bon. Een bordje bij elke plek voorkomt dat. Zo werkt het ook met verplichte velden: de informatie moet staan waar de bezoeker op dat moment kijkt.",
+  "begrippen": [
+    { "term": "Verplicht veld", "uitleg": "een veld dat ingevuld moet zijn voordat je het formulier kunt versturen." },
+    { "term": "Label", "uitleg": "de tekst bij een invoerveld die zegt wat je moet invullen, zoals 'Postcode'." },
+    { "term": "Contrast", "uitleg": "het verschil in helderheid tussen tekst en achtergrond. Bij te weinig contrast is tekst slecht leesbaar." }
+  ],
+  "uitleg": "**Wat Nielsen Norman Group aanraadt**\n- Markeer elk verplicht veld, meestal met een sterretje bij het label. Het neemt weinig ruimte in en bezoekers kennen de betekenis.\n- Optionele velden ook markeren, met '(optioneel)', hoeft niet. Het maakt het denkwerk wel lichter.\n- Een zin als 'alle velden zijn verplicht' is geen vervanging: mensen lezen instructies bovenaan niet, of vergeten ze.\n- Rood is de gebruikelijke kleur. Vermijd lichtgrijs en andere kleuren met weinig contrast.\n- Zorg dat een schermlezer 'verplicht' voorleest bij het sterretje.\n\n**En verder**\nKijk ook of alle verplichte velden echt nodig zijn voor een eerste offerte. Elk veld dat je schrapt, kan geen foutmelding meer geven. Meet na de aanpassing of het aandeel foutmeldingen bij de eerste verzendpoging daalt.",
+  "kernpunt": "Moet een bezoeker iets weten om een veld goed in te vullen, zet het dan bij dat veld en niet bovenaan het formulier.",
+  "toepassing": "Open vandaag het belangrijkste formulier van een leadgenklant en controleer of elk verplicht veld bij het label gemarkeerd is, in een kleur met genoeg contrast.",
+  "bron": {
+    "titel": "Marking Required Fields in Forms | Nielsen Norman Group",
+    "url": "https://www.nngroup.com/articles/required-fields/"
+  }
+}

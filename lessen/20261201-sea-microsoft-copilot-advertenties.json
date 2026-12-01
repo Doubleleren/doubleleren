@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-microsoft-copilot-advertenties",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Advertenties in Copilot",
+  "matrix": ["sea:2.5.5"],
+  "cel": "leadgen",
+  "titel": "De klant wil zeker in Copilot staan, met een eigen rapport",
+  "intro": "Een B2B-softwarebedrijf adverteert in Microsoft Ads met zoekcampagnes zonder logo. De marketingmanager las dat advertenties nu ook in Copilot verschijnen. Hij wil twee dingen: dat zijn advertenties daar zeker te zien zijn, en een apart rapport met de Copilot-resultaten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vertel je hem?",
+    "opties": [
+      "Een aparte Copilot-campagne aanmaken, want alleen een eigen campagnetype komt in Copilot en dat kun je apart meten.",
+      "Een logo toevoegen, want zoekadvertenties zonder logo komen niet in Copilot; garantie en een apart rapport zijn er niet.",
+      "Niets aanpassen, want alle zoekadvertenties komen vanzelf in Copilot en het plaatsingsrapport toont die cijfers apart.",
+      "Copilot uitzetten in de campagne-instellingen, want daar is het rendement nog onbekend en lekt er dus budget weg."
+    ],
+    "juist": 1
+  },
+  "kern": "Zoekadvertenties hebben een logo nodig om in Copilot te mogen verschijnen. Daarna beslist Microsoft zelf; er is geen garantie en geen aparte rapportage.",
+  "afleiders": [
+    "**Aparte Copilot-campagne:** Copilot is een plek waar bestaande advertenties verschijnen, geen eigen campagnetype. Microsoft maakt die advertenties uit je bestaande assets.",
+    "",
+    "**Niets aanpassen:** zonder logo zijn zoekadvertenties niet geschikt. En Microsoft biedt op dit moment geen aparte cijfers voor Copilot.",
+    "**Copilot uitzetten:** geschikte campagnes doen automatisch mee, en uitschrijven kan niet. Wel gelden je uitsluitingszoekwoorden er ook."
+  ],
+  "kort": "Denk aan een supermarkt die een nieuw schap bij de kassa opent. Je kunt daar geen plek huren: de winkel kiest zelf uit wat al in je assortiment staat. Wel moet je product een duidelijk etiket hebben, anders komt het niet in aanmerking. Advertenties in Copilot werken zo: Microsoft kiest uit je bestaande campagnes, en een logo is het etiket.",
+  "begrippen": [
+    { "term": "Copilot", "uitleg": "de AI-assistent van Microsoft die in een gesprek antwoorden geeft; Microsoft toont er ook advertenties in." },
+    { "term": "Logo-extensie", "uitleg": "een toevoeging aan een zoekadvertentie die het logo van het bedrijf toont." },
+    { "term": "Performance Max", "uitleg": "een campagnetype dat automatisch op meerdere plekken adverteert met één set teksten en beelden." },
+    { "term": "Uitsluitingszoekwoord", "uitleg": "een woord waarbij je advertentie juist niet getoond mag worden." }
+  ],
+  "uitleg": "Volgens Microsoft worden advertenties in Copilot automatisch gemaakt uit de bestaande assets van je campagnes, zoals tekst en afbeeldingen. Geschikte campagnes doen automatisch mee.\n\nGeschikt zijn onder meer:\n- **Multimedia-advertenties** en **productadvertenties**, ook via Shopping en Performance Max.\n- **Zoekadvertenties met een logo-extensie** of automatisch bedrijfslogo, ook dynamische en responsive zoekadvertenties.\n\nWat de klant moet weten:\n- **Geen opt-out, geen garantie:** je kunt niet uitschrijven, en vertoning is niet zeker.\n- **Geen aparte cijfers:** Microsoft biedt op dit moment geen specifieke statistieken voor Copilot.\n- **Uitsluitingen werken:** uitsluitingszoekwoorden gelden ook in Copilot.\n\nMicrosoft noemt Performance Max de beste manier om meer zichtbaar te zijn in Copilot, en raadt afbeeldingsextensies aan. Beoordeel per klant of dat past: het is een nieuwe plek die je nog niet los kunt meten.",
+  "kernpunt": "Wil een klant in Copilot zichtbaar zijn, check dan eerst het logo, en beloof geen aparte cijfers.",
+  "toepassing": "Controleer vandaag in één Microsoft Ads-account van een leadgenklant of de zoekcampagnes een logo-extensie hebben.",
+  "bron": {
+    "titel": "About ads in Copilot - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_adsforcopilot"
+  }
+}

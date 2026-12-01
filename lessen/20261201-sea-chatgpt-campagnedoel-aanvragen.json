@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-chatgpt-campagnedoel-aanvragen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Het campagnedoel kiezen in ChatGPT Ads",
+  "matrix": ["sea:3.1.3"],
+  "cel": "leadgen",
+  "titel": "ChatGPT Ads voor aanvragen: welk campagnedoel kies je?",
+  "intro": "Een hypotheekadviseur wil ChatGPT Ads proberen. Het doel: meer aanvragen voor een gratis oriëntatiegesprek. De OpenAI-pixel staat op de site en stuurt bij elk verstuurd formulier een lead-event. De klant wil alleen 'betalen voor resultaat'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk campagnedoel kies je, en wat vertel je de klant?",
+    "opties": [
+      "Clicks, want dan betaal je per klik en kun je later, als er genoeg data is, het doel van de campagne omzetten naar Conversions.",
+      "Conversions met het lead-event, en uitleggen dat je ook dan per klik of per 1.000 vertoningen betaalt, niet per aanvraag.",
+      "Views, want veel vertoningen zorgen vanzelf voor meer aanvragen en je betaalt dan alleen voor mensen die de advertentie zagen.",
+      "Conversions met het lead-event, en uitleggen dat je dan alleen betaalt als er echt een aanvraag binnenkomt via de advertentie."
+    ],
+    "juist": 1
+  },
+  "kern": "Conversions stuurt de levering op het gekozen lead-event. Je betaalt wel per klik of per 1.000 vertoningen; betalen per aanvraag bestaat niet.",
+  "afleiders": [
+    "**Clicks en later omzetten:** het doel van een campagne kun je na het aanmaken niet meer wijzigen. Je moet dan een nieuwe campagne maken.",
+    "",
+    "**Views:** dat stuurt op zoveel mogelijk vertoningen, niet op aanvragen. Het past bij zichtbaarheid, niet bij leads.",
+    "**Alleen betalen per aanvraag:** het doel klopt, de belofte niet. Bij Conversions betaal je per klik (oCPC) of per 1.000 vertoningen (oCPM)."
+  ],
+  "kort": "Denk aan een uitzendbureau dat je vraagt om 'mensen die blijven'. Het bureau zoekt daar gericht naar, maar je betaalt per gewerkt uur, niet per blijver. Het doel stuurt waar het bureau op let; het tarief blijft hetzelfde. Bij ChatGPT Ads stuurt het campagnedoel de levering, en de afrekening loopt via klikken of vertoningen.",
+  "begrippen": [
+    { "term": "Campagnedoel", "uitleg": "de keuze bij het aanmaken van een campagne die bepaalt waarop de levering stuurt en hoe je betaalt." },
+    { "term": "Conversie-event", "uitleg": "een handeling op de site, zoals een verstuurd formulier, die de meetcode doorgeeft." },
+    { "term": "oCPC / oCPM", "uitleg": "betalen per klik of per 1.000 vertoningen, terwijl het systeem stuurt op conversies." },
+    { "term": "Pixel", "uitleg": "een stukje meetcode op de website dat events naar het advertentieplatform stuurt." }
+  ],
+  "uitleg": "In ChatGPT Ads Manager kies je per campagne één doel:\n- **Views:** betalen per 1.000 vertoningen, voor zichtbaarheid.\n- **Clicks:** betalen per geldige klik, voor bezoekers naar de site.\n- **Conversions:** de levering stuurt op één gekozen, ondersteund conversie-event. Je kiest of je betaalt per geldige klik (oCPC) of per 1.000 vertoningen (oCPM).\n\nLet op:\n- **Het doel ligt vast:** na het aanmaken kun je het doel niet meer wijzigen. Wil je een ander doel, maak dan een nieuwe campagne.\n- **Het event moet werken:** controleer vóór de start dat het lead-event binnenkomt in Ads Manager.\n- **Verwachtingen:** het platform is in bèta. Spreek met de klant af wat je in de eerste weken wilt leren, en tel de aanvragen ook in het eigen systeem.",
+  "kernpunt": "Kies bij een leadcampagne meteen Conversions met het juiste event; achteraf omzetten kan niet.",
+  "toepassing": "Schrijf vandaag voor één leadgenklant in twee zinnen uit hoe ChatGPT Ads afrekent, zodat je het bij de eerste vraag paraat hebt.",
+  "bron": {
+    "titel": "Creating campaigns for ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261201-ab-test-24-vergelijkingen",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "CRO",
+  "onderwerp": "A/B-testen: veel varianten en doelen geven meer toevalstreffers",
+  "matrix": ["7.2.2", "7.2.1"],
+  "cel": "leadgen",
+  "titel": "Geen winst op aanvragen, wel +14% belkliks: uitrollen?",
+  "intro": "Een verhuisbedrijf test vier varianten van de offertepagina tegen het origineel. Het testtool meet zes doelen per variant en corrigeert niet voor het aantal vergelijkingen. Na drie weken is er op het hoofddoel, offerteaanvragen, geen significant verschil. Variant C laat wel +14% klikken op het telefoonnummer zien, significant bij 95%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe ga je met dit resultaat om?",
+    "opties": [
+      "Variant C uitrollen, want bij 95% significantie is er maar 5% kans dat deze winst op de belkliks puur op toeval berust.",
+      "Variant C uitrollen, want bellen is bij een verhuisbedrijf net zo waardevol als een formulier, dus dit telt als hoofddoel.",
+      "De test laten doorlopen tot ook de aanvragen significant zijn, want een variant wint pas als alle doelen tegelijk winnen.",
+      "Variant C opnieuw testen met belkliks als hoofddoel, want bij 24 vergelijkingen is één toevalstreffer gewoon te verwachten."
+    ],
+    "juist": 3
+  },
+  "kern": "Vier varianten maal zes doelen zijn 24 vergelijkingen. Bij 5% foutkans per vergelijking verwacht je er al ruim één 'winnaar' door puur toeval.",
+  "afleiders": [
+    "**5% kans op toeval:** dat geldt voor één vooraf gekozen vergelijking. Bij 24 vergelijkingen is de kans op minstens één toevalstreffer ongeveer 70%, als ze los van elkaar staan.",
+    "**Bellen telt als hoofddoel:** dat kan best waar zijn. Maar wie het hoofddoel achteraf kiest omdat daar iets significant is, kiest in feite de toevalstreffer.",
+    "**Doorlopen tot alles wint:** dat eist geen enkele test. En blijven kijken tot iets significant wordt, vergroot juist de kans op een vals resultaat.",
+    ""
+  ],
+  "kort": "Gooi 24 keer met twee dobbelstenen. De kans dat je ergens dubbel zes gooit, is veel groter dan bij één worp. Zo werkt het ook bij een test die veel varianten en doelen meet. De kans op een toevallige 'winnaar' is per vergelijking klein. Maar hoe meer vergelijkingen, hoe zekerder er toevallig eentje opvalt.",
+  "begrippen": [
+    { "term": "Significant (95%)", "uitleg": "als er in werkelijkheid geen verschil is, zie je zo'n groot verschil bij één vergelijking in hooguit 5% van de gevallen." },
+    { "term": "Hoofddoel", "uitleg": "het ene doel dat je vóór de test kiest en waarop je beslist of een variant wint." },
+    { "term": "Vals positief", "uitleg": "een 'winnaar' die alleen door toeval beter lijkt dan het origineel." }
+  ],
+  "uitleg": "**Het probleem van meervoudige vergelijkingen**\nOptimizely beschrijft het zo: hoe meer doelen en varianten je tegelijk meet, hoe groter de kans dat je een beslissing baseert op een vals positief resultaat. In hun voorbeeld geven vijf varianten en twee doelen al tien mogelijke 'winnaars'.\n\n**Hoe tools ermee omgaan**\nSommige tools corrigeren hiervoor met *false discovery rate*-controle. Optimizely doet dat voor alle combinaties van varianten en doelen in de hoofdweergave van de resultaten. Gesegmenteerde resultaten vallen daar buiten.\n\n**Aanpak**\n- Kies vóór de start één hoofddoel en beslis daarop.\n- Gebruik extra doelen om te begrijpen wát er gebeurt, niet om een winnaar te kiezen.\n- Zie een opvallend bijresultaat als nieuwe hypothese en test die apart.\n- Test minder varianten tegelijk als het verkeer beperkt is: elke extra variant verdeelt je bezoekers verder.",
+  "kernpunt": "Beslis een test op het hoofddoel dat je vooraf koos. Een winst op een bijdoel is een idee voor de volgende test.",
+  "toepassing": "Open vandaag de laatst afgeronde test van een klant en reken uit: aantal varianten maal aantal doelen. Noteer of de winnaar won op het hoofddoel dat vooraf was gekozen.",
+  "bron": {
+    "titel": "False discovery rate control | Optimizely",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/false-discovery-rate-control"
+  }
+}

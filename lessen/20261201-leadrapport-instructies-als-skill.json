@@ -1,0 +1,42 @@
+{
+  "id": "20261201-leadrapport-instructies-als-skill",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een skill maken voor een taak die je vaak herhaalt",
+  "matrix": ["coderen-met-ai:4.2.1", "coderen-met-ai:4.5.2"],
+  "cel": "leadgen",
+  "titel": "Elke maandag dezelfde twaalf regels in de chat plakken",
+  "intro": "Elke maandag maak je met Claude Code het leadrapport voor een installatiebedrijf met zes vestigingen. Je plakt steeds dezelfde twaalf regels instructie in de chat: welke export, hoe je spam-aanvragen herkent en welke kolommen erin moeten. Een collega wil het rapport voortaan ook kunnen maken, zonder jouw tekst te hoeven zoeken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar zet je die twaalf regels het beste neer?",
+    "opties": [
+      "In de CLAUDE.md van het project, zodat Claude de stappen bij elke sessie al kent voordat je begint.",
+      "In een tekstbestand naast de exports, zodat je het elke maandag met @ en de bestandsnaam meegeeft.",
+      "In een hook die elke maandagochtend draait, zodat de stappen altijd gevolgd worden zonder dat je typt.",
+      "In een skill 'leadrapport' in de repository, zodat Claude de stappen pas leest als je het rapport maakt."
+    ],
+    "juist": 3
+  },
+  "kern": "Een skill is een vaste werkwijze die Claude pas helemaal leest als de taak erom vraagt. Staat hij in de repository, dan kan elke collega hem starten met /leadrapport.",
+  "afleiders": [
+    "**CLAUDE.md:** dan hoeft niemand nog iets te plakken. Maar CLAUDE.md laadt in elke sessie, ook als je aan iets heel anders werkt. Twaalf regels over leads wegen dan mee bij elke klus.",
+    "**Tekstbestand met @:** dat werkt, maar je moet het elke keer zelf meegeven. Je collega moet weten dat het bestand bestaat, en Claude vindt het niet uit zichzelf.",
+    "**Hook:** 'altijd' klinkt goed. Maar een hook draait op een vast moment binnen Claude Code, zoals na het bewerken van een bestand. Hij start niet op maandag en is geen werkwijze die Claude leest.",
+    ""
+  ],
+  "kort": "Vergelijk het met een recept. Je plakt het niet op de koelkastdeur, want daar lees je het elke keer dat je iets pakt. Je zet het in het kookboek, met een duidelijke titel in de inhoudsopgave. Wie dat gerecht maakt, slaat de goede bladzijde open. Zo werkt een skill: Claude ziet de titel altijd, en leest het recept pas als het nodig is.",
+  "begrippen": [
+    { "term": "Skill", "uitleg": "een vaste werkwijze in een bestand (SKILL.md) die Claude erbij pakt als de taak erom vraagt, of die je zelf start met /naam." },
+    { "term": "CLAUDE.md", "uitleg": "een bestand met projectafspraken dat Claude Code aan het begin van elke sessie helemaal leest." },
+    { "term": "Hook", "uitleg": "een commando dat Claude Code zelf uitvoert op een vast moment in een sessie, bijvoorbeeld na elke bestandsbewerking." }
+  ],
+  "uitleg": "**Wat de documentatie aanraadt:** zet werkwijzen van het team in een skill, in .claude/skills/<naam>/SKILL.md. Claude ziet in elke sessie alleen de naam en de beschrijving. Het hele bestand leest het pas als de taak erom vraagt. Zo weegt een lange werkwijze niet mee bij een klus die er niets mee te maken heeft.\n\n**Zo maak je hem:**\n- Vraag Claude om van je twaalf regels een skill 'leadrapport' te maken.\n- Laat de beschrijving zeggen wanneer hij past, bijvoorbeeld 'Gebruik bij het wekelijkse leadrapport per vestiging'.\n- Zet hem in de repository, dan krijgt elke collega hem mee.\n\n**Ook voor skills geldt:** schrijf alleen op wat Claude niet zelf kan vinden. Hoe een CSV werkt, weet het al. Hoe jullie een spam-aanvraag herkennen, niet.\n\n**Stuurt de skill iets naar buiten,** zoals een mail naar de klant? Zet dan disable-model-invocation: true. Dan start hij alleen als je zelf /leadrapport typt.",
+  "kernpunt": "Typ je elke week dezelfde werkwijze, maak er dan een skill van. CLAUDE.md is voor wat bij elke klus geldt.",
+  "toepassing": "Zoek vandaag één instructie die je deze maand vaker dan twee keer in de chat plakte. Vraag Claude er een skill van te maken en probeer hem uit met /naam.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-budgetdiscussie-twee-scenarios",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Een budgetdiscussie voeren",
+  "matrix": ["sea:8.1.4"],
+  "cel": "leadgen",
+  "titel": "De klant wil het budget halveren omdat de CPA steeg",
+  "intro": "Een B2B-installateur van zonnepanelen voor bedrijfsdaken wil het Google Ads-budget in het eerste kwartaal halveren, van €12.000 naar €6.000 per maand. Reden: 'De CPA is 30% gestegen.' De kosten per lead stegen inderdaad, maar het aantal getekende offertes per maand bleef gelijk. De campagnes bieden op doel-CPA. De directeur wil volgende week je reactie.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak past het best bij dit gesprek?",
+    "opties": [
+      "Instemmen met halveren, want de klant beslist over het budget en tegenspraak in een budgetgesprek beschadigt de relatie.",
+      "Een prognose maken voor €6.000 en €12.000 in Performance Planner, en die naast de getekende offertes en hun waarde leggen.",
+      "Weigeren te halveren, want bij doel-CPA levert minder budget altijd een hogere CPA op, dus het probleem wordt alleen maar groter.",
+      "Voorstellen de doel-CPA flink te verlagen in plaats van het budget, want dan daalt de CPA en blijven de kosten vanzelf gelijk."
+    ],
+    "juist": 1
+  },
+  "kern": "Breng het gesprek van CPA naar opbrengst: laat met een prognose zien wat beide budgetten opleveren, gekoppeld aan getekende offertes. Dan beslist de klant op feiten.",
+  "afleiders": [
+    "**Instemmen:** meegaan zonder analyse is geen advies. De klant betaalt je juist om de gevolgen te laten zien voordat hij kiest.",
+    "",
+    "**Weigeren:** de klant beslist over het budget, en 'altijd' klopt niet. Minder budget kan de CPA zelfs verlagen, omdat de duurste klikken als eerste wegvallen.",
+    "**Doel-CPA flink verlagen:** een strenger doel beperkt vaak het volume. Dan dalen ook de leads en offertes, en die wil je juist bewaken."
+  ],
+  "kort": "Denk aan een restauranthouder die wil bezuinigen omdat de inkoop duurder werd. Een goede boekhouder zegt niet 'ja' of 'nee', maar rekent twee menukaarten door: wat kost het, wat brengt het op? Dan wordt het gesprek een keuze in plaats van een ruzie. Bij budget werkt het net zo: zet beide scenario's naast elkaar, in de taal van de klant.",
+  "begrippen": [
+    { "term": "CPA", "uitleg": "de gemiddelde advertentiekosten per conversie, hier per lead." },
+    { "term": "Doel-CPA", "uitleg": "een biedstrategie waarbij Google conversies probeert te halen tegen een gekozen gemiddelde prijs." },
+    { "term": "Performance Planner", "uitleg": "een hulpmiddel in Google Ads dat voorspelt wat andere budgetten of doelen opleveren." },
+    { "term": "Marginaal rendement", "uitleg": "wat de laatst uitgegeven euro's extra opleveren, los van het gemiddelde." }
+  ],
+  "uitleg": "Aanpak voor een budgetdiscussie:\n- **Erken de zorg:** de CPA steeg echt. Begin daar, niet met een tegenargument.\n- **Verander de maatstaf:** de klant verdient aan getekende offertes, niet aan leads. Bleef dat aantal gelijk terwijl de CPA steeg, dan is per lead de kans op een offerte gestegen. Laat dat zien.\n- **Twee scenario's:** Performance Planner voorspelt resultaten bij verschillende budgetten, op basis van de laatste 7 tot 10 dagen en gecorrigeerd voor seizoen. Campagnes die in de laatste 7 dagen van biedstrategie wisselden of in een experiment zitten, doen niet mee.\n- **Marginaal denken:** de laatste €6.000 levert per euro meestal minder op dan de eerste. Reken uit wat die laatste leads kosten per getekende offerte.\n- **Laat de keuze bij de klant:** met jouw advies en de gevolgen erbij.\n\nGoogle raadt in onrustige markten aan wekelijks te plannen in plaats van per maand of kwartaal.",
+  "kernpunt": "Beantwoord een budgetverzoek nooit met alleen ja of nee, maar met twee doorgerekende scenario's.",
+  "toepassing": "Open vandaag Performance Planner voor één leadgenklant en kijk wat de prognose doet bij 25% minder en 25% meer budget.",
+  "bron": {
+    "titel": "About Performance Planner - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9230124"
+  }
+}

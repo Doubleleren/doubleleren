@@ -1,0 +1,44 @@
+{
+  "id": "20261201-sea-merkcampagne-incrementeel",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Gerapporteerde en incrementele impact",
+  "matrix": ["sea:5.3.4"],
+  "cel": "leadgen",
+  "titel": "120 aanvragen via de merkcampagne: komen die echt door de advertentie?",
+  "intro": "Een installatiebedrijf voor warmtepompen draait een merkcampagne op de eigen bedrijfsnaam. Google Ads meldt 120 offerteaanvragen per maand via die campagne, tegen €8 per aanvraag. De eigenaar wil daarom extra budget in deze campagne. Organisch staat het bedrijf op positie 1 voor de eigen naam.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het beste antwoord op de vraag of die 120 aanvragen echt door de advertenties komen?",
+    "opties": [
+      "Ja, want Google Ads telt alleen aanvragen na een klik op de advertentie, dus elke aanvraag komt door de campagne.",
+      "Niet per se, want een deel was ook via de gratis link gekomen; een test met en zonder advertenties toont het verschil.",
+      "Ja, mits het attributiemodel op datagestuurd staat, want dat model rekent alleen de extra aanvragen toe aan de advertentie.",
+      "Niet per se, want merkcampagnes tellen dubbel met GA4; trek daarom de GA4-aanvragen af van de 120 uit Google Ads."
+    ],
+    "juist": 1,
+    "hint": "Denk aan wat de zoeker had gedaan als de advertentie er niet had gestaan."
+  },
+  "kern": "Gerapporteerd is niet hetzelfde als extra: wie de bedrijfsnaam zoekt, vindt je vaak ook zonder advertentie. Alleen een test met een groep zonder advertenties meet de echte bijdrage.",
+  "afleiders": [
+    "**Alleen na een klik:** dat klopt, maar een klik bewijst niet dat de aanvraag anders was weggebleven. Die zoeker had ook op de gratis link eronder kunnen klikken.",
+    "",
+    "**Datagestuurd attributiemodel:** dat verdeelt de eer over klikken die er wél waren. Het vergelijkt niet met een situatie zonder advertenties, dus het meet geen extra aanvragen.",
+    "**Aftrekken van GA4:** GA4 en Google Ads tellen anders, maar aftrekken levert geen zinvol getal op. Het verschil tussen twee rapporten zegt niets over wat de advertentie toevoegt."
+  ],
+  "kort": "Denk aan een winkel die een man met een reclamebord bij de eigen voordeur zet. Iedereen die binnenkomt, loopt langs het bord. Toch waren de meeste mensen ook zonder bord binnengekomen: ze kwamen al voor die winkel. Een advertentie op je eigen naam werkt net zo. Wat telt, is hoeveel mensen er extra binnenkomen dankzij het bord.",
+  "begrippen": [
+    { "term": "Merkcampagne", "uitleg": "een campagne die adverteert op zoekopdrachten met de naam van het bedrijf zelf." },
+    { "term": "Incrementeel", "uitleg": "wat er extra gebeurt dankzij de advertentie, vergeleken met een situatie zonder advertentie." },
+    { "term": "Attributiemodel", "uitleg": "de rekenregel die bepaalt welke klik de eer krijgt voor een conversie." },
+    { "term": "Conversion Lift", "uitleg": "een test van Google waarbij een groep de advertenties wel ziet en een controlegroep niet; het verschil is het extra effect." }
+  ],
+  "uitleg": "Google Ads rapporteert een conversie als die volgt op een klik binnen het conversievenster. Dat is **gerapporteerde** impact. **Incrementele** impact is het verschil met een wereld zonder advertentie.\n\nZo meet je dat:\n- **Conversion Lift op gebruikers:** Google verdeelt mensen in een groep die advertenties ziet en een controlegroep die ze niet ziet. Het verschil in conversies is de lift.\n- **Conversion Lift op geografie:** dezelfde aanpak met regio's. Die variant kan ook offline data gebruiken, zoals aanvragen uit het CRM.\n- **Toegang:** Conversion Lift is niet voor elk account beschikbaar; je vraagt het aan via je Google-contactpersoon.\n\nZonder Lift kun je een eenvoudige pauzetest doen: zet de merkcampagne een paar weken uit en vergelijk het totaal aantal aanvragen (betaald plus organisch) met de periode ervoor.\n\nLet bij merkcampagnes ook op concurrenten die op je naam bieden. Dan kan de extra waarde van je eigen advertentie wél groot zijn.",
+  "kernpunt": "Vraag bij elk mooi conversiecijfer: hoeveel hiervan was er ook zonder advertentie gekomen?",
+  "toepassing": "Bekijk vandaag bij één leadgenklant de veilinginzichten van de merkcampagne. Bieden er geen concurrenten op de naam? Noteer de campagne dan als kandidaat voor een test met en zonder advertenties.",
+  "bron": {
+    "titel": "About Conversion Lift - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/12003020"
+  }
+}

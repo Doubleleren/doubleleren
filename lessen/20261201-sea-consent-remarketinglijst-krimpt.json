@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-consent-remarketinglijst-krimpt",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "De impact van consent uitleggen aan de klant",
+  "matrix": ["sea:5.2.4"],
+  "cel": "leadgen",
+  "titel": "Remarketinglijst groeit niet meer na de nieuwe cookiebanner",
+  "intro": "Een notariskantoor gebruikt Consent Mode in geavanceerde modus. Na een nieuwe cookiebanner groeit de remarketinglijst bijna niet meer, terwijl het websiteverkeer gelijk bleef. In Google Ads daalden de conversies met 15%, maar het aantal afspraken in de agenda is gelijk. De banner vraagt nu apart om 'gepersonaliseerde advertenties'; veel bezoekers weigeren alleen dat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitleg aan de klant klopt?",
+    "opties": [
+      "Weigeren van ad_personalization houdt bezoekers van de lijst, en de conversiedaling is vooral minder meten, geen minder afspraken.",
+      "Weigeren van ad_personalization blokkeert de tag helemaal, dus Google ziet die bezoekers niet en kan ook niets meer schatten.",
+      "De lijst krimpt doordat Google in geavanceerde modus alleen modellen gebruikt, dus echte bezoekers worden nooit meer toegevoegd.",
+      "De nieuwe banner wist bestaande lijsten, dus de lijst bouwt opnieuw op en de conversies herstellen zich vanzelf binnen een week."
+    ],
+    "juist": 0
+  },
+  "kern": "ad_personalization bepaalt of iemand voor remarketing gebruikt mag worden. De conversiedaling zit in de meting: de afspraken zelf bleven gelijk.",
+  "afleiders": [
+    "",
+    "**Tag helemaal geblokkeerd:** in geavanceerde modus laden de tags wel en sturen ze bij weigering signalen zonder cookies. Daarmee kan Google conversies modelleren.",
+    "**Alleen modellen:** bezoekers die wél toestemming geven, komen gewoon op de lijst. Modellen vullen alleen het gat van wie weigert.",
+    "**Lijsten gewist:** een nieuwe banner wist geen lijsten. De lijst groeit trager omdat nieuwe bezoekers vaker weigeren, en dat blijft zo."
+  ],
+  "kort": "Denk aan een winkel met een klantenkaart. Bezoekers mogen binnenkomen en kopen, maar sommigen willen niet op de mailinglijst. De kassa telt hun aankoop wel, alleen weet de winkel niet wie het was. Zo werkt het hier ook: wie personalisatie weigert, komt niet op de lijst. De afspraak gebeurt wel, maar de meting ziet minder.",
+  "begrippen": [
+    { "term": "ad_personalization", "uitleg": "het toestemmingssignaal voor gepersonaliseerde advertenties, zoals remarketing." },
+    { "term": "Remarketinglijst", "uitleg": "een lijst van eerdere websitebezoekers aan wie je opnieuw advertenties kunt tonen." },
+    { "term": "Geavanceerde Consent Mode", "uitleg": "de tags laden altijd, en sturen bij weigering alleen signalen zonder cookies." },
+    { "term": "Gemodelleerde conversies", "uitleg": "conversies die Google schat voor bezoekers die geen toestemming gaven." }
+  ],
+  "uitleg": "Consent Mode kent vier signalen:\n- **ad_storage:** cookies voor advertenties.\n- **ad_user_data:** gebruikersgegevens naar Google sturen voor advertenties.\n- **ad_personalization:** gepersonaliseerde advertenties. Staat dit op denied, dan is remarketing uitgeschakeld.\n- **analytics_storage:** cookies voor analytics.\n\nIn **geavanceerde** modus laden de tags altijd en sturen ze bij weigering signalen zonder cookies. Google gebruikt die om conversies te modelleren, met een model specifiek voor de adverteerder. Daarvoor geldt een drempel van 700 advertentieklikken in 7 dagen per land en domeingroep. Een kleiner kantoor haalt die vaak niet; dan blijft het gat zichtbaar.\n\nVoor de klant:\n- Toon de afspraken uit de eigen agenda naast de conversies in Google Ads.\n- Leg uit dat de remarketinglijst kleiner wordt en blijft. Plan daarom minder budget voor remarketing in.\n- De bannerkeuze is een juridische en zakelijke keuze; de meting volgt die.",
+  "kernpunt": "Leg bij consentvragen altijd uit welk signaal wat stuurt, en laat de echte afspraken naast de gemeten conversies zien.",
+  "toepassing": "Kijk vandaag bij één leadgenklant hoe de grootte van de remarketinglijst zich de laatste drie maanden ontwikkelde, en noteer wanneer de cookiebanner voor het laatst veranderde.",
+  "bron": {
+    "titel": "Consent mode overview - Google Tag Platform",
+    "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261201-ai-vertoningen-zonder-extra-verkeer",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "AI-vertoningen in Search Console: zichtbaarheid is geen verkeer (onderzoek SearchPilot, november 2026)",
+  "matrix": ["12.1.6", "12.1.5"],
+  "cel": "alle",
+  "titel": "AI-vertoningen +20%, klikken gelijk: is de test geslaagd?",
+  "intro": "Een klant testte op 200 pagina's een blok 'Belangrijkste punten', met 200 vergelijkbare pagina's als controlegroep. Na vier weken toont het rapport over generatieve AI in Search Console 20% meer vertoningen voor de testpagina's. De klikken uit Google zijn niet duidelijk veranderd. De klant wil uitrollen en rapporteren: 'AI levert ons 20% meer op.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste reactie op de conclusie van de klant?",
+    "opties": [
+      "Klopt, want een AI-vertoning telt pas als iemand op de bron in het AI-antwoord heeft geklikt en dus de pagina bezocht.",
+      "Klopt niet, want het rapport telt ook vermeldingen in ChatGPT mee, dus een deel van de stijging komt niet van Google.",
+      "Klopt niet, want vaker getoond worden is nog geen extra bezoek, dus beoordeel de uitrol op klikken en aanvragen.",
+      "Klopt, want vertoningen in AI-antwoorden leveren na een paar maanden altijd extra klikken op, dus het verkeer volgt vanzelf."
+    ],
+    "juist": 2
+  },
+  "kern": "AI-vertoningen meten zichtbaarheid in AI-antwoorden. In een groot onderzoek van SearchPilot bewoog het Google-verkeer bij de meeste AI-winst niet mee.",
+  "afleiders": [
+    "**Vertoning is een klik:** in Search Console zijn vertoningen en klikken altijd twee aparte cijfers. Een AI-vertoning telt al als de link in beeld komt, ook zonder klik.",
+    "**ChatGPT telt mee:** het rapport gaat alleen over AI Overviews en AI Mode van Google. Andere assistenten, zoals ChatGPT, zitten er niet in.",
+    "",
+    "**Het verkeer volgt vanzelf:** het klinkt logisch dat meer zichtbaarheid later klikken geeft. Maar in de tests van SearchPilot bewogen AI-vertoningen vaak zonder dat het verkeer meeging."
+  ],
+  "kort": "Vergelijk het met een reclamebord langs de snelweg. Het telbureau meldt dat er 20% meer auto's langs je bord reden. Mooi, maar dat zegt niet hoeveel mensen daarna je winkel binnenliepen. AI-vertoningen tellen hoe vaak je link in een AI-antwoord in beeld kwam. Of er daardoor iemand bij je klant langskwam, zie je pas in klikken en aanvragen.",
+  "begrippen": [
+    { "term": "AI-vertoning", "uitleg": "een keer dat een link naar je pagina in beeld kwam in een AI Overview of in AI Mode van Google." },
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." },
+    { "term": "Controlegroep", "uitleg": "vergelijkbare pagina's die je niet aanpast, zodat je ziet wat er zonder je wijziging was gebeurd." }
+  ],
+  "uitleg": "**Het onderzoek (november 2026)**\nSearchPilot analyseerde 115 gecontroleerde SEO-tests, vooral op product- en categoriepagina's:\n- 12 wijzigingen verhoogden de AI-vertoningen (mediaan +18%), 5 verlaagden ze en 98 lieten geen duidelijk effect zien.\n- Van de 17 wijzigingen met een meetbaar effect op AI-vertoningen veranderden er 10 niets aantoonbaars aan het organische verkeer uit Google.\n- In één test leverde een blok met kernpunten meer bezoek uit AI-assistenten op, maar waarschijnlijk 6,5% minder organische sessies uit Google. Die wijziging is niet uitgerold.\n\n**Wat het rapport telt**\nAI Overviews en AI Mode samen, per pagina. In een AI Overview telt een link pas als hij in beeld scrolt. Volgens SearchPilot zitten klikken, zoekopdrachten en ChatGPT er niet in.\n\n**Advies**\nRapporteer AI-vertoningen als apart zichtbaarheidscijfer. Beslis over een uitrol op verkeer en conversies, en controleer altijd of het gewone verkeer niet daalt.",
+  "kernpunt": "Stijgen de AI-vertoningen, meld het dan als zichtbaarheid en beslis pas over uitrollen op klikken en aanvragen.",
+  "toepassing": "Open vandaag bij één klant het rapport over generatieve AI in Search Console. Zet de vijf pagina's met de meeste AI-vertoningen naast hun klikken in het gewone prestatierapport.",
+  "bron": {
+    "titel": "SearchPilot: Controlled Experiments on Google AI Search Visibility",
+    "url": "https://www.searchpilot.com/ai-visibility-study"
+  }
+}

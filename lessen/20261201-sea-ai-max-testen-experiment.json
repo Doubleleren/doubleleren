@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-ai-max-testen-experiment",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Nieuwe features gestructureerd testen",
+  "matrix": ["sea:9.2.1"],
+  "cel": "ecom",
+  "titel": "Google stelt AI Max voor: hoe test je dat eerlijk?",
+  "intro": "Een webshop in fietsonderdelen heeft een zoekcampagne met ruim 200 conversies per maand. Google Ads toont een aanbeveling om AI Max for Search aan te zetten. De klant is enthousiast, maar ook bang voor vreemde zoektermen en teksten. Jij wilt weten of het werkt voordat het overal aangaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe test je AI Max hier het best?",
+    "opties": [
+      "AI Max meteen voor de hele campagne aanzetten en de maand ervoor met de maand erna vergelijken, want dat gaat het snelst.",
+      "Een AI Max-experiment starten binnen de campagne, zodat een deel van verkeer en budget met AI Max draait en de rest zonder.",
+      "Een kopie van de campagne maken met AI Max aan, zodat beide campagnes naast elkaar op dezelfde zoekwoorden kunnen bieden.",
+      "Wachten tot AI Max uit de bèta is en iedereen het gebruikt, want dan zijn de kinderziektes eruit en hoef je niet te testen."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een AI Max-experiment draait een deel van dezelfde campagne met AI Max en een deel zonder. Zo vergelijk je eerlijk, in dezelfde periode.",
+  "afleiders": [
+    "**Voor en na vergelijken:** de twee maanden verschillen ook in seizoen, concurrentie en acties. Je weet dan niet wat door AI Max kwam.",
+    "",
+    "**Een kopie ernaast:** twee campagnes met dezelfde zoekwoorden concurreren om dezelfde zoekopdrachten, en de kopie moet opnieuw leren.",
+    "**Wachten:** dan mis je de voorsprong, en ook na de bèta werkt een functie niet voor elk account hetzelfde. Testen blijft nodig."
+  ],
+  "kort": "Denk aan een bakker die een nieuw recept wil proberen. Hij vervangt niet meteen al zijn brood, maar legt het nieuwe brood in dezelfde week naast het oude. Dan ziet hij welk brood beter verkoopt, bij dezelfde klanten en hetzelfde weer. Een experiment binnen dezelfde campagne doet dat ook: beide versies krijgen dezelfde omstandigheden.",
+  "begrippen": [
+    { "term": "AI Max for Search", "uitleg": "een instelling voor zoekcampagnes waarmee Google zelf extra zoektermen, teksten en landingspagina's kiest." },
+    { "term": "Experiment", "uitleg": "een test in Google Ads waarbij een deel van het verkeer de nieuwe instelling krijgt en de rest de oude." },
+    { "term": "Controle- en testarm", "uitleg": "de twee delen van een experiment: zonder de wijziging (controle) en met de wijziging (test)." },
+    { "term": "Bèta", "uitleg": "een functie die nog in ontwikkeling is en kan veranderen." }
+  ],
+  "uitleg": "Een AI Max-experiment maakt geen kopie van de campagne. Het verdeelt verkeer en budget binnen de bestaande campagne: een deel met AI Max uit (controle), een deel met AI Max aan (test). Standaard zet de testarm zoektermmatching, tekstaanpassing en uitbreiding van de eind-URL aan. Tekstaanpassing en URL-uitbreiding kun je voor de testarm uitzetten.\n\nNa afloop kies je:\n- **Toepassen:** vanuit de experimententabel, automatisch bij gunstige resultaten, of later via de campagne-instellingen.\n- **Niet toepassen:** dan gaan de AI Max-instellingen terug naar hoe ze waren.\n\nOmdat het verkeer in dezelfde campagne blijft, is de leerperiode volgens Google meestal korter dan bij een custom experiment.\n\nKijk tijdens de test vooral in het zoektermenrapport en naar de getoonde teksten. Daar zit precies de zorg van de klant.",
+  "kernpunt": "Zet een nieuwe automatische functie eerst aan in een experiment binnen de campagne, niet meteen overal.",
+  "toepassing": "Kijk vandaag bij één webshopklant in Aanbevelingen of er een AI Max- of andere nieuwe functie wordt voorgesteld. Noteer welke campagne genoeg conversies heeft om die eerlijk te testen.",
+  "bron": {
+    "titel": "About AI Max experiments - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/16450159"
+  }
+}

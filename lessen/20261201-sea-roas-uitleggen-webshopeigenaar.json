@@ -1,0 +1,42 @@
+{
+  "id": "20261201-sea-roas-uitleggen-webshopeigenaar",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Resultaten uitleggen zonder jargon",
+  "matrix": ["sea:8.1.1"],
+  "cel": "ecom",
+  "titel": "'ROAS 420%, dus ik verdien vier keer mijn geld terug?'",
+  "intro": "De eigenaar van een webshop in keukengerei leest in je rapport 'ROAS 420%'. Hij belt: 'Dus ik verdien vier keer mijn advertentiegeld terug? Dan kan het budget toch verdubbelen?' Zijn brutomarge is gemiddeld 30%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitleg geef je hem?",
+    "opties": [
+      "'Elke euro advertentie levert €4,20 omzet op; na inkoop blijft ongeveer €1,26 over, dus net iets meer dan die euro.'",
+      "'U verdient €4,20 winst per euro advertentie, dus verdubbelen levert dubbel zoveel winst op zolang de ROAS gelijk blijft.'",
+      "'Uw ROAS is 420%, dat is boven de benchmark van 400%, dus de campagnes doen het goed en u kunt veilig opschalen.'",
+      "'Voor elke euro advertentie krijgt u 4,2 nieuwe klanten binnen; hoeveel die waard zijn, zien we pas na een jaar.'"
+    ],
+    "juist": 0
+  },
+  "kern": "ROAS is omzet per euro advertentie, geen winst. Met 30% marge blijft er van €4,20 omzet ongeveer €1,26 over: net genoeg om de euro terug te verdienen.",
+  "afleiders": [
+    "",
+    "**€4,20 winst:** ROAS rekent met omzet, niet met winst. En bij verdubbelen blijft de ROAS meestal niet gelijk.",
+    "**Boven de benchmark:** een algemene benchmark zegt niets over de marge van deze webshop. En het antwoord bestaat weer uit vakjargon.",
+    "**4,2 klanten:** ROAS telt omzet, geen aantal klanten. Dit klinkt eenvoudig, maar het klopt gewoon niet."
+  ],
+  "kort": "Denk aan een marktkoopman die €420 in de kassa heeft na €100 standgeld. Dat voelt als een goede dag. Maar hij betaalde ook €294 voor zijn groente. Wat overblijft is €126, net iets meer dan het standgeld. Omzet is wat er in de kassa zit, winst is wat je mee naar huis neemt.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "omzet gedeeld door advertentiekosten, maal 100%. 420% betekent €4,20 omzet per euro advertentie." },
+    { "term": "Brutomarge", "uitleg": "het deel van de verkoopprijs dat overblijft na de inkoop van het product." },
+    { "term": "Break-even-ROAS", "uitleg": "de ROAS waarbij de brutowinst precies de advertentiekosten dekt." }
+  ],
+  "uitleg": "Google definieert ROAS als conversiewaarde gedeeld door advertentiekosten, maal 100%. €5 omzet op €1 advertentie is 500%.\n\nZo leg je het uit zonder jargon:\n- **Zeg 'omzet per euro'**, niet 'ROAS'.\n- **Reken door naar wat overblijft** met de marge van de klant: omzet × marge = brutowinst.\n- **Break-even:** bij 30% marge is dat 1 / 0,30 ≈ 333%. Daaronder verliest de klant geld op de advertentie, nog vóór kosten zoals verzending en personeel.\n\nBij een verzoek om te verdubbelen: extra budget gaat meestal naar duurdere of minder gerichte klikken. De ROAS van de extra euro's ligt dan lager dan 420%. Bespreek dus wat die extra euro's opleveren, niet het gemiddelde.",
+  "kernpunt": "Vertaal ROAS voor een klant altijd naar 'zoveel omzet per euro, waarvan zoveel overblijft'.",
+  "toepassing": "Vraag vandaag bij één webshopklant de gemiddelde brutomarge op en reken de break-even-ROAS uit.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637"
+  }
+}

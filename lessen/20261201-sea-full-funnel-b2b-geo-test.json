@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-full-funnel-b2b-geo-test",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Budgetverdeling over de funnel bij een lange salescyclus",
+  "matrix": ["sea:6.4.2"],
+  "cel": "leadgen",
+  "titel": "30% naar YouTube bij een salescyclus van negen maanden",
+  "intro": "Een B2B-leverancier van magazijnsoftware heeft een salescyclus van vier tot negen maanden. Nu gaat 95% van het budget naar zoekcampagnes, en het aantal leads stagneert. De klant wil 30% verschuiven naar YouTube en Demand Gen. Offertes komen binnen via sales en staan in het CRM. Het account richt alleen op Nederland.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe bepaal je of die verschuiving werkt?",
+    "opties": [
+      "Na een maand de leads uit Demand Gen naast die uit Search leggen, want het kanaal met de laagste kosten per lead krijgt het budget.",
+      "Een geo-test met regio's met en zonder advertenties, gemeten op offertes uit het CRM, met een looptijd die bij de cyclus past.",
+      "De ondersteunde conversies in Google Ads volgen, want die tellen alle leads waarbij Demand Gen ergens in de klantreis voorkwam.",
+      "De groei van merkzoekopdrachten na een week bekijken, want die reageren direct en bewijzen of het upperfunnel-budget rendeert."
+    ],
+    "juist": 1
+  },
+  "kern": "Upperfunnel bij een lange cyclus meet je aan het extra effect op wat de klant verdient. Een geo-test met CRM-data vergelijkt regio's met en zonder advertenties.",
+  "afleiders": [
+    "**Na een maand kosten per lead:** bij een cyclus van vier tot negen maanden is een maand te kort, en upperfunnel levert zelden direct leads. Zo stop je er altijd te vroeg mee.",
+    "",
+    "**Ondersteunde conversies:** die laten zien dat Demand Gen in de klantreis zat, niet dat de lead er zonder niet was gekomen. Dat is samenhang, geen bewijs.",
+    "**Merkzoekopdrachten na een week:** een goed signaal om te volgen, maar een week is te kort en het bewijst niet dat het budget rendeert."
+  ],
+  "kort": "Denk aan een boer die nieuwe mest wil testen. Hij strooit het niet over al zijn land, maar op de helft van zijn velden. Na de oogst vergelijkt hij. Pas dan weet hij of de mest iets toevoegt, en niet het weer. Een geo-test doet hetzelfde met regio's: een deel krijgt advertenties, een deel niet.",
+  "begrippen": [
+    { "term": "Geo-test", "uitleg": "een test waarbij sommige regio's advertenties krijgen en andere niet, om het verschil te meten." },
+    { "term": "Salescyclus", "uitleg": "de tijd tussen eerste contact en een getekend contract." },
+    { "term": "Ondersteunde conversie", "uitleg": "een conversie waarbij een campagne eerder in de klantreis voorkwam, maar niet de laatste klik was." },
+    { "term": "Upperfunnel", "uitleg": "campagnes voor mensen die het bedrijf nog niet kennen, zoals video op YouTube." }
+  ],
+  "uitleg": "Google biedt **Conversion Lift op basis van geografie**. Het land wordt verdeeld in vergelijkbare regio's met en zonder advertenties; het verschil in conversies is de lift. Voorwaarden:\n- De campagnes richten op één land.\n- Een campagne doet maar aan één studie tegelijk mee.\n- Offline conversies kunnen meetellen, samengevoegd op postcode of stad.\n- Toegang loopt via je Google-contactpersoon.\n\nBudgetadvies bij een lange cyclus:\n- **In fasen:** begin met minder dan 30% en schaal op als de lift er is.\n- **Tussensignalen:** merkzoekvolume, nieuwe bedrijven in het CRM, bezoek aan productpagina's.\n- **Eindoordeel:** offertes en omzet in het CRM, over een periode die de cyclus dekt.\n\nSpreek vooraf af welke tussensignalen tot doorgaan of stoppen leiden. Dan voorkom je dat de test halverwege sneuvelt op een leadcijfer.",
+  "kernpunt": "Beoordeel upperfunnel bij leadgen op extra offertes in het CRM, over een periode die de salescyclus dekt.",
+  "toepassing": "Vraag vandaag bij één B2B-klant hoe lang het gemiddeld duurt van eerste contact tot getekende offerte. Noteer dat als minimale testduur voor nieuwe kanalen.",
+  "bron": {
+    "titel": "Set up Conversion Lift based on geography - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14097193"
+  }
+}

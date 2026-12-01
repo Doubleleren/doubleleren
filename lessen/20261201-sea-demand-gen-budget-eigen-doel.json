@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-demand-gen-budget-eigen-doel",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Budget verdelen over de funnel",
+  "matrix": ["sea:6.4.2"],
+  "cel": "ecom",
+  "titel": "Demand Gen moet net zo'n ROAS halen als Shopping: klopt dat?",
+  "intro": "Een webshop in babyspullen geeft al het budget uit aan Shopping en de merkcampagne, met een ROAS van 650%. De groei is gestopt. De klant wil Demand Gen proberen op YouTube en Discover, maar zegt: 'Het moet dan wel net zo'n ROAS halen als Shopping, anders stoppen we na twee weken.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Een klein deel naar Demand Gen, met een eigen doel zoals nieuwe bezoekers en extra merkzoekopdrachten, plus een lift-meting.",
+      "Al het extra budget naar Shopping en de merkcampagne, want daar zit de hoogste ROAS en die zakt niet als er meer geld bij komt.",
+      "Een groot deel van het budget naar Demand Gen, en dat na twee weken op dezelfde ROAS als Shopping beoordelen, zoals de klant wil.",
+      "Demand Gen afraden, want campagnes op YouTube en Discover leveren een webshop nooit verkopen op en dienen alleen voor bekendheid."
+    ],
+    "juist": 0
+  },
+  "kern": "Upperfunnel vult de bovenkant van de trechter; dat zie je niet meteen terug in ROAS. Geef het een eigen, kleiner budget en een eigen maatstaf.",
+  "afleiders": [
+    "",
+    "**Alles naar Shopping:** daar is de groei juist gestopt. Extra budget in een campagne die al bijna iedereen bereikt, levert per euro meestal minder op, niet evenveel.",
+    "**Zelfde ROAS na twee weken:** mensen die je op YouTube voor het eerst zien, kopen vaak pas later via een zoekopdracht. Die waarde mis je zo.",
+    "**Nooit verkopen:** Demand Gen kan ook bieden op conversies en conversiewaarde. Het is breder inzetbaar dan alleen bekendheid."
+  ],
+  "kort": "Denk aan een bakker die alleen klanten bedient die al in de winkel staan. Hij verkoopt prima, maar er komen geen nieuwe mensen bij. Een bord aan de doorgaande weg verkoopt zelf geen brood, maar brengt later nieuwe klanten binnen. Upperfunnelcampagnes zijn dat bord: je beoordeelt ze op wie er binnenkomt, niet op wat het bord zelf verkoopt.",
+  "begrippen": [
+    { "term": "Bottom-, mid- en upperfunnel", "uitleg": "de fasen van de klantreis: kopen (bottom), vergelijken (mid) en voor het eerst kennismaken (upper)." },
+    { "term": "Demand Gen", "uitleg": "een Google Ads-campagnetype dat vraag creëert met beeld en video op YouTube, Discover en Gmail." },
+    { "term": "ROAS", "uitleg": "omzet per euro advertentiekosten, als percentage." },
+    { "term": "Lift-meting", "uitleg": "een test die meet wat advertenties extra opleveren, door te vergelijken met een groep die ze niet ziet." }
+  ],
+  "uitleg": "Google zet de campagnetypen zo neer: Search voor prestaties in Google Zoeken, Performance Max voor alle kanalen, en Demand Gen om vraag te creëren op visuele plekken zoals YouTube, Discover en Gmail.\n\nZo bouw je een budgetverdeling op:\n- **Bottom-funnel blijft de basis:** Shopping en merk houden het grootste deel.\n- **Een vaste proefruimte voor mid en upper:** begin klein, maar met genoeg budget om te leren, en spreek een looptijd van een paar maanden af.\n- **Eigen succescriteria:** nieuwe bezoekers, groei in merkzoekopdrachten, ondersteunde conversies.\n- **Meet het effect:** Google noemt brand lift, search lift en conversion lift om te bepalen of de uitgaven renderen.\n\nSchrijf de afspraak vooraf op. Dan gaat het gesprek na twee weken over de afgesproken maatstaf, niet alleen over ROAS.",
+  "kernpunt": "Beoordeel elke funnellaag op zijn eigen taak, en spreek die maatstaf af vóór je start.",
+  "toepassing": "Bekijk vandaag bij één webshopklant hoe het budget verdeeld is over Shopping, merk en overige campagnes. Schrijf per laag in één zin op aan welke maatstaf je hem zou meten.",
+  "bron": {
+    "titel": "About Demand Gen campaigns - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13695777"
+  }
+}

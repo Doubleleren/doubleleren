@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-custom-labels-marge",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Custom labels voor marge",
+  "matrix": ["sea:1.8.4"],
+  "cel": "ecom",
+  "titel": "Performance Max geeft alles aan laptops met 8% marge",
+  "intro": "Een webshop in elektronica heeft 4.000 producten in één Performance Max-campagne. Laptops hebben 8% marge, accessoires zoals kabels en hoesjes 45%. Google geeft het meeste budget aan laptops, omdat die veel omzet brengen. De klant wil meer sturen op winst.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je als eerste klaar in de productfeed?",
+    "opties": [
+      "Een custom label met margegroepen, zoals 'marge-hoog' en 'marge-laag', zodat je die groepen apart kunt rapporteren en bieden.",
+      "Het woord 'aanbieding' in de titels van accessoires, zodat Google en klanten die producten vaker opmerken en kiezen.",
+      "De margepercentages in de productbeschrijving zetten, zodat Google de winst per product leest en daar zelf op stuurt.",
+      "Laptops uit de feed halen, zodat het budget vanzelf naar accessoires gaat en de gemiddelde marge van de campagne stijgt."
+    ],
+    "juist": 0
+  },
+  "kern": "Een custom label groepeert producten op iets wat Google niet uit zichzelf weet, zoals marge. Daarna kun je per groep rapporteren, splitsen en bieden.",
+  "afleiders": [
+    "",
+    "**'Aanbieding' in de titel:** dat verandert niets aan hoe het budget verdeeld wordt. Merchant Center vraagt bovendien om geen promotietekst in titels.",
+    "**Marge in de beschrijving:** de beschrijving is zichtbaar voor klanten en is geen stuursignaal voor biedingen. Custom labels zien klanten juist niet.",
+    "**Laptops eruit:** dan verlies je alle laptopomzet, en de klanten die via een laptop ook accessoires kopen. Dat is weglaten, geen sturen."
+  ],
+  "kort": "Denk aan een magazijn waar alle dozen hetzelfde etiket hebben. De chef kan alleen 'meer van alles' bestellen. Plak je gekleurde stickers op de dozen met veel en weinig winst, dan kan hij per kleur kiezen. Een custom label is zo'n sticker: de klant ziet hem niet, maar jij kunt erop sturen.",
+  "begrippen": [
+    { "term": "Custom label", "uitleg": "een vrij veld in de productfeed waarmee je producten zelf in groepen indeelt; klanten zien het niet." },
+    { "term": "Productfeed", "uitleg": "het bestand met alle producten en hun gegevens dat de webshop aan Merchant Center levert." },
+    { "term": "Performance Max", "uitleg": "een campagnetype dat automatisch op alle Google-kanalen adverteert, ook met producten uit de feed." },
+    { "term": "Marge", "uitleg": "het deel van de verkoopprijs dat overblijft na de inkoop." }
+  ],
+  "uitleg": "Merchant Center heeft vijf custom labels: custom_label_0 tot en met custom_label_4. Je gebruikt ze om producten te groeperen voor filters, rapporten en biedingen in Performance Max, Shopping en Demand Gen.\n\nRegels:\n- Per label maximaal 1.000 unieke waarden in het hele account.\n- Elke waarde is 1 tot 100 tekens; per product één waarde per label.\n- Klanten zien de waarden niet.\n\nVoorbeelden van indelingen: marge, seizoen, opruiming of verkoopsnelheid.\n\nWat je daarna doet:\n- **Rapporteren** per margegroep.\n- **Splitsen** in aparte asset groups of campagnes, elk met een eigen doel-ROAS.\n\nHoud de waarden eenvoudig en vast. Gebruik groepen, geen exacte percentages: anders raak je de limiet en wordt rapporteren onoverzichtelijk.",
+  "kernpunt": "Wil je sturen op iets wat niet in de feed staat, zoals marge, zet het dan in een custom label.",
+  "toepassing": "Kijk vandaag in Merchant Center van één webshopklant welke custom labels gevuld zijn, en waarmee. Leeg? Vraag de klant om een eenvoudige indeling in drie margegroepen.",
+  "bron": {
+    "titel": "Custom label 0–4 [custom_label_0–4] - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/6324473"
+  }
+}

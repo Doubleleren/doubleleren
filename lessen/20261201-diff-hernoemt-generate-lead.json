@@ -1,0 +1,43 @@
+{
+  "id": "20261201-diff-hernoemt-generate-lead",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Werk van de agent controleren: de diff lezen op wat je niet vroeg",
+  "matrix": ["coderen-met-ai:3.3.1", "coderen-met-ai:3.3.4"],
+  "cel": "leadgen",
+  "titel": "Je vroeg om één nieuw formulierveld. De diff laat meer zien",
+  "intro": "Je vroeg Claude Code om op de offertepagina van een dakdekker een veld 'Gewenste startdatum' toe te voegen. Claude meldt: 'Klaar, het formulier werkt.' In de diff zie je het nieuwe veld. Je ziet ook dat het GA4-event generate_lead nu lead_submit heet, 'voor consistente naamgeving'. Het offerteformulier is de belangrijkste conversie in Google Ads.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Committen, want het formulier werkt en een duidelijkere eventnaam maakt de GA4-rapporten beter leesbaar.",
+      "De hernoeming terugdraaien, want die vroeg je niet en GA4 ziet een nieuwe naam als een ander event.",
+      "Committen en lead_submit meteen als key event markeren, want dan telt de nieuwe naam vanaf vandaag mee.",
+      "Committen en Claude de oude data laten hernoemen, want dan lopen de cijfers van voor en na gewoon door."
+    ],
+    "juist": 1
+  },
+  "kern": "Lees in een diff vooral wat je niet vroeg. Een andere eventnaam is voor GA4 een ander event, dus de aanvragen tellen niet meer mee als conversie.",
+  "afleiders": [
+    "**De naam is beter:** dat kan best. Maar de key event en de conversie in Google Ads wachten nog op generate_lead. Vanaf de commit lijkt het alsof er geen aanvragen meer binnenkomen.",
+    "",
+    "**Nieuwe naam markeren:** dan telt GA4 weer. Maar de conversie in Google Ads, het bieden en de rapporten hangen aan de oude naam. Dat is een beslissing met de klant, geen bijzaak van een formulierveld.",
+    "**Oude data hernoemen:** dat kan niet. Een wijziging aan events in GA4 geldt alleen voor nieuwe data. Je cijfers krijgen dus een breuk op de dag van de commit."
+  ],
+  "kort": "Vergelijk het met een schilder die je vraagt de voordeur te verven. Hij verft hem, en zet er voor de netheid ook een nieuw huisnummer op. Het ziet er mooi uit, maar de post komt niet meer aan. Daarom kijk je bij de oplevering niet alleen naar de deur, maar ook naar wat er verder anders is. Juist daar zitten de verrassingen.",
+  "begrippen": [
+    { "term": "Diff", "uitleg": "het overzicht van alle regels die in de code zijn toegevoegd, weggehaald of veranderd." },
+    { "term": "Event", "uitleg": "een actie die GA4 meet, met een naam, bijvoorbeeld generate_lead als iemand een formulier verstuurt." },
+    { "term": "Key event", "uitleg": "een event dat je in GA4 als belangrijk markeert. Google Ads kan het overnemen als conversie." },
+    { "term": "Committen", "uitleg": "de wijzigingen vastleggen in Git, met een bericht erbij." }
+  ],
+  "uitleg": "**Waarom dit gebeurt:** Claude ruimt soms op wat het onderweg tegenkomt, zoals een naam die het niet consistent vindt. Voor de code lijkt dat onschuldig. Voor de meting is het een breuk.\n\n**Zo lees je een diff snel:**\n- Leg hem naast je opdracht. Elke wijziging die je niet op je vraag kunt terugvoeren, is een vraag aan Claude.\n- Let extra op namen die buiten de code gebruikt worden: eventnamen, URL's, CSS-klassen waar GTM op reageert, kolomnamen van exports.\n- Was je er niet bij, lees dan meer, niet minder.\n\n**In GA4:** eventnamen zijn hoofdlettergevoelig en elke naam is een eigen event. Een hernoeming geldt bovendien niet voor oude data.\n\n**Voorkomen:** zet in je opdracht 'verander niets aan eventnamen of tracking', of zet die afspraak in de CLAUDE.md van het project.",
+  "kernpunt": "Lees bij elke diff eerst wat je niet vroeg. Raakt het een naam die buiten de code gebruikt wordt, draai het dan terug of overleg eerst.",
+  "toepassing": "Open vandaag de laatste commit die Claude voor je maakte. Zoek in de diff één wijziging die niet in je opdracht stond, en vraag Claude waarom die erin zit.",
+  "bron": {
+    "titel": "[GA4] Event naming rules | Analytics Help",
+    "url": "https://support.google.com/analytics/answer/13316687"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-producttitel-belangrijkste-eerst",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Producttitels optimaliseren op zoekgedrag",
+  "matrix": ["sea:1.8.3"],
+  "cel": "ecom",
+  "titel": "'Topkwaliteit voor elke tuinier!' als begin van een producttitel",
+  "intro": "Een webshop in tuingereedschap heeft titels als 'Topkwaliteit voor elke tuinier! Superdeal - Gardena accu heggenschaar 18V 50cm'. In Shopping blijft de CTR laag. Uit het zoektermenrapport blijkt dat mensen vooral zoeken op merk, producttype en accu, zoals 'gardena heggenschaar accu'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe herschrijf je deze titel het best?",
+    "opties": [
+      "'Gardena accu heggenschaar 18V, 50 cm zwaard, incl. accu en lader', zodat merk en kenmerken vooraan staan.",
+      "'Superdeal! Gardena heggenschaar', zodat de titel kort blijft en het woord 'Superdeal' meteen de aandacht trekt.",
+      "'Topkwaliteit Gardena accu heggenschaar 18V 50cm', zodat de reclame en het product samen in beeld komen.",
+      "'GARDENA ACCU HEGGENSCHAAR 18V 50CM', zodat de titel in hoofdletters opvalt tussen de andere producten."
+    ],
+    "juist": 0
+  },
+  "kern": "Mensen zien meestal alleen het begin van de titel. Zet daar waar ze op zoeken: merk, producttype en de kenmerken die de keuze bepalen.",
+  "afleiders": [
+    "",
+    "**Kort met 'Superdeal':** de titel mist dan de accu en de maat, waar mensen juist op zoeken. Google gebruikt de titel om het product aan zoekopdrachten te koppelen.",
+    "**Reclame vooraan:** 'Topkwaliteit' neemt de eerste woorden in, die het meest gelezen worden. Merchant Center vraagt ook om geen promotietekst in de titel.",
+    "**Hoofdletters:** het valt op, maar voegt geen informatie toe. Merchant Center vraagt om geen hoofdletters voor nadruk te gebruiken."
+  ],
+  "kort": "Denk aan een boekenkast in een winkel waar je alleen de ruggen ziet. Staat op de rug 'Spannend en meeslepend!', dan pak je het boek niet. Staan er de schrijver en de titel, dan vind je meteen wat je zocht. Een producttitel in Shopping is die rug: vaak wordt alleen het begin gelezen.",
+  "begrippen": [
+    { "term": "Producttitel", "uitleg": "het veld title in de productfeed; dit is de naam die in de Shopping-advertentie staat." },
+    { "term": "Zoekterm", "uitleg": "de woorden die iemand echt intypte voordat de advertentie verscheen." },
+    { "term": "CTR", "uitleg": "het deel van de mensen dat de advertentie zag en erop klikte." },
+    { "term": "Promotietekst", "uitleg": "reclamewoorden zoals 'superdeal' of 'gratis verzending' die niets over het product zelf zeggen." }
+  ],
+  "uitleg": "Volgens Merchant Center mag een titel 1 tot 150 tekens zijn, maar zien gebruikers meestal alleen de eerste 70 of minder, afhankelijk van het scherm. Google gebruikt de titel ook om het product aan zoekopdrachten te koppelen.\n\nZo bouw je een titel op:\n- **Vooraan:** merk (als dat onderscheidt), producttype en het kenmerk waarop gezocht wordt.\n- **Daarna:** maat, vermogen, kleur of variant.\n- **Gebruik de ruimte:** een langere titel met echte kenmerken mag, maar geen prijs, actie of verzendinfo.\n- **Varianten:** noem kleur of maat in de titel, zodat elke variant herkenbaar is.\n\nWerk vanuit data: de zoektermen in Google Ads laten zien met welke woorden mensen zoeken. Pas titels per productgroep aan en vergelijk de CTR voor en na.",
+  "kernpunt": "Begin een producttitel met de woorden waarop mensen zoeken, niet met reclame.",
+  "toepassing": "Open vandaag bij één webshopklant de tien producten met de meeste vertoningen in Shopping en controleer of merk en producttype in de eerste 70 tekens staan.",
+  "bron": {
+    "titel": "Title [title] and structured title [structured_title] - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/6324415"
+  }
+}

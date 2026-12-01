@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-leadinfo-zakelijke-webshop",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Leadinfo-data gebruiken om campagnes te beoordelen",
+  "matrix": ["sea:4.2.2"],
+  "cel": "ecom",
+  "titel": "Twee campagnes, gelijke kosten per bestelling, ander publiek",
+  "intro": "Een zakelijke webshop in kantoorartikelen wil grotere bedrijven als vaste klant. Leadinfo staat op de site en is gekoppeld aan Google Ads. Twee campagnes hebben dezelfde kosten per bestelling. Volgens Leadinfo brengt campagne A vooral eenmanszaken, en campagne B vooral bedrijven met meer dan 50 medewerkers in de doelbranches.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe gebruik je deze Leadinfo-data het best?",
+    "opties": [
+      "Campagne B zwaarder wegen en de zoektermen van B uitbreiden, want die trekt bedrijven die bij het ideale klantprofiel passen.",
+      "Campagne A en B gelijk behandelen, want ze hebben dezelfde kosten per bestelling en dat is wat in Google Ads uiteindelijk telt.",
+      "Campagne A zwaarder wegen, want eenmanszaken bestellen vaker en sneller en dat maakt de campagne op termijn waardevoller.",
+      "De Leadinfo-data niet gebruiken, want Leadinfo herkent alleen bedrijven en niet wie er een bestelling plaatste op de webshop."
+    ],
+    "juist": 0
+  },
+  "kern": "Leadinfo laat zien welk soort bedrijf via welke campagne en zoekterm kwam. Gelijke kosten per bestelling betekenen niet gelijke waarde als de klant grote vaste klanten wil.",
+  "afleiders": [
+    "",
+    "**Gelijk behandelen:** de kosten zijn gelijk, maar de klant wil grote vaste klanten. Een bestelling van een groot bedrijf is voor deze klant meer waard.",
+    "**Eenmanszaken zwaarder:** dat staat haaks op wat de klant wil. 'Vaker en sneller' is hier een aanname zonder data.",
+    "**Niet gebruiken:** juist het bedrijfstype per campagne is waardevol. Je hoeft niet te weten wie bestelde om te zien welk publiek een campagne trekt."
+  ],
+  "kort": "Denk aan een beurs waar twee standmedewerkers evenveel visitekaartjes ophalen. De een praat vooral met studenten, de ander met inkopers van grote bedrijven. Op papier scoren ze gelijk. Toch weet je wie je volgend jaar weer naar de beurs stuurt. Leadinfo laat je die visitekaartjes lezen.",
+  "begrippen": [
+    { "term": "Leadinfo", "uitleg": "een tool die herkent welke bedrijven je website bezoeken." },
+    { "term": "Ideaal klantprofiel", "uitleg": "een beschrijving van het soort bedrijf dat de beste klant is, bijvoorbeeld naar branche en grootte." },
+    { "term": "Zoekterm", "uitleg": "de woorden die iemand echt intypte voordat hij op je advertentie klikte." },
+    { "term": "Conversiewaarde", "uitleg": "de waarde die je aan een bestelling meegeeft, zodat de biedstrategie daarop kan sturen." }
+  ],
+  "uitleg": "Leadinfo herkent bedrijven die je website bezoeken, geen personen. Met de Google Ads-koppeling zie je per bezoek van een bedrijf de campagne, advertentiegroep, het zoekwoord en de zoekterm. Je koppelt het onder Settings > Integrations > Google Ads, met een Google-account met beheerrechten. Daarna worden de laatste 90 dagen gesynchroniseerd.\n\nZo zet je het in:\n- **Vergelijk campagnes** op het soort bedrijf: branche, grootte, en of het bij het ideale klantprofiel past.\n- **Lees de zoektermen** van bezoeken die passen. Daar zitten vaak nieuwe zoekwoorden.\n- **Sluit uit** wat structureel het verkeerde publiek trekt, zoals zoektermen met 'thuis' of 'particulier'.\n- **Geef waarde mee:** geef bestellingen van grote bedrijven een hogere conversiewaarde, zodat de biedstrategie daarop gaat sturen.",
+  "kernpunt": "Beoordeel een campagne niet alleen op kosten per bestelling, maar ook op het soort klant dat hij binnenbrengt.",
+  "toepassing": "Filter vandaag in Leadinfo de bezoekers van één campagne en tel hoeveel ervan bij het ideale klantprofiel van de klant passen.",
+  "bron": {
+    "titel": "Google Ads integration - Leadinfo Help",
+    "url": "https://help.leadinfo.com/en/google-ads-integration"
+  }
+}

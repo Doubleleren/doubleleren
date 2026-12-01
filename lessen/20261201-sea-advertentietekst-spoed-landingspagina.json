@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-advertentietekst-spoed-landingspagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Advertentietekst laten aansluiten op zoekintentie en landingspagina",
+  "matrix": ["sea:1.5.5"],
+  "cel": "leadgen",
+  "titel": "Iemand zoekt 'lekkage spoed', de advertentie biedt een offerte",
+  "intro": "Een loodgietersbedrijf heeft een advertentiegroep met zoekwoorden als 'loodgieter spoed' en 'lekkage nu verhelpen'. De advertentie zegt 'Vakkundige loodgieter - Vraag vrijblijvend een offerte aan' en linkt naar de homepage. De CTR is laag en bijna niemand belt. Er is ook een spoedpagina met het telefoonnummer bovenaan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verbeter je als eerste?",
+    "opties": [
+      "De koppen laten aansluiten op spoed, zoals 'Lekkage? Binnen 1 uur ter plaatse', en de advertentie naar de spoedpagina laten linken.",
+      "Meer zoekwoorden toevoegen aan de advertentiegroep, zoals 'loodgieter offerte', zodat de huidige tekst bij meer zoekopdrachten past.",
+      "Het bod in de advertentiegroep flink verhogen, zodat de advertentie hoger komt te staan en meer mensen de offerte-tekst zien.",
+      "Alle koppen over de offerte vastzetten op positie 1, zodat Google die boodschap altijd toont en de tekst niet versnipperd raakt."
+    ],
+    "juist": 0
+  },
+  "kern": "Wie 'spoed' zoekt, wil horen dat er snel iemand komt, en wil meteen kunnen bellen. Tekst en landingspagina moeten die belofte samen waarmaken.",
+  "afleiders": [
+    "",
+    "**Meer zoekwoorden:** dan pas je de zoekers aan op de tekst, in plaats van andersom. De spoedzoekers blijven dezelfde tekst zien.",
+    "**Hoger bod:** een hogere positie laat meer mensen de verkeerde boodschap zien. Dat maakt de klik duurder, niet beter.",
+    "**Alles vastzetten:** Google raadt vastzetten voor de meeste adverteerders af, en het kan de advertentiesterkte verlagen. Bovendien past de offerteboodschap nog steeds niet bij spoed."
+  ],
+  "kort": "Denk aan iemand met een overstroomde keuken die een bord ziet: 'Offertes voor nieuwe badkamers'. Hij loopt door, ook al kan dat bedrijf hem prima helpen. Mensen klikken op wat hun probleem van dit moment benoemt. En na de klik moeten ze precies vinden wat de advertentie beloofde, anders haken ze alsnog af.",
+  "begrippen": [
+    { "term": "Zoekintentie", "uitleg": "wat iemand met een zoekopdracht eigenlijk wil bereiken, zoals nu hulp krijgen of prijzen vergelijken." },
+    { "term": "CTR", "uitleg": "het deel van de mensen dat de advertentie zag en erop klikte." },
+    { "term": "Landingspagina", "uitleg": "de pagina waar je na een klik op de advertentie terechtkomt." },
+    { "term": "Vastzetten (pinnen)", "uitleg": "een kop of beschrijving vast op één plek in de advertentie zetten, zodat Google die niet meer wisselt." }
+  ],
+  "uitleg": "Google raadt bij responsive search ads aan om minstens één zoekwoord in de koppen te zetten en de eerste drie koppen zo te schrijven dat ze samen kloppen. Koppen worden in wisselende volgorde getoond, dus elke kop moet ook los te lezen zijn.\n\nSpoed vraagt een andere boodschap dan een offerte:\n- **Advertentie:** snelheid, bereikbaarheid en een bel-actie. Beloof alleen wat het bedrijf echt waarmaakt, zoals 'binnen 1 uur'.\n- **Assets:** een oproepasset, zodat mensen direct vanuit de advertentie kunnen bellen.\n- **Landingspagina:** de spoedpagina met het nummer bovenaan, niet de homepage.\n\nOverweeg een aparte advertentiegroep per intentie: spoed en geplande klussen vragen elk een eigen tekst en pagina. Dat helpt ook de kwaliteitsscore, die advertentierelevantie en de ervaring met de landingspagina meeweegt.",
+  "kernpunt": "Lees het zoekwoord, dan de advertentie, dan de pagina: vertellen ze alle drie hetzelfde verhaal?",
+  "toepassing": "Kies vandaag bij één leadgenklant de advertentiegroep met de meeste klikken. Lees de vijf grootste zoektermen en controleer of de eerste kop en de landingspagina daar echt op antwoorden.",
+  "bron": {
+    "titel": "About responsive search ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7684791"
+  }
+}

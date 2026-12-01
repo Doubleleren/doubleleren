@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-uet-consent-mode-asc-d",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "UET Consent Mode controleren",
+  "matrix": ["sea:2.4.3"],
+  "cel": "leadgen",
+  "titel": "Microsoft Ads ziet ineens minder aanvragen, het CRM niet",
+  "intro": "Een makelaarskantoor adverteert in Microsoft Ads. Sinds kort ziet het daar veel minder conversies, terwijl het aantal aanvragen in het CRM gelijk blijft. De cookiebanner werkt en de Google-tags krijgen na akkoord netjes 'granted'. Een collega opent het netwerkverkeer en ziet bij elk verzoek naar bat.bing.com de waarde asc=D, ook na akkoord.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "De UET-tag krijgt na akkoord geen update naar ad_storage 'granted', dus Microsoft ziet de bezoeker als 'geen toestemming'.",
+      "De UET-tag laadt te laat op de pagina, dus Microsoft mist de eerste klik en telt alleen bezoekers die een tweede pagina openen.",
+      "De cookiebanner stuurt te veel signalen tegelijk, dus Microsoft weigert alle verzoeken en zet ze automatisch op asc=D.",
+      "Het account staat nog op Google Consent Mode, dus Microsoft moet eerst handmatig worden overgezet naar TCF in de instellingen."
+    ],
+    "juist": 0
+  },
+  "kern": "asc=D betekent dat UET 'geen toestemming' ontvangt. Blijft dat zo na akkoord, dan komt de update naar ad_storage 'granted' niet aan bij de UET-tag.",
+  "afleiders": [
+    "",
+    "**Tag laadt te laat:** dat kan losse metingen kosten, maar verklaart niet dat elk verzoek asc=D heeft. Dat wijst op het toestemmingssignaal.",
+    "**Te veel signalen:** Microsoft kijkt alleen naar ad_storage. Extra signalen voor Google zetten verzoeken niet op 'geweigerd'.",
+    "**Overzetten naar TCF:** TCF is een andere manier om toestemming door te geven, geen verplichte stap. UET Consent Mode werkt prima, als de update aankomt."
+  ],
+  "kort": "Denk aan een hotel waar de receptie hoort dat een gast een extra kussen wil, maar het briefje nooit bij de huishouding komt. De gast vroeg het wel, maar op de kamer verandert niets. Zo gaat het hier ook: de bezoeker geeft toestemming, maar de UET-tag hoort het niet. Dan blijft Microsoft meten alsof er geen toestemming is.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website, die bezoeken en conversies doorgeeft." },
+    { "term": "UET Consent Mode", "uitleg": "de manier waarop de UET-tag hoort of een bezoeker toestemming gaf voor advertentiecookies." },
+    { "term": "ad_storage", "uitleg": "het toestemmingssignaal voor advertentiecookies; 'granted' is wel, 'denied' is geen toestemming." },
+    { "term": "asc=D / asc=G", "uitleg": "de waarde in elk verzoek naar Microsoft: D is geen toestemming, G is wel toestemming." }
+  ],
+  "uitleg": "Microsoft gebruikt één toestemmingssignaal: **ad_storage**. Voor bezoekers uit de EER, het VK en Zwitserland geldt standaard 'denied'. Je moet na akkoord dus zelf 'granted' doorgeven.\n\nIn de verzoeken naar Microsoft zie je dat terug:\n- **asc=D:** geen toestemming. Het klik-ID wordt niet opgeslagen, dus een conversie is niet aan de advertentieklik te koppelen.\n- **asc=G:** toestemming. Zo hoort het na akkoord.\n\nControleren:\n- **Netwerktab:** filter op 'bing' en kijk of asc na akkoord van D naar G gaat.\n- **Console:** in uetq.uetConfig.consent moet adStorageAllowed op true staan.\n- **GTM-voorbeeldmodus:** de standaardtag vuurt vóór de UET-tag, de updatetag na akkoord.\n\nGa er niet van uit dat Google Consent Mode UET vanzelf meeneemt. Sommige cookiebanners en GTM-sjablonen geven het signaal door, andere niet.",
+  "kernpunt": "Controleer na elke wijziging aan de cookiebanner of de UET-tag na akkoord van asc=D naar asc=G gaat.",
+  "toepassing": "Open vandaag de site van één leadgenklant met Microsoft Ads, geef akkoord in de banner en kijk in de netwerktab of de verzoeken naar bing asc=G tonen.",
+  "bron": {
+    "titel": "Microsoft Consent Mode. How to Configure it? - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/microsoft-consent-mode/"
+  }
+}

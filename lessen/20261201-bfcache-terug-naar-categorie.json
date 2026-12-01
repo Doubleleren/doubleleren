@@ -1,0 +1,43 @@
+{
+  "id": "20261201-bfcache-terug-naar-categorie",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Snelheid: terugnavigaties direct maken met de back/forward cache",
+  "matrix": ["5.2.3", "5.2.1"],
+  "cel": "ecom",
+  "titel": "Terug naar de categoriepagina duurt net zo lang als de eerste keer",
+  "intro": "Een kledingwebshop ziet in eigen snelheidsmetingen dat bezoekers vaak van een product terug naar de categoriepagina gaan. Die terugweg laadt op mobiel even traag als het eerste bezoek. Het platform stuurt op alle pagina's Cache-Control: no-store mee. Een oud A/B-testscript luistert naar het unload-event. De grootste afbeelding heeft al fetchpriority=high.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat levert voor die terugweg de meeste winst op?",
+    "opties": [
+      "De afbeeldingen op de categoriepagina vooraf laden met preload, want dan staan ze klaar zodra de bezoeker teruggaat.",
+      "De pagina geschikt maken voor de back/forward cache, want dan zet de browser haar bij teruggaan in één keer terug.",
+      "De categoriepagina vooraf laden met speculation rules, want dan rendert de browser haar al voordat iemand teruggaat.",
+      "De HTML een paar minuten in de HTTP-cache laten bewaren, want dan haalt de browser de pagina bij teruggaan niet opnieuw op."
+    ],
+    "juist": 1
+  },
+  "kern": "De back/forward cache bewaart de hele pagina in het geheugen, dus teruggaan gaat vrijwel direct. No-store en een unload-luisteraar kunnen een pagina daar buiten houden.",
+  "afleiders": [
+    "**Preload:** dat helpt bij het eerste bezoek. Maar bij teruggaan bouwt de browser nu de hele pagina opnieuw op, en een snellere afbeelding lost daar maar een klein deel van op.",
+    "",
+    "**Speculation rules:** die laden alvast een pagina waar de bezoeker waarschijnlijk naartoe klikt. Voor de terugknop is de back/forward cache juist de ingebouwde oplossing.",
+    "**HTTP-cache:** dan hoeft de HTML niet opnieuw van de server te komen. Maar de browser bouwt de pagina nog steeds opnieuw op, met scripts en opmaak. De back/forward cache slaat dat allemaal over."
+  ],
+  "kort": "Vergelijk het met een boek dat je even wegzet. Leg je het open neer, dan lees je meteen verder op dezelfde bladzijde. Zet je het terug in de kast, dan moet je het pakken, openslaan en je bladzijde zoeken. De back/forward cache legt de pagina open neer. Sommige instellingen dwingen de browser om het boek toch in de kast te zetten.",
+  "begrippen": [
+    { "term": "Back/forward cache (bfcache)", "uitleg": "een functie van de browser die een pagina in het geheugen bewaart, zodat terug- en vooruitgaan direct werkt." },
+    { "term": "Cache-Control: no-store", "uitleg": "een instructie aan de browser om de pagina nergens op te slaan." },
+    { "term": "unload-event", "uitleg": "een signaal in JavaScript dat afgaat als je een pagina verlaat. Chrome heeft het afgeschreven." },
+    { "term": "Speculation rules", "uitleg": "regels waarmee je de browser vraagt een volgende pagina alvast te laden voordat iemand erop klikt." }
+  ],
+  "uitleg": "**Waarom het telt**\nVolgens gebruiksdata van Chrome is op desktop 1 op de 10 navigaties een terug- of vooruitnavigatie, en op mobiel 1 op de 5.\n\n**Wat een pagina buiten de cache houdt** (web.dev)\n- **Cache-Control: no-store:** browsers zetten zulke pagina's van oudsher niet in de bfcache. Chrome werkt aan een privacyvriendelijke uitzondering, maar reken daar niet op. Laat het platform no-store alleen gebruiken waar dat echt nodig is.\n- **unload:** Chrome heeft dit event afgeschreven. Voeg nooit een unload-luisteraar toe; gebruik pagehide.\n\n**Testen**\nChrome DevTools > Application > Back/forward cache > Run Test. Redenen met het label 'Actionable' kan de developer oplossen. De NotRestoredReasons-API laat in het veld zien waarom pagina's niet terugkomen.\n\n**Meten**\nBij een herstel uit de bfcache meet je LCP als de tijd tussen het pageshow-event en het volgende frame: LCP en FCP zijn dan gelijk.",
+  "kernpunt": "Gaan bezoekers vaak heen en weer, test dan eerst of de pagina uit de back/forward cache terugkomt, voordat je aan afbeeldingen gaat schaven.",
+  "toepassing": "Open vandaag een categoriepagina van een webshopklant in Chrome, ga naar DevTools > Application > Back/forward cache en klik op Run Test. Noteer de redenen met het label 'Actionable'.",
+  "bron": {
+    "titel": "Back/forward cache | web.dev",
+    "url": "https://web.dev/articles/bfcache"
+  }
+}

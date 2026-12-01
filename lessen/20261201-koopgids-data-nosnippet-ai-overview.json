@@ -1,0 +1,43 @@
+{
+  "id": "20261201-koopgids-data-nosnippet-ai-overview",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Citeerbaar voor AI: afgeschermde tekst (data-nosnippet) kan geen bron zijn",
+  "matrix": ["12.1.4"],
+  "cel": "ecom",
+  "titel": "Koopgids op plek 2, maar de AI Overview noemt alleen concurrenten",
+  "intro": "Een webshop in e-bikes heeft een koopgids over actieradius. Elke tussenkop is een vraag met een kort antwoord. De actieradius per accu staat in een tabel, die de developer vorig jaar in een div met data-nosnippet zette, 'tegen kopieerwerk'. Er is geen FAQ-markup en geen llms.txt. Voor 'e-bike actieradius 500 Wh' staat de gids op plek 2, maar de AI Overview noemt alleen concurrenten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing geeft de gids de meeste kans om als bron genoemd te worden?",
+    "opties": [
+      "FAQPage-markup toevoegen aan de vragen, want AI Overviews halen hun antwoorden bij voorkeur uit gemarkeerde vraag-en-antwoordblokken.",
+      "Een llms.txt met een samenvatting van de gids plaatsen, want Google leest dat bestand om te bepalen welke bron het AI-antwoord krijgt.",
+      "Het data-nosnippet rond de tabel weghalen, want Google mag tekst in zo'n blok ook niet gebruiken als bron voor AI Overviews en AI Mode.",
+      "De gids opknippen in losse pagina's per accugrootte, want AI Overviews citeren liever korte pagina's die maar één vraag beantwoorden."
+    ],
+    "juist": 2
+  },
+  "kern": "De cijfers waar de zoeker om vraagt, staan precies in het afgeschermde blok. Wat Google niet als snippet mag tonen, kan ook geen onderbouwing van een AI-antwoord zijn.",
+  "afleiders": [
+    "**FAQPage-markup:** markup voelt als een duidelijk signaal. Maar Google zegt dat AI-zoekfuncties geen speciale markup nodig hebben, en het FAQ-resultaat zelf toont Google sinds mei 2026 niet meer.",
+    "**llms.txt:** het bestand is bedoeld voor taalmodellen, dus het lijkt logisch. Maar Google Search negeert llms.txt en gebruikt het niet om bronnen te kiezen.",
+    "",
+    "**Opknippen:** korte pagina's lijken makkelijker te citeren. Maar Google zegt dat het meerdere onderwerpen op één pagina aankan en zelf het relevante stuk vindt."
+  ],
+  "kort": "Stel: je hangt in de etalage een bordje 'niet overnemen' bij je prijslijst. Een journalist die een artikel schrijft, mag die prijzen dan niet noemen, hoe goed ze ook zijn. Een AI-antwoord van Google volgt dezelfde regels als het stukje tekst onder een gewoon zoekresultaat. Wat je daar afschermt, kan dus nooit de onderbouwing van een AI-antwoord zijn. Kopiëren houdt het bordje bovendien niet tegen: het is alleen een afspraak met Google.",
+  "begrippen": [
+    { "term": "data-nosnippet", "uitleg": "een HTML-attribuut waarmee je een stuk tekst uitsluit van snippets in Google, ook in AI-antwoorden." },
+    { "term": "Snippet", "uitleg": "het stukje tekst uit je pagina dat Google bij een zoekresultaat toont." },
+    { "term": "AI Overview", "uitleg": "een samenvatting die Google met AI boven de zoekresultaten zet, met links naar de pagina's die het antwoord onderbouwen." },
+    { "term": "llms.txt", "uitleg": "een tekstbestand met een samenvatting van een site voor taalmodellen. Google Search gebruikt het niet." }
+  ],
+  "uitleg": "**Wat Google zegt**\n- Alleen pagina's die geïndexeerd zijn en met een snippet getoond mogen worden, kunnen als ondersteunende link in AI-functies verschijnen.\n- Met nosnippet, data-nosnippet en max-snippet bepaal je welke tekst in Search mag verschijnen, ook in AI-functies. Nosnippet en max-snippet beperken ook wat als directe input voor AI Overviews en AI Mode mag dienen.\n- Belangrijke informatie hoort in tekst te staan.\n- Data-nosnippet werkt op span-, div- en section-elementen. Structured data binnen zo'n blok blijft wel bruikbaar.\n\n**Afwegen**\nWil een klant toch iets afschermen, houd het blok dan zo klein mogelijk en nooit rond de antwoorden waar zoekers om vragen.\n\n**Daarna**\nControleer met de URL-inspectie of Google de nieuwe versie gezien heeft. Kijk na een paar weken in het rapport over generatieve AI in Search Console of de gids vaker verschijnt. Een plek in het AI-antwoord blijft een kans, geen garantie.",
+  "kernpunt": "Wordt een goede pagina niet geciteerd, zoek dan eerst naar snippet-beperkingen voordat je aan tekst of markup gaat sleutelen.",
+  "toepassing": "Zoek vandaag in de broncode van de drie belangrijkste koopgidsen van een webshopklant op 'nosnippet' en 'max-snippet', en noteer welke blokken zijn afgeschermd.",
+  "bron": {
+    "titel": "Attribution and factuality in Search generative AI features | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
+  }
+}

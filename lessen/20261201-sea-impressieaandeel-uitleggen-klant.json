@@ -1,0 +1,43 @@
+{
+  "id": "20261201-sea-impressieaandeel-uitleggen-klant",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Resultaten uitleggen zonder jargon",
+  "matrix": ["sea:8.1.1"],
+  "cel": "leadgen",
+  "titel": "'Zoek-IS 41%': hoe zeg je dat tegen een advocaat?",
+  "intro": "Een advocatenkantoor voor arbeidsrecht vraagt waarom er minder aanvragen binnenkomen dan bij de concurrent. In je rapport staat: 'Zoek-IS 41%, verloren IS (rang) 38%, verloren IS (budget) 21%'. De eigenaar heeft geen idee wat dat betekent en wil een antwoord in gewone taal.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke zin leg je het best voor aan de eigenaar?",
+    "opties": [
+      "'Uw zoek-IS is 41%; door rang verliest u 38% en door budget 21%, dus vooral de Ad Rank en de kwaliteit moeten omhoog.'",
+      "'Van elke 10 zoekopdrachten naar uw diensten staat u er bij 4; meestal was uw advertentie dan niet sterk genoeg.'",
+      "'Uw advertentie wordt aan 41% van de mensen getoond, dus bijna 6 op de 10 mensen in uw regio ziet u nooit in Google.'",
+      "'U heeft te weinig budget, want u staat bij maar 41% van de zoekopdrachten; met dubbel budget staat u er bij 82%.'"
+    ],
+    "juist": 1
+  },
+  "kern": "Vertaal een percentage naar iets wat de klant kan tellen, en noem de belangrijkste oorzaak. Dan snapt de klant waar het probleem zit.",
+  "afleiders": [
+    "**Met de vaktermen:** de cijfers kloppen, maar zoek-IS en Ad Rank zeggen de eigenaar niets. Hij knikt en weet daarna nog steeds niet wat er mis is.",
+    "",
+    "**41% van de mensen:** impressieaandeel telt zoekopdrachten, geen mensen. Eén persoon kan vaak zoeken, dus 'ziet u nooit' klopt niet.",
+    "**Te weinig budget:** het grootste verlies komt juist door rang (38%), niet door budget (21%). En dubbel budget verdubbelt het aandeel niet vanzelf."
+  ],
+  "kort": "Denk aan een winkelier die vraagt hoe vaak zijn folder in de bus valt. 'Uw distributiedekking is 41%' zegt hem niets. 'In 4 van de 10 straten valt hij in de bus' wel. Een klant onthoudt een beeld dat hij kan tellen, plus één reden. Hoe minder hij zelf moet vertalen, hoe eerder hij je advies volgt.",
+  "begrippen": [
+    { "term": "Impressieaandeel (IS)", "uitleg": "het deel van de keren dat je advertentie getoond werd, van alle keren dat dat had gekund." },
+    { "term": "Verloren IS (rang)", "uitleg": "het deel dat je misliep omdat je bod of de kwaliteit van advertentie en pagina te laag was." },
+    { "term": "Verloren IS (budget)", "uitleg": "het deel dat je misliep omdat het dagbudget op was." },
+    { "term": "Ad Rank", "uitleg": "de score die bepaalt of en waar je advertentie verschijnt; bod en kwaliteit tellen mee." }
+  ],
+  "uitleg": "Impressieaandeel is het aantal vertoningen gedeeld door het aantal vertoningen dat je had kunnen krijgen. Google schat dat laatste op basis van onder meer targeting, goedkeuring en kwaliteit.\n\nZo vertaal je het voor een klant:\n- **Maak het telbaar:** '4 van de 10' in plaats van '41%'.\n- **Eén oorzaak tegelijk:** noem de grootste. Hier is dat rang: het bod of de kwaliteit van advertentie en landingspagina is te laag.\n- **Koppel er een keuze aan:** 'We kunnen advertentie en pagina verbeteren, of hoger bieden. Het eerste kost geen extra budget.'\n- **Beloof niets lineairs:** meer budget of een hoger bod geeft niet in dezelfde verhouding meer vertoningen.\n\nToets je zin zo: kan de klant hem na één keer lezen aan zijn compagnon uitleggen?",
+  "kernpunt": "Geef een klant cijfers als 'zoveel van de tien', met één oorzaak en één keuze erbij.",
+  "toepassing": "Pak het laatste rapport van één leadgenklant en herschrijf vandaag één zin vol vaktermen naar 'zoveel van de 10'-taal.",
+  "bron": {
+    "titel": "About impression share - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2497703"
+  }
+}
