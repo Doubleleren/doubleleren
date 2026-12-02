@@ -1,0 +1,42 @@
+{
+  "id": "20261202-sea-vertoningsaandeel-budget-verschuiven",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Kansen zien in het vertoningsaandeel",
+  "matrix": ["sea:1.9.4"],
+  "cel": "ecom",
+  "titel": "Twee campagnes, één budget: waar ligt de groeikans?",
+  "intro": "Een webshop in koffiebonen heeft twee zoekcampagnes, elk met €40 per dag. Campagne A (eigen merk koffie) haalt een ROAS van 900%, maar verliest 45% van de vertoningen door budget. Campagne B (losse koffieaccessoires) haalt een ROAS van 180% en verliest 0% door budget. De klant wil geen euro extra uitgeven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke actie benut de kans het best?",
+    "opties": [
+      "Budget van B naar A verschuiven, omdat A nu vaak niet verschijnt terwijl elke euro daar veel meer omzet oplevert.",
+      "Het bod in A verhogen, omdat een hogere plek meer klikken oplevert en het budget dan vanzelf beter wordt besteed.",
+      "Beide campagnes samenvoegen tot één campagne, omdat Google het budget dan vanzelf naar de beste zoekwoorden stuurt.",
+      "Campagne B pauzeren, omdat een ROAS van 180% verlies is en het geld daar dus beter helemaal niet uitgegeven wordt."
+    ],
+    "juist": 0
+  },
+  "kern": "A mist bijna de helft van de vertoningen omdat het geld op is, terwijl elke euro daar vijf keer zoveel opbrengt. Geld uit B halen geeft meer omzet voor hetzelfde budget.",
+  "afleiders": [
+    "",
+    "**Bod verhogen:** A is al door het budget heen. Een hoger bod maakt elke klik duurder, waardoor het geld nog eerder op is.",
+    "**Samenvoegen:** dan verdwijnt het zicht op welke productgroep goed rendeert. Je verliest de controle die je nu juist nodig hebt.",
+    "**B pauzeren:** of 180% verlies is, hangt af van de marge. Dat weet je hier niet. Eerst verschuiven, dan pas beoordelen of B nog nodig is."
+  ],
+  "kort": "Denk aan een marktkraam met twee tafels. Bij de ene tafel staat een rij, maar om twaalf uur is de voorraad op. Bij de andere tafel loopt het rustig en blijft er spul over. Je zet dan meer voorraad op de drukke tafel, niet meer verkopers bij de rij. Het vertoningsaandeel laat zien waar de rij staat.",
+  "begrippen": [
+    { "term": "Vertoningsaandeel", "uitleg": "hoe vaak je advertentie verscheen, gedeeld door hoe vaak hij had kunnen verschijnen." },
+    { "term": "Verloren door budget", "uitleg": "het deel van de keren dat je advertentie niet verscheen omdat het dagbudget op was." },
+    { "term": "ROAS", "uitleg": "omzet uit advertenties gedeeld door de advertentiekosten, vaak in procenten. 900% betekent €9 omzet per €1 kosten." }
+  ],
+  "uitleg": "Het vertoningsaandeel laat zien of je meer mensen kunt bereiken met een hoger bod of budget. Google splitst het verlies in twee oorzaken:\n- **Verloren door budget:** het geld was op.\n- **Verloren door rangschikking:** je advertentierang was te laag (bod of kwaliteit).\n\n**Zo zoek je kansen:**\n- Zet beide kolommen aan op campagneniveau.\n- Zoek campagnes met een hoog verlies door budget én een rendement boven het doel. Daar levert extra geld het meest op.\n- Zoek campagnes zonder verlies door budget én een laag rendement. Daar kan geld vandaan komen.\n\n**Let op:** extra budget levert niet altijd hetzelfde rendement op. De eerste extra klikken zijn vaak goedkoper dan de laatste. Verschuif in stappen en kijk na een week of de ROAS van A op peil blijft. Met een gedeeld budget of een portfoliostrategie kun je dit later automatiseren.",
+  "kernpunt": "Heeft een campagne met een hoog rendement verlies door budget, haal dan eerst geld weg bij campagnes die niets verliezen en minder opleveren.",
+  "toepassing": "Zet vandaag bij één webshopklant de kolom 'Zoeken: vertoningsaandeel verloren (budget)' aan en zet de campagnes met verlies naast hun ROAS.",
+  "bron": {
+    "titel": "About impression share - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2497703"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261202-push-geweigerd-eerst-binnenhalen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Pull en push: een geweigerde push oplossen",
+  "matrix": ["coderen-met-ai:2.2.3"],
+  "cel": "leadgen",
+  "titel": "GitHub weigert je push van het leadrapport. Wat doe je?",
+  "intro": "Jij en een collega werken allebei aan de branch 'leadrapport' van een installatiebedrijf. Je laat Claude Code je wijziging committen en pushen. De push mislukt. In de terminal staat: '! [rejected] leadrapport -> leadrapport (non-fast-forward)'. Gisteren lukte pushen nog gewoon.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je Claude doen?",
+    "opties": [
+      "Opnieuw inloggen bij GitHub, want na een paar uur vervalt je toegang en dan weigert GitHub elke push.",
+      "Geforceerd pushen, want jouw versie is de nieuwste en zo staat je werk in elk geval veilig op GitHub.",
+      "Eerst de wijzigingen van GitHub binnenhalen, want op de branch staat werk dat jij lokaal nog niet hebt.",
+      "Een nieuwe repository aanmaken, want deze is beschadigd en daarom neemt GitHub geen nieuwe commits aan."
+    ],
+    "juist": 2
+  },
+  "kern": "Je collega pushte al eerder naar dezelfde branch. Haal dat werk eerst binnen met git pull, voeg het samen met het jouwe en push dan opnieuw.",
+  "afleiders": [
+    "**Opnieuw inloggen:** een melding in rood voelt als een toegangsprobleem. Maar dan zou GitHub om je inlog vragen of 'permission denied' melden. Hier staat dat de geschiedenis niet aansluit.",
+    "**Geforceerd pushen:** dat lijkt de snelste weg. Maar dan overschrijf je de commits van je collega op GitHub. Zijn werk is dan van de branch verdwenen.",
+    "",
+    "**Nieuwe repository:** het voelt alsof er iets kapot is. Maar er is niets mis. GitHub beschermt juist het werk dat er al staat."
+  ],
+  "kort": "Vergelijk het met een gedeeld document op papier. Je collega heeft er vanochtend een bladzijde aan toegevoegd. Jij komt met jouw versie van gisteren en wilt die terugleggen. Dan zou zijn bladzijde verdwijnen. Dus eerst pak je zijn versie erbij, voeg je jouw stuk toe en leg je het geheel terug.",
+  "begrippen": [
+    { "term": "Push", "uitleg": "je commits van je eigen laptop naar GitHub sturen." },
+    { "term": "Pull", "uitleg": "de nieuwste commits van GitHub binnenhalen en samenvoegen met wat je lokaal hebt." },
+    { "term": "Branch", "uitleg": "een aparte werklijn in een repository, waarop je wijzigingen maakt zonder de hoofdversie te raken." }
+  ],
+  "uitleg": "**Wat GitHub zegt:** een push wordt geweigerd als iemand anders al naar dezelfde branch heeft gepusht. Je lost het op door die wijzigingen op te halen en samen te voegen. Het commando git pull doet beide stappen tegelijk.\n\n**Wat er daarna kan gebeuren:**\n- Raakten jullie andere regels, dan voegt Git alles vanzelf samen. Je pusht opnieuw en klaar.\n- Pasten jullie dezelfde regels aan, dan krijg je een mergeconflict. Dan kies je per plek welke versie blijft. Vraag Claude om beide versies naast elkaar te laten zien.\n\n**Waarom geen force-push:** die schrijft de geschiedenis op GitHub over. Op een gedeelde branch kan dat werk van een ander wissen. In veel teams is het op main en staging zelfs geblokkeerd.\n\n**Voorkomen:** begin elke werksessie met git pull. Dan werk je vanaf de nieuwste versie.",
+  "kernpunt": "Weigert GitHub je push, haal dan eerst binnen wat er al staat. Forceer nooit op een branch die je deelt.",
+  "toepassing": "Vraag vandaag bij het openen van een gedeeld project Claude Code eerst om 'haal de nieuwste versie binnen en vertel wat er veranderd is', voordat je begint.",
+  "bron": {
+    "titel": "Dealing with non-fast-forward errors - GitHub Docs",
+    "url": "https://docs.github.com/en/get-started/using-git/dealing-with-non-fast-forward-errors"
+  }
+}

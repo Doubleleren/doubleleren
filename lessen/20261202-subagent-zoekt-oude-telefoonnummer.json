@@ -1,0 +1,41 @@
+{
+  "id": "20261202-subagent-zoekt-oude-telefoonnummer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een subagent inzetten om je hoofdsessie schoon te houden",
+  "matrix": ["coderen-met-ai:4.3.1"],
+  "cel": "leadgen",
+  "titel": "Midden in je klus: op welke 70 pagina's staat het oude nummer?",
+  "intro": "Je werkt al een uur met Claude Code aan een script voor de vestigingspagina's van een schoonmaakbedrijf. Het gaat goed en Claude weet precies wat je wilt. Dan belt de klant: het oude telefoonnummer staat nog op sommige van de 70 vestigingspagina's in de map. Je wilt weten welke, en daarna verder met je script.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe laat je Claude dat uitzoeken?",
+    "opties": [
+      "Eerst /clear typen en dan laten zoeken, zodat Claude met een lege sessie sneller door alle pagina's heen gaat.",
+      "Claude alle 70 pagina's in dit gesprek laten openen, zodat hij ze straks bij het script ook nog paraat heeft.",
+      "Een subagent laten zoeken die alleen de lijst met pagina's teruggeeft, zodat al die inhoud buiten je gesprek blijft.",
+      "Een skill voor zoeken laten maken, zodat Claude de pagina's in een aparte sessie doorzoekt en daarna alles vergeet."
+    ],
+    "juist": 2
+  },
+  "kern": "Een subagent doet het zoekwerk in zijn eigen geheugen en geeft alleen het antwoord terug. Je gesprek over het script blijft overzichtelijk.",
+  "afleiders": [
+    "**/clear:** een lege sessie zoekt inderdaad vlot. Maar /clear wist ook alles wat Claude over je script wist. Dat uur werk moet je dan opnieuw uitleggen.",
+    "**Alles in dit gesprek:** het lijkt handig om alles bij de hand te hebben. Maar 70 pagina's vullen het geheugen van de sessie, en voor het script heb je ze niet nodig.",
+    "",
+    "**Skill:** een skill geeft instructies, maar hij draait in je eigen gesprek. Wat hij leest, komt dus gewoon in je sessie terecht."
+  ],
+  "kort": "Vergelijk het met een stagiair die je naar het archief stuurt. Hij bladert alle mappen door en komt terug met één briefje: 'Op deze twaalf pagina's.' Jij hoeft al die mappen niet zelf door te lezen. Zo blijft jouw bureau leeg voor het werk waar je mee bezig was.",
+  "begrippen": [
+    { "term": "Subagent", "uitleg": "een aparte hulp-Claude die een deeltaak doet in een eigen gesprek en alleen het resultaat teruggeeft." },
+    { "term": "Contextvenster", "uitleg": "alles wat Claude in één sessie tegelijk 'in gedachten' heeft: je berichten, gelezen bestanden en uitvoer." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** gebruik een subagent als een zijtaak je gesprek zou overspoelen met zoekresultaten, logs of bestanden die je daarna niet meer nodig hebt. De subagent werkt in zijn eigen contextvenster en geeft alleen een samenvatting terug.\n\n**Hoe je het vraagt:** 'Laat een subagent in de map vestigingen zoeken naar het oude nummer. Geef alleen de bestandsnamen terug.' Claude Code heeft daar een ingebouwde subagent voor, Explore, die alleen mag lezen.\n\n**Wanneer niet:** bij een snelle, kleine wijziging, of als je veel heen en weer wilt praten over het resultaat. Een subagent begint zonder jouw gesprek en moet de context zelf opbouwen.\n\n**Let op:** veel subagents die elk lange resultaten teruggeven, vullen je gesprek alsnog. Vraag dus om een kort, vast formaat.",
+  "kernpunt": "Is een zijtaak veel lezen voor een kort antwoord, laat dan een subagent hem doen en vraag om alleen dat antwoord.",
+  "toepassing": "Vraag vandaag tijdens een klus met Claude Code één zoekvraag via een subagent, met 'geef alleen de lijst terug', en kijk met /context hoeveel ruimte het kostte.",
+  "bron": {
+    "titel": "Create custom subagents | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  }
+}

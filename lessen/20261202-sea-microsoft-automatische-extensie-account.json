@@ -1,0 +1,42 @@
+{
+  "id": "20261202-sea-microsoft-automatische-extensie-account",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatisch gegenereerde assets in Microsoft Ads beheersen",
+  "matrix": ["sea:2.2.2"],
+  "cel": "leadgen",
+  "titel": "Microsoft belooft een gratis eerste gesprek dat niet meer bestaat",
+  "intro": "Een advocatenkantoor adverteert in Microsoft Ads met vijf campagnes. In de campagne Arbeidsrecht verschijnt onder de advertentie soms de tekst 'Gratis eerste gesprek binnen 24 uur'. Die tekst staat niet in de advertentie zelf. Hij staat nog wel op de landingspagina; het kantoor biedt dat sinds september niet meer aan. De klant wil dat het vandaag stopt, alleen bij Arbeidsrecht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "De automatische extensie uitzetten voor alleen Arbeidsrecht, zodat de andere vier campagnes er gewoon van blijven profiteren.",
+      "De tekst op de landingspagina laten weghalen, omdat Microsoft hem daar ophaalt en uitzetten alleen voor het hele account kan.",
+      "Een eigen beschrijving vastzetten in de advertentie, zodat Microsoft daar voortaan geen automatische tekst meer aan toevoegt.",
+      "Niets doen, omdat automatische extensies alleen verschijnen als ze de klikratio verhogen en dan dus juist goed voor de klant zijn."
+    ],
+    "juist": 1
+  },
+  "kern": "Microsoft haalt automatische tekst onder meer van de landingspagina. Wie de bron aanpast, lost het bij alle campagnes op; uitzetten kan alleen voor het hele account.",
+  "afleiders": [
+    "**Alleen voor Arbeidsrecht:** automatische extensies zet je alleen per account uit, niet per campagne. Die keuze bestaat dus niet.",
+    "",
+    "**Eigen beschrijving vastzetten:** automatische extensies komen naast je eigen tekst. Een vaste beschrijving houdt ze niet tegen.",
+    "**Niets doen:** een hogere klikratio maakt een onjuiste belofte niet goed. De klant krijgt aanvragen van mensen die iets verwachten wat er niet is."
+  ],
+  "kort": "Denk aan een krantenbezorger die zelf een sticker op je folder plakt, met een zin van je eigen etalage. Hangt er nog een oude aanbieding in de etalage, dan komt die op de sticker. Je kunt de bezorger vragen nooit meer stickers te plakken, maar dat geldt dan voor al je folders. Haal je de oude aanbieding uit de etalage, dan is het probleem overal weg.",
+  "begrippen": [
+    { "term": "Automatische extensies", "uitleg": "extra regels die Microsoft Ads zelf aan je advertentie toevoegt, met tekst van je landingspagina, je advertenties of andere bronnen." },
+    { "term": "Landingspagina", "uitleg": "de pagina waar iemand terechtkomt na een klik op de advertentie." },
+    { "term": "Klikratio (CTR)", "uitleg": "het aantal klikken gedeeld door het aantal keer dat de advertentie verscheen." }
+  ],
+  "uitleg": "**Hoe automatische extensies werken.** Microsoft voegt ze toe als het verwacht dat ze de prestaties verbeteren. Je hoeft er niets voor te doen. De tekst komt uit je landingspagina's, je advertenties en de domeinen waar je advertentie naar linkt; beoordelingen kunnen van andere partijen komen. Voorbeelden: dynamische beschrijvingen, dynamische sitelinks en langere koppen.\n\n**Wat je moet weten:**\n- Klikken op een automatische extensie betaal je, net als een klik op de kop.\n- Uitzetten kan alleen op accountniveau, en dan voor alle onderdelen van dat type extensie.\n- Rapportage is er per type extensie, niet per onderdeel.\n\n**Aanpak:** houd landingspagina's actueel. Dat is de bron van veel automatische tekst. Wil een klant een type extensie echt niet, zet het dan uit via Advertenties en extensies > Automatische extensies, en vertel dat het voor het hele account geldt.",
+  "kernpunt": "Staat er een onjuiste automatische tekst onder een Microsoft-advertentie, pas dan eerst de bron aan; uitzetten geldt altijd voor het hele account.",
+  "toepassing": "Zoek vandaag in Microsoft Ads bij één klant de rapportage van automatische extensies op en bekijk welke typen er de afgelopen maand verschenen.",
+  "bron": {
+    "titel": "Enhance ads with automated extensions - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_automatedextensions"
+  }
+}

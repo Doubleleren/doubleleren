@@ -1,0 +1,42 @@
+{
+  "id": "20261202-canonical-naar-andere-taal",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Hreflang en canonical samen: elke taalversie zijn eigen canonical",
+  "matrix": ["1.3.5", "1.3.3"],
+  "cel": "ecom",
+  "titel": "Franse zoekers krijgen de Nederlandse tuinmeubelshop te zien",
+  "intro": "Een webshop in tuinmeubelen heeft een Nederlandse, Franse en Duitse versie onder /nl/, /fr/ en /de/. De teksten zijn volledig vertaald. Elke pagina heeft hreflang-verwijzingen naar zichzelf en naar de twee andere talen. Uit angst voor dubbele content zette de developer op alle Franse en Duitse pagina's een canonical naar de Nederlandse pagina. Sindsdien zien Franse en Duitse zoekers vooral Nederlandse pagina's.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de developer?",
+    "opties": [
+      "Elke taalversie een canonical naar zichzelf geven, want vertaalde pagina's zijn geen dubbele content en hreflang koppelt ze al.",
+      "De hreflang weghalen, want twee signalen tegelijk verwarren Google, en met alleen de canonical is de opzet weer eenduidig.",
+      "Een x-default naar de Nederlandse versie toevoegen, zodat Google weet welke versie de basis is en per land de juiste kiest.",
+      "De Franse en Duitse URL's in een eigen sitemap zetten, zodat Google die talen naast de canonical toch apart gaat indexeren."
+    ],
+    "juist": 0
+  },
+  "kern": "Een vertaling is een eigen pagina. Met een canonical naar de Nederlandse versie vraag je Google om de Franse en Duitse pagina's niet te tonen.",
+  "afleiders": [
+    "",
+    "**Hreflang weghalen:** dat haalt de tegenstrijdigheid weg, maar de verkeerde kant. Dan zegt de site nog steeds 'toon alleen Nederlands', en verdwijnen de vertalingen definitief.",
+    "**x-default naar Nederlands:** x-default is alleen de reserve voor bezoekers voor wie geen taal past. De canonical blijft Google vragen om de vertalingen weg te laten.",
+    "**Eigen sitemap:** een sitemap helpt Google pagina's vinden. Maar wijst de pagina zelf naar een andere URL als hoofdversie, dan kiest Google meestal toch die andere URL."
+  ],
+  "kort": "Denk aan een handleiding die in drie talen in de doos ligt. Niemand zegt dat de Franse versie een kopie is van de Nederlandse, want een Franse lezer heeft er niets aan als je hem het Nederlandse boekje geeft. Een canonical zegt juist: dit is een kopie, gebruik het origineel. Hreflang zegt: dit zijn vertalingen, kies de juiste taal. Die twee spreken elkaar hier tegen.",
+  "begrippen": [
+    { "term": "Canonical", "uitleg": "een verwijzing in de code naar de URL die Google als hoofdversie van een pagina moet zien, als er kopieën bestaan." },
+    { "term": "Hreflang", "uitleg": "verwijzingen tussen taal- of landversies van dezelfde pagina, zodat Google elke zoeker de juiste versie toont." },
+    { "term": "x-default", "uitleg": "een hreflang-waarde voor de reserveversie: die toont Google als geen van de talen bij de zoeker past." }
+  ],
+  "uitleg": "Google schrijft in zijn uitleg over taalversies dat vertaalde pagina's alleen als duplicaat gelden als de hoofdinhoud onvertaald is. Een volledig vertaalde Franse pagina is dus geen kopie van de Nederlandse.\n\nIn de documentatie over canonicals staat: geef bij hreflang een canonical in **dezelfde taal** op, of de best passende vervangende taal als er geen pagina in die taal is.\n\nDe juiste opzet per pagina:\n- een canonical naar zichzelf;\n- hreflang naar zichzelf en naar alle andere taalversies, en elke versie wijst terug;\n- eventueel een x-default voor bezoekers voor wie geen taal past.\n\nZet canonical en hreflang allebei naar de **canonieke** URL's: geen URL's met parameters, redirects of noindex. Na de aanpassing kan het weken duren voordat Google de Franse en Duitse pagina's opnieuw kiest. Volg dat met de URL-inspectie: daar zie je de door Google gekozen canonical.",
+  "kernpunt": "Gebruik je hreflang, laat elke taalversie dan naar zichzelf canonicaliseren; een canonical naar een andere taal laat die vertaling verdwijnen.",
+  "toepassing": "Kies vandaag bij een meertalige klant één Franse of Duitse pagina. Bekijk in de broncode of de canonical naar dezelfde URL wijst, en vergelijk dat met de door Google gekozen canonical in de URL-inspectie.",
+  "bron": {
+    "titel": "Google Search Central: How to specify a canonical URL with rel=\"canonical\" and other methods",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+  }
+}

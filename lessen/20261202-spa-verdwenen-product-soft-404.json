@@ -1,0 +1,43 @@
+{
+  "id": "20261202-spa-verdwenen-product-soft-404",
+  "type": "herhaling",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "JavaScript: soft 404's voorkomen in een single-page app",
+  "matrix": ["5.3.3"],
+  "cel": "ecom",
+  "titel": "'Dit product bestaat niet meer', maar de server zegt 200 OK",
+  "intro": "Een fietsenwebshop is gebouwd als single-page app. De server stuurt voor elke product-URL dezelfde HTML met status 200. Daarna haalt JavaScript de productgegevens op. Is een fiets uit het assortiment, dan toont de pagina 'Dit product bestaat niet meer'. Search Console meldt honderden van die URL's als soft 404. De developer kan de server niet per product een andere statuscode laten geven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je de developer met JavaScript doen als een product niet meer bestaat?",
+    "opties": [
+      "De title veranderen in 'Pagina niet gevonden', zodat Google al in de titel leest dat het product niet meer bestaat.",
+      "Doorsturen naar de homepage, zodat bezoekers en Google op een werkende pagina landen in plaats van op een melding.",
+      "De canonical naar de categoriepagina zetten, zodat Google de waarde van het product aan die categorie doorgeeft.",
+      "Doorsturen naar een adres als /niet-gevonden dat de server met 404 beantwoordt, zodat Google een echte foutcode ziet."
+    ],
+    "juist": 3
+  },
+  "kern": "Google leest een foutcode van de server, niet een tekst op de pagina. Stuur met JavaScript door naar een URL die echt een 404 geeft, of zet met JavaScript een noindex op de foutpagina.",
+  "afleiders": [
+    "**Title aanpassen:** een duidelijke titel lijkt een helder signaal. Maar zo'n melding met status 200 is precies wat Google een soft 404 noemt. Er verandert dus niets.",
+    "**Naar de homepage:** dat voelt klantvriendelijk. Maar de homepage vervangt de fiets niet, dus Google ziet dit ook als soft 404.",
+    "**Canonical naar de categorie:** een canonical is bedoeld voor bijna gelijke pagina's. Een melding en een categoriepagina lijken niet op elkaar, dus Google negeert hem waarschijnlijk.",
+    ""
+  ],
+  "kort": "Vergelijk het met een winkel waar de deur altijd openstaat, ook als het schap leeg is. Binnen hangt een briefje 'uitverkocht', maar wie alleen naar de deur kijkt, denkt dat alles in orde is. De statuscode is die deur: Googlebot kijkt daar eerst. In een single-page app staat die deur altijd open. Daarom stuur je de bezoeker door naar een plek waar de deur wél dicht is, of hang je met JavaScript een 'niet opnemen'-bordje op.",
+  "begrippen": [
+    { "term": "Single-page app", "uitleg": "een site die één HTML-pagina laadt en daarna alle inhoud en navigatie met JavaScript in de browser regelt." },
+    { "term": "Soft 404", "uitleg": "een pagina die zegt dat er niets is, terwijl de server toch 'alles in orde' (200) terugstuurt." },
+    { "term": "Statuscode", "uitleg": "een getal dat de server bij elke pagina meestuurt, zoals 200 (in orde), 301 (verhuisd) of 404 (niet gevonden)." },
+    { "term": "noindex", "uitleg": "een regel in de code die zoekmachines vraagt de pagina niet in de zoekresultaten op te nemen." }
+  ],
+  "uitleg": "Google noemt in zijn uitleg over JavaScript-SEO twee manieren om soft 404's in een single-page app te voorkomen:\n- **JavaScript-redirect** naar een URL waarvoor de server een 404 geeft, zoals /niet-gevonden.\n- **Een noindex** die JavaScript in de head zet als het product niet bestaat.\n\nWelke kies je?\n- De redirect geeft een echte foutcode. Wel verandert de URL in de adresbalk; maak de foutpagina dus nuttig, met zoeken en populaire categorieën.\n- De noindex is eenvoudiger. De URL blijft staan en het product verdwijnt uit de index. Let op: zet nooit standaard een noindex in de HTML die JavaScript later weghaalt. Google rendert dan mogelijk niet meer.\n\nHeeft een fiets een echte opvolger, stuur dan door naar dat model. Haal verdwenen URL's ook uit de sitemap.",
+  "kernpunt": "Toont een JavaScript-site een foutmelding, controleer dan altijd welke statuscode de server meestuurt; die telt voor Google, niet de tekst.",
+  "toepassing": "Open vandaag bij een klant een verdwenen product-URL in de URL-inspectie van Search Console. Kijk of Google de pagina als soft 404 meldt, en schrijf op welke van de twee oplossingen bij die site past.",
+  "bron": {
+    "titel": "Google Search Central: Understand the JavaScript SEO basics",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+  }
+}

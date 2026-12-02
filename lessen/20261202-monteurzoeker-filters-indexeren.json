@@ -1,0 +1,42 @@
+{
+  "id": "20261202-monteurzoeker-filters-indexeren",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Filters die je wél wilt laten indexeren: één URL per combinatie",
+  "matrix": ["1.2.4"],
+  "cel": "leadgen",
+  "titel": "'Cv-ketel onderhoud Utrecht' staat onder twee URL's",
+  "intro": "Een installatiebedrijf heeft een overzicht 'Vind een monteur' met filters voor dienst en plaats. Combinaties zoals cv-ketelonderhoud in Utrecht krijgen veel zoekopdrachten, dus die wil de klant in Google. Nu bestaat dezelfde combinatie onder ?plaats=utrecht&dienst=cv en onder ?dienst=cv&plaats=utrecht. Combinaties zonder monteur tonen 'Geen monteur gevonden' met status 200.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies past bij het doel van de klant?",
+    "opties": [
+      "Alle filter-URL's blokkeren in robots.txt, zodat Google geen tijd verspilt aan de vele combinaties en de dubbele URL's.",
+      "De filters in een URL-fragment zetten, zoals #plaats=utrecht, zodat Google elke combinatie als aparte pagina kan crawlen.",
+      "De filters altijd in dezelfde volgorde in de URL zetten en lege combinaties een 404 geven, zodat elke combinatie één URL heeft.",
+      "Lege combinaties doorsturen naar één algemene pagina 'Geen monteur gevonden', zodat Google en bezoekers geen foutpagina zien."
+    ],
+    "juist": 2
+  },
+  "kern": "Wil je filtercombinaties in Google, geef dan elke combinatie precies één vaste URL, en laat combinaties zonder resultaat een 404 geven.",
+  "afleiders": [
+    "**Blokkeren in robots.txt:** dat is goed voor filters die je niet in Google wilt. Maar deze klant wil de combinaties juist laten vinden, en een geblokkeerde URL kan Google niet lezen.",
+    "**URL-fragment:** het deel na het hekje lijkt een eigen adres. Maar Google negeert dat deel bij crawlen, dus alle combinaties worden één pagina.",
+    "",
+    "**Doorsturen naar één pagina:** dat lijkt netjes. Maar Google raadt dat af: duizenden lege combinaties die allemaal naar dezelfde pagina leiden, zijn geen bruikbare pagina's."
+  ],
+  "kort": "Denk aan een huis met twee voordeuren en één huisnummer dat elke dag anders is. De postbode weet niet waar hij moet aanbellen. Geef je elk huis één vast adres, dan komt alles op de goede plek aan. Een filter zonder resultaat is een leeg perceel: zet er een bordje 'hier woont niemand' (404), dan stopt de postbode met langskomen.",
+  "begrippen": [
+    { "term": "Filtercombinatie", "uitleg": "een overzichtspagina met meerdere filters tegelijk aan, zoals dienst én plaats. Elke combinatie krijgt vaak een eigen URL." },
+    { "term": "URL-fragment", "uitleg": "het deel van een adres na het hekje (#). De browser gebruikt het, maar Google crawlt het niet als apart adres." },
+    { "term": "404", "uitleg": "de statuscode voor 'niet gevonden': er is op dit adres niets te zien." }
+  ],
+  "uitleg": "Google geeft in zijn uitleg over gefacetteerde navigatie twee routes.\n\n**Filters die je niet in Google wilt:** blokkeer ze in robots.txt of gebruik een URL-fragment.\n\n**Filters die je wel in Google wilt:**\n- gebruik het gewone scheidingsteken & tussen parameters;\n- houd de volgorde van de filters altijd gelijk, en voorkom dubbele filters;\n- geef een 404 als een combinatie geen resultaten heeft;\n- stuur lege combinaties niet door naar een algemene foutpagina.\n\nIn de praktijk bij een monteurzoeker:\n- laat de site intern alleen naar de vaste volgorde linken, en stuur de andere volgorde met een 301 door;\n- kies welke combinaties echt vraag hebben (bijvoorbeeld dienst × grote plaatsen) en geef die een eigen tekst;\n- houd zeldzame combinaties uit de interne links, zodat er geen duizenden dunne pagina's ontstaan.",
+  "kernpunt": "Wil je filterpagina's laten indexeren, zorg dan dat elke combinatie één vaste URL heeft en dat een lege combinatie een 404 geeft.",
+  "toepassing": "Klik vandaag op de site van een leadgen-klant twee filters in verschillende volgorde aan. Vergelijk de URL's in de adresbalk: krijg je twee verschillende adressen voor dezelfde combinatie?",
+  "bron": {
+    "titel": "Google Search Central: Managing crawling of faceted navigation URLs",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261202-lcp-dakkapelfoto-te-zwaar",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Core Web Vitals: LCP verbeteren als de grote foto te zwaar is",
+  "matrix": ["5.2.3"],
+  "cel": "leadgen",
+  "titel": "Dakkapelpagina: 4,1 seconden tot de grote foto in beeld staat",
+  "intro": "Een dakdekker heeft een dienstpagina 'Dakkapel plaatsen' met bovenaan een grote foto. LCP is de tijd tot het grootste stuk inhoud in beeld staat; hier is dat de foto. Op mobiel duurt dat 4,1 seconden. De foto staat als gewone afbeelding bovenaan in de HTML. Het is een JPEG van 3.000 pixels breed, voor alle schermen dezelfde.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing maakt de LCP op mobiel het meest sneller?",
+    "opties": [
+      "Lazy loading op de foto zetten, zodat de browser hem pas laadt als hij in beeld komt en de rest van de pagina eerst gaat.",
+      "Een preload voor de foto in de head zetten, zodat de browser hem nog eerder ontdekt en daardoor sneller kan tonen.",
+      "Een kleinere versie van de foto leveren, gecomprimeerd en in een modern formaat, zodat er minder te downloaden is.",
+      "De site naar een snellere server verhuizen, zodat de server eerder antwoordt en de hele pagina daardoor eerder start."
+    ],
+    "juist": 2
+  },
+  "kern": "De foto wordt meteen gevonden, maar het downloaden duurt lang. Een foto die zo groot is als het scherm en goed gecomprimeerd is, komt veel sneller binnen.",
+  "afleiders": [
+    "**Lazy loading:** dat klinkt als slim wachten. Maar de foto staat al bovenaan in beeld. Lazy loading laat de browser dan juist later beginnen, en de LCP wordt trager.",
+    "**Preload:** een preload helpt als de browser de foto pas laat vindt. Hier staat hij al in de HTML. Het probleem is niet het vinden, maar hoeveel er binnen moet komen.",
+    "",
+    "**Snellere server:** dat helpt als de server traag antwoordt. Maar ook met een snelle server moet de telefoon nog steeds 2,4 MB binnenhalen."
+  ],
+  "kort": "Stel je voor dat je een bank bestelt voor een klein balkon, en de winkel levert een hoekbank van vier meter. De bezorger moet sjouwen, en je gebruikt maar een stukje. Een telefoon die een foto van 3.000 pixels krijgt voor een scherm van 400 pixels, downloadt vooral pixels die niemand ziet. Lever de foto in de maat van het scherm, dan is hij er veel sneller.",
+  "begrippen": [
+    { "term": "LCP", "uitleg": "Largest Contentful Paint: de tijd tot het grootste stuk inhoud, vaak een foto, in beeld staat. Goed is 2,5 seconden of minder." },
+    { "term": "Lazy loading", "uitleg": "een foto pas laten laden als hij bijna in beeld komt. Handig onderaan de pagina, niet bovenaan." },
+    { "term": "Preload", "uitleg": "een regel in de head die de browser vertelt een bestand meteen op te halen, nog voor hij het zelf tegenkomt." },
+    { "term": "Modern formaat", "uitleg": "nieuwere bestandsformaten voor foto's, zoals WebP en AVIF, die bij dezelfde kwaliteit kleiner zijn dan JPEG." }
+  ],
+  "uitleg": "web.dev deelt de LCP op in vier stukken: de tijd tot de eerste byte van de server, de vertraging tot de foto gevonden wordt, de downloadtijd van de foto en de tijd tot hij getoond wordt. Hier zit het probleem in de **downloadtijd**.\n\nZo maak je de foto kleiner:\n- **Juiste maat:** lever per scherm een passende breedte met srcset en sizes, bijvoorbeeld 400, 800 en 1.600 pixels.\n- **Modern formaat:** WebP of AVIF in plaats van JPEG.\n- **Comprimeren:** vaak kan de kwaliteit flink omlaag zonder dat je het ziet.\n\nLaat de foto bovenaan wel gewoon direct laden: web.dev zegt dat je de LCP-foto nooit lazy laadt.\n\nLet op: web.dev zegt dat de downloadtijd bij de meeste sites **niet** het grootste probleem is. Kijk dus eerst in de velddata of het waterval-diagram welk stuk het traagst is, voor je gaat comprimeren.",
+  "kernpunt": "Wordt de grote foto meteen gevonden maar duurt de LCP toch lang, kijk dan naar het gewicht en de maat van de foto.",
+  "toepassing": "Open vandaag de belangrijkste dienstpagina van een klant in Chrome. Kies in DevTools het tabblad Network met het filter Img, herlaad de pagina en noteer hoeveel kB de bovenste foto is.",
+  "bron": {
+    "titel": "web.dev: Optimize Largest Contentful Paint",
+    "url": "https://web.dev/articles/optimize-lcp"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261202-sea-locaties-gematcht-aanvragen-buiten-regio",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Locatieanalyse koppelen aan een actie",
+  "matrix": ["sea:1.9.3", "sea:1.1.1"],
+  "cel": "leadgen",
+  "titel": "Dakdekker in Utrecht krijgt aanvragen uit Groningen en Antwerpen",
+  "intro": "Een dakdekker werkt alleen in de provincie Utrecht. De zoekcampagne richt zich op die provincie, met de standaard locatieoptie. Deze maand kwamen 14 van de 60 aanvragen van buiten het werkgebied, onder meer uit Groningen en Antwerpen. In het rapport Locaties, weergave 'Gematchte locaties', staan alle klikken in de provincie Utrecht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe verklaar je dit, en wat doe je?",
+    "opties": [
+      "Het rapport loopt een maand achter, dus de klikken van buiten verschijnen later vanzelf; tot dan hoef je de campagne niet te wijzigen.",
+      "De klikken komen via zoekpartners die geen locatie doorgeven, dus zet je de zoekpartners uit zodat alleen Google-zoekers overblijven.",
+      "Een hele provincie is te ruim, dus Google toont de advertentie landelijk; zet een straal van 20 km rond het kantoor als nieuw doel.",
+      "Gematcht kan ook betekenen dat iemand interesse in Utrecht toonde, dus zet je de optie op 'Aanwezigheid' voor alleen mensen daar."
+    ],
+    "juist": 3
+  },
+  "kern": "De standaardoptie bereikt ook mensen die alleen interesse tonen in Utrecht, zoals iemand in Groningen die zoekt op 'dakdekker Utrecht'. Met 'Aanwezigheid' bereik je alleen mensen die er zijn.",
+  "afleiders": [
+    "**Rapport loopt achter:** de klikken staan er al. Ze staan alleen onder Utrecht, omdat de advertentie op de interesse in Utrecht matchte.",
+    "**Zoekpartners uit:** ook op Google zelf matcht de standaardoptie op interesse. Zoekpartners uitzetten lost het lek niet op.",
+    "**Straal van 20 km:** een kleiner gebied verandert niets aan de optie. Iemand elders die interesse toont in dat gebied, ziet de advertentie nog steeds.",
+    ""
+  ],
+  "kort": "Denk aan een flyer voor een bakkerij in Utrecht. Je deelt hem uit aan iedereen die in Utrecht woont, maar ook aan iedereen die ooit 'Utrecht' in een reisgids heeft opgezocht. Op je lijstje staat dan 'uitgedeeld in Utrecht', ook voor die tweede groep. Het rapport zegt waar je flyer op mikte, niet waar de lezer stond.",
+  "begrippen": [
+    { "term": "Locatieoptie", "uitleg": "de instelling die bepaalt of je mensen bereikt die in je gebied zijn, of ook mensen die er alleen interesse in tonen." },
+    { "term": "Aanwezigheid of interesse", "uitleg": "de standaardoptie: mensen die in je gebied zijn of er vaak komen, plus mensen die interesse tonen, bijvoorbeeld via hun zoekopdracht." },
+    { "term": "Gematchte locaties", "uitleg": "een weergave in het rapport Locaties: de plek waarop je advertentie matchte. Dat kan de fysieke plek zijn, of een plek waar iemand interesse in toonde." }
+  ],
+  "uitleg": "**Twee locatieopties in Google Ads:**\n- **Aanwezigheid of interesse** (standaard en aanbevolen): mensen in of vaak in je gebied, plus mensen die interesse tonen via zoektermen, recente locaties of content.\n- **Aanwezigheid:** alleen mensen die waarschijnlijk in je gebied zijn.\n\n**Het rapport Locaties** heeft twee weergaven. 'Getargete locaties' toont resultaten per gebied dat je koos. 'Gematchte locaties' toont waar je advertentie matchte; dat kan ook een interesselocatie zijn. Daarom zie je het lek daar niet terug.\n\n**Wanneer welke optie?** Een webshop die landelijk levert, heeft baat bij interesse: iemand plant misschien een verhuizing. Een dienstverlener die alleen in een regio werkt, betaalt met interesse voor klikken die nooit klant worden. Locatietargeting is nooit 100% precies; controleer na de wijziging de herkomst van de aanvragen in het CRM.",
+  "kernpunt": "Werkt een klant alleen in een regio, zet dan 'Aanwezigheid' aan. Controleer het lek in het CRM, niet in de weergave 'Gematchte locaties'.",
+  "toepassing": "Open vandaag bij één regionale leadgenklant de campagne-instellingen en kijk welke locatieoptie er staat bij elke zoekcampagne.",
+  "bron": {
+    "titel": "About advanced location options - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/1722038"
+  }
+}

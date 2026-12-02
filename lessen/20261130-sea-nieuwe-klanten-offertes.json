@@ -14,11 +14,10 @@
     "opties": [
       "New Customer Value, want dat biedt hoger op nieuwe klanten en blijft ook bieden op bestaande klanten.",
       "High Value New Customer, want dat geeft waardevolle nieuwe klanten een eigen, hogere biedprioriteit.",
-      "New Customer Only, want dat biedt alleen op nieuwe klanten en past bij doelen zonder aankopen.",
+      "New Customer Only, want dat biedt alleen nog op mensen die niet op de klantenlijst voorkomen.",
       "Geen klantdoel, maar het uitsluitingszoekwoord 'inloggen', want zo vallen bestaande klanten weg."
     ],
-    "juist": 2,
-    "hint": "Let op wat de verzekeraar meet: geen aankopen, maar aanvragen."
+    "juist": 2
   },
   "kern": "De verzekeraar wil alleen nieuwe klanten en meet aanvragen, geen aankopen. Daar is New Customer Only voor bedoeld.",
   "afleiders": [
@@ -40,5 +39,7 @@
   "bron": {
     "titel": "About customer lifecycle goals | Google Ads Help",
     "url": "https://support.google.com/google-ads/answer/12080169"
-  }
+  },
+  "herzien": "2026-12-02",
+  "wijziging": "Hint en optie verrieden het antwoord; hint weggehaald en optie neutraal geformuleerd."
 }

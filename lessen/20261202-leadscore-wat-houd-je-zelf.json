@@ -1,0 +1,41 @@
+{
+  "id": "20261202-leadscore-wat-houd-je-zelf",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Delegeren: wat geef je uit handen en welk oordeel houd je zelf",
+  "matrix": ["coderen-met-ai:6.1.1"],
+  "cel": "leadgen",
+  "titel": "Een tool die elke aanvraag warm of koud noemt: wat doe jij zelf?",
+  "intro": "Een installateur voor bedrijfspanden krijgt zo'n 300 aanvragen per maand via het offerteformulier. Sales wil een tool die elke nieuwe aanvraag een label geeft: warm of koud. Dan bellen ze de warme als eerste. Jij gaat de tool bouwen met Claude Code. Je hebt zelf nooit geprogrammeerd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk deel houd je zelf in handen?",
+    "opties": [
+      "Het schrijven van de code, want alleen als je die zelf typt, weet je zeker dat de labels kloppen.",
+      "Samen met sales bepalen wat een warme aanvraag is, want dat is een keuze over het bedrijf, geen code.",
+      "Het testen van de tool, want Claude kan code die hij zelf heeft geschreven niet betrouwbaar draaien.",
+      "Niets, want Claude kent veel manieren om leads te scoren en kiest zelf de beste voor deze installateur."
+    ],
+    "juist": 1
+  },
+  "kern": "Het bouwen kun je uit handen geven. Wat 'warm' betekent voor deze klant niet: dat weet alleen het bedrijf zelf.",
+  "afleiders": [
+    "**Zelf de code typen:** het voelt veiliger. Maar zelf typen maakt de labels niet juister. De vraag is of de regels kloppen, en die bepaal je vooraf.",
+    "",
+    "**Zelf testen:** controleren is belangrijk, maar Claude kan prima tests draaien. Jouw rol is bepalen wát er getest wordt: klopt het label bij aanvragen waarvan sales het antwoord weet?",
+    "**Niets:** Claude kent inderdaad veel scoremodellen. Maar hij weet niet dat deze installateur liever geen klussen onder de 5.000 euro doet. Zo'n keuze moet van mensen komen."
+  ],
+  "kort": "Vergelijk het met een verbouwing. De aannemer weet hoe je een muur weghaalt. Maar of die muur weg moet, beslis jij, want jij woont er. Bij de leadtool is Claude de aannemer. Wat een goede klant is, beslissen jij en sales.",
+  "begrippen": [
+    { "term": "Delegeren", "uitleg": "werk uit handen geven aan iemand anders, of aan AI, terwijl jij verantwoordelijk blijft voor het resultaat." },
+    { "term": "Lead", "uitleg": "een mogelijke klant die zich heeft gemeld, bijvoorbeeld via een offerteformulier." }
+  ],
+  "uitleg": "**Het kader:** de cursus AI Fluency for builders van Anthropic gebruikt vier D's: delegeren, beschrijven, onderscheiden en zorgvuldig zijn. Bij delegeren beslis je per stap wat AI doet en welk oordeel van jou blijft.\n\n**Bij deze tool houd je zelf:**\n- de definitie van warm: budget, type pand, regio, hoe snel ze willen starten;\n- de toets: tien oude aanvragen waarvan sales weet of ze iets werden;\n- de beslissing of de tool live gaat.\n\n**Wat Claude goed kan:** de regels omzetten in code, de export inlezen, tests schrijven en een overzicht maken.\n\n**Valkuil:** laat je Claude de criteria verzinnen, dan klinken ze logisch maar passen ze niet bij dit bedrijf. Een tool die werkt, is nog geen tool die klopt.",
+  "kernpunt": "Geef het bouwen uit handen, niet het oordeel over wat goed is. Dat oordeel leg je vast voordat Claude begint.",
+  "toepassing": "Schrijf vandaag voor één leadgenklant drie kenmerken op van een aanvraag die sales echt wil hebben. Check ze in vijf minuten met iemand van sales of de accountmanager.",
+  "bron": {
+    "titel": "AI Fluency for builders - Anthropic Academy",
+    "url": "https://academy.claude.com/courses/ai-fluency-for-builders"
+  }
+}

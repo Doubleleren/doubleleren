@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-01T10:34:50",
+    "bijgewerkt":  "2026-12-02T00:32:39",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -5643,10 +5643,15 @@
                                     "titel":  "Creating helpful, reliable, people-first content | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
                                 },
-                       "video":  null,
+                       "video":  {
+                                     "titel":  "7 Proven E-E-A-T Strategies to Rank Higher",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=fzH-P1feVz8"
+                                 },
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "ecom"
+                       "cel":  "ecom",
+                       "herzien":  "2026-12-02"
                    },
                    {
                        "id":  "20261119-ab-test-weinig-verkeer-welk-idee",
@@ -7740,7 +7745,8 @@
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "leadgen"
+                       "cel":  "leadgen",
+                       "herzien":  "2026-12-02"
                    },
                    {
                        "id":  "20261130-sea-pmax-display-lage-prioriteit",
@@ -7904,7 +7910,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "alle",
-                       "herzien":  "2026-12-01"
+                       "herzien":  "2026-12-02"
                    },
                    {
                        "id":  "20261201-audit-noindex-niet-wachten",
@@ -8571,7 +8577,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-02"
                    },
                    {
                        "id":  "20261201-sea-cookiebanner-conversies-dalen",
@@ -9015,6 +9021,452 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-agent-kijkt-eerst-dan-pas-aanpassen",
+                       "titel":  "Claude opent eerst drie bestanden en draait het script. Waarom?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De agentische lus: context verzamelen, actie ondernemen, resultaat controleren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.2"
+                                  ],
+                       "kernpunt":  "Geef Claude een manier om te controleren of het klopt, zoals een getal dat eruit moet komen. Dan is de laatste stap van de lus ook echt een controle.",
+                       "bron":  {
+                                    "titel":  "How Claude Code works | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-canonical-naar-andere-taal",
+                       "titel":  "Franse zoekers krijgen de Nederlandse tuinmeubelshop te zien",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Hreflang en canonical samen: elke taalversie zijn eigen canonical",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.3.5",
+                                      "1.3.3"
+                                  ],
+                       "kernpunt":  "Gebruik je hreflang, laat elke taalversie dan naar zichzelf canonicaliseren; een canonical naar een andere taal laat die vertaling verdwijnen.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: How to specify a canonical URL with rel=\"canonical\" and other methods",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-feedfilter-werkt-maar-past-niet",
+                       "titel":  "Het feedfilter klopt, maar heeft ineens inlogaccounts en een webscherm",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Code beoordelen: werkt het, en past het bij de klus?",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:6.1.3"
+                                  ],
+                       "kernpunt":  "Beoordeel AI-code niet alleen op \u0027werkt het\u0027, maar ook op \u0027is dit wat de klus nodig heeft\u0027. Alles wat niemand vroeg, moet eruit of verantwoord worden.",
+                       "bron":  {
+                                    "titel":  "AI Fluency for builders - Anthropic Academy",
+                                    "url":  "https://academy.claude.com/courses/ai-fluency-for-builders"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-gsc-ai-klikken-niet-optellen",
+                       "titel":  "12.000 klikken plus 900 AI-klikken: 12.900 klikken uit Google?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Search Console toont klikken en CTR uit AI Overviews en AI Mode (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "4.1.2",
+                                      "12.1.5"
+                                  ],
+                       "kernpunt":  "Rapporteer AI-klikken als \u0027waarvan uit AI-antwoorden\u0027, nooit als extra klikken bovenop het totaal uit Search Console.",
+                       "bron":  {
+                                    "titel":  "Search Console Help: Generative AI performance report",
+                                    "url":  "https://support.google.com/webmasters/answer/16984139"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261202-lcp-dakkapelfoto-te-zwaar",
+                       "titel":  "Dakkapelpagina: 4,1 seconden tot de grote foto in beeld staat",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core Web Vitals: LCP verbeteren als de grote foto te zwaar is",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.2.3"
+                                  ],
+                       "kernpunt":  "Wordt de grote foto meteen gevonden maar duurt de LCP toch lang, kijk dan naar het gewicht en de maat van de foto.",
+                       "bron":  {
+                                    "titel":  "web.dev: Optimize Largest Contentful Paint",
+                                    "url":  "https://web.dev/articles/optimize-lcp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-leadscore-wat-houd-je-zelf",
+                       "titel":  "Een tool die elke aanvraag warm of koud noemt: wat doe jij zelf?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Delegeren: wat geef je uit handen en welk oordeel houd je zelf",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.1.1"
+                                  ],
+                       "kernpunt":  "Geef het bouwen uit handen, niet het oordeel over wat goed is. Dat oordeel leg je vast voordat Claude begint.",
+                       "bron":  {
+                                    "titel":  "AI Fluency for builders - Anthropic Academy",
+                                    "url":  "https://academy.claude.com/courses/ai-fluency-for-builders"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-localhost-werkt-niet-meer",
+                       "titel":  "Vanochtend werkte localhost:8000 nog. Nu laadt de pagina niet",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een eenvoudige tool lokaal bekijken met een lokale server",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.1"
+                                  ],
+                       "kernpunt":  "Laadt localhost niet meer, kijk dan eerst of de server nog draait. Zonder draaiende server bestaat het adres niet.",
+                       "bron":  {
+                                    "titel":  "http.server - HTTP servers - Python documentation",
+                                    "url":  "https://docs.python.org/3/library/http.server.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-modulenotfound-pakket-ontbreekt",
+                       "titel":  "Het aanvragenscript werkt bij je collega, maar niet bij jou",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een foutmelding in de terminal lezen: een ontbrekend pakket",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.1.2"
+                                  ],
+                       "kernpunt":  "Staat er \u0027No module named\u0027, dan mist er een pakket. Installeer het, en leg vast welke pakketten het script nodig heeft.",
+                       "bron":  {
+                                    "titel":  "Installing Python modules - Python documentation",
+                                    "url":  "https://docs.python.org/3/installing/index.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-monteurzoeker-filters-indexeren",
+                       "titel":  "\u0027Cv-ketel onderhoud Utrecht\u0027 staat onder twee URL\u0027s",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Filters die je wél wilt laten indexeren: één URL per combinatie",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.2.4"
+                                  ],
+                       "kernpunt":  "Wil je filterpagina\u0027s laten indexeren, zorg dan dat elke combinatie één vaste URL heeft en dat een lege combinatie een 404 geeft.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Managing crawling of faceted navigation URLs",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-push-geweigerd-eerst-binnenhalen",
+                       "titel":  "GitHub weigert je push van het leadrapport. Wat doe je?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Pull en push: een geweigerde push oplossen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.3"
+                                  ],
+                       "kernpunt":  "Weigert GitHub je push, haal dan eerst binnen wat er al staat. Forceer nooit op een branch die je deelt.",
+                       "bron":  {
+                                    "titel":  "Dealing with non-fast-forward errors - GitHub Docs",
+                                    "url":  "https://docs.github.com/en/get-started/using-git/dealing-with-non-fast-forward-errors"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-consent-basis-naar-geavanceerd",
+                       "titel":  "Hypotheekadviseur meet 85 van de 140 aanvragen: wat doet \u0027geavanceerd\u0027?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Basic en advanced consent mode en gemodelleerde conversies",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.2.3"
+                                  ],
+                       "kernpunt":  "Vraag bij een meetgat na een cookiebanner eerst welke modus er draait: basis stuurt bij weigering niets, geavanceerd stuurt meldingen zonder cookies.",
+                       "bron":  {
+                                    "titel":  "Consent mode overview - Google Tag Platform",
+                                    "url":  "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-hoge-kwaliteitsscore-cpc-stijgt",
+                       "titel":  "Kwaliteitsscore 9, toch 35% duurdere klikken: wat zeg je de klant?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De klant adviseren over advertentiekwaliteit en kosten",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.5.6",
+                                      "sea:1.5.3"
+                                  ],
+                       "kernpunt":  "Stijgt de CPC bij een hoge kwaliteitsscore, kijk dan eerst naar de veilinginzichten en reken met de kosten per aanvraag, niet met het cijfer.",
+                       "bron":  {
+                                    "titel":  "Actual cost-per-click (CPC): Definition - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6297"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-locaties-gematcht-aanvragen-buiten-regio",
+                       "titel":  "Dakdekker in Utrecht krijgt aanvragen uit Groningen en Antwerpen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Locatieanalyse koppelen aan een actie",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.9.3",
+                                      "sea:1.1.1"
+                                  ],
+                       "kernpunt":  "Werkt een klant alleen in een regio, zet dan \u0027Aanwezigheid\u0027 aan. Controleer het lek in het CRM, niet in de weergave \u0027Gematchte locaties\u0027.",
+                       "bron":  {
+                                    "titel":  "About advanced location options - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/1722038"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-microsoft-automatische-extensie-account",
+                       "titel":  "Microsoft belooft een gratis eerste gesprek dat niet meer bestaat",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatisch gegenereerde assets in Microsoft Ads beheersen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:2.2.2"
+                                  ],
+                       "kernpunt":  "Staat er een onjuiste automatische tekst onder een Microsoft-advertentie, pas dan eerst de bron aan; uitzetten geldt altijd voor het hele account.",
+                       "bron":  {
+                                    "titel":  "Enhance ads with automated extensions - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_automatedextensions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-microsoft-doelgroep-instelling-overschreven",
+                       "titel":  "Een in-marketdoelgroep toegevoegd, en het verkeer zakt met 85%",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "In-market en remarketingdoelgroepen inzetten in Microsoft Ads",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:2.2.4"
+                                  ],
+                       "kernpunt":  "Voeg je een doelgroep toe in Microsoft Ads, kijk dan welke instelling er al staat: de nieuwe keuze geldt voor alle doelgroepen in die groep.",
+                       "bron":  {
+                                    "titel":  "In-market audiences - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_audiences_inmarketaudience"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-microsoft-gebruikersrol-freelancer",
+                       "titel":  "Welke rol krijgt de freelancer in het nieuwe Microsoft Ads-account?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een Microsoft Ads-account opzetten met gebruikers en betaalinstellingen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.1.1"
+                                  ],
+                       "kernpunt":  "Geef bij een nieuw account iedereen de lichtste rol die past bij het werk; de klant blijft Super Admin.",
+                       "bron":  {
+                                    "titel":  "Account Hierarchy and User Permissions - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/guides/account-hierarchy-permissions?view=bingads-13"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-microsoft-partnerverkeer-uitgeverrapport",
+                       "titel":  "Microsoft Ads levert aanvragen op, maar veel zijn onbruikbaar",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het netwerk van Microsoft Search gebruiken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.2.1"
+                                  ],
+                       "kernpunt":  "Zijn leads uit Microsoft Ads slechter dan uit Google met dezelfde zoekwoorden, kijk dan eerst in het uitgeversrapport waar de klikken verschijnen.",
+                       "bron":  {
+                                    "titel":  "Ad distribution settings - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutaddistributionhidden"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-sea-promotie-merchant-center-te-laat",
+                       "titel":  "Promotie om 22:00 ingediend, actie begint om 08:00: zichtbaar?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Promoties in Merchant Center inzetten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.9"
+                                  ],
+                       "kernpunt":  "Plan elke promotie in Merchant Center minstens een dag voor de start, en voor grote acties een paar dagen.",
+                       "bron":  {
+                                    "titel":  "Get started with promotions - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/13422697"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-sea-vertoningsaandeel-budget-verschuiven",
+                       "titel":  "Twee campagnes, één budget: waar ligt de groeikans?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Kansen zien in het vertoningsaandeel",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.9.4"
+                                  ],
+                       "kernpunt":  "Heeft een campagne met een hoog rendement verlies door budget, haal dan eerst geld weg bij campagnes die niets verliezen en minder opleveren.",
+                       "bron":  {
+                                    "titel":  "About impression share - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2497703"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-skill-beschrijving-wat-en-wanneer",
+                       "titel":  "Met /leadrapport werkt je skill, maar Claude pakt hem nooit zelf",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een skillbeschrijving die Claude op het juiste moment laat kiezen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.2.2",
+                                      "coderen-met-ai:4.2.1"
+                                  ],
+                       "kernpunt":  "Schrijf een skillbeschrijving als een etiket: wat de skill doet, en met welke woorden iemand erom vraagt.",
+                       "bron":  {
+                                    "titel":  "Extend Claude with skills | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/skills"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261202-spa-verdwenen-product-soft-404",
+                       "titel":  "\u0027Dit product bestaat niet meer\u0027, maar de server zegt 200 OK",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "JavaScript: soft 404\u0027s voorkomen in een single-page app",
+                       "type":  "herhaling",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.3.3"
+                                  ],
+                       "kernpunt":  "Toont een JavaScript-site een foutmelding, controleer dan altijd welke statuscode de server meestuurt; die telt voor Google, niet de tekst.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Understand the JavaScript SEO basics",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261202-subagent-zoekt-oude-telefoonnummer",
+                       "titel":  "Midden in je klus: op welke 70 pagina\u0027s staat het oude nummer?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een subagent inzetten om je hoofdsessie schoon te houden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.1"
+                                  ],
+                       "kernpunt":  "Is een zijtaak veel lezen voor een kort antwoord, laat dan een subagent hem doen en vraag om alleen dat antwoord.",
+                       "bron":  {
+                                    "titel":  "Create custom subagents | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sub-agents"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

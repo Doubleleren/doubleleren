@@ -1,0 +1,43 @@
+{
+  "id": "20261202-sea-hoge-kwaliteitsscore-cpc-stijgt",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "De klant adviseren over advertentiekwaliteit en kosten",
+  "matrix": ["sea:1.5.6", "sea:1.5.3"],
+  "cel": "leadgen",
+  "titel": "Kwaliteitsscore 9, toch 35% duurdere klikken: wat zeg je de klant?",
+  "intro": "Een IT-beheerbedrijf adverteert op [it beheer mkb]. De kwaliteitsscore is al maanden 9. Sinds oktober steeg de gemiddelde CPC van €6,10 naar €8,25. De advertentie staat nog 80% van de tijd bovenaan. In de veilinginzichten staat sinds oktober een nieuw domein met 45% overlap. De kosten per aanvraag zijn €71; de klant rekent met maximaal €95. De klant vraagt: 'Onze kwaliteit is top, waarom betalen we meer?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de klant?",
+    "opties": [
+      "Advertenties nog verder verbeteren, want bij een kwaliteitsscore van 9 zakt de CPC vanzelf terug zodra je een 10 haalt.",
+      "Overstappen op handmatige CPC met een vast maximum, want dan houd je dezelfde plek en betaal je nooit meer dan je bod.",
+      "Google om een correctie vragen, want met een kwaliteitsscore van 9 hoort de klikprijs te dalen en niet zomaar te stijgen.",
+      "Uitleggen dat de prijs stijgt omdat je de nieuwe concurrent voor moet blijven, en kiezen of die topplek het waard is."
+    ],
+    "juist": 3
+  },
+  "kern": "Je betaalt wat nodig is om net boven de adverteerder onder je te blijven. Komt er een sterke concurrent bij, dan stijgt die prijs, hoe goed je eigen advertentie ook is.",
+  "afleiders": [
+    "**Verder verbeteren:** de kwaliteit is al hoog. Van 9 naar 10 levert weinig op, en het cijfer zelf telt niet mee in de veiling. De stijging komt van de concurrentie.",
+    "**Handmatige CPC met maximum:** een maximum beperkt de prijs, maar dan zak je onder de concurrent. Je houdt dan niet dezelfde plek.",
+    "**Correctie vragen:** er is niets fout gegaan. Goede kwaliteit maakt je goedkoper dan een zwakkere adverteerder op dezelfde plek, maar niet goedkoper dan voorheen.",
+    ""
+  ],
+  "kort": "Denk aan een veiling van een schilderij. Je wint, en je betaalt net iets meer dan de tweede bieder. Komt er een nieuwe bieder die serieus meedoet, dan betaal je meer, ook al ben je nog steeds de favoriet van de veilingmeester. Goede advertenties maken je die favoriet: je wint met een lager bod dan een ander. Maar de prijs hangt ook af van wie er tegen je opbiedt.",
+  "begrippen": [
+    { "term": "Kwaliteitsscore", "uitleg": "een cijfer van 1 tot 10 dat laat zien hoe goed je advertentie en pagina passen. Het is een hulpmiddel om zwakke punten te vinden, geen onderdeel van de veiling." },
+    { "term": "Advertentierang", "uitleg": "de score per veiling die bepaalt of en waar je advertentie verschijnt. Daarin tellen je bod, de kwaliteit op dat moment en de concurrentie mee." },
+    { "term": "Veilinginzichten", "uitleg": "een rapport dat laat zien met welke andere domeinen je in dezelfde veilingen staat, en hoe vaak." },
+    { "term": "Overlap", "uitleg": "hoe vaak een concurrent verscheen in veilingen waarin jij ook verscheen." }
+  ],
+  "uitleg": "**Hoe de klikprijs ontstaat.** Je betaalt het minimum om de drempels voor advertentierang te halen én de adverteerder direct onder je te verslaan. Liggen de rangen dicht bij elkaar, dan stijgt de prijs voor de hoogste. Drempels voor plekken boven de zoekresultaten zijn hoger, dus de topplek kost meer.\n\n**Wat kwaliteit wel doet.** Met relevante zoekwoorden, advertenties en een goede pagina win je een hogere plek tegen een lagere prijs dan een zwakkere concurrent. Kwaliteit verlaagt je prijs dus ten opzichte van de markt, niet ten opzichte van vorig jaar.\n\n**Het advies in drie stappen:**\n- Laat de veilinginzichten zien: de markt werd duurder, niet de klant slechter.\n- Reken met de echte grens: €71 per aanvraag tegen €95. Er is nog ruimte.\n- Bespreek de keuze: blijven betalen voor de topplek, of testen met een lager doel voor de positie en kijken wat dat kost aan aanvragen.",
+  "kernpunt": "Stijgt de CPC bij een hoge kwaliteitsscore, kijk dan eerst naar de veilinginzichten en reken met de kosten per aanvraag, niet met het cijfer.",
+  "toepassing": "Open vandaag bij één leadgenklant de veilinginzichten van de laatste 90 dagen en kijk of er sinds de laatste CPC-stijging een nieuw domein bij kwam.",
+  "bron": {
+    "titel": "Actual cost-per-click (CPC): Definition - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6297"
+  }
+}

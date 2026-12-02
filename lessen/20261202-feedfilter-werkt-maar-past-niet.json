@@ -1,0 +1,41 @@
+{
+  "id": "20261202-feedfilter-werkt-maar-past-niet",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Code beoordelen: werkt het, en past het bij de klus?",
+  "matrix": ["coderen-met-ai:6.1.3"],
+  "cel": "ecom",
+  "titel": "Het feedfilter klopt, maar heeft ineens inlogaccounts en een webscherm",
+  "intro": "Je vroeg Claude Code om een script voor een webshop in tuinmeubelen: elke maandag de producten zonder voorraad uit de productfeed halen. Eén collega draait het. Het resultaat klopt op de testset. Maar het project telt nu 900 regels code, met een eigen database, inlogaccounts en een webscherm om het filter te starten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het belangrijkste bezwaar tegen opleveren zoals het nu is?",
+    "opties": [
+      "Het past niet bij de klus: niemand vroeg om accounts en een scherm, en al dat extra werk moet iemand onderhouden.",
+      "Het klopt niet: een script van 900 regels bevat bijna altijd rekenfouten die de testset niet aan het licht brengt.",
+      "Het is onveilig: een script dat productdata leest, mag volgens de regels nooit draaien zonder inlog per gebruiker.",
+      "Het is te traag: een webscherm maakt een filter op een productfeed altijd veel langzamer dan een los script."
+    ],
+    "juist": 0
+  },
+  "kern": "Het resultaat klopt, maar de oplossing is veel groter dan de vraag. Elke extra regel is iets wat kan breken en wat iemand moet begrijpen.",
+  "afleiders": [
+    "",
+    "**Het klopt niet:** veel code voelt als veel risico op fouten. Maar de testset laat zien dat het resultaat goed is. Het probleem zit niet in de uitkomst, maar in wat er allemaal omheen gebouwd is.",
+    "**Onveilig:** inloggen klinkt als goede beveiliging. Maar een productfeed is geen geheim, en één collega draait het. Juist de accounts zijn hier overbodig, en een extra plek waar wachtwoorden staan.",
+    "**Te traag:** meer onderdelen lijken trager. Maar snelheid is hier geen punt: een wekelijks filter mag gerust een minuut duren."
+  ],
+  "kort": "Vergelijk het met een timmerman die je vraagt om een plank op te hangen. Hij komt terug met een complete kast met slot en verlichting. De plank hangt recht, dus het werkt. Maar jij moet nu een kast onderhouden die je nooit wilde. Goed werk is werk dat past bij de vraag.",
+  "begrippen": [
+    { "term": "Productfeed", "uitleg": "een bestand met alle producten van een webshop, met prijs en voorraad, dat naar bijvoorbeeld Google Shopping gaat." },
+    { "term": "Database", "uitleg": "een programma dat gegevens bewaart en ordent, zodat een applicatie ze later kan opvragen." }
+  ],
+  "uitleg": "**Het kader:** de cursus AI Fluency for builders van Anthropic noemt vijf invalshoeken om AI-code te beoordelen: juistheid, kwaliteit, passendheid, gebruikservaring en verantwoordelijkheid. 'Het werkt' is maar één ervan.\n\n**Waarom dit vaak gebeurt:** een agent bouwt graag 'compleet'. Zonder grenzen in je opdracht vult hij gaten in met wat in andere projecten gebruikelijk is.\n\n**Wat je nu doet:**\n- Vraag Claude om alles te verwijderen wat niet nodig is voor: feed inlezen, filteren, resultaat wegschrijven.\n- Lees de diff: verdwijnen de database en de accounts echt?\n- Draai de testset opnieuw.\n\n**Volgende keer:** zet randvoorwaarden in je opdracht, zoals 'één script, geen extra pakketten, wordt door één persoon gedraaid'. Gebruik plan mode om de aanpak te zien vóór er gebouwd wordt.",
+  "kernpunt": "Beoordeel AI-code niet alleen op 'werkt het', maar ook op 'is dit wat de klus nodig heeft'. Alles wat niemand vroeg, moet eruit of verantwoord worden.",
+  "toepassing": "Vraag Claude Code vandaag bij een eigen script: 'Welke onderdelen zijn niet nodig voor het doel van dit script?' Haal er minstens één weg als dat kan.",
+  "bron": {
+    "titel": "AI Fluency for builders - Anthropic Academy",
+    "url": "https://academy.claude.com/courses/ai-fluency-for-builders"
+  }
+}

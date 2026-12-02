@@ -1,0 +1,43 @@
+{
+  "id": "20261202-sea-microsoft-gebruikersrol-freelancer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een Microsoft Ads-account opzetten met gebruikers en betaalinstellingen",
+  "matrix": ["sea:2.1.1"],
+  "cel": "leadgen",
+  "titel": "Welke rol krijgt de freelancer in het nieuwe Microsoft Ads-account?",
+  "intro": "Een accountantskantoor opent een Microsoft Ads-account. De directeur maakte het aan. Een freelancer gaat de campagnes bouwen en beheren. De directeur wil niet dat de freelancer andere mensen toegang geeft, of iets aan de betaling verandert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke rol geef je de freelancer?",
+    "opties": [
+      "Super Admin, omdat alleen die rol campagnes mag aanmaken en de directeur de rechten later weer kan intrekken.",
+      "Standard user, omdat die campagnes beheert en geen betaalmethoden kan toevoegen, wijzigen of verwijderen.",
+      "Advertiser Campaign Manager, omdat die campagnes beheert maar geen gebruikers of betaalzaken kan regelen.",
+      "Viewer, omdat die alles kan inzien en wijzigingen pas doorgaan na een akkoord van de directeur als beheerder."
+    ],
+    "juist": 2
+  },
+  "kern": "Deze rol mag campagnes maken, wijzigen en verwijderen, maar kan geen gebruikers beheren en geen betaalzaken regelen. Precies wat de directeur vraagt.",
+  "afleiders": [
+    "**Super Admin:** die rol mag alles, ook betalingen en andere gebruikers, zelfs andere Super Admins. Andere rollen kunnen ook campagnes aanmaken.",
+    "**Standard user:** die kan inderdaad geen betaalmethoden wijzigen, maar wel andere gebruikers uitnodigen en sommige betaalzaken doen. Dat wilde de directeur niet.",
+    "",
+    "**Viewer:** die rol kan alleen kijken. Er bestaat geen akkoordstap; de freelancer kan dan geen campagnes bouwen."
+  ],
+  "kort": "Denk aan de sleutels van een kantoor. De eigenaar heeft de loper. De schoonmaker krijgt een sleutel van de kantoren, maar niet van de kluis, en kan geen sleutels bijmaken. Zo geef je iemand precies genoeg toegang voor zijn werk. Een rol in Microsoft Ads is zo'n sleutel.",
+  "begrippen": [
+    { "term": "Super Admin", "uitleg": "de rol met alle rechten: betalingen, accountgegevens en gebruikers. Wie het account aanmaakt, krijgt deze rol." },
+    { "term": "Standard user", "uitleg": "beheert campagnes, kan sommige betaalzaken doen en sommige gebruikers uitnodigen, maar geen betaalmethoden wijzigen." },
+    { "term": "Advertiser Campaign Manager", "uitleg": "beheert campagnes in de accounts die de Super Admin aanwijst, zonder gebruikers- of betaalrechten." },
+    { "term": "Viewer", "uitleg": "kan alleen kijken, niets wijzigen." }
+  ],
+  "uitleg": "**De vier rollen in Microsoft Advertising:**\n- **Super Admin:** volledige rechten op alle accounts, inclusief betalen en gebruikers (ook andere Super Admins).\n- **Standard user:** beheert campagnes en doet sommige betaalzaken. Kan geen betaalmethoden toevoegen of wijzigen en geen accounts aanmaken. Kan wel Standard users, Advertiser Campaign Managers en Viewers uitnodigen of verwijderen.\n- **Advertiser Campaign Manager:** maakt, wijzigt en verwijdert campagnes in gekozen accounts. Ziet betaalmethoden, maar regelt niets aan betalen.\n- **Viewer:** alleen lezen.\n\n**Bij een nieuw account:**\n- Laat de klant Super Admin blijven: het account en de betaling zijn van de klant.\n- Geef iedereen de lichtste rol waarmee hij zijn werk kan doen.\n- Alleen een Super Admin of Standard user kan de primaire contactpersoon van een account zijn.\n- De Super Admin bepaalt per gebruiker tot welke accounts hij toegang heeft.",
+  "kernpunt": "Geef bij een nieuw account iedereen de lichtste rol die past bij het werk; de klant blijft Super Admin.",
+  "toepassing": "Open vandaag bij één klant in Microsoft Ads het overzicht Gebruikers en controleer of iedereen niet meer rechten heeft dan nodig.",
+  "bron": {
+    "titel": "Account Hierarchy and User Permissions - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/guides/account-hierarchy-permissions?view=bingads-13"
+  }
+}

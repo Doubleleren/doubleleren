@@ -1,0 +1,41 @@
+{
+  "id": "20261202-agent-kijkt-eerst-dan-pas-aanpassen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De agentische lus: context verzamelen, actie ondernemen, resultaat controleren",
+  "matrix": ["coderen-met-ai:1.1.2"],
+  "cel": "leadgen",
+  "titel": "Claude opent eerst drie bestanden en draait het script. Waarom?",
+  "intro": "Het script dat de offerteaanvragen van een dakdekker per vestiging telt, telt sommige aanvragen dubbel. Je typt in Claude Code: 'Los het dubbel tellen op.' Claude opent eerst drie bestanden, draait het script één keer en past daarna één regel aan. Dan draait hij het script opnieuw. Een collega kijkt mee: 'Wat een omweg. Waarom past hij niet meteen de code aan?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je je collega?",
+    "opties": [
+      "Claude staat in een voorzichtige stand, dus in een snellere stand slaat hij het lezen en draaien gewoon over.",
+      "Claude kent dit script nog niet, dus hij kijkt eerst hoe het werkt en controleert daarna of het nu klopt.",
+      "Claude maakt zo eerst een reservekopie van de bestanden, dus hij kan alles terugzetten als het misgaat.",
+      "Claude kan de code zelf niet goed lezen, dus hij leert hoe het script werkt door naar de uitvoer te kijken."
+    ],
+    "juist": 1
+  },
+  "kern": "Zo werkt een agent: eerst informatie verzamelen, dan iets aanpassen, dan nagaan of het gelukt is. En dat zo vaak als nodig.",
+  "afleiders": [
+    "**Voorzichtige stand:** de stand bepaalt of Claude jou om toestemming vraagt. Hij bepaalt niet of Claude eerst kijkt. Ook in een snelle stand leest Claude eerst wat hij nodig heeft.",
+    "",
+    "**Reservekopie:** terugzetten kan wel, maar dat regelt Claude Code zelf, los van deze stappen. Een bestand lezen of een script draaien maakt geen kopie.",
+    "**Code niet lezen:** Claude leest code juist prima, in elke taal. Het script draaien doet hij om te zien wat er nu misgaat, niet omdat de code onleesbaar is."
+  ],
+  "kort": "Denk aan een loodgieter die bij een lekkage eerst de kraan opendraait om te zien waar het druppelt. Dan pas draait hij een moer vast. Daarna zet hij de kraan weer open om te checken of het droog blijft. Een agent werkt net zo: kijken, ingrijpen, controleren. Zonder die eerste blik zou hij gokken waar het lek zit.",
+  "begrippen": [
+    { "term": "Agent", "uitleg": "een AI-hulp die zelf bestanden leest, aanpast en commando's uitvoert, in plaats van alleen tekst terug te geven." },
+    { "term": "Agentische lus", "uitleg": "de vaste kringloop van een agent: informatie verzamelen, iets doen, controleren of het werkte, en zo nodig opnieuw." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** Claude Code werkt in drie fases: context verzamelen, actie ondernemen en het resultaat controleren. Die fases lopen in elkaar over. Bij een bug gaat Claude er vaak meerdere keren doorheen.\n\n**Waarom het werkt:** elke stap levert nieuwe informatie op. De uitvoer van het script laat zien welke aanvragen dubbel tellen. Dat bepaalt welke regel Claude aanpast. De tweede run bewijst dat de oplossing werkt.\n\n**Jij hoort ook bij de lus.** Je kunt Claude op elk moment onderbreken met Esc, of een correctie typen terwijl hij bezig is. Zie je dat hij in de verkeerde map zoekt, stuur dan meteen bij.\n\n**Wat je ervan leert:** een opdracht hoeft niet te zeggen welke bestanden Claude moet openen. Zeg wel hoe hij kan controleren of het klopt, bijvoorbeeld: 'In oktober waren het 212 aanvragen.'",
+  "kernpunt": "Geef Claude een manier om te controleren of het klopt, zoals een getal dat eruit moet komen. Dan is de laatste stap van de lus ook echt een controle.",
+  "toepassing": "Zet vandaag in je volgende opdracht aan Claude Code één zin erbij met de uitkomst die je verwacht, en kijk of Claude die zelf naloopt.",
+  "bron": {
+    "titel": "How Claude Code works | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/how-claude-code-works"
+  }
+}

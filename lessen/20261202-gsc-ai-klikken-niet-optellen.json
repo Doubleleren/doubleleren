@@ -1,0 +1,42 @@
+{
+  "id": "20261202-gsc-ai-klikken-niet-optellen",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Search Console toont klikken en CTR uit AI Overviews en AI Mode (december 2026)",
+  "matrix": ["12.1.6", "4.1.2", "12.1.5"],
+  "cel": "alle",
+  "titel": "12.000 klikken plus 900 AI-klikken: 12.900 klikken uit Google?",
+  "intro": "Sinds 1 december 2026 toont het rapport over generatieve AI in Search Console naast vertoningen ook klikken en CTR uit AI Overviews en AI Mode. Een collega maakt het maandrapport van een klant. Het gewone prestatierapport toont 12.000 klikken uit Google. Het AI-rapport toont 900 klikken. In het rapport staat: 'Totaal: 12.900 klikken uit Google.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt dat totaal?",
+    "opties": [
+      "Ja, want het AI-rapport is een los rapport, dus de klikken uit AI-antwoorden staan nog niet in het gewone prestatierapport.",
+      "Nee, want de klikken uit AI-antwoorden zitten al in de klikken van het gewone prestatierapport, dus je telt ze dubbel.",
+      "Nee, want het AI-rapport telt ook klikken uit de Gemini-app mee, dus een deel van die 900 komt niet uit Google Search.",
+      "Ja, want AI Mode is een aparte zoekomgeving, dus die klikken komen bovenop de klikken uit de gewone zoekresultaten."
+    ],
+    "juist": 1
+  },
+  "kern": "Het AI-rapport is een uitsnede van het gewone prestatierapport. De 900 AI-klikken zijn een deel van de 12.000, geen extra klikken.",
+  "afleiders": [
+    "**Los rapport, losse klikken:** een apart rapport voelt als een aparte bron. Maar Google haalt de AI-cijfers uit dezelfde zoekresultaten als het gewone prestatierapport.",
+    "",
+    "**Gemini telt mee:** het rapport gaat alleen over AI Overviews en AI Mode in Google Search. De Gemini-app en andere Google-producten zitten er niet in.",
+    "**AI Mode komt erbovenop:** AI Mode ziet er anders uit dan de gewone resultaten. Toch telt Search Console die klikken al mee in het totaal van zoekresultaten op het web."
+  ],
+  "kort": "Denk aan de kassabon van de supermarkt. Onderaan staat een totaal, en daaronder 'waarvan bonusartikelen'. Dat bonusbedrag tel je niet nog eens bij het totaal op, want het zit er al in. Het AI-rapport werkt net zo: het laat zien welk deel van je klikken uit AI-antwoorden kwam.",
+  "begrippen": [
+    { "term": "AI Overviews", "uitleg": "de samenvatting die Google bij sommige zoekopdrachten bovenaan toont, met links naar bronnen." },
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." },
+    { "term": "CTR", "uitleg": "click-through rate: het deel van de vertoningen waarop iemand klikte. 30 klikken op 1.000 vertoningen is 3%." }
+  ],
+  "uitleg": "**Wat er nieuw is (1 december 2026)**\n- Het rapport over generatieve AI toont klikken, vertoningen en gemiddelde CTR voor AI Overviews en AI Mode samen. De twee zijn niet apart te zien.\n- Volgens de Search Console Help bevat het rapport data uit het zoektype Web van het prestatierapport.\n- Er staan geen zoekopdrachten en geen posities in. Google toont alleen groepen van vergelijkbare zoekopdrachten, met een aandeel in AI-antwoorden in vijf bandbreedtes. Die worden geleidelijk uitgerold.\n\n**AI-CTR vergelijken**\nGoogle zegt dat de helft van de sites met dagelijkse AI-vertoningen een hogere CTR uit AI-functies haalt dan uit Search als geheel. Een eerste check op tien sites vond gewogen het omgekeerde: 2,7% tegen 7,1%. Vergelijk dus je eigen cijfers, met dezelfde periode en hetzelfde zoektype.\n\n**Let op:** het totaal in het prestatierapport bevat de AI-klikken al. Vergelijk je AI-CTR met de totale CTR, dan zit AI aan beide kanten.",
+  "kernpunt": "Rapporteer AI-klikken als 'waarvan uit AI-antwoorden', nooit als extra klikken bovenop het totaal uit Search Console.",
+  "toepassing": "Open vandaag bij één klant het rapport over generatieve AI. Noteer de AI-klikken van de afgelopen maand en reken uit welk percentage dat is van alle klikken in het prestatierapport over dezelfde periode.",
+  "bron": {
+    "titel": "Search Console Help: Generative AI performance report",
+    "url": "https://support.google.com/webmasters/answer/16984139"
+  }
+}

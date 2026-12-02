@@ -12,7 +12,7 @@
     "soort": "meerkeuze",
     "vraag": "Welke uitleg aan de klant klopt?",
     "opties": [
-      "Weigeren van ad_personalization houdt bezoekers van de lijst, en de conversiedaling is vooral minder meten, geen minder afspraken.",
+      "Weigeren van ad_personalization houdt bezoekers van de lijst, dus de conversiedaling is vooral minder meten, niet minder afspraken.",
       "Weigeren van ad_personalization blokkeert de tag helemaal, dus Google ziet die bezoekers niet en kan ook niets meer schatten.",
       "De lijst krimpt doordat Google in geavanceerde modus alleen modellen gebruikt, dus echte bezoekers worden nooit meer toegevoegd.",
       "De nieuwe banner wist bestaande lijsten, dus de lijst bouwt opnieuw op en de conversies herstellen zich vanzelf binnen een week."
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Consent mode overview - Google Tag Platform",
     "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
-  }
+  },
+  "herzien": "2026-12-02",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

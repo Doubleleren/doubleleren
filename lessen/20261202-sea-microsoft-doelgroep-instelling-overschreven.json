@@ -1,0 +1,43 @@
+{
+  "id": "20261202-sea-microsoft-doelgroep-instelling-overschreven",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "In-market en remarketingdoelgroepen inzetten in Microsoft Ads",
+  "matrix": ["sea:2.2.4"],
+  "cel": "leadgen",
+  "titel": "Een in-marketdoelgroep toegevoegd, en het verkeer zakt met 85%",
+  "intro": "Een uitvaartverzekeraar heeft in Microsoft Ads een zoekcampagne met een remarketinglijst op 'Alleen bieden' en +20%. Een collega voegt aan dezelfde advertentiegroep een in-marketdoelgroep 'Verzekeringen' toe, met 'Targeten en bieden', om alleen dat publiek extra te bereiken. Een dag later is het aantal klikken met 85% gedaald.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er gebeurd?",
+    "opties": [
+      "De nieuwe instelling geldt voor alle doelgroepen in de groep, dus alleen mensen op een van de twee lijsten zien nog advertenties.",
+      "De in-marketdoelgroep is nog in beoordeling, dus de advertentiegroep staat tijdelijk stil tot Microsoft hem heeft goedgekeurd.",
+      "Twee doelgroepen in één groep botsen in de veiling, dus Microsoft toont de advertenties alleen als beide lijsten tegelijk passen.",
+      "In-marketdoelgroepen werken niet in zoekcampagnes, dus Microsoft toont de advertenties voortaan alleen op het Audience-netwerk."
+    ],
+    "juist": 0
+  },
+  "kern": "Per advertentiegroep geldt één instelling voor alle doelgroepen. De laatste keuze, 'Targeten en bieden', overschrijft de oude en geldt nu ook voor de remarketinglijst.",
+  "afleiders": [
+    "",
+    "**In beoordeling:** de groep staat niet stil, er komen nog klikken binnen. Die klikken komen alleen nog van mensen op een van de lijsten.",
+    "**Beide tegelijk:** iemand hoeft maar in één van de lijsten te zitten. Past iemand in beide, dan geldt de hoogste bodaanpassing.",
+    "**Niet in zoekcampagnes:** in-marketdoelgroepen werken in alle soorten campagnes, ook in zoekcampagnes."
+  ],
+  "kort": "Denk aan een feestzaal met één bordje op de deur. Eerst stond er 'Iedereen welkom, vaste gasten krijgen een drankje'. Iemand hangt er een nieuw bordje over: 'Alleen op uitnodiging'. Dat geldt dan voor iedereen bij die deur, niet alleen voor de nieuwe gasten. Bij Microsoft Ads hangt er per advertentiegroep ook maar één bordje.",
+  "begrippen": [
+    { "term": "In-marketdoelgroep", "uitleg": "een lijst van Microsoft met mensen die onlangs lieten zien dat ze iets willen kopen in een categorie." },
+    { "term": "Remarketinglijst", "uitleg": "een lijst van mensen die eerder op de website van de klant waren." },
+    { "term": "Alleen bieden", "uitleg": "iedereen ziet de advertentie; voor mensen in de doelgroep pas je alleen het bod aan." },
+    { "term": "Targeten en bieden", "uitleg": "alleen mensen in de doelgroep zien de advertentie, met het aangepaste bod." }
+  ],
+  "uitleg": "**Eén instelling per advertentiegroep of campagne.** Remarketing, in-market en eigen doelgroepen in dezelfde groep delen altijd dezelfde instelling. De laatst gekozen instelling overschrijft alle eerdere.\n\n**Wat werkt in zoekcampagnes:**\n- Gebruik 'Alleen bieden' om doelgroepen te observeren en hoger te bieden, zonder bereik te verliezen.\n- Gebruik 'Targeten en bieden' alleen in een aparte advertentiegroep of campagne, als je echt alleen dat publiek wilt.\n- Past iemand in meerdere doelgroepen, dan geldt de hoogste bodaanpassing.\n\n**Nog twee feiten:** in-marketdoelgroepen werken alleen op sites van Bing, AOL en Yahoo, niet op gesyndiceerde partners. En de instelling pas je per groep aan via 'Create association'; in bulk kan dat met Microsoft Advertising Editor.\n\nMicrosoft raadt aan het effect te toetsen met een campagne zonder en een met doelgroep.",
+  "kernpunt": "Voeg je een doelgroep toe in Microsoft Ads, kijk dan welke instelling er al staat: de nieuwe keuze geldt voor alle doelgroepen in die groep.",
+  "toepassing": "Open vandaag bij één klant in Microsoft Ads de pagina Doelgroepen en controleer per advertentiegroep of er 'Alleen bieden' of 'Targeten en bieden' staat.",
+  "bron": {
+    "titel": "In-market audiences - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_audiences_inmarketaudience"
+  }
+}

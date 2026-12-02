@@ -1,0 +1,43 @@
+{
+  "id": "20261202-sea-microsoft-partnerverkeer-uitgeverrapport",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Het netwerk van Microsoft Search gebruiken",
+  "matrix": ["sea:2.2.1"],
+  "cel": "leadgen",
+  "titel": "Microsoft Ads levert aanvragen op, maar veel zijn onbruikbaar",
+  "intro": "Een installateur van zonnepanelen adverteert sinds drie maanden in Microsoft Ads. De kosten per aanvraag zijn laag, maar de klant meldt dat veel aanvragen uit Microsoft nep of onvolledig zijn. Aanvragen uit Google Ads zijn wel bruikbaar. De zoekwoorden en advertenties zijn in beide accounts gelijk.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste eerste stap?",
+    "opties": [
+      "Het uitgeversrapport bekijken, zodat je ziet welke partnersites de klikken leveren en die je gericht kunt uitsluiten.",
+      "Alle zoekwoorden op exact zetten, zodat Microsoft de advertenties alleen toont bij zoekopdrachten die precies passen.",
+      "De campagnes in Microsoft Ads pauzeren, zodat de klant geen geld meer kwijt is aan een kanaal dat slechte leads geeft.",
+      "De UET-tag opnieuw plaatsen, zodat Microsoft Ads nep-aanvragen herkent en die niet meer als conversie meetelt."
+    ],
+    "juist": 0
+  },
+  "kern": "Met de standaardinstelling verschijnen je advertenties ook op partnersites buiten Microsoft. Het uitgeversrapport laat zien welke sites dat zijn, zodat je slechte sites gericht uitsluit.",
+  "afleiders": [
+    "",
+    "**Alles op exact:** de zoekwoorden zijn gelijk aan Google, waar de aanvragen wel goed zijn. Het verschil zit in waar de advertentie verschijnt, niet waarop hij matcht.",
+    "**Pauzeren:** dan verlies je ook het goede verkeer van Bing zelf. Eerst kijken waar het slechte verkeer vandaan komt.",
+    "**UET opnieuw plaatsen:** de tag meet wat er gebeurt, maar beoordeelt niet of een aanvraag echt is. Het probleem zit in de bron van de klikken."
+  ],
+  "kort": "Denk aan een winkel die folders laat verspreiden. Een deel gaat via de eigen bezorgers, een deel via andere bedrijven. Komen er opeens rare reacties binnen, dan kijk je eerst welk bedrijf die folders verspreidde. Je stopt niet meteen met alle folders. Het uitgeversrapport is die lijst met verspreiders.",
+  "begrippen": [
+    { "term": "Advertentiedistributie", "uitleg": "de instelling per advertentiegroep die bepaalt op welke sites je advertenties in het Microsoft-netwerk verschijnen." },
+    { "term": "Partnersites", "uitleg": "sites buiten Microsoft die advertenties uit Microsoft Ads tonen, zoals Yahoo en andere zoekpartners." },
+    { "term": "Uitgeversrapport", "uitleg": "het rapport 'Website URL (publisher)': per site zie je de klikken, kosten en conversies." },
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website, die bezoeken en conversies doorgeeft." }
+  ],
+  "uitleg": "**Twee opties voor advertentiedistributie** (per advertentiegroep):\n- **Het hele Microsoft Advertising-netwerk** (standaard en aanbevolen): Microsoft-sites zoals Bing, MSN en Outlook.com, geselecteerd partnerverkeer dat presteert zoals Bing, en extra partnerverkeer zoals zoekpartners van Bing en Yahoo.\n- **Microsoft-sites en geselecteerd verkeer:** zonder het extra partnerverkeer.\n\n**Aanpak bij slechte leads:**\n- Draai het uitgeversrapport over de laatste 90 dagen en zet het naast de leadkwaliteit uit het CRM.\n- Sluit sites met veel klikken en slechte leads uit via Uitsluitingen.\n- Geselecteerd partnerverkeer wordt opgeteld gerapporteerd; daar zie je geen losse domeinen.\n- Blijft het slecht, test dan de beperktere distributie in één advertentiegroep en vergelijk de leadkwaliteit na een paar weken.",
+  "kernpunt": "Zijn leads uit Microsoft Ads slechter dan uit Google met dezelfde zoekwoorden, kijk dan eerst in het uitgeversrapport waar de klikken verschijnen.",
+  "toepassing": "Draai vandaag bij één leadgenklant in Microsoft Ads het rapport 'Website URL (publisher)' over 30 dagen en noteer de drie sites met de meeste kosten.",
+  "bron": {
+    "titel": "Ad distribution settings - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutaddistributionhidden"
+  }
+}

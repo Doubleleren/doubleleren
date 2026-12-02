@@ -1,0 +1,42 @@
+{
+  "id": "20261202-sea-promotie-merchant-center-te-laat",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Promoties in Merchant Center inzetten",
+  "matrix": ["sea:1.8.9"],
+  "cel": "ecom",
+  "titel": "Promotie om 22:00 ingediend, actie begint om 08:00: zichtbaar?",
+  "intro": "Een webshop in fietsonderdelen houdt een actie van 48 uur: 15% korting met een code bij het afrekenen. De marketeer maakt de promotie in Merchant Center de avond ervoor om 22:00. De actie begint de volgende ochtend om 08:00. Na de eerste dag ziet niemand het promotielabel bij de producten in Google. De klant wil weten hoe het de volgende keer beter kan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke planning adviseer je voor de volgende actie?",
+    "opties": [
+      "Minstens een dag vooraf indienen, omdat Google de promotie eerst beoordeelt en dat tot drie dagen kan duren.",
+      "Pas indienen als de actie loopt, omdat Google alleen promoties goedkeurt die al zichtbaar zijn op de website.",
+      "Een uur vooraf indienen, omdat Google de promotie dan automatisch overneemt uit de prijzen in de productfeed.",
+      "Een week vooraf indienen, omdat promoties pas zeven dagen na indienen in Shopping-advertenties verschijnen."
+    ],
+    "juist": 0
+  },
+  "kern": "Elke promotie wordt eerst beoordeeld. Dat is meestal binnen 24 uur na de starttijd klaar, maar kan tot 72 uur duren. Een korte actie is dan al half voorbij.",
+  "afleiders": [
+    "",
+    "**Pas als de actie loopt:** dan begint de beoordeling pas na de start. Bij een actie van 48 uur verschijnt het label misschien nooit.",
+    "**Een uur vooraf:** een promotie is een aparte invoer, geen prijs uit de feed. En ook dan moet hij eerst beoordeeld worden.",
+    "**Een week vooraf:** er geldt geen wachttijd van zeven dagen. Te vroeg kan wel, maar is niet nodig."
+  ],
+  "kort": "Denk aan een advertentie in de krant. Lever je de tekst de avond voor de uitverkoop in, dan staat hij er misschien pas als de uitverkoop voorbij is. De krant leest hem eerst na. Google doet hetzelfde met elke promotie. Wie op tijd inlevert, staat er op de eerste dag.",
+  "begrippen": [
+    { "term": "Merchant Center", "uitleg": "het systeem van Google waarin een webshop zijn productgegevens beheert voor Shopping-advertenties en gratis vermeldingen." },
+    { "term": "Promotie", "uitleg": "een aanbieding die je in Merchant Center invoert, zodat Google een label als 'Aanbieding' bij je producten toont." },
+    { "term": "Gratis vermeldingen", "uitleg": "producten die Google zonder kosten toont, bijvoorbeeld in het tabblad Shopping." }
+  ],
+  "uitleg": "**Wat een promotie nodig heeft:**\n- Aanbod in een van de dertien landen, waaronder Nederland.\n- Een actief Merchant Center-account met minstens één actief product en een geclaimde URL.\n- De korting is te verzilveren bij het afrekenen of bij aankoop.\n- De promotie loopt hooguit 183 dagen.\n- Standaardkortingen zijn minstens 5% of 5 dollar.\n- Hij voldoet aan het beleid en de redactionele eisen voor promoties.\n\n**Waar hij verschijnt:** bij Shopping-advertenties, gratis vermeldingen en andere plekken van Google.\n\n**Planning:** dien elke promotie minstens 24 uur voor de start in. De beoordeling is meestal klaar binnen 24 uur na de starttijd, maar kan tot 72 uur duren. Zet voor een grote actie (Black Friday, uitverkoop) de promotie liever een paar dagen vooraf klaar, met de juiste start- en einddatum.",
+  "kernpunt": "Plan elke promotie in Merchant Center minstens een dag voor de start, en voor grote acties een paar dagen.",
+  "toepassing": "Kijk vandaag bij één webshopklant welke acties er de komende maand gepland staan en zet de indiendatum van elke promotie in de planning.",
+  "bron": {
+    "titel": "Get started with promotions - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/13422697"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261202-localhost-werkt-niet-meer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een eenvoudige tool lokaal bekijken met een lokale server",
+  "matrix": ["coderen-met-ai:7.2.1"],
+  "cel": "leadgen",
+  "titel": "Vanochtend werkte localhost:8000 nog. Nu laadt de pagina niet",
+  "intro": "Claude Code bouwde een pagina met een grafiek van de aanvragen per week voor een fysiotherapiepraktijk. Hij schreef: 'Ik heb een lokale server gestart, open http://localhost:8000.' Dat werkte. Daarna sloot je het terminalvenster waarin Claude Code draaide. 's Middags open je hetzelfde adres, en de browser meldt: 'Kan geen verbinding maken.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er aan de hand?",
+    "opties": [
+      "De pagina is na een paar uur verlopen, dus Claude moet hem opnieuw bouwen voordat hij weer werkt.",
+      "Je browser heeft localhost geblokkeerd, dus je moet het adres eerst toevoegen aan de veilige sites.",
+      "De bestanden zijn bij het sluiten gewist, dus je moet ze terugzetten met de terugspoelfunctie van Claude.",
+      "De server draaide in dat venster en stopte toen je het sloot, dus je start hem opnieuw in de projectmap."
+    ],
+    "juist": 3
+  },
+  "kern": "Localhost werkt alleen zolang er op je laptop een server draait. Die stopte met het venster. Start hem opnieuw en de pagina is er weer.",
+  "afleiders": [
+    "**Verlopen:** een pagina op je laptop heeft geen houdbaarheidsdatum. De bestanden zijn precies zoals vanochtend. Alleen het programma dat ze aanbiedt, ontbreekt.",
+    "**Browser blokkeert:** 'kan geen verbinding maken' klinkt als een blokkade. Maar het betekent dat er op dat adres niemand antwoordt.",
+    "**Bestanden gewist:** een venster sluiten wist geen bestanden. Ze staan nog gewoon in de projectmap. Terugspoelen is alleen nodig als Claude zelf iets verkeerd aanpaste.",
+    ""
+  ],
+  "kort": "Vergelijk het met een marktkraam. De spullen liggen in je busje, maar er staat pas een kraam als jij hem opzet. Zodra je naar huis gaat, is de kraam weg, ook al liggen de spullen er nog. Een lokale server is die kraam. Zonder kraam vindt niemand op dat adres iets.",
+  "begrippen": [
+    { "term": "Localhost", "uitleg": "het adres van je eigen computer. Alleen jij kunt een pagina op localhost zien." },
+    { "term": "Lokale server", "uitleg": "een klein programma op je laptop dat de bestanden uit een map aan je browser geeft." },
+    { "term": "Poort", "uitleg": "het nummer achter de dubbele punt, zoals 8000. Het wijst naar één programma op je computer." }
+  ],
+  "uitleg": "**Hoe het werkt:** Claude startte waarschijnlijk de server van Python met python -m http.server. Die luistert standaard op poort 8000 en toont de bestanden uit de map waarin hij gestart is. Zo'n server draait zolang het proces leeft. Sluit je het venster, dan stopt hij.\n\n**Zo start je hem opnieuw:**\n- Ga in de terminal naar de projectmap.\n- Typ python -m http.server 8000, of vraag Claude Code dat te doen.\n- Laat dat venster open zolang je kijkt.\n\n**Waarom niet gewoon dubbelklikken?** Een pagina die data uit een los bestand inlaadt, werkt vaak niet als je hem direct opent. De browser staat dat dan niet toe. Via een server wel.\n\n**Niet voor live:** volgens de Python-documentatie is deze server niet bedoeld voor productie. Wil de klant de grafiek zelf zien, kies dan een echte hostingoplossing.",
+  "kernpunt": "Laadt localhost niet meer, kijk dan eerst of de server nog draait. Zonder draaiende server bestaat het adres niet.",
+  "toepassing": "Laat Claude Code vandaag in een eigen projectmap python -m http.server starten, open de pagina, stop de server met Ctrl+C en ververs de pagina. Zo zie je het verschil.",
+  "bron": {
+    "titel": "http.server - HTTP servers - Python documentation",
+    "url": "https://docs.python.org/3/library/http.server.html"
+  }
+}

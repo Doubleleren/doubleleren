@@ -1,0 +1,41 @@
+{
+  "id": "20261202-skill-beschrijving-wat-en-wanneer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een skillbeschrijving die Claude op het juiste moment laat kiezen",
+  "matrix": ["coderen-met-ai:4.2.2", "coderen-met-ai:4.2.1"],
+  "cel": "leadgen",
+  "titel": "Met /leadrapport werkt je skill, maar Claude pakt hem nooit zelf",
+  "intro": "Je maakte een skill voor het maandrapport van een advocatenkantoor: aanvragen per rechtsgebied, kosten per lead en een korte toelichting. In de SKILL.md staan acht duidelijke stappen. In het veld description staat: 'Leadrapport.' Typ je /leadrapport, dan werkt alles. Maar typ je 'maak het overzicht van de aanvragen van oktober', dan begint Claude zonder de skill.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "De acht stappen in SKILL.md inkorten, want een lange skill leest Claude niet helemaal en dan slaat hij hem over.",
+      "In CLAUDE.md zetten dat Claude de skill altijd moet gebruiken, want CLAUDE.md wordt in elke sessie gelezen.",
+      "De skill naar je persoonlijke map verplaatsen, want skills in een projectmap start Claude alleen met een /.",
+      "De description aanvullen met wat de skill doet en wanneer hij past, want alleen die tekst kent Claude vooraf."
+    ],
+    "juist": 3
+  },
+  "kern": "Claude kiest een skill op basis van de beschrijving. 'Leadrapport' zegt niet wanneer hij past. Noem wat de skill doet en welke woorden mensen gebruiken als ze hem nodig hebben.",
+  "afleiders": [
+    "**Stappen inkorten:** korte skills zijn prettig. Maar de stappen leest Claude pas als hij de skill al gekozen heeft. Ze spelen geen rol bij het kiezen.",
+    "**Regel in CLAUDE.md:** dat lijkt een harde afspraak. Maar 'altijd' klopt niet: bij andere klussen hoort de skill er niet bij. En de echte oorzaak, de vage beschrijving, blijft.",
+    "**Persoonlijke map:** het klinkt als een instelling. Maar skills in de projectmap kan Claude net zo goed zelf kiezen. De plek is het probleem niet.",
+    ""
+  ],
+  "kort": "Denk aan de etiketten op ordners in een kast. Een collega pakt de ordner die past bij zijn vraag, zonder ze allemaal open te slaan. Staat er alleen 'Rapport' op, dan weet hij niet dat het de ordner met aanvragen per maand is. De beschrijving van een skill is dat etiket.",
+  "begrippen": [
+    { "term": "Skill", "uitleg": "een map met instructies, en eventueel scripts, voor een taak die je vaak doet. Claude pakt hem erbij als hij past." },
+    { "term": "SKILL.md", "uitleg": "het hoofdbestand van een skill, met bovenaan een naam en een beschrijving en daaronder de instructies." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** Claude ziet aan het begin van een sessie alleen de namen en beschrijvingen van alle skills. De volledige inhoud laadt pas als de skill gebruikt wordt. De beschrijving bepaalt dus of Claude hem kiest.\n\n**Zo schrijf je hem:**\n- Begin met de belangrijkste toepassing.\n- Zeg wat de skill doet en wanneer je hem gebruikt.\n- Gebruik de woorden die collega's echt typen, zoals 'aanvragen', 'leads', 'maandoverzicht'.\n\nVoorbeeld: 'Maakt het maandrapport met aanvragen per rechtsgebied en kosten per lead. Gebruik dit als iemand vraagt om een leadrapport, maandoverzicht of overzicht van aanvragen.'\n\n**Grens:** beschrijving en when_to_use samen worden afgekapt op 1.536 tekens. Houd het dus kort.\n\n**Andersom:** gebruikt Claude de skill te vaak, maak de beschrijving dan specifieker.",
+  "kernpunt": "Schrijf een skillbeschrijving als een etiket: wat de skill doet, en met welke woorden iemand erom vraagt.",
+  "toepassing": "Open vandaag de SKILL.md van één eigen skill. Herschrijf de description in twee zinnen: wat hij doet en wanneer, met de woorden die jij zelf zou typen.",
+  "bron": {
+    "titel": "Extend Claude with skills | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/skills"
+  }
+}

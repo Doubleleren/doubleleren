@@ -1,0 +1,41 @@
+{
+  "id": "20261202-modulenotfound-pakket-ontbreekt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een foutmelding in de terminal lezen: een ontbrekend pakket",
+  "matrix": ["coderen-met-ai:2.1.2"],
+  "cel": "leadgen",
+  "titel": "Het aanvragenscript werkt bij je collega, maar niet bij jou",
+  "intro": "Een collega stuurt je een script dat de aanvragen uit de CRM-export van een makelaar per dienst telt. Bij hem werkt het. Jij zet het script en de export in dezelfde map en typt in de terminal: python tel_aanvragen.py. Je krijgt een blok tekst. De laatste regel is: ModuleNotFoundError: No module named 'pandas'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is hier het probleem?",
+    "opties": [
+      "Pandas is op jouw laptop niet geïnstalleerd, want het is een los pakket dat niet bij Python zelf hoort.",
+      "Je collega vergat het bestand pandas.py mee te sturen, want het script zoekt het naast zich in dezelfde map.",
+      "Je staat in de verkeerde map, want de terminal vindt het script wel maar de export die ernaast hoort niet.",
+      "Jouw Python-versie is te oud, want pandas is een onderdeel dat pas in de nieuwste versies is ingebouwd."
+    ],
+    "juist": 0
+  },
+  "kern": "Het script laadt een extra pakket dat bij je collega wel is geïnstalleerd en bij jou niet. Installeer het en het script draait.",
+  "afleiders": [
+    "",
+    "**Bestand vergeten:** 'module' klinkt als een los bestand. Maar pandas is een pakket dat je installeert, geen bestand dat je meestuurt.",
+    "**Verkeerde map:** het klopt dat een map vaak het probleem is. Maar dan zou er FileNotFoundError staan, met de naam van de export erbij.",
+    "**Python te oud:** het klinkt logisch dat iets nieuws ontbreekt. Maar pandas zit in geen enkele Python-versie ingebouwd. Je installeert het altijd los."
+  ],
+  "kort": "Vergelijk het met een recept dat om een keukenmachine vraagt. Bij je collega staat die op het aanrecht, bij jou niet. Het recept klopt, alleen jouw keuken mist een apparaat. De laatste regel van de foutmelding zegt precies welk apparaat ontbreekt.",
+  "begrippen": [
+    { "term": "Pakket", "uitleg": "een stuk kant-en-klare code dat anderen schreven en dat je los installeert, zoals pandas voor tabellen." },
+    { "term": "ModuleNotFoundError", "uitleg": "de foutmelding van Python als het script een pakket wil gebruiken dat niet te vinden is." }
+  ],
+  "uitleg": "**Wat Python zegt:** ModuleNotFoundError betekent dat een import een module niet kon vinden. Het script begint met een regel als import pandas, en die faalt.\n\n**Zo los je het op:**\n- Installeer het pakket met python -m pip install pandas, of vraag Claude Code dat te doen.\n- Werk je met een virtuele omgeving (een aparte map met pakketten voor één project), zet die dan eerst aan. Anders installeer je het op een plek waar het script niet kijkt.\n\n**Beter voor het team:** laat Claude een bestand requirements.txt maken met alle pakketten die het script nodig heeft. Dan installeert de volgende collega alles in één keer met python -m pip install -r requirements.txt.\n\n**Lees de laatste regel eerst.** Daar staat het soort fout en de naam van wat ontbreekt. De regels erboven laten zien waar in het script het misging.",
+  "kernpunt": "Staat er 'No module named', dan mist er een pakket. Installeer het, en leg vast welke pakketten het script nodig heeft.",
+  "toepassing": "Kijk vandaag of een script dat je deelt een requirements.txt heeft. Zo niet, vraag Claude Code die te maken op basis van de imports in het script.",
+  "bron": {
+    "titel": "Installing Python modules - Python documentation",
+    "url": "https://docs.python.org/3/installing/index.html"
+  }
+}

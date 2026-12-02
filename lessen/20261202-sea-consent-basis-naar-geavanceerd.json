@@ -1,0 +1,43 @@
+{
+  "id": "20261202-sea-consent-basis-naar-geavanceerd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Basic en advanced consent mode en gemodelleerde conversies",
+  "matrix": ["sea:5.2.3"],
+  "cel": "leadgen",
+  "titel": "Hypotheekadviseur meet 85 van de 140 aanvragen: wat doet 'geavanceerd'?",
+  "intro": "Een hypotheekadviseur kreeg vorige maand 140 aanvragen via het formulier. Google Ads telde er 85. De cookiebanner gebruikt Consent Mode in de basismodus: de Google-tag laadt pas als iemand op 'Akkoord' klikt. Ongeveer een derde van de bezoekers weigert. Een collega stelt voor om over te stappen op de geavanceerde modus.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verandert er als je overstapt op de geavanceerde modus?",
+    "opties": [
+      "Bij weigering plaatst de tag toch cookies, zodat Google die bezoekers blijft volgen en hun aanvragen gewoon meetelt.",
+      "Bij weigering stuurt de tag helemaal niets meer, zodat de klant veiliger zit en Google het gat met een algemeen model schat.",
+      "Bij weigering stuurt de tag meldingen zonder cookies, zodat Google het gat beter schat met een model voor deze adverteerder.",
+      "Bij weigering vraagt de banner later opnieuw om toestemming, zodat meer bezoekers akkoord geven en de meting compleet is."
+    ],
+    "juist": 2
+  },
+  "kern": "In de geavanceerde modus laadt de tag altijd. Wie weigert, levert alleen meldingen zonder cookies op, en daarmee kan Google de gemiste aanvragen nauwkeuriger schatten.",
+  "afleiders": [
+    "**Toch cookies:** weigeren blijft weigeren. Ook in de geavanceerde modus worden er dan geen cookies gezet.",
+    "**Helemaal niets:** zo werkt juist de basismodus die de klant nu heeft. Google schat dan met een algemeen model, met minder detail.",
+    "",
+    "**Opnieuw vragen:** de modus van Consent Mode bepaalt hoe de tag werkt, niet hoe vaak de banner verschijnt. Dat regelt de cookiebanner zelf."
+  ],
+  "kort": "Denk aan een winkel met een gastenboek. In de basismodus houdt de winkel de deur dicht voor wie niet wil tekenen: je weet niet eens dat ze er waren. In de geavanceerde modus mogen ze binnen zonder naam. Je telt dan wel dat er iemand was, maar niet wie. Met die tellingen kan Google beter inschatten hoeveel aanvragen er van die bezoekers kwamen.",
+  "begrippen": [
+    { "term": "Consent Mode", "uitleg": "een manier waarop de cookiebanner aan de Google-tags doorgeeft of een bezoeker toestemming gaf." },
+    { "term": "Basismodus", "uitleg": "de Google-tag laadt pas na toestemming. Wie weigert, stuurt niets, ook geen melding dat hij weigerde." },
+    { "term": "Geavanceerde modus", "uitleg": "de tag laadt altijd. Bij weigering stuurt hij alleen meldingen zonder cookies." },
+    { "term": "Gemodelleerde conversies", "uitleg": "conversies die Google schat voor bezoekers zonder toestemming. Ze staan gewoon in de kolom 'Conversies'." }
+  ],
+  "uitleg": "**Basis versus geavanceerd:**\n- **Basis:** de tag is geblokkeerd tot de bezoeker kiest. Bij weigering wordt niets verstuurd, ook de toestemmingsstatus niet. Google gebruikt een algemeen model.\n- **Geavanceerd:** de tag laadt met standaard 'denied'. Bij weigering gaan de status en metingen zonder cookies naar Google. Google gebruikt een model specifiek voor de adverteerder.\n\n**Voorwaarden voor modellering in Google Ads:** Consent Mode is goed ingericht, en er zijn minstens 700 advertentieklikken in 7 dagen per land en domeingroep. Een kleine adviseur haalt die drempel niet altijd; dan blijft een deel van het gat zichtbaar.\n\n**Let op:** de keuze voor een modus is ook een juridische keuze van de klant. Leg de opties voor, met de meetwinst erbij, en laat de klant beslissen.",
+  "kernpunt": "Vraag bij een meetgat na een cookiebanner eerst welke modus er draait: basis stuurt bij weigering niets, geavanceerd stuurt meldingen zonder cookies.",
+  "toepassing": "Open vandaag bij één leadgenklant Tag Assistant op de homepage, weiger de cookies en kijk of de Google-tag dan nog laadt. Zo weet je welke modus er draait.",
+  "bron": {
+    "titel": "Consent mode overview - Google Tag Platform",
+    "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+  }
+}
