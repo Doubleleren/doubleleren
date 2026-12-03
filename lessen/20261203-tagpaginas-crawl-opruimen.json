@@ -1,0 +1,43 @@
+{
+  "id": "20261203-tagpaginas-crawl-opruimen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawl sturen met de sitestructuur: overbodige tagpagina's opruimen",
+  "matrix": ["1.1.10", "1.2.6"],
+  "cel": "ecom",
+  "titel": "6.800 tagpagina's en nieuwe producten die pas na weken in Google staan",
+  "intro": "Een webshop in woonaccessoires heeft 2.400 producten en 6.800 tagpagina's, zoals /tag/cadeau-voor-haar/ en /tag/okergeel/. Elke productpagina linkt naar tien tags. De meeste tagpagina's tonen twee tot vijf producten. Volgens de serverlogs gaat 60% van de crawl naar tags. Nieuwe producten staan pas na weken in Google. Maar 30 tags kregen ooit een klik uit Google.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak stuurt de crawl het best naar de producten?",
+    "opties": [
+      "Zet noindex op alle tagpagina's, zodat Google ze uit de index haalt en zijn crawltijd voortaan aan de productpagina's besteedt.",
+      "Zet een canonical van elke tag naar de best passende categorie, zodat Google de tags als kopie ziet en ze daarna overslaat.",
+      "Zet de tags in een eigen sitemap met prioriteit 0.1, zodat Google ziet dat ze minder belangrijk zijn dan de producten.",
+      "Maak van de 30 gezochte tags categorieën en verwijder de rest met hun links, zodat Googlebot ze niet meer tegenkomt."
+    ],
+    "juist": 3
+  },
+  "kern": "Haal het overbodige paginatype uit de structuur. Een URL zonder links en met een 404 is voor Google een sterk signaal om hem niet meer op te halen.",
+  "afleiders": [
+    "**Noindex op alle tags:** dat lijkt de tags uit beeld te halen. Maar Google moet elke pagina nog steeds ophalen om de noindex te zien. Google noemt dat zelf verspilde crawltijd.",
+    "**Canonical naar een categorie:** dat klinkt als netjes samenvoegen. Maar een canonical is een hint, en een tag met vijf andere producten is geen kopie van een categorie. Googlebot blijft de tags via alle links tegenkomen.",
+    "**Sitemap met lage prioriteit:** dat lijkt een duidelijk signaal. Maar Google negeert de prioriteit in sitemaps. En de 24.000 links op de productpagina's blijven gewoon staan.",
+    ""
+  ],
+  "kort": "Denk aan een winkel waar bij elk product tien bordjes hangen naar kleine hoekjes met elk drie artikelen. Een bezoeker loopt de hele dag langs die hoekjes en ziet de nieuwe collectie niet. Een bordje 'niet bekijken' helpt niet: hij moet er nog steeds heen om het te lezen. Haal de hoekjes weg, en maak van de paar populaire een echte afdeling.",
+  "begrippen": [
+    { "term": "Tagpagina", "uitleg": "een automatisch gemaakte pagina met alle producten die hetzelfde label hebben, zoals een kleur of 'cadeau'." },
+    { "term": "Noindex", "uitleg": "een regel in de pagina die zegt dat de pagina niet in de zoekresultaten mag. Google moet de pagina wel ophalen om die regel te lezen." },
+    { "term": "Canonical", "uitleg": "een tag die Google vertelt welke URL de hoofdversie is van pagina's met dezelfde inhoud." },
+    { "term": "404", "uitleg": "de code die een server geeft als een pagina niet (meer) bestaat." }
+  ],
+  "uitleg": "Google noemt dit de **waargenomen voorraad**: zonder sturing probeert Google alle URL's te crawlen die het kent. Zijn dat vooral dunne of overbodige pagina's, dan gaat daar veel crawltijd naartoe. Volgens Google is dit de crawlfactor die je zelf het best kunt sturen.\n\n**Wat Google aanraadt**\n- Voeg dubbele of overbodige inhoud samen, zodat de crawl naar unieke inhoud gaat.\n- Geef pagina's die je definitief weghaalt een 404 of 410.\n- Gebruik geen noindex om crawltijd te sparen.\n- Een robots.txt-blokkade houdt URL's langer in de crawlwachtrij dan een 404.\n\n**Stappen voor deze shop**\n1. Zoek in Search Console welke tags vertoningen en klikken hebben.\n2. Maak daar categorieën van, met eigen tekst en een plek in de navigatie. Zet een 301 van de oude tag-URL.\n3. Haal de tagblokken van de productpagina's en laat de overige tags een 404 geven.\n4. Volg in de logs of het aandeel crawls naar producten stijgt.",
+  "kernpunt": "Wil je de crawl sturen, haal dan overbodige paginatypes uit de linkstructuur in plaats van ze alleen een label te geven.",
+  "toepassing": "Kijk vandaag in de laatste crawl van een webshopklant welk paginatype de meeste URL's heeft. Tel in Search Console hoeveel daarvan in de laatste drie maanden een klik kregen.",
+  "bron": {
+    "titel": "Crawl Budget Management For Large Sites | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
+  }
+}

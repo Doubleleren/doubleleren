@@ -1,0 +1,42 @@
+{
+  "id": "20261203-gemiddelde-positie-daalt-vertoningen-stijgen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Gemiddelde positie in Search Console: waarom extra vertoningen het gemiddelde omlaag trekken",
+  "matrix": ["4.1.2", "4.1.1"],
+  "cel": "leadgen",
+  "titel": "Gemiddelde positie van 8,1 naar 14,6, en de aanvragen blijven gelijk",
+  "intro": "Een installatiebedrijf voor warmtepompen werkt alleen in Nederland. In Search Console daalt de gemiddelde positie in een week van 8,1 naar 14,6. De klikken en de offerteaanvragen blijven gelijk. De vertoningen stegen met 70%. De klant mailt: 'We zakken hard weg in Google!'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je als eerste?",
+    "opties": [
+      "Filter het prestatierapport op land en apparaat, want extra vertoningen op lage posities kunnen het gemiddelde omlaag trekken.",
+      "Start een technische audit van de dienstpagina's, want zo'n grote daling in één week wijst meestal op een fout op de site.",
+      "Controleer de posities in een rank tracker, want Search Console is bij een plotselinge daling vaak niet betrouwbaar genoeg.",
+      "Zoek welke core update die week begon, want een daling van zes posities zonder wijziging op de site komt meestal daarvandaan."
+    ],
+    "juist": 0
+  },
+  "kern": "De gemiddelde positie is een gemiddelde over alle vertoningen. Veel nieuwe vertoningen ver weg in de resultaten trekken het omlaag, ook als de posities die klikken opleveren gelijk blijven.",
+  "afleiders": [
+    "",
+    "**Technische audit:** een grote daling voelt als een fout op de site. Maar dan zouden de klikken en aanvragen ook dalen. Die blijven hier gelijk.",
+    "**Rank tracker:** een tweede meting lijkt slim. Maar Search Console meet echte vertoningen, en daar zit hier juist de verklaring. Een rank tracker meet vanaf één plek en laat niet zien waar de extra vertoningen vandaan komen.",
+    "**Core update:** dat is een bekende oorzaak van dalingen. Maar bij een update verlies je meestal ook klikken. Hier stijgen de vertoningen juist, en dat past beter bij extra vertoningen op lage posities."
+  ],
+  "kort": "Denk aan het gemiddelde cijfer van een klas. Komen er tien leerlingen bij die allemaal een 3 halen, dan zakt het gemiddelde. De rest van de klas haalt nog steeds dezelfde cijfers. Zo werkt de gemiddelde positie ook: nieuwe vertoningen op lage plekken trekken hem omlaag. Daarom zoek je eerst uit waar die extra vertoningen vandaan komen.",
+  "begrippen": [
+    { "term": "Gemiddelde positie", "uitleg": "de gemiddelde plek van het hoogste resultaat van je site in Google, berekend over alle vertoningen." },
+    { "term": "Vertoning", "uitleg": "één keer dat een link naar je site in de zoekresultaten te zien was, ook als niemand klikte." },
+    { "term": "Prestatierapport", "uitleg": "het rapport in Search Console met klikken, vertoningen, CTR en positie, te filteren op onder meer land en apparaat." }
+  ],
+  "uitleg": "**Hoe Search Console de positie berekent**\nPer zoekopdracht telt de hoogste positie van een link naar je site. Search Console middelt die over alle vertoningen. Een resultaat op pagina 3 telt alleen mee als die pagina ook echt getoond werd.\n\n**Waar extra lage vertoningen vandaan komen**\n- Zoekers in landen waar de klant niet werkt.\n- Nieuwe, brede zoekopdrachten waarop de site ver weg staat.\n- Rank trackers en scrapers die diep in de resultaten kijken. Eind november 2026 meldden SEO's zo'n daling bij veel sites, met extra mobiele vertoningen uit tientallen landen buiten Europa en de VS. Google bevestigde geen oorzaak.\n\n**Zo zoek je het uit**\n1. Vergelijk de twee weken op het tabblad Landen, daarna op Apparaten.\n2. Filter op Nederland en kijk of de positie dan stabiel is.\n3. Rapporteer de positie voor Nederland, met klikken en aanvragen erbij.",
+  "kernpunt": "Daalt de gemiddelde positie terwijl de klikken gelijk blijven, filter dan eerst op land en apparaat voordat je een oorzaak zoekt.",
+  "toepassing": "Open vandaag bij een klant die alleen in Nederland werkt het prestatierapport over de laatste drie maanden. Zet de gemiddelde positie aan en vergelijk hem met en zonder filter op Nederland.",
+  "bron": {
+    "titel": "What are impressions, position, and clicks? - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/7042828"
+  }
+}

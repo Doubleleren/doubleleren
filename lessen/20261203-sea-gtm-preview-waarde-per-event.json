@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-gtm-preview-waarde-per-event",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Debuggen met GTM Preview: waarden per event",
+  "matrix": ["sea:5.1.4"],
+  "cel": "ecom",
+  "titel": "Elke aankoop komt binnen met waarde €0",
+  "intro": "Een webshop in tuinmeubelen ziet in Google Ads elke aankoop met waarde €0. Je doet een testbestelling met GTM Preview aan. De conversietag van Google Ads vuurt bij het event 'Container Loaded' en stuurt de variabele met de orderwaarde mee. Daarna volgen in de tijdlijn nog DOM Ready, Window Loaded en een eigen event 'purchase', dat de webshop zelf in de dataLayer zet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing lost dit betrouwbaar op?",
+    "opties": [
+      "De tag laten vuren bij 'Window Loaded', omdat de pagina dan helemaal geladen is en alle waarden dus zeker klaarstaan.",
+      "De trigger op het eigen event 'purchase' zetten, omdat de orderwaarde pas bij dat event in de dataLayer staat.",
+      "In de conversieactie een standaardwaarde invullen, omdat Google Ads die gebruikt als de tag zelf geen waarde meestuurt.",
+      "De variabele vervangen door een vaste waarde in de tag, omdat Google Ads een waarde uit de dataLayer niet goed leest."
+    ],
+    "juist": 1
+  },
+  "kern": "Een tag leest de waarden van het moment waarop hij vuurt. Bij Container Loaded is de bestelling nog niet in de dataLayer gezet, bij purchase wel.",
+  "afleiders": [
+    "**Window Loaded:** dat moment heeft niets met de dataLayer te maken. Zet de webshop het purchase-event later dan dat, dan krijg je weer €0. Soms gaat het goed, soms niet.",
+    "",
+    "**Standaardwaarde:** dan krijgt elke bestelling hetzelfde bedrag, of hij nu €49 of €1.200 was. Doel-ROAS stuurt dan op verzonnen omzet.",
+    "**Vaste waarde in de tag:** de variabele werkt wel, dat zie je bij het purchase-event. Een vaste waarde maakt elke bestelling even groot."
+  ],
+  "kort": "Denk aan een foto van een lege tafel, gemaakt vlak voor de ober het eten bracht. Op de foto staat niets, maar het eten kwam wel. De tag maakt zo'n foto op het moment dat hij vuurt. Vuurt hij te vroeg, dan staat de orderwaarde er nog niet op. Je moet de foto maken op het moment dat het bord op tafel staat.",
+  "begrippen": [
+    { "term": "GTM Preview", "uitleg": "de testmodus van Google Tag Manager. Links staat een tijdlijn met alle events op de pagina, in volgorde." },
+    { "term": "Container Loaded", "uitleg": "een van de eerste events in Preview: GTM is geladen, maar de site heeft vaak nog niets in de dataLayer gezet." },
+    { "term": "Variabele", "uitleg": "een plek in GTM die een waarde ophaalt, bijvoorbeeld de orderwaarde uit de dataLayer." }
+  ],
+  "uitleg": "**Zo debug je dit in Preview:**\n- Klik eerst links op een event in de tijdlijn, en pas dan op de tag. Kijk niet naar het overzicht (Summary): daar zie je niet per moment wat er gebeurde.\n- Open het tabblad Variables. Daar zie je de waarde van elke variabele op dát event. Wissel tussen events en je ziet de waarden veranderen.\n- Open het tabblad Data Layer: daar staat precies wat de site op dat event in de dataLayer zette.\n\n**Typische oorzaak van undefined of 0:** de variabele was nog niet beschikbaar in de dataLayer toen de tag vuurde.\n\n**Oplossing:** maak een trigger van het type Aangepast event met de naam van het event (hier purchase, hoofdlettergevoelig). Hang de conversietag daaraan. Controleer daarna met een nieuwe testbestelling of de tag bij purchase vuurt en de waarde meestuurt.",
+  "kernpunt": "Controleer in Preview altijd de waarde van een variabele op precies het event waarop de tag vuurt, niet op een ander moment.",
+  "toepassing": "Doe vandaag bij één webshopklant een testbestelling in Preview en kijk bij welk event de aankooptag vuurt, en welke waarde de variabele dan heeft.",
+  "bron": {
+    "titel": "Google Tag Manager Preview Mode: The Guide - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/google-tag-manager-debug-mode/"
+  }
+}

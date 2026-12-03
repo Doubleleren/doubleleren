@@ -1,0 +1,42 @@
+{
+  "id": "20261203-ongebruikte-plugins-uitzetten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat een geïnstalleerde plugin kost, ook als je hem niet gebruikt",
+  "matrix": ["coderen-met-ai:4.5.3"],
+  "cel": "ecom",
+  "titel": "Zeven plugins geïnstalleerd, twee gebruikt: maakt dat iets uit?",
+  "intro": "In de afgelopen maanden heb je zeven plugins in Claude Code geïnstalleerd: voor Shopify, productfeeds, reviews, afbeeldingen en meer. Elke week gebruik je er twee, voor het controleren van de feed van een webshop. De andere vijf heb je sinds de zomer niet meer aangeraakt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met de vijf plugins die je niet gebruikt?",
+    "opties": [
+      "Laten staan, want een plugin laadt pas iets als je hem gebruikt, dus een plugin die stilligt, kost je niets.",
+      "Verwijderen en hun skills in CLAUDE.md plakken, want CLAUDE.md telt niet mee voor de ruimte in je sessie.",
+      "Uitzetten via /plugin, want van een plugin die aanstaat, laadt Claude bij elke beurt een deel in je sessie.",
+      "Laten staan en een model met 1M context kiezen, want dan maakt de ruimte die plugins innemen niet meer uit."
+    ],
+    "juist": 2
+  },
+  "kern": "Een plugin die aanstaat, hoort bij elke sessie. Van zijn skills en agents staan de naam en beschrijving bij elke beurt klaar, ook als je ze nooit gebruikt.",
+  "afleiders": [
+    "**Laten staan:** dat klopt half. De volledige tekst van een skill laadt pas als hij nodig is. Maar de naam en beschrijving staan er altijd, en eventuele servers en hooks draaien gewoon mee.",
+    "**Naar CLAUDE.md:** dat lijkt een slimme verhuizing. Maar CLAUDE.md wordt bij elke sessie helemaal ingelezen. Dan kost het je juist meer ruimte dan een skill.",
+    "",
+    "**Een groter venster:** meer ruimte klinkt als een oplossing. Maar elke token telt nog steeds mee voor je gebruik. En wat er niet hoeft te staan, maakt Claude ook niet scherper."
+  ],
+  "kort": "Vergelijk het met abonnementen op je telefoon. Een app die je nooit opent, kost toch elke maand geld zolang het abonnement loopt. Je hoeft hem niet meteen te verwijderen: pauzeren kan ook. Zo werkt het met plugins. Staat er een aan, dan betaal je een klein beetje bij elke vraag, ook als je hem niet gebruikt.",
+  "begrippen": [
+    { "term": "Plugin", "uitleg": "een pakket met bijvoorbeeld skills, subagents, hooks of MCP-servers dat je in één keer installeert." },
+    { "term": "Skill", "uitleg": "een opgeslagen werkwijze voor een taak. Claude ziet altijd de naam en beschrijving en leest de rest pas als het nodig is." },
+    { "term": "Beurt", "uitleg": "één keer heen en weer in het gesprek: jouw bericht en het antwoord van Claude." }
+  ],
+  "uitleg": "**Wat een plugin die aanstaat meebrengt, volgens de documentatie:**\n- **Context en gebruik:** de naam en beschrijving van elke skill, agent en opdracht die Claude zelf kan starten, staan bij elke beurt in de context. Die tokens tellen mee, ook in sessies waarin niets van de plugin draait.\n- **Processen:** de MCP-servers van de plugin draaien naast elke sessie, en zijn hooks gaan af bij hun moment.\n- **Rechten:** wat de plugin draait, draait met jouw rechten.\n\n**Zo ruim je op:**\n- typ /plugin en open het tabblad **Installed**. In de groep **Not used recently** zie je wat je kunt uitzetten;\n- uitzetten is niet verwijderen. Je kunt hem later weer aanzetten;\n- vanuit de terminal kan het ook met claude plugin disable.\n\nBij plugins uit de officiële marketplace van Anthropic zie je vóór het installeren een schatting van de **Context cost**.",
+  "kernpunt": "Zet een plugin die je een maand niet gebruikte uit. Aanzetten kan altijd weer.",
+  "toepassing": "Typ vandaag /plugin in Claude Code, open het tabblad Installed en zet één plugin uit die onder Not used recently staat.",
+  "bron": {
+    "titel": "Plugins overview | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/plugins"
+  }
+}

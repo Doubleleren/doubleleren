@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-02T00:32:39",
+    "bijgewerkt":  "2026-12-03T04:04:06",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -9467,6 +9467,495 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-ai-querygroepen-vertoningsaandeel",
+                       "titel":  "Drie AI-querygroepen in Search Console: waar ligt de meeste ruimte?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "AI-querygroepen en vertoningsaandeel in Search Console Insights",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Kies voor AI-zichtbaarheid een commercieel passende groep met veel vertoningen en een laag aandeel, niet de groep waar je al bijna altijd staat.",
+                       "bron":  {
+                                    "titel":  "Deeper insights into your Search generative AI and property group performance in Search Console | Google Search Central Blog",
+                                    "url":  "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-autocompact-400k-afspraak-kwijt",
+                       "titel":  "Sinds deze week vat Claude Code je gesprek veel eerder samen",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code compacteert sinds v2.1.334 rond 400K tokens in plaats van 1M",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:1.1.3"
+                                  ],
+                       "kernpunt":  "Moet een afspraak de hele sessie blijven gelden, zet hem dan in CLAUDE.md en niet alleen in de chat.",
+                       "bron":  {
+                                    "titel":  "Model configuration: Compaction near 400K on a 1M model | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/model-config"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261203-blog-blokkeren-voor-decemberactie",
+                       "titel":  "De blog tot januari dicht, zodat Google de actiepagina\u0027s crawlt?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "robots.txt is geen knop om crawltijd tijdelijk te verschuiven",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.1.8",
+                                      "1.1.11"
+                                  ],
+                       "kernpunt":  "Wil je dat nieuwe pagina\u0027s sneller gecrawld worden, wijs ze dan aan met links en de sitemap in plaats van andere pagina\u0027s te blokkeren.",
+                       "bron":  {
+                                    "titel":  "Crawl Budget Management For Large Sites | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-crawlstatistieken-trage-reacties-headless",
+                       "titel":  "Na de overstap naar headless crawlt Google 60% minder",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Crawlproblemen opsporen met de Crawlstatistieken: reactietijd en crawlcapaciteit",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "1.1.5",
+                                      "1.5.4"
+                                  ],
+                       "kernpunt":  "Daalt de crawl na een technische wijziging, kijk dan eerst naar de reactietijd in de Crawlstatistieken voordat je iets blokkeert.",
+                       "bron":  {
+                                    "titel":  "Crawl Stats report - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/9679690"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-gemiddelde-positie-daalt-vertoningen-stijgen",
+                       "titel":  "Gemiddelde positie van 8,1 naar 14,6, en de aanvragen blijven gelijk",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Gemiddelde positie in Search Console: waarom extra vertoningen het gemiddelde omlaag trekken",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "4.1.2",
+                                      "4.1.1"
+                                  ],
+                       "kernpunt":  "Daalt de gemiddelde positie terwijl de klikken gelijk blijven, filter dan eerst op land en apparaat voordat je een oorzaak zoekt.",
+                       "bron":  {
+                                    "titel":  "What are impressions, position, and clicks? - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/7042828"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-irm-niet-herkend-verkeerd-venster",
+                       "titel":  "\u0027irm\u0027 is not recognized: de installatie start niet eens",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code installeren op Windows: een foutmelding bij de installatieregel",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.2.1",
+                                      "coderen-met-ai:2.1.2"
+                                  ],
+                       "kernpunt":  "Wordt een opdracht \u0027not recognized\u0027, kijk dan eerst in welk venster je zit, en daarna pas naar installaties of rechten.",
+                       "bron":  {
+                                    "titel":  "Terminal guide for new users | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/terminal-guide"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261203-linkcheck-subagent-kleiner-model",
+                       "titel":  "De linkcheck-subagent eet een groot deel van je gebruik op",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een subagent inrichten: het model kiezen dat bij het werk past",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.2"
+                                  ],
+                       "kernpunt":  "Doet een subagent eenvoudig, herhalend werk, geef hem dan een klein model.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-ongebruikte-plugins-uitzetten",
+                       "titel":  "Zeven plugins geïnstalleerd, twee gebruikt: maakt dat iets uit?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wat een geïnstalleerde plugin kost, ook als je hem niet gebruikt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.3"
+                                  ],
+                       "kernpunt":  "Zet een plugin die je een maand niet gebruikte uit. Aanzetten kan altijd weer.",
+                       "bron":  {
+                                    "titel":  "Plugins overview | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/plugins"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-bedankpagina-trigger-te-breed",
+                       "titel":  "Google Ads telt 640 aankopen, de webshop 410",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Basisconversies inrichten: de trigger van de bedankpagina",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.1"
+                                  ],
+                       "kernpunt":  "Laat een conversietag alleen afgaan op het precieze succespad, nooit op een los woord dat ook in andere URL\u0027s kan staan.",
+                       "bron":  {
+                                    "titel":  "Thank You Page Tracking With Google Tag Manager - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/thank-you-page-tracking-google-tag-manager/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-channable-uitverkocht-niet-uitsluiten",
+                       "titel":  "Uitverkochte tenten: welke regel bouw je in Channable?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Regels bouwen in Channable: uitverkochte producten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.1.2"
+                                  ],
+                       "kernpunt":  "Zet tijdelijk uitverkochte producten op out_of_stock; sluit alleen uit wat nooit geadverteerd mag worden.",
+                       "bron":  {
+                                    "titel":  "Rules to meet Google Shopping\u0027s requirements - Channable Helpcenter",
+                                    "url":  "https://helpcenter.channable.com/hc/en-us/articles/22476172666898-Rules-to-meet-Google-Shopping-s-requirements"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-chatgpt-pixel-offerte-event",
+                       "titel":  "ChatGPT Ads voor een hovenier: welk event stuurt het offerteformulier?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De OpenAI-pixel: het juiste event voor een offerteaanvraag",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.4.1"
+                                  ],
+                       "kernpunt":  "Kies eerst een standaardevent dat bij de actie past; een eigen event is de uitzondering.",
+                       "bron":  {
+                                    "titel":  "Measurement Pixel - OpenAI Ads",
+                                    "url":  "https://developers.openai.com/ads/measurement-pixel"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-sea-datalayer-toewijzing-overschrijft",
+                       "titel":  "Eén regel code erbij, en add_to_cart komt niet meer aan in GTM",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Custom events en de dataLayer",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.3"
+                                  ],
+                       "kernpunt":  "Schrijf in de dataLayer altijd met push; een toewijzing met = hoort hooguit één keer bovenaan de pagina, in de veilige vorm met ||.",
+                       "bron":  {
+                                    "titel":  "The data layer - Google Tag Manager",
+                                    "url":  "https://developers.google.com/tag-platform/tag-manager/datalayer"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-enhanced-conversions-email-checkout",
+                       "titel":  "Enhanced conversions aanzetten: hoe komt het e-mailadres bij Google?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Enhanced conversions voor web opzetten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.6"
+                                  ],
+                       "kernpunt":  "Stuur klantgegevens voor conversiemeting altijd gehasht via de tag mee, nooit leesbaar in een URL.",
+                       "bron":  {
+                                    "titel":  "About enhanced conversions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9888656"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-gtm-preview-waarde-per-event",
+                       "titel":  "Elke aankoop komt binnen met waarde €0",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Debuggen met GTM Preview: waarden per event",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.4"
+                                  ],
+                       "kernpunt":  "Controleer in Preview altijd de waarde van een variabele op precies het event waarop de tag vuurt, niet op een ander moment.",
+                       "bron":  {
+                                    "titel":  "Google Tag Manager Preview Mode: The Guide - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/google-tag-manager-debug-mode/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-keyword-planner-bereiken-tweede-tool",
+                       "titel":  "Twee productgroepen, allebei \u00271K–10K\u0027: waar begin je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een zoekwoordentool gebruiken naast Keyword Planner",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.3.5"
+                                  ],
+                       "kernpunt":  "Geeft Keyword Planner alleen bereiken, vergelijk zoekwoorden dan met de schatting uit een tweede tool, en stel bij zodra je echte zoektermen hebt.",
+                       "bron":  {
+                                    "titel":  "How to Use Google Keyword Planner - Ahrefs",
+                                    "url":  "https://ahrefs.com/blog/google-keyword-planner/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-pmax-search-exact-voorrang",
+                       "titel":  "Je beste zoekterm loopt via Performance Max in plaats van Search",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Search en Performance Max laten samenwerken zonder overlap",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.2.3"
+                                  ],
+                       "kernpunt":  "Moet een belangrijke zoekterm via Search lopen, zet hem dan als exact zoekwoord in Search; alle andere vormen delen de voorrang met Performance Max.",
+                       "bron":  {
+                                    "titel":  "About keyword matching options - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7478529"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-sea-proactief-advies-budgetverzoek",
+                       "titel":  "De klant wil 40% meer budget, jij ziet waar het weglekt",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Proactief adviseren bij een budgetverzoek",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:8.1.2"
+                                  ],
+                       "kernpunt":  "Voer een verzoek nooit stil uit als je iets ziet wat de uitkomst verandert: leg eerst kort voor wat je zag, wat je voorstelt en wat je nodig hebt.",
+                       "bron":  {
+                                    "titel":  "About offline conversion imports - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2998031"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-sea-retouren-conversie-aanpassen",
+                       "titel":  "28% van de schoenen komt terug, Google Ads telt ze allemaal mee",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Retouren terugkoppelen naar Google Ads met conversieaanpassingen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:4.2.3"
+                                  ],
+                       "kernpunt":  "Koppel retouren terug als aanpassing op de oorspronkelijke bestelling, en doe het dagelijks: alleen wat binnen 7 dagen binnenkomt, stuurt het bieden nog bij.",
+                       "bron":  {
+                                    "titel":  "About conversion adjustments - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7686280"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-transactie-id-zelfde-waarde",
+                       "titel":  "Sinds de transactie-ID telt Google Ads 30% minder aankopen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Aankopen en conversiewaarde controleren: de transactie-ID",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.5"
+                                  ],
+                       "kernpunt":  "Controleer bij elke transactie-ID met twee testbestellingen of de waarde per bestelling verschilt.",
+                       "bron":  {
+                                    "titel":  "Use a transaction ID to minimize duplicate conversions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6386790"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-sea-winkelwagen-primaire-conversie",
+                       "titel":  "\u0027In winkelwagen\u0027 toegevoegd, en de conversies verviervoudigen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Primaire en secundaire conversiedoelen in Google Ads",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.2"
+                                  ],
+                       "kernpunt":  "Laat alleen het echte bedrijfsresultaat primair meetellen; tussenstappen bekijk je als secundaire actie.",
+                       "bron":  {
+                                    "titel":  "About primary and secondary conversion actions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/11461796"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-setup-delen-als-plugin-twaalf-repos",
+                       "titel":  "Je leadrapport-setup werkt. Nu willen twaalf klantteams hem",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een eigen setup delen als plugin, voor veel repositories tegelijk",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.3",
+                                      "coderen-met-ai:4.2.3"
+                                  ],
+                       "kernpunt":  "Deel je meer dan één onderdeel met veel repositories, maak er dan een plugin van en onderhoud hem op één plek.",
+                       "bron":  {
+                                    "titel":  "Plugins overview | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/plugins"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261203-subagent-niet-bij-heen-en-weer",
+                       "titel":  "Nog tien categorielabels bijschaven: hoofdsessie of subagent?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Herkennen wanneer een subagent juist niet helpt: werk met veel heen-en-weer",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.3"
+                                  ],
+                       "kernpunt":  "Stuur je na elke stap bij en staan de afspraken al in je gesprek, blijf dan in de hoofdsessie.",
+                       "bron":  {
+                                    "titel":  "Create custom subagents | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sub-agents"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-tagpaginas-crawl-opruimen",
+                       "titel":  "6.800 tagpagina\u0027s en nieuwe producten die pas na weken in Google staan",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Crawl sturen met de sitestructuur: overbodige tagpagina\u0027s opruimen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.1.10",
+                                      "1.2.6"
+                                  ],
+                       "kernpunt":  "Wil je de crawl sturen, haal dan overbodige paginatypes uit de linkstructuur in plaats van ze alleen een label te geven.",
+                       "bron":  {
+                                    "titel":  "Crawl Budget Management For Large Sites | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261203-workflow-groen-maar-geen-rapport",
+                       "titel":  "De ochtendworkflow is elke dag groen, maar het issue blijft leeg",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude in GitHub Actions met een vaste opdracht: waar komt het resultaat?",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.3",
+                                      "coderen-met-ai:5.1.1"
+                                  ],
+                       "kernpunt":  "Draait Claude met een vaste prompt, vraag je dan altijd af waar het resultaat heen moet en of Claude daar de tool voor heeft.",
+                       "bron":  {
+                                    "titel":  "Claude Code GitHub Actions | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/github-actions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

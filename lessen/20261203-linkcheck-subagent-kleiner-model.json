@@ -1,0 +1,42 @@
+{
+  "id": "20261203-linkcheck-subagent-kleiner-model",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een subagent inrichten: het model kiezen dat bij het werk past",
+  "matrix": ["coderen-met-ai:4.3.2"],
+  "cel": "leadgen",
+  "titel": "De linkcheck-subagent eet een groot deel van je gebruik op",
+  "intro": "Voor een installatiebedrijf met veertig vestigingen heb je een subagent 'linkcheck' gemaakt. Elke week loopt hij de 300 dienst- en vestigingspagina's in de repository langs. Hij meldt links naar pagina's die niet meer bestaan. Dat werkt goed. Maar in /usage zie je dat juist deze subagent een flink deel van je gebruik opslokt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan in de definitie van de subagent?",
+    "opties": [
+      "Zet model: haiku erin, want voor eenvoudig nalopen van links is een kleiner model genoeg en veel goedkoper.",
+      "Haal de description weg, want dan start Claude hem niet meer vanzelf en betaal je alleen als jij hem start.",
+      "Zet model: opus erin, want een sterker model maakt minder fouten en hoeft dus minder vaak opnieuw te kijken.",
+      "Geef hem ook Edit en Write, want dan herstelt hij kapotte links meteen en is een tweede ronde niet meer nodig."
+    ],
+    "juist": 0
+  },
+  "kern": "Links nalopen is eenvoudig, herhalend werk. Daar heb je het grootste model niet voor nodig, en een klein model kost per verzoek veel minder.",
+  "afleiders": [
+    "",
+    "**Description weghalen:** dat klinkt als een rem op onnodig gebruik. Maar de description is verplicht: daaraan ziet Claude wanneer hij de subagent inzet. En elke run kost dan nog precies hetzelfde.",
+    "**Een sterker model:** minder fouten klinkt als minder werk. Maar er gaat hier weinig mis. Een zwaarder model maakt elke run juist duurder.",
+    "**Edit en Write erbij:** dat lijkt efficiënt. Maar dan wordt een controleur ineens een bouwer die zelf pagina's aanpast. Dat verandert wie verantwoordelijk is, en het maakt hem niet goedkoper."
+  ],
+  "kort": "Vergelijk het met de weekcontrole van een bedrijfsbus. Bandenspanning en olie meten kan elke handige collega. Daar stuur je geen hoofdmonteur voor, want die kost per uur veel meer. Zo werkt het met modellen: geef eenvoudig, herhalend werk aan een klein model, en bewaar het grote model voor lastige klussen.",
+  "begrippen": [
+    { "term": "Subagent", "uitleg": "een aparte hulpsessie van Claude met een eigen opdracht en eigen tools. Hij staat in een bestand in .claude/agents/." },
+    { "term": "Haiku", "uitleg": "het kleinste en goedkoopste model van Claude. Snel, en goed genoeg voor eenvoudige klussen." },
+    { "term": "/usage", "uitleg": "een opdracht in Claude Code die laat zien waar je gebruik naartoe gaat, ook per subagent." }
+  ],
+  "uitleg": "**Zo ziet het eruit:** bovenaan .claude/agents/linkcheck.md staan onder meer:\n- name: linkcheck\n- description: wanneer Claude hem inzet (verplicht)\n- tools: Read, Grep, Glob\n- model: haiku\n\nZet je geen model, dan gebruikt een subagent standaard hetzelfde model als het gesprek dat hem start.\n\n**Waarom dit telt:** elke subagent doet eigen verzoeken. Die tellen mee voor hetzelfde gebruik als je hoofdgesprek. De documentatie noemt Haiku uitdrukkelijk voor eenvoudige klussen, zoals links in documentatie nalopen.\n\n**Nog een besparing:** vraag om een korte samenvatting terug, bijvoorbeeld alleen de kapotte links met de pagina waarop ze staan. Anders vullen twintig resultaten alsnog je eigen gesprek.\n\n**Controleer het effect:** kijk na een week opnieuw in /usage of het aandeel van deze subagent is gedaald.",
+  "kernpunt": "Doet een subagent eenvoudig, herhalend werk, geef hem dan een klein model.",
+  "toepassing": "Open vandaag de map .claude/agents/ in een van je projecten. Kijk bij elke subagent of er een model staat, en zet model: haiku bij een subagent die alleen naloopt of verzamelt.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

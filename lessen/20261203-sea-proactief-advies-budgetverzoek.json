@@ -1,0 +1,41 @@
+{
+  "id": "20261203-sea-proactief-advies-budgetverzoek",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Proactief adviseren bij een budgetverzoek",
+  "matrix": ["sea:8.1.2"],
+  "cel": "leadgen",
+  "titel": "De klant wil 40% meer budget, jij ziet waar het weglekt",
+  "intro": "Een zonnepanelenbedrijf vraagt je het budget voor het voorjaar met 40% te verhogen, vanaf morgen. In de CRM-export die de klant je stuurde, zie je dat 45% van de aanvragen uit de campagne 'subsidie' nooit een offerte wordt. Bij de andere campagnes is dat 15%. In Google Ads telt elke aanvraag even zwaar.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke reactie past het best bij proactief adviseren?",
+    "opties": [
+      "Het budget morgen verhogen zoals gevraagd, omdat de klant het besluit al nam, en de cijfers in het volgende maandrapport noemen.",
+      "De verhoging uitstellen tot het CRM gekoppeld is, omdat extra budget zonder die koppeling alleen meer slechte aanvragen oplevert.",
+      "Voorstellen het extra geld naar de andere campagnes te sturen, omdat die vaker offertes opleveren, en afgewezen aanvragen terugkoppelen.",
+      "Het budget verhogen en de subsidiecampagne zelf pauzeren, omdat de klant je juist inhuurt om dit soort lekken zelf te dichten."
+    ],
+    "juist": 2
+  },
+  "kern": "Proactief adviseren is de klant helpen een betere keuze te maken vóór het geld op is: wat je zag, wat je voorstelt en wat je van hem nodig hebt.",
+  "afleiders": [
+    "**Uitvoeren en later melden:** dan geef je een maand lang extra geld uit aan een campagne waarvan je al weet dat hij lekt. Dat is uitvoeren, geen adviseren.",
+    "**Uitstellen tot de koppeling er is:** de andere campagnes leveren al goede aanvragen op. Alles stilzetten kost de klant omzet in zijn drukste seizoen.",
+    "",
+    "**Zelf pauzeren:** de klant kan een reden hebben voor de subsidiecampagne die jij niet kent. Een ingreep in zijn strategie leg je voor, je beslist hem niet stilletjes."
+  ],
+  "kort": "Denk aan een aannemer die een extra raam moet plaatsen en ziet dat de muur vochtig is. Hij plaatst niet zwijgend het raam. Hij breekt ook niet op eigen houtje de muur open. Hij belt: dit zag ik, dit stel ik voor, wat wil jij? Zo blijft de klant baas, maar beslist hij met jouw kennis.",
+  "begrippen": [
+    { "term": "CRM", "uitleg": "het systeem waarin de klant zijn aanvragen en klanten bijhoudt, met de status van elke aanvraag." },
+    { "term": "Offline conversies importeren", "uitleg": "uitkomsten uit het CRM, zoals 'offerte verstuurd', terugsturen naar Google Ads zodat het bieden daarop leert." }
+  ],
+  "uitleg": "Een proactief advies heeft vijf delen:\n- **Wat je zag**, met cijfers uit de bron van de klant.\n- **Wat het kost**, in euro's of aanvragen. Hier: bijna de helft van het subsidiebudget levert niets op.\n- **Je voorstel**, met een alternatief. Bijvoorbeeld de verhoging naar de andere campagnes, en de subsidiecampagne gelijk houden tot de kwaliteit beter is.\n- **Wat je nodig hebt**, zoals een wekelijkse export van de status per aanvraag.\n- **Een beslismoment**: wanneer kijk je samen of het werkt?\n\nOp termijn los je dit structureel op met offline conversies of enhanced conversions for leads. Dan telt Google Ads niet elke aanvraag, maar alleen de aanvragen die een offerte werden. Het bieden stuurt dan zelf weg van de slechte aanvragen. Leg die stap uit als investering: de klant levert de data, jij laat de campagnes erop sturen.",
+  "kernpunt": "Voer een verzoek nooit stil uit als je iets ziet wat de uitkomst verandert: leg eerst kort voor wat je zag, wat je voorstelt en wat je nodig hebt.",
+  "toepassing": "Kies vandaag één openstaand klantverzoek en schrijf er drie zinnen bij: wat je zag, wat je voorstelt en welke beslissing je van de klant vraagt.",
+  "bron": {
+    "titel": "About offline conversion imports - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2998031"
+  }
+}

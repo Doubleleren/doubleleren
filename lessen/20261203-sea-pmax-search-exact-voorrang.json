@@ -1,0 +1,43 @@
+{
+  "id": "20261203-sea-pmax-search-exact-voorrang",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Search en Performance Max laten samenwerken zonder overlap",
+  "matrix": ["sea:1.2.3"],
+  "cel": "leadgen",
+  "titel": "Je beste zoekterm loopt via Performance Max in plaats van Search",
+  "intro": "Een installateur van warmtepompen heeft een zoekcampagne met het woordgroepzoekwoord 'warmtepomp laten installeren'. Daarnaast draait Performance Max met het zoekthema 'warmtepomp laten installeren'. In het zoektermeninzicht zie je dat precies die zoekterm bijna altijd via Performance Max loopt. Daar kost een aanvraag €68, in Search €41.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing zorgt ervoor dat deze zoekterm voortaan via de zoekcampagne loopt?",
+    "opties": [
+      "Het woordgroepzoekwoord omzetten naar breed zoeken, omdat een breed zoekwoord meer voorrang krijgt dan een zoekthema.",
+      "In Performance Max een lagere doel-CPA instellen, omdat Google de zoekterm dan naar de goedkoopste campagne stuurt.",
+      "Het zoekwoord ook als exact zoekwoord toevoegen, omdat een identiek exact zoekwoord voorrang krijgt op Performance Max.",
+      "De zoekterm op accountniveau uitsluiten, omdat Performance Max hem dan overslaat en de zoekcampagne hem overneemt."
+    ],
+    "juist": 2
+  },
+  "kern": "Alleen een exact zoekwoord dat gelijk is aan de zoekterm wint vooraf van Performance Max. Bij woordgroep, breed en zoekthema's beslist de advertentierang wie de veiling in gaat.",
+  "afleiders": [
+    "**Breed zoeken:** woordgroep, breed en een identiek zoekthema hebben dezelfde voorrang. Omzetten naar breed verandert die volgorde niet, het maakt het zoekwoord alleen ruimer.",
+    "**Lagere doel-CPA:** Google kiest de campagne niet op wie het goedkoopst is. Een strenger doel kan Performance Max zelfs minder laten bieden zonder dat Search de zoekterm krijgt.",
+    "",
+    "**Uitsluiten op accountniveau:** zo'n uitsluiting geldt voor alle campagnes, ook voor Search. Dan verschijnt je advertentie helemaal niet meer op deze zoekterm."
+  ],
+  "kort": "Denk aan een restaurant. Een gast met een reservering op precies zijn naam krijgt altijd de tafel. Komen er twee gasten binnen met een vage afspraak, dan beslist de gastheer ter plekke wie mag zitten. Een exact zoekwoord is de reservering op naam. Woordgroep, breed en een zoekthema zijn de vage afspraak: daar beslist Google per veiling.",
+  "begrippen": [
+    { "term": "Zoekthema", "uitleg": "een woord of zin die je aan Performance Max geeft als hint op welke zoekopdrachten de campagne mag verschijnen." },
+    { "term": "Exact zoekwoord", "uitleg": "een zoekwoord tussen [haken] dat alleen matcht op zoekopdrachten met dezelfde betekenis." },
+    { "term": "Advertentierang", "uitleg": "de score die bepaalt of en waar je advertentie verschijnt, op basis van bod, kwaliteit en context." },
+    { "term": "Zoektermeninzicht", "uitleg": "het rapport in Performance Max dat laat zien op welke soorten zoekopdrachten de campagne verscheen." }
+  ],
+  "uitleg": "Google kiest in deze volgorde welke campagne de veiling in gaat:\n- **1. Exact en identiek:** een exact zoekwoord in Search dat gelijk is aan de zoekterm (ook na spellingscorrectie) gaat voor alles.\n- **2. Identiek woordgroep, breed of zoekthema:** deze delen de voorrang.\n- **3. Relevantie:** is niets identiek, dan kijkt Google welke advertentiegroep het best past.\n- **4. Advertentierang:** blijven er meerdere over, dan wint de hoogste rang.\n\n**Let op:** de voorrang van stap 1 geldt alleen als het zoekwoord kan vertonen. Een gepauzeerd zoekwoord of een afgekeurde advertentie telt niet mee.\n\n**Structuur voor leadgen:** zet de zoektermen die je zelf wilt sturen als exact zoekwoord in Search, met een eigen landingspagina. Laat Performance Max het bereik daaromheen pakken. Kijk elke maand in het zoektermeninzicht welke zoektermen alsnog naar Performance Max gaan.",
+  "kernpunt": "Moet een belangrijke zoekterm via Search lopen, zet hem dan als exact zoekwoord in Search; alle andere vormen delen de voorrang met Performance Max.",
+  "toepassing": "Open vandaag bij één leadgenklant het zoektermeninzicht van Performance Max en zoek drie zoektermen die je liever in Search ziet: staan ze daar als exact zoekwoord?",
+  "bron": {
+    "titel": "About keyword matching options - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7478529"
+  }
+}

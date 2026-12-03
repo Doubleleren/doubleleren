@@ -1,0 +1,42 @@
+{
+  "id": "20261203-irm-niet-herkend-verkeerd-venster",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code installeren op Windows: een foutmelding bij de installatieregel",
+  "matrix": ["coderen-met-ai:1.2.1", "coderen-met-ai:2.1.2"],
+  "cel": "alle",
+  "titel": "'irm' is not recognized: de installatie start niet eens",
+  "intro": "Een collega wil Claude Code in de terminal installeren op een Windows-laptop. Hij zoekt in het startmenu een zwart venster op en plakt de installatieregel uit de documentatie: irm https://claude.ai/install.ps1 | iex. Aan het begin van de regel staat C:\\Users\\naam>. Na Enter verschijnt: 'irm' is not recognized as an internal or external command.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er aan de hand?",
+    "opties": [
+      "Hij zit in CMD en niet in PowerShell, want irm is een PowerShell-opdracht die CMD niet kent.",
+      "Git for Windows ontbreekt nog, want irm hoort bij Git Bash en werkt pas als Git er al op staat.",
+      "Het venster heeft geen beheerdersrechten, want Windows blokkeert irm voor gewone gebruikers.",
+      "De map van Claude Code staat nog niet in PATH, want Windows kan het programma claude niet vinden."
+    ],
+    "juist": 0
+  },
+  "kern": "Windows heeft twee terminals die op elkaar lijken: PowerShell en CMD. De installatieregel met irm werkt alleen in PowerShell. Je herkent PowerShell aan PS voor de map.",
+  "afleiders": [
+    "",
+    "**Git for Windows:** dat installeren raadt de documentatie wel aan, maar het is optioneel. Het geeft Claude Code later Git Bash. De opdracht irm hoort bij PowerShell, niet bij Git.",
+    "**Beheerdersrechten:** bij installatieproblemen denk je snel aan rechten. Maar deze melding gaat niet over toestemming. Hij zegt dat het venster de opdracht helemaal niet kent.",
+    "**PATH:** die fout bestaat ook, maar pas ná de installatie. Dan zegt Windows dat 'claude' niet herkend wordt. Hier is de installatie nog niet eens begonnen."
+  ],
+  "kort": "Vergelijk het met een pinpas bij een automaat die alleen munten aanneemt. De pas is prima, maar deze automaat snapt hem niet. Zo is irm prima, maar CMD kent die opdracht niet. Open de automaat die wel pinpassen neemt, PowerShell, en dezelfde regel werkt meteen.",
+  "begrippen": [
+    { "term": "PowerShell", "uitleg": "de terminal van Windows waarin de installatieregel werkt. Je herkent hem aan PS aan het begin van de regel." },
+    { "term": "CMD", "uitleg": "de oudere terminal van Windows, ook wel Opdrachtprompt. Hij lijkt op PowerShell, maar kent andere opdrachten." },
+    { "term": "PATH", "uitleg": "de lijst met mappen waarin Windows zoekt als je de naam van een programma typt, zoals claude." }
+  ],
+  "uitleg": "**Herkennen in welk venster je zit:**\n- **PowerShell:** de regel begint met PS C:\\Users\\Naam>\n- **CMD:** de regel begint met C:\\Users\\Naam> zonder PS\n\n**Oplossen:** sluit het venster. Druk Win + X en kies Windows PowerShell of Terminal. Plak de regel opnieuw. Wil je toch in CMD blijven, dan heeft de documentatie daar een aparte installatieregel voor, met curl en install.cmd.\n\n**Wat de regel doet:** irm haalt het installatiebestand op, iex voert het uit. Je ziet even geen voortgang. Wacht tot er Claude Code successfully installed staat.\n\n**Daarna:** typ claude. Zegt Windows dan dat 'claude' niet herkend wordt, dan staat de installatiemap nog niet in PATH. Dat is een andere fout, met een eigen oplossing in de gids.\n\n**Lees de foutmelding letterlijk:** welke naam wordt niet herkend? Dat vertelt je in welke stap het misgaat.",
+  "kernpunt": "Wordt een opdracht 'not recognized', kijk dan eerst in welk venster je zit, en daarna pas naar installaties of rechten.",
+  "toepassing": "Open vandaag op je eigen laptop een terminal en kijk naar het begin van de regel. Staat er PS, dan zit je in PowerShell. Zo niet, zoek PowerShell dan op en zet hem vast in je taakbalk.",
+  "bron": {
+    "titel": "Terminal guide for new users | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/terminal-guide"
+  }
+}

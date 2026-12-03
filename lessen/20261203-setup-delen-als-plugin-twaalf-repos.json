@@ -1,0 +1,42 @@
+{
+  "id": "20261203-setup-delen-als-plugin-twaalf-repos",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een eigen setup delen als plugin, voor veel repositories tegelijk",
+  "matrix": ["coderen-met-ai:4.5.3", "coderen-met-ai:4.2.3"],
+  "cel": "leadgen",
+  "titel": "Je leadrapport-setup werkt. Nu willen twaalf klantteams hem",
+  "intro": "Je hebt een handige setup gebouwd voor maandrapporten over aanvragen: een skill 'leadrapport', een hook die de CSV-export controleert en een reviewer-subagent. Collega's willen hem ook gebruiken. Ze werken samen in twaalf repositories, één per klant: van een advocatenkantoor tot een dakdekker. Je verbetert de setup nog regelmatig.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe deel je de setup zo dat verbeteringen bij iedereen terechtkomen?",
+    "opties": [
+      "De drie onderdelen in de .claude-map van elke klantrepository zetten, want dan heeft elk team ze in zijn eigen project.",
+      "Je eigen map ~/.claude als zip delen, want daar staan de skill, de hook en de subagent al bij elkaar in één map.",
+      "Er een plugin van maken in een eigen marketplace, want dan installeert ieder hem één keer en lopen updates via één plek.",
+      "Alle drie de onderdelen uitschrijven in één lange CLAUDE.md, want dat bestand leest Claude in elke repository vanzelf."
+    ],
+    "juist": 2
+  },
+  "kern": "Een plugin bundelt skills, hooks en subagents tot één pakket. Je onderhoudt hem op één plek, en via de marketplace komen nieuwe versies bij iedereen.",
+  "afleiders": [
+    "**In elke repository:** zo heeft elk team de setup, dat werkt. Maar elke verbetering moet je dan twaalf keer doorvoeren. Na een paar maanden draait elk team een andere versie.",
+    "**Je eigen ~/.claude als zip:** daar staat inderdaad alles. Maar ook je persoonlijke instellingen, en misschien gegevens die niet gedeeld mogen worden. En na het delen is elke kopie meteen oud.",
+    "",
+    "**Eén lange CLAUDE.md:** dat bestand leest Claude wel overal. Maar een hook en een subagent zijn geen tekst om te volgen. Een hook moet Claude Code zelf uitvoeren, en dat gebeurt niet vanuit CLAUDE.md."
+  ],
+  "kort": "Vergelijk het met een huisstijl voor twaalf kantoren. Je kunt de logo's en sjablonen naar elk kantoor kopiëren. Dan heeft na een half jaar elk kantoor een andere versie. Of je zet ze op één gedeelde plek, waar iedereen ze ophaalt. Een plugin met een marketplace is die gedeelde plek.",
+  "begrippen": [
+    { "term": "Plugin", "uitleg": "een map met skills, subagents, hooks of MCP-servers die Claude Code als één geheel installeert." },
+    { "term": "Marketplace", "uitleg": "een catalogus, vaak een eigen repository, die opsomt welke plugins er zijn en waar je ze ophaalt." },
+    { "term": "Hook", "uitleg": "een commando dat Claude Code zelf uitvoert op een vast moment, bijvoorbeeld na elke bestandsbewerking." }
+  ],
+  "uitleg": "**Wanneer een plugin, volgens de documentatie:** skills, subagents, hooks en MCP-servers werken ook los, zonder plugin. Een plugin gebruik je als je er meerdere als één geheel wilt verpakken: om je setup te delen, in veel projecten te installeren of met versies uit te brengen.\n\n**Zo werkt het:**\n- een plugin heeft een manifest in .claude-plugin/plugin.json met naam en versie;\n- een marketplace is een repository met .claude-plugin/marketplace.json die de plugins opsomt;\n- collega's voegen de marketplace één keer toe en installeren de plugin bij naam. De skill heet dan bijvoorbeeld /leadrapport:leadrapport.\n\n**Bereik kiezen:** installeer je op projectniveau, dan staat hij aan voor iedereen in die repository, via .claude/settings.json. Iedereen installeert hem wel zelf op de eigen computer.\n\n**Let op:** een plugin draait met de rechten van wie hem gebruikt. Houd de marketplace binnen het team.",
+  "kernpunt": "Deel je meer dan één onderdeel met veel repositories, maak er dan een plugin van en onderhoud hem op één plek.",
+  "toepassing": "Schrijf vandaag op welke skills, hooks en subagents je in meer dan één repository hebt gekopieerd. Staan er twee of meer bij elkaar, dan is dat een kandidaat voor een plugin.",
+  "bron": {
+    "titel": "Plugins overview | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/plugins"
+  }
+}

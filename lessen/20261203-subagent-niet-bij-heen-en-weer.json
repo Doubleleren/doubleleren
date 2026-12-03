@@ -1,0 +1,42 @@
+{
+  "id": "20261203-subagent-niet-bij-heen-en-weer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Herkennen wanneer een subagent juist niet helpt: werk met veel heen-en-weer",
+  "matrix": ["coderen-met-ai:4.3.3"],
+  "cel": "ecom",
+  "titel": "Nog tien categorielabels bijschaven: hoofdsessie of subagent?",
+  "intro": "Je zit al een half uur met Claude Code aan een script dat de categorieën van een webshop in een productfeed omzet. Samen hebben jullie afspraken gemaakt over uitzonderingen, zoals 'Tuinmeubelen > Loungesets'. Nu wil je nog tien labels bijschaven. Je bekijkt na elke aanpassing de uitvoer en stuurt bij. Een collega zegt: 'Laat dat een subagent doen.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met dit laatste stuk?",
+    "opties": [
+      "Een subagent laten doen, want die houdt je hoofdgesprek schoon, en dat is bij lange sessies het belangrijkste.",
+      "In het hoofdgesprek houden, want het vraagt veel heen-en-weer en leunt op afspraken die al in dit gesprek staan.",
+      "Een subagent met een groter model laten doen, want die denkt grondiger na over lastige labels dan de hoofdsessie.",
+      "Vier subagents tegelijk elk een deel laten doen, want werk dat parallel loopt, is altijd sneller af dan één sessie."
+    ],
+    "juist": 1
+  },
+  "kern": "Een nieuwe subagent kent jullie gesprek niet. Bij kleine stappen waarin je steeds bijstuurt en de afspraken al in je gesprek staan, ben je in de hoofdsessie sneller en beter af.",
+  "afleiders": [
+    "**Hoofdgesprek schoonhouden:** dat was lang een goed advies. Maar met de grote contextvensters van nu raakt een gesprek zelden vol. En de subagent kent jullie afspraken over uitzonderingen niet.",
+    "",
+    "**Een groter model:** een zwaarder model klinkt grondiger. Maar het probleem is niet denkkracht. Het mist de afspraken uit jullie gesprek, en die moet hij eerst weer bij elkaar zoeken.",
+    "**Vier tegelijk:** parallel werk helpt bij losse klussen die niets met elkaar te maken hebben. Hier hangen de labels samen en wil jij na elke stap kijken. Vier losse sessies maken dat lastiger."
+  ],
+  "kort": "Stel: je staat met een kapper de laatste puntjes bij te knippen. Na elke knip kijk je in de spiegel en zeg je 'iets korter hier'. Haal je er halverwege een nieuwe kapper bij, dan moet je alles opnieuw uitleggen. Een subagent is zo'n nieuwe kapper: handig voor een losse klus, niet voor het bijschaven samen.",
+  "begrippen": [
+    { "term": "Subagent", "uitleg": "een aparte hulpsessie van Claude met een eigen context. Hij doet een deeltaak en geeft alleen het resultaat terug." },
+    { "term": "Context", "uitleg": "alles wat Claude in een gesprek voor zich heeft: je opdrachten, de afspraken en de bestanden die hij las." },
+    { "term": "Productfeed", "uitleg": "een bestand met alle producten van een webshop, dat naar bijvoorbeeld Google Shopping gaat." }
+  ],
+  "uitleg": "**Wanneer de documentatie het hoofdgesprek aanraadt:**\n- de taak vraagt veel heen-en-weer of bijschaven in stapjes;\n- meerdere stappen delen veel context, zoals plannen, bouwen en testen;\n- het is een snelle, gerichte wijziging;\n- snelheid telt: een nieuwe subagent moet eerst context verzamelen.\n\n**Wanneer een subagent wél helpt:** losse klussen tegelijk laten lopen, lange uitvoer zoals een grote zoekactie buiten je gesprek houden, een reviewer die niet zag hoe het werk ontstond, of een taak met minder rechten.\n\n**Kosten:** elke subagent doet eigen verzoeken. Die tellen mee voor hetzelfde gebruik als je hoofdgesprek. Een overbodige subagent kost dus tokens én tijd.",
+  "kernpunt": "Stuur je na elke stap bij en staan de afspraken al in je gesprek, blijf dan in de hoofdsessie.",
+  "toepassing": "Kijk vandaag bij je volgende klus met Claude Code: is het een losse taak met één duidelijk resultaat, of een reeks kleine stappen waarin jij bijstuurt? Alleen bij het eerste vraag je om een subagent.",
+  "bron": {
+    "titel": "Create custom subagents | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  }
+}

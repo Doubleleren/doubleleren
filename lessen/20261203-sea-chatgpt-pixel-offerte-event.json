@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-chatgpt-pixel-offerte-event",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De OpenAI-pixel: het juiste event voor een offerteaanvraag",
+  "matrix": ["sea:3.4.1"],
+  "cel": "leadgen",
+  "titel": "ChatGPT Ads voor een hovenier: welk event stuurt het offerteformulier?",
+  "intro": "Een hoveniersbedrijf start met ChatGPT Ads en wil weten hoeveel offerteaanvragen de advertenties opleveren. De OpenAI-pixel staat al op elke pagina en stuurt bij elke pagina het event page_viewed. De developer gaat nu een event toevoegen dat afgaat als het offerteformulier echt verzonden is. Hij vraagt welk event dat moet zijn.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk event laat je de developer sturen?",
+    "opties": [
+      "Een eigen event offerte_aangevraagd, omdat een eigen naam beter aansluit bij hoe de klant zijn aanvragen zelf noemt.",
+      "Het standaardevent order_created, omdat een offerteaanvraag voor een hovenier de eerste stap naar een opdracht is.",
+      "Het standaardevent registration_completed, omdat de bezoeker in het formulier zijn naam en e-mailadres achterlaat.",
+      "Het standaardevent lead_created, omdat OpenAI een standaardevent voorschrijft zodra er een past bij de actie."
+    ],
+    "juist": 3
+  },
+  "kern": "Een offerteaanvraag is een lead, en daar heeft OpenAI een standaardevent voor. Een eigen event gebruik je alleen als geen enkele standaardnaam past.",
+  "afleiders": [
+    "**Eigen event:** OpenAI zegt het letterlijk: gebruik een eigen event alleen als geen standaardnaam de actie beschrijft. Hier past er een, dus een eigen naam maakt het alleen lastiger te lezen.",
+    "**order_created:** dat event is voor een aankoop. Een aanvraag is nog geen opdracht, dus je zou het platform vertellen dat er iets gekocht is.",
+    "**registration_completed:** dat gaat over een registratie, zoals een account aanmaken. Dat je naam en e-mail invult, maakt een aanvraag nog geen registratie.",
+    ""
+  ],
+  "kort": "Denk aan de post. Een envelop met een standaardformaat gaat zo door de sorteermachine. Een afwijkend pakketje moet iemand eerst bekijken voor het weet waar het heen moet. Een standaardevent is die gewone envelop: het platform weet meteen wat er gebeurde. Een eigen naam moet je zelf uitleggen.",
+  "begrippen": [
+    { "term": "Pixel", "uitleg": "een stukje code op de website dat meldt wat bezoekers doen, zodat het advertentieplatform resultaten kan meten." },
+    { "term": "Event", "uitleg": "een melding van één actie op de site, zoals een bekeken pagina of een verzonden formulier." },
+    { "term": "Standaardevent", "uitleg": "een event met een vaste naam die het platform kent, zoals lead_created voor een aanvraag." }
+  ],
+  "uitleg": "**Zo installeer je de pixel:**\n- Maak in Ads Manager onder Conversions een pixel-ID aan.\n- Zet de basiscode in de head van elke pagina, zo hoog mogelijk, zodat vroege acties niet verloren gaan. Via GTM kan dat met een eigen HTML-tag op alle pagina's of met een tagtemplate van een derde partij.\n- Stuur lead_created pas als het formulier echt verzonden is, niet bij een klik op de knop. Anders tel je ook mislukte pogingen.\n\n**Eigen events:** alleen als niets past. De naam is 1 tot 64 tekens, met letters, cijfers, liggende streepjes of streepjes, en mag geen standaardnaam zijn. Gebruik kleine letters.\n\n**Controleren:** zet debug: true bij het initialiseren en kijk in de console van de browser. In Ads Manager kun je onder Data Source een test starten: doe een aanvraag en kijk of hij als Test in de Event Stream verschijnt. Een tag die in GTM 'gevuurd' staat, bewijst nog niet dat het event aankwam.",
+  "kernpunt": "Kies eerst een standaardevent dat bij de actie past; een eigen event is de uitzondering.",
+  "toepassing": "Zet vandaag bij één leadgenklant de formulieren op een rij en schrijf per formulier op welk standaardevent van OpenAI erbij hoort.",
+  "bron": {
+    "titel": "Measurement Pixel - OpenAI Ads",
+    "url": "https://developers.openai.com/ads/measurement-pixel"
+  }
+}

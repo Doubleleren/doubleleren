@@ -1,0 +1,43 @@
+{
+  "id": "20261203-blog-blokkeren-voor-decemberactie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "robots.txt is geen knop om crawltijd tijdelijk te verschuiven",
+  "matrix": ["1.1.8", "1.1.11"],
+  "cel": "ecom",
+  "titel": "De blog tot januari dicht, zodat Google de actiepagina's crawlt?",
+  "intro": "Een speelgoedwebshop heeft 6.000 producten en een blog met 1.500 artikelen. Voor de decemberactie komen 800 nieuwe actiepagina's online. De marketeer stelt voor: 'Zet de blog tot januari op Disallow in robots.txt. Dan houdt Googlebot meer tijd over voor de actiepagina's.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vind je van dit voorstel?",
+    "opties": [
+      "Goed idee, want Googlebot heeft per dag een vast aantal crawls, dus elke geblokkeerde blog-URL gaat naar een actiepagina.",
+      "Geen goed idee, want Google verschuift die tijd niet vanzelf, dus link de actiepagina's liever vanaf de homepage en de sitemap.",
+      "Goed idee, mits je de blog ook op noindex zet, want dan weet Google zeker dat het die pagina's tot januari mag overslaan.",
+      "Geen goed idee, want robots.txt haalt de blogs binnen een paar dagen uit Google, dus kies liever een maand lang een 503."
+    ],
+    "juist": 1
+  },
+  "kern": "Tijdelijk blokkeren schuift geen crawltijd door naar andere pagina's. Nieuwe pagina's wijs je aan met interne links en een actuele sitemap.",
+  "afleiders": [
+    "**Vast aantal crawls:** zo voelt crawlbudget, als een pot die je verdeelt. Maar Google zegt dat het vrijgekomen tijd niet naar andere pagina's verschuift, tenzij de server al op zijn grens zit.",
+    "",
+    "**Ook noindex erbij:** dubbel lijkt zekerder. Maar met de blokkade kan Google de noindex niet eens lezen. En noindex spaart geen crawltijd: Google moet de pagina daarvoor toch ophalen.",
+    "**Een maand een 503:** een 503 is bedoeld voor korte storingen. Houdt een serverfout lang aan, dan kan Google de pagina's juist uit de index halen. Dat is veel schadelijker dan het oorspronkelijke voorstel."
+  ],
+  "kort": "Denk aan een postbode die elke dag door je straat loopt. Plak je de brievenbus van de buren dicht, dan krijg jij daarom niet meer post. Hij is alleen sneller klaar. Googlebot werkt bij de meeste sites net zo: wat je blokkeert, slaat hij over, maar die tijd gaat niet vanzelf naar je nieuwe pagina's. Wil je dat die snel gevonden worden, wijs ze dan duidelijk aan.",
+  "begrippen": [
+    { "term": "robots.txt en Disallow", "uitleg": "robots.txt is een bestand dat zoekmachines vertelt waar ze niet mogen komen. Een regel met Disallow sluit een deel van de site af." },
+    { "term": "Crawlbudget", "uitleg": "hoeveel pagina's Google van een site wil en kan ophalen in een bepaalde tijd." },
+    { "term": "Sitemap", "uitleg": "een bestand met de URL's die je door Google wilt laten vinden, eventueel met de datum van de laatste wijziging." },
+    { "term": "503", "uitleg": "de code die een server geeft als hij tijdelijk niet beschikbaar is, bijvoorbeeld tijdens onderhoud." }
+  ],
+  "uitleg": "In zijn handleiding over crawlbudget schrijft Google dat je robots.txt niet moet gebruiken om crawlbudget tijdelijk naar andere pagina's te verschuiven. Gebruik robots.txt alleen voor pagina's of bestanden die je helemaal niet gecrawld wilt hebben. Google verschuift vrijgekomen ruimte alleen als de site al tegen de grens zit van wat de server aankan.\n\n**Wat wel helpt bij een actie**\n- Link de belangrijkste actiepagina's vanaf de homepage en de categorieën. Hoe meer interne links een pagina krijgt, hoe belangrijker hij voor Google lijkt.\n- Zet de nieuwe URL's in de sitemap, met een kloppende lastmod. Google leest de sitemap regelmatig.\n\n**Waarom blokkeren ook later nog last geeft**\nGeblokkeerde URL's blijven volgens Google langer in de crawlwachtrij en worden opnieuw gecrawld zodra de blokkade weg is. Na januari moet Google de blog dus weer oppakken.",
+  "kernpunt": "Wil je dat nieuwe pagina's sneller gecrawld worden, wijs ze dan aan met links en de sitemap in plaats van andere pagina's te blokkeren.",
+  "toepassing": "Kijk vandaag bij een webshopklant met een decemberactie of de actiepagina's vanaf de homepage gelinkt zijn en in de XML-sitemap staan.",
+  "bron": {
+    "titel": "Crawl Budget Management For Large Sites | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
+  }
+}

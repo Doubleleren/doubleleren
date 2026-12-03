@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-winkelwagen-primaire-conversie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Primaire en secundaire conversiedoelen in Google Ads",
+  "matrix": ["sea:5.1.2"],
+  "cel": "ecom",
+  "titel": "'In winkelwagen' toegevoegd, en de conversies verviervoudigen",
+  "intro": "Een webshop in badkamerspullen biedt met doel-ROAS op aankopen. Een collega heeft vorige week de actie 'In winkelwagen' aan Google Ads toegevoegd, om beter te zien waar bezoekers afhaken. Sindsdien staan er in de kolom Conversies vier keer zoveel conversies. Het aantal bestellingen in de webshop is gelijk gebleven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "De telmethode van alle acties op 'Eén' zetten, omdat Google Ads dan per klik nog maar één conversie telt, ook bij aankopen.",
+      "'In winkelwagen' uit GTM verwijderen, omdat Google Ads de actie dan na 30 dagen vanzelf uit alle rapporten en het bieden haalt.",
+      "Voor 'In winkelwagen' een eigen conversiedoel maken, omdat elk doel dan een eigen kolom krijgt naast de kolom Conversies.",
+      "'In winkelwagen' op secundair zetten, omdat hij dan alleen in Alle conversies staat en niet meer meetelt voor het bieden."
+    ],
+    "juist": 3
+  },
+  "kern": "Primaire acties tellen in de kolom Conversies en sturen het bieden. Secundair houdt de winkelwagen zichtbaar, zonder dat hij meestuurt.",
+  "afleiders": [
+    "**Alles op 'Eén':** de winkelwagen blijft dan meetellen. En bij een webshop wil je juist elke aankoop tellen, ook twee aankopen na één klik.",
+    "**Uit GTM verwijderen:** dan raak je de informatie kwijt waarvoor je collega de actie toevoegde. En de conversies van de afgelopen week blijven gewoon staan.",
+    "**Eigen doel:** een doel bepaalt niet of iets primair of secundair is. Staat de actie primair in een standaarddoel, dan telt hij nog steeds mee in Conversies.",
+    ""
+  ],
+  "kort": "Denk aan een voetbaltrainer die op doelpunten stuurt. Hij telt balcontacten niet als goals, want dan lijkt elke wedstrijd een monsterzege. Hij houdt ze wel bij op een apart lijstje, om te zien waar het spel stokt. Een secundaire conversie is dat aparte lijstje: wel zien, niet op sturen.",
+  "begrippen": [
+    { "term": "Primaire conversie", "uitleg": "een actie die meetelt in de kolom Conversies en die Google gebruikt om te bieden." },
+    { "term": "Secundaire conversie", "uitleg": "een actie die je alleen bekijkt. Hij staat in Alle conversies, maar stuurt het bieden niet." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie die zo veel mogelijk conversiewaarde haalt bij de opbrengst per euro die jij opgeeft." }
+  ],
+  "uitleg": "Google Ads deelt conversieacties in doelen in, per categorie (Aankoop, In winkelwagen, Lead). Per actie kies je primair of secundair.\n\n**Primair:** telt in Conversies en wordt gebruikt voor het bieden, als het doel bij de campagne hoort.\n**Secundair:** staat alleen in Alle conversies. Uitzondering: in een eigen (custom) doel kan ook een secundaire actie meebieden.\n\n**Waarom het hier misgaat:** doel-ROAS ziet nu ook winkelwagens als succes. De biedstrategie gaat dan bezoekers zoeken die iets in de winkelwagen leggen, niet per se kopers.\n\n**Aanpak:** zet tussenstappen zoals winkelwagen, checkout starten of nieuwsbrief standaard op secundair. Houd voor een webshop alleen de aankoop primair. Wijzigen in conversiedoelen kan de leerfase van de biedstrategie opnieuw starten, dus doe het meteen en niet midden in een actieweek.",
+  "kernpunt": "Laat alleen het echte bedrijfsresultaat primair meetellen; tussenstappen bekijk je als secundaire actie.",
+  "toepassing": "Open vandaag bij één webshopklant Doelen > Overzicht en controleer welke acties op primair staan. Is dat iets anders dan de aankoop, zoek dan uit waarom.",
+  "bron": {
+    "titel": "About primary and secondary conversion actions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/11461796"
+  }
+}

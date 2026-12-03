@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-retouren-conversie-aanpassen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Retouren terugkoppelen naar Google Ads met conversieaanpassingen",
+  "matrix": ["sea:4.2.3"],
+  "cel": "ecom",
+  "titel": "28% van de schoenen komt terug, Google Ads telt ze allemaal mee",
+  "intro": "Een webshop in schoenen heeft 28% retouren. Google Ads telt elke bestelling met de volledige waarde, ook als de schoenen een week later terugkomen. Doel-ROAS stuurt zo deels op omzet die niet blijft. Het webshopsysteem houdt per bestelling bij wat er teruggestuurd is. Het ordernummer gaat al als transactie-ID mee met de aankoop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe koppel je de retouren het best terug naar Google Ads?",
+    "opties": [
+      "Elke retour als nieuwe conversie met een negatieve waarde uploaden, zodat Google Ads de omzet per campagne zelf verrekent.",
+      "De retouren alleen in het maandrapport van de omzet aftrekken, zodat de klant de echte ROAS ziet zonder dat de meting verandert.",
+      "Per retour een aanpassing uploaden met het ordernummer, zodat Google Ads de bestelling intrekt of de waarde verlaagt.",
+      "Na 60 dagen alle geretourneerde bestellingen in één keer verwijderen, zodat alleen definitieve aankopen in Google Ads blijven."
+    ],
+    "juist": 2
+  },
+  "kern": "Met een conversieaanpassing pas je een bestaande aankoop aan via het ordernummer: helemaal intrekken bij een volledige retour, de waarde verlagen bij een deel.",
+  "afleiders": [
+    "**Negatieve conversie:** een aanpassingsbestand mag geen nieuwe conversies bevatten. Je past de bestaande aankoop aan, je voegt er geen tegenboeking naast.",
+    "**Alleen in het rapport:** de klant ziet dan de echte cijfers, maar het bieden niet. Doel-ROAS blijft sturen op omzet die later weer terugkomt.",
+    "",
+    "**Na 60 dagen in één keer:** dat is te laat. Aanpassingen kunnen tot 54 dagen na de conversie, en voor het bieden tellen ze alleen in de eerste 7 dagen."
+  ],
+  "kort": "Denk aan een bonnetje bij de kassa. Brengt een klant iets terug, dan zoekt de kassière de oorspronkelijke bon op en zet daar het retour op. Ze schrijft geen nieuwe bon met een min ervoor. Zo blijft de kassa kloppen. Een conversieaanpassing doet hetzelfde in Google Ads: het ordernummer is het bonnummer.",
+  "begrippen": [
+    { "term": "Conversieaanpassing", "uitleg": "een correctie achteraf op een conversie die Google Ads al telde: intrekken of de waarde wijzigen." },
+    { "term": "Intrekken", "uitleg": "een conversie helemaal uit de rapporten halen, bijvoorbeeld bij een volledige retour (retraction)." },
+    { "term": "Waarde wijzigen", "uitleg": "de waarde van een conversie aanpassen, bijvoorbeeld als een klant één van de twee paar terugstuurt (restatement)." }
+  ],
+  "uitleg": "**Voorwaarden:**\n- De aankoop moet al met een order-ID (transactie-ID) gemeten zijn. Zonder order-ID kan het ook met de GCLID plus het tijdstip van de conversie.\n- De naam van de conversieactie in het bestand moet precies kloppen, ook in hoofdletters.\n- Geen persoonsgegevens en geen extra kolommen in het bestand.\n\n**Timing:**\n- Upload liefst minstens 24 uur na de oorspronkelijke conversie.\n- Binnen 7 dagen telt een aanpassing ook mee voor het automatisch bieden. Daarna kan het nog tot 54 dagen, maar dan alleen voor de rapporten.\n\n**Praktijk bij veel retouren:** veel retouren komen na meer dan 7 dagen binnen. Upload daarom dagelijks of via de API, zodat zo veel mogelijk op tijd is. Een ingetrokken conversie kun je niet terugzetten, dus controleer de lijst voor je uploadt.",
+  "kernpunt": "Koppel retouren terug als aanpassing op de oorspronkelijke bestelling, en doe het dagelijks: alleen wat binnen 7 dagen binnenkomt, stuurt het bieden nog bij.",
+  "toepassing": "Vraag vandaag bij één webshopklant met veel retouren na of het webshopsysteem een dagelijkse export kan maken met ordernummer en retourbedrag.",
+  "bron": {
+    "titel": "About conversion adjustments - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7686280"
+  }
+}

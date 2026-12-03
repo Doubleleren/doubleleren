@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-datalayer-toewijzing-overschrijft",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Custom events en de dataLayer",
+  "matrix": ["sea:5.1.3"],
+  "cel": "ecom",
+  "titel": "Eén regel code erbij, en add_to_cart komt niet meer aan in GTM",
+  "intro": "Een webshop in keukenapparatuur stuurt bij elke klik op 'In winkelwagen' het event add_to_cart naar de dataLayer. Daarop draaien een GA4-event en een Google Ads-conversie. Gisteren zette de developer onderaan de productpagina, ver onder het GTM-fragment, deze regel: dataLayer = [{ productId: '4711' }];. Sindsdien ziet GTM Preview geen add_to_cart meer.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing lost dit op?",
+    "opties": [
+      "Een trigger op 'Pagina weergave' maken voor de tags, omdat een eigen event pas werkt als de hele pagina geladen is.",
+      "De container opnieuw publiceren, omdat GTM een gewijzigde dataLayer pas oppakt na een nieuwe versie van de container.",
+      "Het event voortaan rechtstreeks naar GA4 sturen, omdat GA4 de dataLayer zelf uitleest zonder hulp van de container.",
+      "De regel vervangen door dataLayer.push({ ... }), omdat een nieuwe toewijzing de dataLayer vervangt waar GTM naar luistert."
+    ],
+    "juist": 3
+  },
+  "kern": "Met 'dataLayer = [...]' maak je een nieuwe, lege lijst. GTM luistert naar de oude lijst. Met push voeg je iets toe aan de lijst die GTM al volgt.",
+  "afleiders": [
+    "**Trigger op Pagina weergave:** dan gaan de tags af bij het laden van de pagina, niet bij de klik. Je meet dan elke paginaweergave als winkelwagen.",
+    "**Opnieuw publiceren:** de dataLayer is code op de website, geen instelling in GTM. Een nieuwe containerversie verandert niets aan wat de site doet.",
+    "**Rechtstreeks naar GA4:** dan omzeil je het probleem alleen voor GA4. De Google Ads-conversie en elke andere tag die op add_to_cart wacht, blijven kapot.",
+    ""
+  ],
+  "kort": "Denk aan een prikbord in de kantine waar iedereen briefjes op hangt. GTM kijkt steeds naar dat ene bord. Hang je er een briefje bij, dan ziet GTM het. Zet je ernaast een nieuw, leeg bord neer, dan hangen de volgende briefjes op een bord waar GTM niet naar kijkt. Dat doet 'dataLayer = ...'.",
+  "begrippen": [
+    { "term": "dataLayer", "uitleg": "een lijst op de webpagina waar de site informatie en events in zet, zodat Google Tag Manager ze kan lezen." },
+    { "term": "Custom event", "uitleg": "een eigen event dat de site in de dataLayer zet, zoals add_to_cart, waar je in GTM een trigger op maakt." },
+    { "term": "push", "uitleg": "de opdracht waarmee je een nieuw item aan de dataLayer toevoegt zonder de rest te wissen." }
+  ],
+  "uitleg": "Google schrijft het letterlijk voor: overschrijf of herdefinieer window.dataLayer nooit. Een nieuwe toewijzing vervangt de bestaande waarden. Gebruik altijd dataLayer.push().\n\n**De veilige opbouw:**\n- Bovenaan de pagina, boven het GTM-fragment: window.dataLayer = window.dataLayer || []; Dat maakt de lijst alleen aan als hij nog niet bestaat.\n- Daarna overal: dataLayer.push({ event: 'add_to_cart', ... }).\n\n**Hoofdletters tellen:** dataLayer, de eventnaam en de variabelen zijn hoofdlettergevoelig. 'Add_to_cart' is voor GTM een ander event dan 'add_to_cart'.\n\n**Controle in Preview:** klik op de knop en kijk of het event links in de tijdlijn verschijnt. Staat het er niet, kijk dan eerst in de broncode van de pagina of er ergens een toewijzing aan dataLayer staat.",
+  "kernpunt": "Schrijf in de dataLayer altijd met push; een toewijzing met = hoort hooguit één keer bovenaan de pagina, in de veilige vorm met ||.",
+  "toepassing": "Zoek vandaag in de broncode van één klantsite naar 'dataLayer =' en controleer of het alleen bovenaan staat, in de vorm window.dataLayer = window.dataLayer || [].",
+  "bron": {
+    "titel": "The data layer - Google Tag Manager",
+    "url": "https://developers.google.com/tag-platform/tag-manager/datalayer"
+  }
+}

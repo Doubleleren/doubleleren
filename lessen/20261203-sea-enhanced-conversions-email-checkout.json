@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-enhanced-conversions-email-checkout",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Enhanced conversions voor web opzetten",
+  "matrix": ["sea:5.1.6"],
+  "cel": "ecom",
+  "titel": "Enhanced conversions aanzetten: hoe komt het e-mailadres bij Google?",
+  "intro": "Een webshop in sportvoeding wil enhanced conversions voor web aanzetten, zodat Google Ads meer aankopen aan een klik kan koppelen. Enhanced conversions vult de gewone meting aan met gegevens die de klant zelf invulde. In de checkout vult elke klant zijn e-mailadres in. De developer vraagt hoe die gegevens bij Google moeten komen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet klopt?",
+    "opties": [
+      "Het e-mailadres als parameter in de URL van de bedankpagina zetten, omdat de Google-tag die URL al leest bij elke aankoop.",
+      "Eens per maand het hele klantenbestand uploaden, omdat Google dan elke aankoop van die klanten achteraf aan een klik koppelt.",
+      "Het e-mailadres uit de checkout met de Google-tag meesturen, omdat de tag het eerst omzet in een onleesbare code (een hash).",
+      "Alleen het klantnummer uit de webshop meesturen, omdat Google dat nummer zelf kan koppelen aan een ingelogd Google-account."
+    ],
+    "juist": 2
+  },
+  "kern": "Enhanced conversions stuurt gegevens die de klant zelf invulde, zoals het e-mailadres, mee met de conversie. De tag maakt er eerst een hash van, zodat Google het adres zelf nooit leesbaar krijgt.",
+  "afleiders": [
+    "**E-mail in de URL:** dan staat het adres leesbaar in logs, rapporten en de browsergeschiedenis. Enhanced conversions verwacht het juist gehasht via de tag.",
+    "**Maandelijkse upload van klanten:** dat is een klantenlijst voor doelgroepen (Customer Match), geen conversiemeting. Zo koppel je geen aankopen aan klikken.",
+    "",
+    "**Alleen het klantnummer:** dat nummer bestaat alleen in de webshop. Google kan het nergens aan koppelen, een e-mailadres of telefoonnummer wel."
+  ],
+  "kort": "Denk aan een vingerafdruk. Die zegt niets over hoe je eruitziet, maar twee keer dezelfde vinger geeft twee keer dezelfde afdruk. Zo werkt een hash ook: van het e-mailadres blijft een code over die je niet terug kunt rekenen. Google vergelijkt alleen afdrukken. Klopt de afdruk met een ingelogde gebruiker die op je advertentie klikte, dan telt de aankoop mee.",
+  "begrippen": [
+    { "term": "Enhanced conversions", "uitleg": "een aanvulling op de conversiemeting die met gehashte klantgegevens meer aankopen aan een advertentieklik koppelt." },
+    { "term": "Hash", "uitleg": "een code die met een vaste rekenregel (SHA256) uit een tekst wordt gemaakt en niet terug te rekenen is." },
+    { "term": "Google-tag", "uitleg": "de meetcode van Google op de site, die onder meer conversies naar Google Ads stuurt." }
+  ],
+  "uitleg": "**Wat het doet:** door cookiebeperkingen en verschillende apparaten raakt Google Ads aankopen kwijt. Enhanced conversions vult dat aan met gegevens die de klant zelf invulde: e-mailadres, telefoonnummer, naam en adres. Het e-mailadres is de belangrijkste.\n\n**Zo zet je het op:**\n- Zet enhanced conversions aan in de instellingen van de conversieactie.\n- Kies hoe de gegevens worden opgehaald: automatisch van de pagina, via een codefragment, of via GTM met een variabele voor door de gebruiker verstrekte gegevens.\n- Vul de gegevens op de bestelbevestiging of al in de checkout, zodat ze klaarstaan als de aankooptag afgaat.\n\n**Let op:**\n- Volg het beleid voor klantgegevens van Google Ads en vermeld het gebruik in de privacyverklaring.\n- Controleer na een paar dagen de diagnose in de conversieactie: staat er een melding over ontbrekende of verkeerd opgemaakte gegevens?",
+  "kernpunt": "Stuur klantgegevens voor conversiemeting altijd gehasht via de tag mee, nooit leesbaar in een URL.",
+  "toepassing": "Open vandaag bij één webshopklant de aankoopconversie in Google Ads en kijk of enhanced conversions aanstaat en wat de diagnose zegt.",
+  "bron": {
+    "titel": "About enhanced conversions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9888656"
+  }
+}

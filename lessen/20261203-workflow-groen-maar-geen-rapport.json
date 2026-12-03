@@ -1,0 +1,43 @@
+{
+  "id": "20261203-workflow-groen-maar-geen-rapport",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude in GitHub Actions met een vaste opdracht: waar komt het resultaat?",
+  "matrix": ["coderen-met-ai:5.1.3", "coderen-met-ai:5.1.1"],
+  "cel": "ecom",
+  "titel": "De ochtendworkflow is elke dag groen, maar het issue blijft leeg",
+  "intro": "In de repository van een feedcheck voor een webshop heb je een workflow gezet met de Claude Code GitHub Action. Hij draait elke ochtend om 7.00 uur op een schema. In de prompt staat: 'Vat de afgekeurde producten van gisteren samen en zet het overzicht in issue #12.' Elke run is groen, maar in issue #12 verschijnt niets.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "De prompt noemt @claude niet, want zonder dat woord reageert de action nergens op en doet hij in stilte niets.",
+      "Een geplande run heeft geen gebruiker met schrijfrechten, want die controle laat runs op een schema altijd falen.",
+      "Met een vaste prompt komt de uitkomst in het runlog, want Claude mag pas posten als je die tool zelf toestaat.",
+      "Een schema draait alleen vanaf een andere branch, want GitHub start geplande workflows nooit vanaf de hoofdbranch."
+    ],
+    "juist": 2
+  },
+  "kern": "Met een prompt draait de action in automation mode. De uitkomst staat dan standaard in het runlog. In een issue schrijven kan pas als je Claude een tool daarvoor geeft.",
+  "afleiders": [
+    "**@claude ontbreekt:** dat woord is nodig als iemand Claude in een opmerking aanroept. Maar met een prompt in de workflow draait de action zonder op @claude te wachten. De groene runs laten zien dat hij echt werkt.",
+    "**Geen schrijfrechten:** die controle bestaat, maar alleen bij opmerkingen in issues en pull requests. Bij een schema is er geen gebruiker die het startte, dus valt die controle weg. En de run zou dan mislukken, niet groen zijn.",
+    "",
+    "**Verkeerde branch:** het is andersom. GitHub draait geplande workflows alleen vanaf de standaardbranch, meestal main. Bovendien draait de run gewoon, dus het schema is het probleem niet."
+  ],
+  "kort": "Vergelijk het met een collega die je 's nachts een opdracht geeft via een briefje. Hij doet het werk en legt het resultaat op zijn eigen bureau. Je had gevraagd het in de gedeelde map te leggen, maar hij heeft er geen sleutel van. Zonder die sleutel blijft het netjes op zijn bureau liggen. Het runlog is dat bureau, de toegestane tool is de sleutel.",
+  "begrippen": [
+    { "term": "Workflow", "uitleg": "een bestand in .github/workflows dat beschrijft wat GitHub Actions doet en wanneer, bijvoorbeeld elke ochtend om 7.00 uur." },
+    { "term": "Runlog", "uitleg": "het verslag van één run van een workflow op GitHub, onder het tabblad Actions." },
+    { "term": "Automation mode", "uitleg": "de stand waarin de action meteen een vaste prompt uitvoert, zonder te wachten tot iemand @claude typt." },
+    { "term": "Issue", "uitleg": "een melding of taak in een GitHub-repository, met ruimte voor opmerkingen." }
+  ],
+  "uitleg": "**Twee standen volgens de documentatie:**\n- **Interactive mode:** geen prompt in de workflow. Claude wacht op @claude in een opmerking en antwoordt in hetzelfde issue of dezelfde pull request.\n- **Automation mode:** wel een prompt. Claude draait meteen, bijvoorbeeld op een schema. De uitkomst komt standaard in het runlog. Posten in een issue lukt alleen als de prompt erom vraagt én Claude een tool heeft die kan posten.\n\n**Tools geven:** bij een gewone prompt heeft Claude in deze stand geen shell en geen toegang tot de GitHub API, tot je die toestaat. Dat doe je met --allowedTools in claude_args, of met een permissions.allow-regel in de input settings. Gebruik je een skill als prompt, dan gelden de allowed-tools van die skill.\n\n**Nog twee dingen bij schema's:** GitHub draait ze alleen vanaf de standaardbranch. In een openbare repository zet GitHub het schema uit na 60 dagen zonder activiteit.",
+  "kernpunt": "Draait Claude met een vaste prompt, vraag je dan altijd af waar het resultaat heen moet en of Claude daar de tool voor heeft.",
+  "toepassing": "Open vandaag in een repository met een Claude-workflow het tabblad Actions en lees het runlog van de laatste run. Staat daar een resultaat dat je eigenlijk ergens anders verwachtte?",
+  "bron": {
+    "titel": "Claude Code GitHub Actions | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/github-actions"
+  }
+}

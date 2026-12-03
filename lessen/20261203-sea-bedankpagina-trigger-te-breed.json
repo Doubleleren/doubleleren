@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-bedankpagina-trigger-te-breed",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Basisconversies inrichten: de trigger van de bedankpagina",
+  "matrix": ["sea:5.1.1"],
+  "cel": "ecom",
+  "titel": "Google Ads telt 640 aankopen, de webshop 410",
+  "intro": "Een webshop in fietsonderdelen meet aankopen in Google Ads met een tag in GTM. De trigger is 'Page URL bevat bedankt'. De bestelbevestiging staat op /checkout/bedankt. De tag stuurt per bestelling het eigen ordernummer mee als transactie-ID. Toch telt Google Ads deze maand 640 aankopen en het webshopsysteem 410.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak, en wat pas je aan?",
+    "opties": [
+      "De Conversion Linker ontbreekt, dus je voegt die tag toe zodat Google Ads elke klik maar één keer aan een aankoop koppelt.",
+      "De trigger gaat ook af op andere pagina's met 'bedankt' in de URL, dus je maakt hem gelijk aan het pad /checkout/bedankt.",
+      "De tag laadt te laat op de pagina, dus je zet de trigger op 'Initialisatie' zodat hij vuurt voor de pagina helemaal klaar is.",
+      "De telmethode staat op 'Eén', dus je zet hem op 'Elke' zodat Google Ads elke bestelling apart telt en niet per klik samenvoegt."
+    ],
+    "juist": 1
+  },
+  "kern": "Een regel met 'bevat bedankt' telt elke pagina met dat woord, zoals de bedankpagina van de nieuwsbrief of het retourformulier. Maak de regel zo smal als het echte succespad.",
+  "afleiders": [
+    "**Conversion Linker:** zonder die tag gaan klikgegevens juist verloren. Dan telt Google Ads te weinig aankopen, niet te veel.",
+    "",
+    "**Eerder laten vuren:** het moment waarop de tag laadt, verandert niets aan welke pagina's meetellen. Te veel pagina's blijven te veel pagina's.",
+    "**Telmethode op Elke:** met 'Eén' telt Google Ads minder, niet meer. Omzetten naar 'Elke' zou het verschil dus alleen groter maken."
+  ],
+  "kort": "Denk aan een portier die iedereen binnenlaat met het woord 'gast' op zijn badge. Dan komen ook de gastspreker, de gastdocent en de gastvrouw binnen. Zo werkt 'bevat bedankt' ook: elke pagina met dat woord telt als aankoop. Hoe preciezer de regel, hoe minder verkeerde mensen er doorheen glippen.",
+  "begrippen": [
+    { "term": "Trigger", "uitleg": "de regel in Google Tag Manager die bepaalt wanneer een tag afgaat, bijvoorbeeld op welke pagina." },
+    { "term": "GTM", "uitleg": "Google Tag Manager: een tool om meetcodes op een website te plaatsen en te beheren zonder steeds de code aan te passen." },
+    { "term": "Transactie-ID", "uitleg": "het ordernummer dat de tag meestuurt, zodat Google Ads dezelfde bestelling niet twee keer telt." }
+  ],
+  "uitleg": "**Zo vind je de boosdoener:** zoek in GA4 of in de sitemap welke URL's het woord 'bedankt' bevatten. Vaak zijn dat bedankpagina's voor de nieuwsbrief, een contactformulier, een review of een retour.\n\n**Zo stel je het goed in:**\n- Gebruik 'Page Path is gelijk aan' met het volledige pad van de bestelbevestiging.\n- Staat er een wisselend ordernummer in de URL (zoals ?order=48213), gebruik dan 'bevat' met het volledige vaste deel: /checkout/bedankt.\n- Nog beter: laat de webshop bij een geslaagde bestelling een purchase-event in de dataLayer zetten, en laat de tag daarop afgaan. Dan hangt de meting niet meer af van een URL.\n\n**Controle:** vergelijk na de wijziging een week lang het aantal aankopen in Google Ads met het webshopsysteem. Een klein verschil is normaal (consent, adblockers). Een verschil van 50% is een meetfout.",
+  "kernpunt": "Laat een conversietag alleen afgaan op het precieze succespad, nooit op een los woord dat ook in andere URL's kan staan.",
+  "toepassing": "Open vandaag bij één webshopklant de trigger van de aankoopconversie in GTM en controleer of de regel het volledige pad van de bestelbevestiging gebruikt.",
+  "bron": {
+    "titel": "Thank You Page Tracking With Google Tag Manager - Analytics Mania",
+    "url": "https://www.analyticsmania.com/thank-you-page-tracking-google-tag-manager/"
+  }
+}

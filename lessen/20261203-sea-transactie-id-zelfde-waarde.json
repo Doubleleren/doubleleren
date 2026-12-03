@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-transactie-id-zelfde-waarde",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Aankopen en conversiewaarde controleren: de transactie-ID",
+  "matrix": ["sea:5.1.5"],
+  "cel": "ecom",
+  "titel": "Sinds de transactie-ID telt Google Ads 30% minder aankopen",
+  "intro": "Een webshop in kinderkleding telde in Google Ads soms dubbele aankopen. Daarom stuurt de purchase-tag sinds vorige week een transactie-ID mee. Sindsdien telt Google Ads 30% minder aankopen dan het webshopsysteem. Je doet twee testbestellingen en kijkt in GTM Preview. Bij allebei staat als transactie-ID de waarde 'order'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is hier aan de hand?",
+    "opties": [
+      "Een transactie-ID mag alleen cijfers bevatten, dus Google Ads negeert de tekst 'order' en telt de bestelling dan helemaal niet.",
+      "Google Ads ziet elke bestelling met dezelfde ID als een dubbele, dus er moet per bestelling het eigen ordernummer in staan.",
+      "De telmethode staat op 'Elke', dus Google Ads telt per klik maar één aankoop en de telmethode moet terug naar 'Eén'.",
+      "Een nieuwe transactie-ID valt eerst in een leerperiode, dus het verschil verdwijnt binnen twee weken vanzelf weer."
+    ],
+    "juist": 1
+  },
+  "kern": "Google Ads telt een bestelling met een ID die het al kent als dubbel. Met overal 'order' lijken echte, verschillende bestellingen dus dubbel en vallen ze weg.",
+  "afleiders": [
+    "**Alleen cijfers:** een transactie-ID mag ook letters bevatten. Het probleem is niet de vorm, maar dat de waarde voor elke bestelling hetzelfde is.",
+    "",
+    "**Telmethode:** het is net andersom. 'Elke' telt elke aankoop, 'Eén' telt hooguit één conversie per klik. Terugzetten maakt het tekort alleen groter.",
+    "**Leerperiode:** de transactie-ID heeft geen leerperiode. Zolang de waarde hetzelfde blijft, blijft Google Ads bestellingen weggooien."
+  ],
+  "kort": "Denk aan een boekhouder die bonnetjes verwerkt. Zit hetzelfde bonnummer er twee keer tussen, dan telt hij het als dubbel ingeleverd. Krijgt elke bon het nummer 1, dan verwerkt hij er maar één, hoeveel je er ook inlevert. De transactie-ID werkt alleen als elk nummer uniek is.",
+  "begrippen": [
+    { "term": "Transactie-ID", "uitleg": "een uniek nummer per bestelling dat de tag meestuurt, zodat Google Ads dezelfde bestelling niet twee keer telt." },
+    { "term": "Purchase-tag", "uitleg": "de tag die na een geslaagde bestelling een aankoop met waarde naar Google Ads stuurt." },
+    { "term": "GTM Preview", "uitleg": "de testmodus van Google Tag Manager, waarin je per stap ziet welke tags afgaan en welke waarden ze meesturen." }
+  ],
+  "uitleg": "**Waarvoor dient de transactie-ID?** Laadt een klant de bevestigingspagina opnieuw, of komt hij er later terug, dan gaat de tag nog een keer af. Met dezelfde ID ziet Google Ads dat het om dezelfde bestelling gaat en telt hij hem niet opnieuw.\n\n**Zo stel je het goed in:**\n- Vul de ID met het ordernummer uit de webshop, meestal via een dataLayer-variabele (bijvoorbeeld transaction_id in het purchase-event).\n- Gebruik nooit een vaste tekst, een sessie-ID of een klantnummer: die zijn niet uniek per bestelling.\n- Zet de telmethode voor aankopen op 'Elke'.\n\n**Controle:** doe twee testbestellingen en kijk in Preview of de ID's verschillen. Vergelijk daarna een week lang Google Ads met het webshopsysteem.\n\nLet op: een transactie-ID haalt geen dubbele view-through-conversies weg. Die tel je los.",
+  "kernpunt": "Controleer bij elke transactie-ID met twee testbestellingen of de waarde per bestelling verschilt.",
+  "toepassing": "Bekijk vandaag in Google Ads bij één webshopklant de aankopen van de laatste week naast het aantal bestellingen in de webshop. Wijkt het meer dan 10% af, controleer dan de transactie-ID in Preview.",
+  "bron": {
+    "titel": "Use a transaction ID to minimize duplicate conversions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6386790"
+  }
+}

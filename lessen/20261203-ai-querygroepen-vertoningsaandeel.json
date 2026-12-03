@@ -1,0 +1,42 @@
+{
+  "id": "20261203-ai-querygroepen-vertoningsaandeel",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "AI-querygroepen en vertoningsaandeel in Search Console Insights",
+  "matrix": ["12.1.6", "4.1.2"],
+  "cel": "ecom",
+  "titel": "Drie AI-querygroepen in Search Console: waar ligt de meeste ruimte?",
+  "intro": "Een fietsenwebshop ziet in Search Console Insights de nieuwe kaart voor generatieve AI. Groep 'e-bike accu vervangen': 2.400 vertoningen, vertoningsaandeel 60–80%. Groep 'beste e-bike voor woon-werkverkeer': 9.800 vertoningen, vertoningsaandeel 0–20%. Groep 'fietsband plakken': 300 vertoningen, 80–100%. De klant wil één onderwerp kiezen om aan te werken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar zit voor deze klant de meeste ruimte om in AI-antwoorden vaker genoemd te worden?",
+    "opties": [
+      "Bij 'fietsband plakken', want 80–100% laat zien dat Google de site daar al als bron vertrouwt, dus daar groei je het snelst.",
+      "Bij 'beste e-bike voor woon-werkverkeer', want daar zijn veel AI-antwoorden en staat de site nog in weinig ervan.",
+      "Bij 'e-bike accu vervangen', want de site staat daar al in de meeste antwoorden, dus nog een stap is daar het makkelijkst.",
+      "Bij geen van de drie, want het vertoningsaandeel laat zien hoe vaak er op de site is geklikt, niet hoe vaak hij is genoemd."
+    ],
+    "juist": 1
+  },
+  "kern": "Een laag aandeel bij veel vertoningen betekent: een groot onderwerp met veel AI-antwoorden waarin de site nog ontbreekt. En het is een commercieel onderwerp.",
+  "afleiders": [
+    "**Fietsband plakken:** een hoog aandeel voelt als het sterkste punt. Maar bij 80–100% sta je al in bijna elk antwoord. En met 300 vertoningen is de groep klein.",
+    "",
+    "**E-bike accu vervangen:** doorbouwen op succes lijkt logisch. Maar met 60–80% sta je al in de meeste antwoorden. Daar valt minder te winnen dan in een grote groep waarin je bijna ontbreekt.",
+    "**Geen van de drie:** het woord 'aandeel' doet aan klikken denken. Maar het gaat om het deel van de AI-antwoorden met minstens één link naar je site. Klikken staan in een ander rapport."
+  ],
+  "kort": "Denk aan vergaderingen waarin steeds dezelfde onderwerpen terugkomen. Word je bij een klein onderwerp al bijna altijd genoemd, dan valt daar weinig meer te winnen. Komt een groot onderwerp heel vaak langs en word je maar af en toe genoemd, dan ligt daar de ruimte. Het vertoningsaandeel zegt hoe vaak je genoemd wordt. De vertoningen helpen je inschatten hoe groot het onderwerp is.",
+  "begrippen": [
+    { "term": "Querygroep", "uitleg": "een groep zoekopdrachten die over hetzelfde gaan. Search Console toont groepen in plaats van losse zoekopdrachten." },
+    { "term": "Vertoningsaandeel (impression share)", "uitleg": "het percentage AI-antwoorden in een groep waarin minstens één link naar je site stond." },
+    { "term": "Search Console Insights", "uitleg": "een overzicht in Search Console met de belangrijkste trends van je site, zoals stijgende pagina's en zoekopdrachten." }
+  ],
+  "uitleg": "**Wat Google op 1 december 2026 toevoegde**\nIn Search Console Insights staat bij de zoekopdrachten die naar je site leiden een kaart voor generatieve AI-functies (AI Overviews en AI Mode). Google bundelt vergelijkbare zoekopdrachten tot groepen: top, stijgend en dalend. Losse zoekopdrachten zie je niet, omdat AI-vragen vaak uniek zijn en vanwege privacy.\n\n**Twee cijfers per groep**\n- *Vertoningen*: het totaal van je vertoningen binnen die groep.\n- *Vertoningsaandeel*: het percentage AI-antwoorden in die groep met minstens één link naar je site. Google toont het in vijf bandbreedtes (0–20% tot 80–100%), alleen bij groepen met meer dan 100 vertoningen.\n\n**Grof rekenen**\nDeel de vertoningen door het aandeel voor een ruwe schatting van de groepsomvang. 9.800 vertoningen bij hooguit 20% wijst op tienduizenden AI-antwoorden. Dat is een indicatie, geen exact getal.\n\n**Let op:** Google rolt de kaart geleidelijk uit. Niet elke property ziet hem al.",
+  "kernpunt": "Kies voor AI-zichtbaarheid een commercieel passende groep met veel vertoningen en een laag aandeel, niet de groep waar je al bijna altijd staat.",
+  "toepassing": "Open vandaag bij een webshopklant Search Console Insights. Kijk of de kaart voor generatieve AI er al staat, en noteer de groep met het laagste vertoningsaandeel bij meer dan 1.000 vertoningen.",
+  "bron": {
+    "titel": "Deeper insights into your Search generative AI and property group performance in Search Console | Google Search Central Blog",
+    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+  }
+}

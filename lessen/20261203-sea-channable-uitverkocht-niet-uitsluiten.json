@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-channable-uitverkocht-niet-uitsluiten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Regels bouwen in Channable: uitverkochte producten",
+  "matrix": ["sea:4.1.2"],
+  "cel": "ecom",
+  "titel": "Uitverkochte tenten: welke regel bouw je in Channable?",
+  "intro": "Een webshop in campingspullen beheert de Shopping-feed in Channable. Na de zomer zijn veel tenten uitverkocht. Een collega wil een regel bouwen voor de export naar Google, 'zodat we geen geld uitgeven aan producten die er niet zijn'. In de bronfeed staat bij elk product hoeveel er op voorraad is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke regel bouw je?",
+    "opties": [
+      "Bij voorraad 0 het product uitsluiten van de export, omdat een product dat niet in de feed staat ook nooit een afkeuring krijgt.",
+      "Bij voorraad 0 de prijs op €0 zetten, omdat Google producten zonder prijs dan vanzelf niet meer in advertenties laat zien.",
+      "Bij voorraad 0 het veld availability op out_of_stock zetten, omdat Google die status gebruikt en er dan niet op adverteert.",
+      "Bij voorraad 0 het woord 'uitverkocht' in de titel zetten, omdat klanten dan zelf al zien dat het product niet leverbaar is."
+    ],
+    "juist": 2
+  },
+  "kern": "Google leest de voorraadstatus uit de feed en toont uitverkochte producten niet in advertenties. Het product blijft dan bekend bij Google en komt direct terug als de voorraad er weer is.",
+  "afleiders": [
+    "**Uitsluiten:** Channable raadt dat af, omdat Google de voorraadstatus juist gebruikt. Bovendien zie je in Merchant Center dan niet meer welke producten alleen tijdelijk weg zijn.",
+    "**Prijs op €0:** de prijs in de feed moet kloppen met die op de site. Wijkt hij af, dan kan Google het product afkeuren en vertrouwt hij de feed minder.",
+    "",
+    "**'uitverkocht' in de titel:** het product blijft dan gewoon als leverbaar in de feed staan. Je betaalt dus nog steeds voor klikken op iets wat niemand kan kopen."
+  ],
+  "kort": "Denk aan een restaurant met een krijtbord. Is de vis op, dan zet je er 'op' achter. Je veegt het gerecht niet van het bord. Zo weten gasten en personeel dat het er normaal wel is, en staat het morgen meteen weer klaar. De voorraadstatus is dat krijtje.",
+  "begrippen": [
+    { "term": "Channable", "uitleg": "een tool om een productfeed te bewerken met regels en klaar te zetten voor kanalen zoals Google Shopping." },
+    { "term": "Productfeed", "uitleg": "een bestand met al je producten en hun gegevens (titel, prijs, voorraad), dat Google gebruikt voor Shopping-advertenties." },
+    { "term": "availability", "uitleg": "het veld in de feed dat aangeeft of een product op voorraad is (in_stock, out_of_stock, preorder of backorder)." }
+  ],
+  "uitleg": "**Hoe je de regel bouwt:** in Channable maak je een regel van het type Transform: als het voorraadveld 0 is, zet availability op out_of_stock. Anders in_stock.\n\n**Andere regels die Channable aanraadt voor Google Shopping:**\n- Producten zonder geldige GTIN of zonder afbeelding uitsluiten.\n- HTML-codes uit beschrijvingen halen.\n- Titels inkorten tot de maximale lengte, liefst op hele woorden.\n\n**Uitsluiten of status?** Uitsluiten is voor producten die nooit in de feed horen, zoals cadeaubonnen of verpakkingsmateriaal. Voor tijdelijk uitverkochte producten gebruik je de status.\n\n**Bijwerken:** de voorraad verandert vaak. Laat Channable de bronfeed vaak genoeg ophalen, zodat Google niet adverteert op wat net uitverkocht is. Check in de Quality-stap van Channable of de feed aan de eisen van Google voldoet.",
+  "kernpunt": "Zet tijdelijk uitverkochte producten op out_of_stock; sluit alleen uit wat nooit geadverteerd mag worden.",
+  "toepassing": "Kijk vandaag in Channable bij één webshopklant of er een regel is die producten zonder voorraad uitsluit, en vervang hem zo nodig door een regel voor availability.",
+  "bron": {
+    "titel": "Rules to meet Google Shopping's requirements - Channable Helpcenter",
+    "url": "https://helpcenter.channable.com/hc/en-us/articles/22476172666898-Rules-to-meet-Google-Shopping-s-requirements"
+  }
+}

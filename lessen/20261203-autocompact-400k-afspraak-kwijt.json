@@ -1,0 +1,42 @@
+{
+  "id": "20261203-autocompact-400k-afspraak-kwijt",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code compacteert sinds v2.1.334 rond 400K tokens in plaats van 1M",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:1.1.3"],
+  "cel": "alle",
+  "titel": "Sinds deze week vat Claude Code je gesprek veel eerder samen",
+  "intro": "Je werkt al de hele dag in één Claude Code-sessie aan een rapportagescript voor een klant. 's Ochtends typte je in de chat: 'Schrijf bedragen altijd met een komma, zoals 19,95.' Deze week zag je de melding dat je sessie nu rond 400k tokens samenvat in plaats van 1m. Vanmiddag, na zo'n samenvatting, schrijft Claude bedragen ineens met een punt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe voorkom je dit het best?",
+    "opties": [
+      "/autocompact 1M instellen, zodat het samenvatten pas veel later komt en je afspraak uit de chat bewaard blijft.",
+      "De afspraak in de CLAUDE.md van het project zetten, zodat Claude hem na elke samenvatting opnieuw inleest.",
+      "Automatisch samenvatten helemaal uitzetten, zodat het hele gesprek, met je afspraak erin, altijd bewaard blijft.",
+      "De afspraak om de paar berichten opnieuw typen, zodat hij steeds vers in het gesprek staat als er samengevat wordt."
+    ],
+    "juist": 1
+  },
+  "kern": "Bij het samenvatten kan een afspraak uit de chat wegvallen. CLAUDE.md leest Claude Code daarna opnieuw van schijf, dus wat daar staat, blijft gelden.",
+  "afleiders": [
+    "**/autocompact 1M:** dan duurt het langer voordat er samengevat wordt. Maar het gebeurt nog steeds, rond 967K tokens. Je afspraak is dan net zo goed kwijt, alleen later. En lange gesprekken kosten meer.",
+    "",
+    "**Samenvatten uitzetten:** dan blijft alles staan, tot het gesprek vol is. Daar loopt de sessie vast op een foutmelding. Je verplaatst het probleem, je lost het niet op.",
+    "**Steeds opnieuw typen:** zo staat de afspraak wel vaker in het gesprek. Maar ook die berichten worden samengevat. En de dag dat je het vergeet, gaat het weer mis."
+  ],
+  "kort": "Vergelijk het met een lange vergadering waar iemand tussendoor de notulen inkort. Wat je mondeling afsprak, kan in de korte versie ontbreken. Wat op het whiteboard aan de muur staat, ziet iedereen na de pauze gewoon terug. Samenvatten is het inkorten van de notulen. CLAUDE.md is het whiteboard.",
+  "begrippen": [
+    { "term": "Compacteren", "uitleg": "Claude Code vat het gesprek tot nu toe samen, zodat er weer ruimte is. Details uit eerdere berichten kunnen daarbij wegvallen." },
+    { "term": "Token", "uitleg": "een stukje tekst, ongeveer driekwart woord. Zo meet Claude hoe vol het gesprek is." },
+    { "term": "CLAUDE.md", "uitleg": "een bestand in je project met vaste afspraken, dat Claude Code aan het begin van elke sessie leest." }
+  ],
+  "uitleg": "**Wat er veranderde:** sinds Claude Code v2.1.334 (1 december 2026) staat het samenvatten bij modellen met een venster van 1M tokens standaard op *auto*. Dat is nu 400K. Het samenvatten begint dan rond 367K tokens, in plaats van rond 967K. Je statusbalk staat dan op ongeveer 37%. Volgens Anthropic worden lange sessies zo goedkoper.\n\n**Wat blijft na het samenvatten:**\n- de CLAUDE.md in de hoofdmap van je project en je auto memory: die worden opnieuw ingelezen;\n- een plan uit plan mode;\n- maximaal vijf bestanden waar Claude het laatst aan werkte.\n\nInstructies die je alleen in de chat gaf, worden samengevat met de rest.\n\n**Zelf sturen:** met /compact en een focus, zoals /compact houd de afspraken over bedragen, bepaal je wat in de samenvatting blijft. Wil je toch de volle 1M, typ dan /autocompact 1M. Anthropic raadt auto aan.",
+  "kernpunt": "Moet een afspraak de hele sessie blijven gelden, zet hem dan in CLAUDE.md en niet alleen in de chat.",
+  "toepassing": "Zoek vandaag in je laatste lange Claude Code-sessie één afspraak die je alleen in de chat gaf. Zet hem in de CLAUDE.md van dat project.",
+  "bron": {
+    "titel": "Model configuration: Compaction near 400K on a 1M model | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/model-config"
+  }
+}

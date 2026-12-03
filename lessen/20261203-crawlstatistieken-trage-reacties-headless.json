@@ -1,0 +1,43 @@
+{
+  "id": "20261203-crawlstatistieken-trage-reacties-headless",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawlproblemen opsporen met de Crawlstatistieken: reactietijd en crawlcapaciteit",
+  "matrix": ["1.1.5", "1.5.4"],
+  "cel": "ecom",
+  "titel": "Na de overstap naar headless crawlt Google 60% minder",
+  "intro": "Een webshop met 180.000 producten stapte drie weken geleden over op een headless frontend. In de Crawlstatistieken daalden de crawlverzoeken van 95.000 naar 38.000 per dag. De hoststatus is groen en 98% van de reacties is '200 OK'. De gemiddelde reactietijd steeg van 240 naar 1.350 ms. Per bestandstype: JSON 41%, HTML 33%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak van de daling, en wat adviseer je als eerste?",
+    "opties": [
+      "De hoststatus is groen, dus de server is gezond; de vraag naar de pagina's daalde, dus laat je eerst de productteksten verbeteren.",
+      "De JSON-bestanden slokken de crawl op, dus blokkeer je /api/ in robots.txt, zodat Googlebot zijn verzoeken aan productpagina's besteedt.",
+      "Googlebot remt af omdat de server trager antwoordt, dus laat je de developer eerst de reactietijd per bestandstype omlaag brengen.",
+      "Google crawlt na een migratie altijd even voorzichtig, dus verhoog je in Search Console de crawlsnelheid naar de oude 95.000 per dag."
+    ],
+    "juist": 2
+  },
+  "kern": "De reactietijd is vervijfvoudigd. Google crawlt minder zodra een server trager antwoordt, dus snellere reacties geven de crawl weer ruimte.",
+  "afleiders": [
+    "**Minder vraag naar de pagina's:** groen klinkt als 'alles in orde'. Maar de hoststatus kijkt alleen of de site bereikbaar is, niet hoe snel. En de daling begon precies bij de overstap, niet bij een inhoudelijke wijziging.",
+    "**/api/ blokkeren:** de JSON-bestanden lijken verspilling. Maar de pagina's hebben ze nodig om producten te tonen, dus Google ziet dan mogelijk lege pagina's. En vrijgekomen ruimte gaat volgens Google niet vanzelf naar andere pagina's.",
+    "",
+    "**Crawlsnelheid verhogen:** dat lijkt de snelste knop. Maar volgens Google kun je de crawlsnelheid niet laten verhogen, alleen beperken. Google bepaalt zelf hoeveel het crawlt, mede op basis van hoe snel je server antwoordt."
+  ],
+  "kort": "Denk aan een koerier die elke dag pakketten ophaalt bij een magazijn. Duurt het afgeven ineens vijf keer zo lang, dan neemt hij er per dag minder mee. Hij wil het personeel ook niet overbelasten. Googlebot doet hetzelfde: antwoordt een server trager, dan vraagt hij minder pagina's op. Nieuwe producten blijven dan langer liggen.",
+  "begrippen": [
+    { "term": "Crawlstatistieken", "uitleg": "een rapport in Search Console dat laat zien hoe vaak Google je site bezocht, welke bestanden het ophaalde en hoe snel je server antwoordde." },
+    { "term": "Headless frontend", "uitleg": "een webshop waarbij de voorkant (wat de bezoeker ziet) los staat van het systeem met producten. De voorkant haalt de productgegevens op via losse bestanden." },
+    { "term": "Hoststatus", "uitleg": "het deel van de Crawlstatistieken dat zegt of Google je site goed kon bereiken. Het zegt niets over snelheid." },
+    { "term": "JSON", "uitleg": "een tekstformaat voor gegevens, zoals productnaam en prijs, dat een pagina ophaalt om de inhoud te tonen." }
+  ],
+  "uitleg": "**Hoe Google bepaalt hoeveel het crawlt**\nGoogle kijkt naar twee dingen: hoeveel de server aankan (de crawlcapaciteit) en hoeveel Google wil crawlen (de vraag). Wordt de site trager of geeft hij serverfouten, dan gaat de capaciteit omlaag. Blijft hij een tijd snel en gezond, dan gaat die weer omhoog.\n\n**Zo lees je de Crawlstatistieken bij zo'n daling**\n- De gemiddelde reactietijd telt alle opgehaalde bestanden mee, ook de JSON, scripts en afbeeldingen die een pagina laadt.\n- Klik op een bestandstype om de reactietijd per dag te zien. Zo zie je of de HTML of de API de vertraging veroorzaakt.\n- Een groene hoststatus zegt alleen dat robots.txt, DNS en de serververbinding geen grote problemen gaven.\n\n**Aanpak**\n- Laat de developer de HTML server-side cachen en de API versnellen.\n- Volg daarna dagelijks de reactietijd naast het aantal crawlverzoeken.\n- Blokkeer geen bestanden die nodig zijn om de pagina te tonen.",
+  "kernpunt": "Daalt de crawl na een technische wijziging, kijk dan eerst naar de reactietijd in de Crawlstatistieken voordat je iets blokkeert.",
+  "toepassing": "Open vandaag bij een webshopklant de Crawlstatistieken. Zet de gemiddelde reactietijd van de laatste maand naast het aantal crawlverzoeken, en klik op HTML om te zien hoe snel die pagina's antwoorden.",
+  "bron": {
+    "titel": "Crawl Stats report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/9679690"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261203-sea-keyword-planner-bereiken-tweede-tool",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een zoekwoordentool gebruiken naast Keyword Planner",
+  "matrix": ["sea:4.3.5"],
+  "cel": "ecom",
+  "titel": "Twee productgroepen, allebei '1K–10K': waar begin je?",
+  "intro": "Een nieuwe webshop in hardloopkleding heeft nog geen advertentiegeschiedenis. Keyword Planner toont voor dit account alleen bereiken. 'hardloopjack dames' en 'hardloopbroek heren' krijgen allebei 1K–10K zoekopdrachten per maand. De klant kan maar met één productgroep starten en vraagt welke vaker gezocht wordt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe kom je tot een onderbouwde keuze?",
+    "opties": [
+      "Het midden van het bereik nemen voor allebei, omdat Keyword Planner zijn bereik rond het echte maandgemiddelde legt.",
+      "Beide zoekwoorden in Keyword Planner op exact zetten, omdat het bereik dan smaller wordt en het echte volume zichtbaar is.",
+      "Het zoekwoord met het hoogste geschatte bod kiezen, omdat een hoger bod laat zien dat er ook vaker op gezocht wordt.",
+      "Beide zoekwoorden opzoeken in een tool als Ahrefs, omdat die per zoekwoord een schatting geeft in plaats van een bereik."
+    ],
+    "juist": 3
+  },
+  "kern": "Een bereik van 1K–10K kan een verschil van tien keer verbergen. Een tweede zoekwoordentool geeft per zoekwoord een getal, zodat je de twee wel kunt vergelijken.",
+  "afleiders": [
+    "**Midden van het bereik:** het bereik zegt alleen tussen welke grenzen het volume ligt, niet waar. Allebei 5.500 nemen maakt ze kunstmatig gelijk.",
+    "**Op exact zetten:** de grootte van het bereik hangt af van je account, niet van het zoektype in Keyword Planner. Het bereik blijft even grof.",
+    "**Hoogste bod:** het bod laat zien hoeveel concurrentie er is, niet hoeveel er gezocht wordt. Een klein zoekwoord kan duur zijn als veel adverteerders het willen.",
+    ""
+  ],
+  "kort": "Denk aan een weerbericht dat zegt: morgen tussen 1 en 10 graden. Daar kun je geen jas op kiezen. Kijk je bij een tweede weerdienst die 3 graden zegt, dan weet je meer, ook al is dat ook een voorspelling. Een tweede tool geeft geen waarheid, maar wel een getal om mee te vergelijken.",
+  "begrippen": [
+    { "term": "Keyword Planner", "uitleg": "de gratis tool in Google Ads om zoekwoorden en hun zoekvolume te vinden." },
+    { "term": "Zoekvolume", "uitleg": "hoe vaak er gemiddeld per maand op een zoekwoord gezocht wordt." },
+    { "term": "Ahrefs", "uitleg": "een betaalde SEO-tool met een eigen database van zoekwoorden en geschatte zoekvolumes." }
+  ],
+  "uitleg": "**Waarom Keyword Planner hier tekortschiet:** accounts met weinig uitgaven zien vaak alleen grove bereiken. Daarnaast voegt Keyword Planner nauwe varianten (enkelvoud, meervoud, spelfouten) vaak samen tot één getal.\n\n**Hoe je een tweede tool gebruikt:**\n- Zoek beide zoekwoorden en hun varianten op in Ahrefs of een vergelijkbare tool.\n- Kijk naar de verhouding tussen de twee, niet naar het precieze getal: elke tool schat op zijn eigen manier.\n- Kijk ook naar de lijst gerelateerde zoekwoorden: zit er bij de ene productgroep veel meer long tail?\n\n**Na de start:** het zoektermenrapport in Google Ads en, als de site al bestaat, Search Console laten zien wat er echt gezocht wordt. Gebruik die cijfers om de schatting na een paar weken bij te stellen.",
+  "kernpunt": "Geeft Keyword Planner alleen bereiken, vergelijk zoekwoorden dan met de schatting uit een tweede tool, en stel bij zodra je echte zoektermen hebt.",
+  "toepassing": "Zoek vandaag voor één webshopklant de drie belangrijkste zoekwoorden op in Keyword Planner én in een tweede tool, en noteer waar de volgorde verschilt.",
+  "bron": {
+    "titel": "How to Use Google Keyword Planner - Ahrefs",
+    "url": "https://ahrefs.com/blog/google-keyword-planner/"
+  }
+}
