@@ -824,7 +824,9 @@ function toonInstellingen(sub) {
   if (!$('start-paneel').hidden) {
     $('start-naam').textContent = ik?.naam ? ` ${ik.naam}` : '';
     // Een groep (bijv. Trainee) of een vak zonder skilllijst heeft geen vak dat vanzelf aanstaat: dan zelf kiezen
-    $('start-leren').textContent = vakkenVan(ik).length ? 'je eigen vak staat al aan; zet er gerust een ander vak bij.'
+    const eigen = eigenVak(S.mij);
+    $('start-leren').innerHTML = vakkenVan(ik).length ? (isGroep(eigen) ? 'je kiest zelf wat je leert; pas het gerust aan.' : 'je eigen vak staat al aan; zet er gerust een ander vak bij.')
+      : isGroep(eigen) ? `<b>bij ${esc(vakNaam(eigen))} hoort geen vak, dus er staat nog niets aan.</b> Kies zelf wat je wilt leren en zet het op Focus of Meeleren. Zonder vak krijg je nog geen lessen.`
       : 'kies wat je wilt leren en zet het op Focus of Meeleren. Zonder vak krijg je nog geen lessen.';
   }
   toonVakken(); toonPrioriteit(); toonWerkdagen();
@@ -920,7 +922,10 @@ function toonVakken() {
   if ($('vakken-paneel').hidden) return;
   const k = gekozenVakken(lid), eigen = eigenVak(S.mij);
   leerbaar.sort((a, b) => (b.id === eigen) - (a.id === eigen));   // je eigen vak bovenaan
-  $('vakken').innerHTML = (isGroep(eigen) ? `<p class="sub" style="margin:0 0 6px">Bij ${esc(vakNaam(eigen))} hoort geen vak met eigen lessen. Zet hieronder aan wat je wilt leren.</p>` : '') + leerbaar.map((v) => !v.lijst
+  // Een groep (bijv. Base) heeft geen eigen vak: duidelijk zeggen dat er niets aanstaat en dat je zelf kiest
+  $('vakken-standaard').hidden = isGroep(eigen);
+  const geenVak = isGroep(eigen) && !Object.keys(schoonVakken(lid.vakken)).length;
+  $('vakken').innerHTML = (isGroep(eigen) ? `<div class="banner" style="display:block;margin:0 0 10px"><b>Je hoort bij ${esc(vakNaam(eigen))}: daar is geen vak aan gekoppeld.</b> ${geenVak ? 'Er staat dus nog niets aan en je krijgt nog geen lessen. Kies hieronder zelf wat je wilt leren: zet minstens één vak op Focus of Meeleren.' : 'Je kiest zelf wat je leert; pas het hieronder aan wanneer je wilt.'}</div>` : '') + leerbaar.map((v) => !v.lijst
     ? `<div class="rij"><span>${esc(v.naam)}${v.id === eigen ? ' <span class="sub">(jouw vak)</span>' : ''}</span><span class="sub">Skilllijst volgt nog</span></div>`
     : `<div class="rij"><span>${esc(v.naam)}${v.id === eigen ? ' <span class="sub">(jouw vak)</span>' : ''}</span><span class="prio-keuze" role="group" aria-label="${esc(`Leren: ${v.naam}`)}">${STAND.map(([w, t]) => `<button type="button" class="knop" data-vak="${esc(v.id)}" data-waarde="${w}" aria-pressed="${stand(k[v.id]) === w}">${t}</button>`).join('')}</span></div>`).join('');
 }
