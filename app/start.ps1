@@ -31,7 +31,15 @@ if (Test-Path $doel) { Remove-Item $doel -Recurse -Force }
 Move-Item $tmp $doel
 Write-Host "$($paden.Count) bestanden opgehaald."
 $cfgPad = Join-Path $thuis 'config.json'
-if ((Test-Path $cfgPad) -and (Get-Content $cfgPad -Raw | ConvertFrom-Json).vertrouwd) { Write-Host 'Bijgewerkt naar de nieuwste versie.'; return }
+if ((Test-Path $cfgPad) -and (Get-Content $cfgPad -Raw | ConvertFrom-Json).vertrouwd) {
+    Write-Host 'Bijgewerkt naar de nieuwste versie.'
+    # Al geinstalleerd: alleen op verzoek het installatievenster openen (nieuwe code, of de lessen weer aanzetten)
+    $keuze = ''
+    if ([Environment]::UserInteractive -and -not [Console]::IsInputRedirected) {
+        try { $keuze = Read-Host 'Pop-up opnieuw koppelen (nieuwe code, of lessen weer aan)? Typ J en Enter; alleen Enter = klaar' } catch {}
+    }
+    if ($keuze -notmatch '^\s*j') { return }
+}
 Write-Host 'Het installatievenster wordt geopend.'
 # In hetzelfde venster starten (sommige beveiliging blokkeert het openen van een nieuw PowerShell-proces)
 if ([Threading.Thread]::CurrentThread.ApartmentState -ne 'STA') { throw 'Open Windows PowerShell via het Startmenu en probeer het daar opnieuw.' }
