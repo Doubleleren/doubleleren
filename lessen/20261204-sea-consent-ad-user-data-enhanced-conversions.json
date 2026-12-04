@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-consent-ad-user-data-enhanced-conversions",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Consent Mode v2: welk signaal regelt enhanced conversions",
+  "matrix": ["sea:5.2.1"],
+  "cel": "ecom",
+  "titel": "'Alles accepteren' geklikt, toch staan twee signalen op denied",
+  "intro": "Een webshop in sportvoeding gebruikt enhanced conversions: bij een aankoop gaat het gehashte e-mailadres naar Google Ads. De cookiebanner is net vernieuwd. Bij een testaankoop na 'Alles accepteren' zie je in Tag Assistant: ad_storage en analytics_storage staan op granted, ad_user_data en ad_personalization op denied.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat betekent dit voor de enhanced conversions?",
+    "opties": [
+      "Ze werken gewoon, want enhanced conversions vallen onder ad_storage, en dat staat op granted, dus het e-mailadres gaat mee naar Google Ads.",
+      "Ze werken gewoon, want het e-mailadres wordt gehasht verstuurd, en gehashte gegevens vallen buiten Consent Mode, dus de status maakt niet uit.",
+      "Ze werken niet, want ad_user_data staat op denied, dus er gaan geen gebruikersgegevens zoals het e-mailadres naar Google voor advertenties.",
+      "Ze werken niet, want ad_personalization staat op denied, en zonder personalisatie kan Google Ads geen enkele aankoop aan een klik koppelen."
+    ],
+    "juist": 2
+  },
+  "kern": "ad_user_data regelt of gebruikersgegevens, zoals een gehasht e-mailadres, voor advertenties naar Google mogen. Staat die op denied, dan gaan enhanced conversions niet mee.",
+  "afleiders": [
+    "**Valt onder ad_storage:** ad_storage gaat over cookies en apparaat-ID's voor advertenties. Het versturen van gebruikersgegevens heeft een eigen signaal.",
+    "**Gehasht valt erbuiten:** hashen maakt de gegevens onleesbaar, maar het blijven persoonsgegevens. Juist daarvoor bestaat ad_user_data.",
+    "",
+    "**Door ad_personalization:** dat signaal gaat over gepersonaliseerde advertenties en remarketing, niet over het koppelen van een aankoop aan een klik."
+  ],
+  "kort": "Zie de vier signalen als vier sleutels aan één bos. De ene opent de kast met cookies, een andere de brievenbus voor persoonlijke gegevens. Dat je de kast mag openen, betekent niet dat je ook post mag versturen. Elke sleutel past alleen op zijn eigen deur.",
+  "begrippen": [
+    { "term": "Enhanced conversions", "uitleg": "een functie die gehashte klantgegevens, zoals een e-mailadres, meestuurt zodat Google meer aankopen aan advertentieklikken kan koppelen." },
+    { "term": "Hashen", "uitleg": "gegevens omzetten in een onleesbare code. Hetzelfde e-mailadres geeft steeds dezelfde code." },
+    { "term": "Tag Assistant", "uitleg": "een gratis hulpmiddel van Google waarmee je ziet welke tags afgaan en welke toestemmingsstatus ze hebben." }
+  ],
+  "uitleg": "De vier signalen van Consent Mode v2:\n- **ad_storage:** cookies en apparaat-ID's voor advertenties.\n- **analytics_storage:** cookies voor analytics, zoals bezoekduur.\n- **ad_user_data:** of gebruikersgegevens voor advertenties naar Google mogen. Bij denied gaan onder meer user_id en enhanced conversions met gehashte gegevens niet mee.\n- **ad_personalization:** gepersonaliseerde advertenties. Bij denied krijgen remarketingfuncties geen data.\n\nIn deze situatie: na 'Alles accepteren' horen alle vier op granted te staan. Dat er twee op denied blijven, wijst erop dat de nieuwe banner alleen de twee oudere signalen doorgeeft. Laat de instelling van de CMP aanpassen en test opnieuw.\n\nZolang het mis is, koppelt Google minder aankopen aan klikken en groeien remarketinglijsten niet.",
+  "kernpunt": "Controleer bij elke nieuwe cookiebanner alle vier de signalen na 'Alles accepteren', niet alleen de twee oudste.",
+  "toepassing": "Doe vandaag bij één webshopklant een testbezoek met Tag Assistant, klik 'Alles accepteren' en kijk op het tabblad Consent of alle vier de signalen op granted staan.",
+  "bron": {
+    "titel": "Consent mode overview - Google Tag Platform",
+    "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+  }
+}

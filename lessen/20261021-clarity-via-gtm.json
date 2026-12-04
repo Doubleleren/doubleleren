@@ -10,7 +10,6 @@
   ],
   "cel": "alle",
   "titel": "Clarity installeren zonder developer: welke route kies je in GTM?",
-  "volgorde": "uitleg-eerst",
   "intro": "Je wilt voor een CRO-traject heatmaps en session recordings van een klantsite. De developer heeft pas over drie weken tijd, maar je hebt wel toegang tot de GTM-container van de klant.",
   "opdracht": {
     "soort": "zoek-op",
@@ -18,11 +17,17 @@
     "minTekens": 120,
     "hint": "Zoek op learn.microsoft.com naar 'How to install Clarity on Google Tag Manager'."
   },
-  "modelantwoord": "Drie routes: 1) de aanbevolen integratie vanuit Clarity zelf (Settings > Setup > Google Tag Manager, inloggen en een container kiezen, Clarity maakt en publiceert de tag), 2) de officiële template 'Microsoft Clarity - Official' uit de Community Template Gallery, 3) handmatig via een Custom HTML-tag met de trackingcode. Trigger: All Pages. Nodig: het Clarity project-ID, te vinden in de URL van je project. Voor publiceren: zorgen dat Clarity alleen laadt na toestemming via de cookiebanner/consent-instellingen, en daarna testen met GTM Preview.",
-  "kort": "Je kunt Clarity, een tool voor heatmaps en opnames van bezoekers, zelf installeren via Google Tag Manager. Het makkelijkst is de koppeling vanuit Clarity zelf of de officiële template, liever dan losse code plakken. Laat hem op alle pagina's laden, maar pas nadat de bezoeker via de cookiebanner toestemming heeft gegeven. Test het daarna voordat je publiceert.",
-  "uitleg": "Met Google Tag Manager installeer je niet alleen GA4, maar ook andere tools: heatmaps, testtools, chatwidgets of advertentiepixels. Zo hoef je niet bij elke tool op een developer te wachten.\n\nVoor **Microsoft Clarity** noemt Microsoft drie routes:\n- **Integratie vanuit Clarity** (aanbevolen): in Clarity bij Setup voor Google Tag Manager kiezen, inloggen met je Google-account, account en container kiezen en 'Create and publish'.\n- **Officiële template**: in GTM een nieuwe tag maken via de Community Template Gallery, zoeken op 'Microsoft Clarity - Official', je project-ID invullen.\n- **Handmatig**: een **Custom HTML**-tag met de trackingcode uit Clarity.\n\nIn alle gevallen gebruik je de trigger **All Pages**. Het project-ID staat in de URL van je Clarity-project.\n\nVoorkeur in de praktijk: een officiële template boven Custom HTML. Templates zijn overzichtelijker te beheren en kennen minder risico op foute code.\n\nVergeet de **toestemming** niet. Clarity zet cookies en neemt sessies op. Zorg dat de tag in Nederland pas vuurt als de bezoeker daar via de cookiebanner toestemming voor gaf, en test met GTM Preview voordat je publiceert.",
-  "kernpunt": "Andere tools zet je via GTM bij voorkeur met een officiële template of ingebouwde integratie, niet met losse Custom HTML. Trigger: All Pages, maar pas vuren na toestemming.",
-  "toepassing": "Bekijk in de GTM-container van een klant welke tools als Custom HTML zijn ingeladen en check of er een officiële template voor bestaat en of ze pas na toestemming vuren.",
+  "modelantwoord": "**De kern:** de drie routes zijn de koppeling vanuit Clarity zelf, de officiële template in GTM of losse code (Custom HTML). Je laat de tag op alle pagina's laden met het project-ID uit de link van je Clarity-project, en pas na toestemming via de cookiebanner.\n\nDe routes iets preciezer:\n- **Koppeling vanuit Clarity** (aanbevolen door Microsoft): Settings > Setup > Google Tag Manager, inloggen, container kiezen en Clarity maakt en publiceert de tag.\n- **Officiële template**: 'Microsoft Clarity - Official' uit de Community Template Gallery, met je project-ID.\n- **Handmatig**: een Custom HTML-tag met de trackingcode.\n\nVeelgemaakte fouten: publiceren zonder toestemmingsregel, en niet eerst testen in GTM Preview.",
+  "kort": "Een tool via GTM toevoegen is als een stekkerdoos met vaste aansluitingen. Een officiële stekker past precies en is veilig. Zelf draadjes aan elkaar knopen werkt ook, maar daar gaat sneller iets mis. Daarom kies je liever de koppeling of de template dan losse code. En omdat Clarity bezoekers opneemt, mag hij pas aan als de bezoeker daar ja op zei.",
+  "begrippen": [
+    { "term": "GTM", "uitleg": "Google Tag Manager: een tool waarmee je zelf scripts van andere tools op een site zet, zonder dat een developer de code aanpast." },
+    { "term": "Trigger", "uitleg": "de regel in GTM die bepaalt wanneer een tag afgaat, bijvoorbeeld op elke pagina." },
+    { "term": "Custom HTML", "uitleg": "een tag in GTM waarin je zelf een stuk code plakt, in plaats van een kant-en-klare template te gebruiken." },
+    { "term": "Session recording", "uitleg": "een opname van wat een bezoeker op de site deed: scrollen, klikken en typen, zonder ingevulde gegevens." }
+  ],
+  "uitleg": "Met Google Tag Manager installeer je niet alleen GA4, maar ook heatmaps, testtools, chatwidgets en advertentiepixels. Zo hoef je niet bij elke tool op een developer te wachten.\n\n**De drie routes van Microsoft**\n- Integratie vanuit Clarity: Setup > Google Tag Manager, inloggen, account en container kiezen, 'Create and publish'.\n- Template: nieuwe tag via de Community Template Gallery, 'Microsoft Clarity - Official', project-ID invullen.\n- Handmatig: Custom HTML met de trackingcode uit Clarity.\n\nIn alle gevallen is de trigger **All Pages**. Het project-ID staat in de URL van je Clarity-project.\n\n**Toestemming**\nDat staat niet in de handleiding van Microsoft, maar is in Nederland wel nodig. Clarity zet cookies en neemt sessies op. Laat de tag daarom pas vuren na toestemming via de cookiebanner, en test met GTM Preview voordat je publiceert.",
+  "kernpunt": "Zet een nieuwe tool in GTM met een officiële koppeling of template, en laat hem pas vuren na toestemming.",
+  "toepassing": "Open vandaag de GTM-container van één klant. Zoek de tags van het type Custom HTML en kijk bij één ervan of er een officiële template bestaat en of hij pas na toestemming vuurt.",
   "bron": {
     "titel": "How to install Clarity on Google Tag Manager? | Microsoft Learn",
     "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/google-tag-manager"
@@ -31,5 +36,7 @@
     "titel": "Navigating the Microsoft Clarity Dashboard",
     "kanaal": "Microsoft Clarity",
     "url": "https://www.youtube.com/watch?v=7YyFnEQjmtM"
-  }
+  },
+  "herzien": "2026-12-04",
+  "wijziging": "Modelantwoord eenvoudiger gemaakt en uitleg in de vaste opbouw gezet."
 }

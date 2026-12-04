@@ -1,0 +1,42 @@
+{
+  "id": "20261204-metabeschrijvingen-tekens-laten-tellen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat AI goed kan en waar het voorspelbaar misgaat: precies tellen",
+  "matrix": ["coderen-met-ai:1.1.4", "coderen-met-ai:3.3.3"],
+  "cel": "ecom",
+  "titel": "'Alle teksten onder 155 tekens', zegt Claude. Drie van de tien niet",
+  "intro": "Je laat Claude Code nieuwe metabeschrijvingen schrijven voor 400 categoriepagina's van een webshop in sportkleding. De afspraak: hooguit 155 tekens per tekst. Claude meldt: 'Klaar, alle teksten zijn korter dan 155 tekens.' Je telt er tien na in een spreadsheet. Drie zijn langer.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat alle 400 teksten kloppen?",
+    "opties": [
+      "Claude vragen elke tekst opnieuw en extra zorgvuldig te tellen, want nu weet hij dat hij zich vergist heeft.",
+      "Een script laten tellen en te lange teksten laten inkorten tot het script akkoord geeft, want tellen is rekenwerk.",
+      "Om teksten van hooguit 140 tekens vragen, want met die marge blijven ook de teksten met een telfout onder 155.",
+      "Een groter model kiezen voor deze klus, want een slimmer model telt de tekens in elke tekst wel precies goed."
+    ],
+    "juist": 1
+  },
+  "kern": "Precies tekens tellen is een zwak punt van een taalmodel. Een script telt foutloos, en Claude kan dat script zelf draaien tot alles klopt.",
+  "afleiders": [
+    "**Opnieuw en zorgvuldiger tellen:** dat voelt als een tweede kans. Maar Claude telt dan op dezelfde manier, met dezelfde soort fouten. 'Zorgvuldig' verandert niets aan hoe het model tekst ziet.",
+    "",
+    "**Een marge van 140:** dat vangt veel fouten op. Maar zonder te tellen weet je nog steeds niet of alles klopt. En je geeft in elke tekst ruimte weg.",
+    "**Een groter model:** slimmer klinkt preciezer. Maar ook een groter model leest tekst in stukjes, niet letter voor letter. Tellen blijft zonder hulpmiddel een schatting."
+  ],
+  "kort": "Vergelijk het met een goede tekstschrijver die je vraagt hoeveel letters een zin heeft. Hij schat het knap, maar hij leest in woorden, niet in letters. Voor het exacte getal kijkt hij naar de teller van zijn tekstverwerker. Claude werkt ook zo: sterk in schrijven, zwak in precies tellen. Het script is die teller.",
+  "begrippen": [
+    { "term": "Token", "uitleg": "een stukje tekst, vaak een deel van een woord. Zo leest en schrijft Claude tekst, niet letter voor letter." },
+    { "term": "Metabeschrijving", "uitleg": "de korte omschrijving van een pagina die Google onder de titel kan tonen. Een te lange tekst wordt daar afgekapt." },
+    { "term": "Script", "uitleg": "een klein programma dat een vaste taak uitvoert, zoals per regel het aantal tekens tellen." }
+  ],
+  "uitleg": "**Waar een taalmodel sterk en zwak in is:** volgens de cursus AI capabilities and limitations is een model uitstekend in samenvatten en herschrijven. Bij eisen die exacte precisie vragen, wordt het minder betrouwbaar. Een model voorspelt tekst in stukjes (tokens). Het telt geen letters zoals jij.\n\n**Zo pak je het aan:**\n- laat Claude een klein script schrijven dat per tekst de lengte meet;\n- laat Claude het script draaien en elke tekst boven 155 tekens opnieuw schrijven;\n- herhaal tot het script nul fouten meldt, en vraag om die uitvoer;\n- lees zelf een handvol teksten op inhoud: het script controleert alleen de lengte.\n\n**Algemene regel:** laat Claude schrijven en oordelen. Laat tellen, rekenen en vergelijken over aan code.",
+  "kernpunt": "Moet iets precies kloppen, zoals een aantal tekens, laat dan een script tellen in plaats van Claude.",
+  "toepassing": "Neem vandaag een lijst teksten met een maximale lengte. Vraag Claude: 'Schrijf een script dat de tekens per regel telt en alles boven de grens markeert.' Kijk hoeveel er te lang zijn.",
+  "bron": {
+    "titel": "AI capabilities and limitations | Claude Academy",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+  }
+}

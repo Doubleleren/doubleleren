@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-serverside-tagging-geen-consent-omweg",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Serverside tagging (sGTM): wat het wel en niet oplost",
+  "matrix": ["sea:5.1.8"],
+  "cel": "ecom",
+  "titel": "'Met serverside tagging meet je weer alles': klopt dat?",
+  "intro": "Een webshop in babyspullen ziet in Google Ads 20% minder aankopen dan in de webshop. Een bureau biedt serverside tagging aan: de meetdata gaan dan eerst naar een eigen server op het domein van de webshop, die ze doorstuurt naar Google. De verkoper belooft: 'Dan meet je weer alles, ook wie cookies weigert of een adblocker heeft.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Klopt, want de data gaan via je eigen domein, dus adblockers en cookiebanners hebben er geen grip meer op en je meet weer elke bezoeker.",
+      "Klopt niet, want een eigen server helpt deels tegen adblockers, maar wie geen toestemming geeft, mag je ook via de server niet volgen.",
+      "Klopt niet, want serverside tagging werkt alleen voor GA4 en kan geen data naar Google Ads sturen, dus de aankopen blijven ontbreken.",
+      "Klopt, want toestemming geldt alleen voor cookies in de browser, en een server zet geen cookies, dus de cookiebanner is niet meer nodig."
+    ],
+    "juist": 1
+  },
+  "kern": "Serverside tagging geeft meer controle en maakt de meting wat robuuster, maar het is geen weg om toestemming heen. Weigeren blijft weigeren.",
+  "afleiders": [
+    "**Je meet weer iedereen:** sommige adblockers laten een eigen subdomein door, maar niet allemaal. En wie cookies weigert, moet je ook via de server respecteren.",
+    "",
+    "**Alleen voor GA4:** een servercontainer kan ook naar Google Ads en andere platformen doorsturen. Het probleem zit niet in wat de server kan, maar in wat mag.",
+    "**Geen cookiebanner nodig:** ook een serveropzet zet vaak cookies op je eigen domein, en de privacyregels gaan over toestemming, niet over techniek."
+  ],
+  "kort": "Vergelijk het met post die je niet meer rechtstreeks naar tien adressen stuurt, maar eerst naar je eigen postkantoor. Daar bepaal jij wat doorgaat en wat eruit gaat. Maar als iemand zegt 'stuur mij geen post', mag je eigen postkantoor dat ook niet. Het kantoor verandert de route, niet de regels.",
+  "begrippen": [
+    { "term": "Serverside tagging (sGTM)", "uitleg": "meten via een eigen servercontainer van Google Tag Manager, die de data ontvangt en doorstuurt naar platformen." },
+    { "term": "Adblocker", "uitleg": "een browserextensie die advertenties en vaak ook meetscripts tegenhoudt." },
+    { "term": "Subdomein", "uitleg": "een adres onder je eigen domein, zoals data.jouwwebshop.nl." }
+  ],
+  "uitleg": "Hoe het werkt:\n- De browser stuurt meetdata naar je eigen server, bijvoorbeeld op data.jouwwebshop.nl.\n- De servercontainer zet de data om in events, en tags sturen ze door naar GA4, Google Ads of andere platformen.\n\nWat het oplevert:\n- Minder scripts in de browser, vaak een snellere pagina.\n- Controle over wat je doorstuurt: gevoelige velden weghalen of hashen, of data verrijken met bijvoorbeeld CRM-gegevens.\n- Minder last van sommige adblockers en van cookiebeperkingen in Safari.\n\nWat het kost: de servercontainer zelf is gratis, de hosting niet. Analytics Mania noemt minstens zo'n $90 per maand op Google Cloud, of vanaf $20 per maand bij Stape, oplopend met het verkeer.\n\nWat het niet doet: toestemming vervangen. Laat Consent Mode ook in de serveropzet werken.",
+  "kernpunt": "Beoordeel serverside tagging op controle en betrouwbaarheid, nooit als manier om weigeraars toch te meten.",
+  "toepassing": "Open vandaag de webshop van één klant met de ontwikkelaarstools (tabblad Netwerk) en kijk of de Google-tag naar een Google-domein of naar een eigen subdomein stuurt.",
+  "bron": {
+    "titel": "Google Tag Manager Server-side Tagging - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/introduction-to-google-tag-manager-server-side-tagging/"
+  }
+}

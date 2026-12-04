@@ -1,0 +1,42 @@
+{
+  "id": "20261204-bestaand-project-lege-repo-aanmaken",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een repository aanmaken voor een project dat al op je laptop staat",
+  "matrix": ["coderen-met-ai:2.3.1"],
+  "cel": "leadgen",
+  "titel": "Je aanvragenscript naar GitHub: wat vink je aan bij een nieuwe repo?",
+  "intro": "Je bouwde met Claude Code op je laptop een script dat de aanvragen van een advocatenkantoor per rechtsgebied telt. De map is al een Git-repository met tien commits en een eigen .gitignore. Nu wil je het project op GitHub zetten, zodat een collega kan meekijken. Je maakt op GitHub een nieuwe privérepository aan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat kies je in het formulier voor de nieuwe repository?",
+    "opties": [
+      "Een README, .gitignore en licentie aanvinken, want dan heeft je repo meteen alles wat een nette repo heeft.",
+      "Alleen een README aanvinken, want een repository zonder één bestand erin kan GitHub niet goed aanmaken.",
+      "Niets aanvinken, want je project heeft al commits en extra bestanden op GitHub geven fouten bij je push.",
+      "Alleen een .gitignore aanvinken, want die van GitHub vervangt bij het pushen vanzelf je eigen versie."
+    ],
+    "juist": 2
+  },
+  "kern": "Je project heeft al een eigen geschiedenis. Een lege repository neemt die zonder gedoe over. Staat er al een bestand in, dan wordt je push geweigerd.",
+  "afleiders": [
+    "**Alles aanvinken:** een nette repo heeft die bestanden inderdaad. Maar GitHub maakt er dan een eerste commit mee. Die staat niet in jouw geschiedenis, dus je push wordt geweigerd.",
+    "**Alleen een README:** dat lijkt nodig. Maar GitHub maakt prima een lege repository aan. De README is juist een commit die je push in de weg zit.",
+    "",
+    "**Alleen een .gitignore:** er wordt niets vanzelf vervangen. Je krijgt twee versies van hetzelfde bestand in twee geschiedenissen, en dat geeft een fout of een conflict."
+  ],
+  "kort": "Vergelijk het met een fotoalbum dat je overzet naar een nieuw album. Plakt iemand alvast een foto op de eerste bladzijde, dan past jouw volgorde niet meer. Je moet dan eerst uitzoeken wat waar komt. Een lege repository is dat lege album: jouw commits gaan er in één keer in.",
+  "begrippen": [
+    { "term": "Repository", "uitleg": "een projectmap met de hele geschiedenis van alle wijzigingen, op je laptop of op GitHub." },
+    { "term": "Push", "uitleg": "je commits van je laptop naar GitHub sturen." },
+    { "term": ".gitignore", "uitleg": "een bestand met de namen van bestanden die Git niet mee mag nemen, zoals .env met je sleutels." }
+  ],
+  "uitleg": "**Wat GitHub Docs zegt:** zet je een bestaand project van je laptop op GitHub, maak de nieuwe repository dan niet aan met een README, licentie of .gitignore. Zo voorkom je fouten. Die bestanden kun je toevoegen als je project op GitHub staat.\n\n**Daarna, in de projectmap:**\n- git remote add origin met de URL van de nieuwe repository;\n- git remote -v om te controleren of het adres klopt;\n- git push -u origin main.\n\nJe kunt het ook aan Claude Code vragen: 'Zet dit project op GitHub in een nieuwe privérepository.' Met de GitHub CLI gebruikt Claude daarvoor gh repo create met --source=. en --private.\n\n**Begin je juist vanaf nul?** Dan zijn een README en een .gitignore wél handig om meteen aan te vinken.",
+  "kernpunt": "Heeft je project al commits, maak de repository op GitHub dan helemaal leeg aan.",
+  "toepassing": "Zoek vandaag op je laptop een project dat je met Claude Code maakte. Typ in die map git log --oneline om te zien of het al commits heeft, en git remote -v om te zien of het al op GitHub staat.",
+  "bron": {
+    "titel": "Adding locally hosted code to GitHub | GitHub Docs",
+    "url": "https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github"
+  }
+}

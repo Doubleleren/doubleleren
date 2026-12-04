@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-chatgpt-conversiedoel-betalen-per-klik",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: bij conversieoptimalisatie betaal je per klik of vertoning, niet per conversie",
+  "matrix": ["sea:3.2.2"],
+  "cel": "leadgen",
+  "titel": "'We kozen toch voor afspraken? Waarom betaal ik voor 171 klikken?'",
+  "intro": "Een fysiotherapiepraktijk draait in ChatGPT Ads een campagne met het doel conversieoptimalisatie op het event 'afspraak gemaakt', met facturering op klikken. Na twee weken: 180 klikken, 9 afspraken, €540 kosten. De eigenaar belt: 'We kozen toch voor conversies? Waarom betaal ik dan voor 171 klikken zonder afspraak?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat leg je uit?",
+    "opties": [
+      "Het doel bepaalt aan wie de advertentie getoond wordt, maar je betaalt per geldige klik, want per conversie afrekenen kan in ChatGPT Ads niet.",
+      "De meting klopt niet, want bij een conversiecampagne betaal je alleen voor klikken die tot een afspraak leiden, dus de pixel mist afspraken.",
+      "Dat komt door de leerfase, want de eerste weken rekent ChatGPT Ads per klik af en daarna gaat het vanzelf over op betalen per afspraak.",
+      "De factuur klopt niet, want bij conversieoptimalisatie betaal je per afspraak het ingestelde doel-CPA-bedrag, dus vraag een creditnota aan."
+    ],
+    "juist": 0
+  },
+  "kern": "Conversieoptimalisatie stuurt de levering naar mensen die waarschijnlijk een afspraak maken. Betalen doe je per klik of per vertoning, nooit per conversie.",
+  "afleiders": [
+    "",
+    "**Meting klopt niet:** ook als de pixel perfect werkt, betaal je voor klikken zonder afspraak. Een conversiedoel verandert niet waarvoor je betaalt.",
+    "**Leerfase:** er is geen automatische overstap naar betalen per afspraak. De facturering kies je bij het aanmaken en kun je daarna niet eens meer wijzigen.",
+    "**Creditnota:** een doel-CPA is een gemiddelde waar het systeem naartoe werkt, geen vaste prijs. De factuur volgt de klikken, dus die klopt gewoon."
+  ],
+  "kort": "Vergelijk het met een flyerbezorger die je per bezorgd adres betaalt. Hij kiest slim de wijken waar meer mensen reageren. Maar je betaalt per flyer, niet per reactie. Zo werkt het hier ook: het systeem kiest beter wie de advertentie ziet, maar elke klik kost geld, ook zonder afspraak.",
+  "begrippen": [
+    { "term": "Conversieoptimalisatie", "uitleg": "een campagnedoel waarbij het systeem de advertentie vooral toont aan mensen die waarschijnlijk een gekozen actie doen, zoals een afspraak maken." },
+    { "term": "Geldige klik", "uitleg": "een klik die het platform niet als ongeldig of als fraude aanmerkt. Alleen die worden gefactureerd." },
+    { "term": "Doel-CPA", "uitleg": "het gemiddelde bedrag per conversie waar je het systeem naartoe laat werken. Geen vaste prijs." }
+  ],
+  "uitleg": "Twee instellingen die los van elkaar staan:\n- **Doel:** waar het systeem de levering op stuurt. Bij conversieoptimalisatie is dat één standaard conversie-event per campagne, gemeten met de pixel of de Conversions API.\n- **Facturering:** waarvoor je betaalt. Je kiest tussen vertoningen en geldige klikken.\n\nWat dat in de praktijk betekent:\n- Bij facturering op klikken stuurt het systeem op conversies na een klik. Bij vertoningen telt het ook conversies na het zien van een advertentie. OpenAI waarschuwt dat kiezen voor klikken minder conversies oplevert.\n- Doel en facturering zijn na het aanmaken niet te wijzigen. Wil je overstappen, dan kloon je de campagne.\n\nVoor deze klant: €540 / 9 = €60 per afspraak. Dat getal leg je naast wat een nieuwe patiënt waard is.",
+  "kernpunt": "Vraag bij een conversiedoel altijd twee dingen na: waarop het systeem stuurt, en waarvoor je betaalt.",
+  "toepassing": "Zoek vandaag bij één klant met ChatGPT Ads op welke facturering de campagne heeft, en reken de kosten per conversie uit.",
+  "bron": {
+    "titel": "Conversion-optimized Campaigns | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

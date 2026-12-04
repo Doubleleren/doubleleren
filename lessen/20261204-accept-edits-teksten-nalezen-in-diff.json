@@ -1,0 +1,42 @@
+{
+  "id": "20261204-accept-edits-teksten-nalezen-in-diff",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De juiste permissiestand per klus: acceptEdits voor werk dat je achteraf naleest",
+  "matrix": ["coderen-met-ai:3.2.4", "coderen-met-ai:1.2.3"],
+  "cel": "ecom",
+  "titel": "120 productteksten herschrijven: bij elk bestand 'mag dit?'",
+  "intro": "Je laat Claude Code de korte productteksten van 120 tuinmeubelen herschrijven. Ze staan als losse tekstbestanden in één map in de repo van de webshop, en alles is net gecommit. Je wilt na afloop alle wijzigingen in één keer nalezen. Claude Code staat op Manual en vraagt bij elk bestand om toestemming.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke stand past het best bij deze klus?",
+    "opties": [
+      "acceptEdits, want bestanden in deze map aanpassen mag dan zonder vragen en jij leest alles daarna in de diff.",
+      "Plan mode, want dan schrijft Claude de nieuwe teksten direct in de bestanden en vraagt hij pas aan het eind.",
+      "Manual laten staan, want alleen als je elk bestand vooraf goedkeurt, kun je de teksten nog goed controleren.",
+      "bypassPermissions, want dan kan Claude ook commando's buiten de map uitvoeren zonder dat het je iets vraagt."
+    ],
+    "juist": 0
+  },
+  "kern": "In acceptEdits past Claude bestanden in je projectmap aan zonder te vragen. Omdat alles net gecommit is, zie je achteraf in één diff wat er veranderde.",
+  "afleiders": [
+    "",
+    "**Plan mode:** die stand klinkt als 'eerst denken, dan doen'. Maar in plan mode past Claude geen bestanden aan. Je krijgt een plan, geen nieuwe teksten.",
+    "**Manual laten staan:** vooraf goedkeuren voelt grondig. Maar na twintig vragen lees je niet meer wat je goedkeurt. En je wilde toch al achteraf nalezen.",
+    "**bypassPermissions:** dan vraagt Claude nergens meer om. Maar deze klus heeft alleen bestanden in één map nodig. Volgens de documentatie hoort deze stand alleen in een afgeschermde omgeving."
+  ],
+  "kort": "Vergelijk het met een tekstschrijver die een stapel productkaartjes krijgt. Je kunt bij elk kaartje naast hem gaan staan. Je kunt ook zeggen: doe de hele stapel, ik lees ze straks allemaal na. Dat laatste werkt omdat je de oude stapel nog hebt om mee te vergelijken. Die oude stapel is je laatste commit.",
+  "begrippen": [
+    { "term": "acceptEdits", "uitleg": "een stand waarin Claude bestanden in je projectmap mag aanmaken en aanpassen zonder per bestand te vragen. Voor de meeste andere commando's vraagt hij nog wel." },
+    { "term": "Manual", "uitleg": "de stand waarin Claude bij elke bewerking en elk commando dat niet alleen leest, om toestemming vraagt." },
+    { "term": "Diff", "uitleg": "het overzicht van precies welke regels in welke bestanden zijn veranderd sinds de laatste commit." }
+  ],
+  "uitleg": "**Wat acceptEdits mag zonder vragen:** bestanden lezen, aanmaken en aanpassen, en gewone bestandscommando's zoals mkdir, mv, cp en ook rm. Dat geldt alleen binnen je werkmap. Paden buiten die map, beschermde mappen zoals .git en de meeste andere terminalcommando's vragen nog steeds om toestemming.\n\n**Waarvoor:** volgens de documentatie voor werk dat je liever achteraf in je editor of met git diff nakijkt, in plaats van per bewerking.\n\n**Zorg voor een vangnet:** commit vóór je begint. Dan zie je in de diff precies wat er veranderde, en zet je een mislukte tekst met Git zo terug.\n\n**Wisselen:** met Shift+Tab ga je vanuit auto naar manual, dan naar accept edits en dan naar plan. Onderin staat welke stand aan is.",
+  "kernpunt": "Wil je achteraf alles in één keer nalezen, commit dan eerst en zet Claude op acceptEdits.",
+  "toepassing": "Kies vandaag een kleine tekstklus in een repo. Commit eerst, druk op Shift+Tab tot je 'accept edits on' ziet, en lees na afloop de diff.",
+  "bron": {
+    "titel": "Permission modes | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  }
+}

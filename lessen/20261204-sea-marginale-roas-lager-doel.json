@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-marginale-roas-lager-doel",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Marginale ROAS na het verlagen van de doel-ROAS",
+  "matrix": ["sea:1.7.4"],
+  "cel": "ecom",
+  "titel": "Doel-ROAS verlaagd, omzet +24%: verdient de koffieshop meer?",
+  "intro": "Een webshop in koffiebonen verlaagde begin oktober de doel-ROAS van 500% naar 400%. Advertentiekosten: €10.000 in september, €15.000 in oktober. Omzet uit advertenties: €50.000 in september, €62.000 in oktober. De brutomarge is 30%. De klant is blij: 'ROAS 413%, ruim boven de 333% die we nodig hebben.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is je advies?",
+    "opties": [
+      "Het lagere doel houden, want de totale ROAS van 413% ligt boven de break-even van 333%, dus elke euro advertentiegeld levert nog winst op.",
+      "Terug naar een hoger doel, want de extra €5.000 leverde €12.000 omzet op, een ROAS van 240%, en dat ligt onder de break-even van 333%.",
+      "Het doel nog verder verlagen, want de omzet steeg met 24%, dus met een doel van 300% groeit de winst van de klant in dezelfde verhouding mee.",
+      "Terug naar een hoger doel, want de totale ROAS daalde van 500% naar 413%, en elke daling van de ROAS betekent dat de klant verlies maakt."
+    ],
+    "juist": 1
+  },
+  "kern": "De extra €5.000 bracht €12.000 omzet: een marginale ROAS van 240%. Met 30% marge is dat €3.600 brutowinst voor €5.000 kosten, dus verlies.",
+  "afleiders": [
+    "**Totaal boven break-even:** het totaal mengt de oude, winstgevende euro's met de nieuwe, verliesgevende. De extra euro's moet je apart bekijken.",
+    "",
+    "**Nog verder verlagen:** elke verlaging koopt duurdere veilingen. Zat de vorige stap al onder de break-even, dan wordt de volgende meestal nog slechter.",
+    "**Elke daling is verlies:** een lagere totale ROAS kan prima, zolang de extra omzet boven de break-even blijft. De reden klopt dus niet, ook al komt het advies hier goed uit."
+  ],
+  "kort": "Denk aan een bakker die 's avonds een uur langer opengaat. Overdag loopt het goed, maar in dat laatste uur verkoopt hij nog drie broden, terwijl het personeel betaald moet worden. Over de hele dag maakt hij winst, maar dat laatste uur kost geld. Bij advertenties is het net zo: het totaal verstopt wat de laatste euro's opleveren.",
+  "begrippen": [
+    { "term": "Marginale ROAS", "uitleg": "wat de extra euro's opleveren: extra omzet gedeeld door extra advertentiekosten." },
+    { "term": "Break-even ROAS", "uitleg": "de ROAS waarbij de brutowinst precies de advertentiekosten dekt: 1 gedeeld door de marge." },
+    { "term": "Brutomarge", "uitleg": "het deel van de verkoopprijs dat overblijft na de inkoop, hier 30%." }
+  ],
+  "uitleg": "Rekenen in drie stappen:\n- **Break-even ROAS** = 1 / marge = 1 / 0,30 = 333%.\n- **Marginale ROAS** = extra omzet / extra kosten = (€62.000 − €50.000) / (€15.000 − €10.000) = 240%.\n- **Extra winst** = €12.000 × 30% − €5.000 = −€1.400 per maand.\n\nWaarom dit gebeurt: volgens Google laat een lager doel de biedstrategie meer veilingen ingaan voor meer volume. Die extra veilingen zijn de duurdere.\n\nLet op bij het vergelijken van maanden:\n- Seizoen en acties kunnen een deel van de groei verklaren. Een experiment of dezelfde periode vorig jaar is een eerlijker vergelijking.\n- Brengen de extra aankopen veel nieuwe klanten die later terugkomen, dan kan een lagere marginale ROAS verdedigbaar zijn. Maak die afweging dan expliciet, met cijfers over herhaalaankopen.",
+  "kernpunt": "Beoordeel een lager doel op wat de extra euro's opleveren, en leg die marginale ROAS naast de break-even.",
+  "toepassing": "Pak vandaag bij één webshopklant de laatste doelwijziging erbij en reken de marginale ROAS uit over de periode ervoor en erna.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+  }
+}

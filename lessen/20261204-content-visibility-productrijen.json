@@ -1,0 +1,43 @@
+{
+  "id": "20261204-content-visibility-productrijen",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "CSS voor snelheid: content-visibility op lange categoriepagina's",
+  "matrix": ["5.3.6"],
+  "cel": "ecom",
+  "titel": "Lange categoriepagina's sneller met één CSS-regel: wat moet erbij?",
+  "intro": "Een webshop in tuingereedschap toont tot 120 producten per categoriepagina, met daaronder een lange categorietekst. Op goedkope telefoons duurt het tekenen van de pagina lang. De developer wil op elke productrij `content-visibility: auto` zetten, zodat de browser rijen buiten beeld pas tekent als je ernaartoe scrolt. Hij vraagt of jij nog iets mist.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat moet de developer er in elk geval bij regelen?",
+    "opties": [
+      "Een aria-hidden op elke rij buiten beeld, want anders kunnen schermlezers de overgeslagen producten niet vinden of voorlezen.",
+      "Een contain-intrinsic-size met een geschatte hoogte per rij, want anders telt elke rij buiten beeld als leeg en verspringt de scrollbalk.",
+      "Lazy loading via JavaScript in plaats van CSS, want content-visibility haalt de rijen buiten beeld uit de HTML tot je ernaartoe scrolt.",
+      "Dezelfde regel ook op de bovenste rij en de kop, want hoe meer elementen de browser overslaat, hoe sneller het eerste beeld er staat."
+    ],
+    "juist": 1
+  },
+  "kern": "De browser slaat rijen buiten beeld over en behandelt ze als leeg. Met een geschatte hoogte houdt elke rij zijn plek, zodat de pagina niet verspringt.",
+  "afleiders": [
+    "**Aria-hidden toevoegen:** de overgeslagen rijen blijven in de HTML en voor schermlezers bestaan. Met aria-hidden verberg je de producten juist voor wie een schermlezer gebruikt.",
+    "",
+    "**Lazy loading met JavaScript:** content-visibility haalt niets uit de HTML. De rijen staan er gewoon in, de browser tekent ze alleen later. JavaScript maakt het juist kwetsbaarder.",
+    "**Ook op de bovenste rij:** wat al in beeld staat, moet de browser meteen tekenen. Daar valt niets over te slaan, dus het levert niets op."
+  ],
+  "kort": "Vergelijk het met een boekenkast waar je pas boeken in zet als iemand ervoor staat. Zet je er ook geen lege plankjes in, dan zakt de hele kast in elkaar en weet niemand hoe hoog hij is. Een geschatte hoogte is dat plankje: de ruimte is gereserveerd, ook al ligt er nog niets. Zo klopt de scrollbalk, en springt er niets als de producten verschijnen.",
+  "begrippen": [
+    { "term": "content-visibility: auto", "uitleg": "een CSS-regel waarmee de browser het tekenen van een blok buiten beeld uitstelt tot je in de buurt scrolt." },
+    { "term": "contain-intrinsic-size", "uitleg": "een CSS-regel die zegt hoe groot een overgeslagen blok ongeveer is, zodat de browser die ruimte vrijhoudt." },
+    { "term": "Aria-hidden", "uitleg": "een kenmerk in de HTML dat een stuk van de pagina verbergt voor schermlezers." },
+    { "term": "Lazy loading", "uitleg": "iets pas laden als het bijna in beeld komt, bijvoorbeeld afbeeldingen verderop op de pagina." }
+  ],
+  "uitleg": "**Wat de regel doet**\nMet `content-visibility: auto` slaat de browser opmaak en tekenen over voor blokken ver buiten beeld. In het voorbeeld van web.dev daalde de rendertijd bij de eerste keer laden van 232 naar 30 ms.\n\n**Waarom de maat nodig is**\nEen overgeslagen blok krijgt size containment: de browser rekent alsof het leeg is, dus 0 pixels hoog. Zonder `contain-intrinsic-size` verspringt de scrollbalk tijdens het scrollen. Met `contain-intrinsic-size: auto 400px` start elke rij op 400 px. Is hij één keer getekend, dan onthoudt de browser de echte hoogte.\n\n**Wat blijft**\nDe inhoud blijft in de DOM en in de toegankelijkheidsboom. Bezoekers kunnen erin zoeken en ernaartoe springen.\n\n**Controle**\nMeet voor en na in het Performance-paneel van Chrome DevTools, op een vertraagde CPU. Kijk vooral naar de tijd voor rendering en layout.",
+  "kernpunt": "Zet je content-visibility op blokken buiten beeld, geef ze dan altijd een geschatte hoogte mee.",
+  "toepassing": "Open vandaag de langste categoriepagina van één klant in Chrome DevTools en neem een Performance-opname met 4x tragere CPU. Noteer hoeveel tijd naar rendering en layout gaat: dat is je nulmeting.",
+  "bron": {
+    "titel": "web.dev: content-visibility: the new CSS property that boosts your rendering performance",
+    "url": "https://web.dev/articles/content-visibility"
+  }
+}

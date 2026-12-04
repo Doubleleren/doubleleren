@@ -1,0 +1,42 @@
+{
+  "id": "20261204-vestiging-toevoegen-eerst-verkennen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een taak in vaste stappen: verkennen, plannen, bouwen en committen",
+  "matrix": ["coderen-met-ai:3.1.1", "coderen-met-ai:3.2.1"],
+  "cel": "leadgen",
+  "titel": "Een vierde vestiging in het leadrapport, in code die je niet kent",
+  "intro": "Het leadrapport van een installatiebedrijf telt elke week de offerteaanvragen per vestiging. Er komt een vierde vestiging bij, in Zwolle. Een collega bouwde het script een halfjaar geleden. Jij kent de code niet. Je opent Claude Code in de map van het rapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe pak je deze klus aan?",
+    "opties": [
+      "Meteen 'voeg Zwolle toe' typen, want Claude leest de code zelf en het is maar een kleine wijziging.",
+      "Eerst laten zoeken en een plan laten maken, dan bouwen en testen, want je kent deze code nog niet.",
+      "Eerst de hele code laten herschrijven, want in een nette opzet gaat het toevoegen straks vanzelf.",
+      "Laten bouwen en direct committen, want als er iets misgaat, draai je de commit later gewoon terug."
+    ],
+    "juist": 1
+  },
+  "kern": "In code die je niet kent, laat je Claude eerst zoeken en plannen. Daarna bouwen en controleren, en pas committen als het klopt.",
+  "afleiders": [
+    "**Meteen 'voeg Zwolle toe':** het is een kleine klus, dus dat lijkt prima. Maar vestigingen kunnen op meer plekken staan, zoals in een lijst én in een filter. Wie niet eerst zoekt, mist er één.",
+    "",
+    "**Eerst alles herschrijven:** een nette opzet klinkt verstandig. Maar zo wordt een kleine klus een grote, met veel meer kans op fouten in wat nu goed werkt.",
+    "**Direct committen:** terugdraaien kan inderdaad. Maar dan heb je niet gecontroleerd of Zwolle goed geteld wordt. Een fout die niemand ziet, draait ook niemand terug."
+  ],
+  "kort": "Vergelijk het met een stopcontact bijzetten in een huis dat je niet kent. Je kijkt eerst waar de leidingen lopen. Dan teken je waar het komt. Pas daarna ga je boren, en je test of er stroom op zit voordat je de klus afmeldt. Wie meteen boort, raakt soms een leiding.",
+  "begrippen": [
+    { "term": "Verkennen", "uitleg": "Claude de bestanden laten lezen en laten uitzoeken hoe iets werkt, zonder nog iets te veranderen." },
+    { "term": "Plan mode", "uitleg": "een stand van Claude Code waarin Claude leest en een aanpak voorstelt, maar je code nog niet aanpast." },
+    { "term": "Commit", "uitleg": "een opgeslagen stap in de geschiedenis van een project, met een korte beschrijving van wat er veranderde." }
+  ],
+  "uitleg": "**De vier stappen** uit Claude Code 101:\n- **Verkennen:** laat Claude lezen hoe het script werkt en waar vestigingen voorkomen. Bijvoorbeeld: 'Zoek alle plekken waar de vestigingen staan. Verander nog niets.'\n- **Plannen:** laat in plan mode een aanpak voorstellen. Lees die na: staan alle plekken erin?\n- **Bouwen:** laat Claude het plan uitvoeren en het rapport draaien op de data van vorige week, met een aanvraag uit Zwolle erin.\n- **Committen:** lees de diff en laat committen met een bericht dat zegt wat er veranderde en waarom.\n\n**Wanneer korter?** Een wijziging die je in één zin beschrijft, in code die je goed kent, kan zonder plan. Hier ken je de code niet, dus loont het.",
+  "kernpunt": "Ken je de code niet, laat Claude dan eerst zoeken en plannen voordat er iets verandert.",
+  "toepassing": "Begin vandaag je volgende klus in onbekende code met: 'Zoek uit hoe dit werkt en waar ik moet zijn. Verander nog niets.' Lees het antwoord voordat je verder gaat.",
+  "bron": {
+    "titel": "Claude Code 101 | Claude Academy",
+    "url": "https://academy.claude.com/courses/claude-code-101"
+  }
+}

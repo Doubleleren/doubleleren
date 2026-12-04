@@ -1,0 +1,42 @@
+{
+  "id": "20261204-inp-typen-postcodeveld",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Core Web Vitals: INP op een offerteformulier, ook typen telt mee",
+  "matrix": ["5.2.4", "5.2.5"],
+  "cel": "leadgen",
+  "titel": "Alle knoppen reageren direct, toch is de INP van de offertepagina 380 ms",
+  "intro": "Een schoonmaakbedrijf haalt zijn aanvragen uit één offertepagina met zes velden. Search Console zet die pagina op 'Verbetering nodig' voor INP: 380 ms. De developer klikt alle knoppen en de verzendknop na: alles reageert meteen. Het postcodeveld vult automatisch straat en plaats in.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke verklaring voor het verschil tussen de test van de developer en Search Console?",
+    "opties": [
+      "INP telt ook het scrollen door het formulier mee, dus een lange pagina op een trage telefoon geeft al snel een hoge waarde.",
+      "INP telt ook elke toetsaanslag mee, dus typen in een veld met een zwaar script erachter kan de traagste interactie zijn.",
+      "INP meet ook hoe lang het verzenden naar de server duurt, dus een trage mailserver achter het formulier telt mee.",
+      "INP neemt het gemiddelde van alle interacties, dus bij een kort formulier weegt elke klik op een knop extra zwaar."
+    ],
+    "juist": 1
+  },
+  "kern": "INP kijkt ook naar typen. Draait er bij elk teken een zwaar script, dan is dat vaak het traagste moment van het bezoek, terwijl klikken snel blijft.",
+  "afleiders": [
+    "**Scrollen telt mee:** scrollen voelt als een interactie, maar INP negeert het, net als hoveren en zoomen. Alleen klikken, tikken en toetsaanslagen tellen.",
+    "",
+    "**Verzenden naar de server:** INP stopt bij het eerstvolgende beeld na je actie. Hoe lang de server daarna over de mail doet, valt erbuiten.",
+    "**Gemiddelde van alles:** INP is juist ongeveer de traagste interactie, niet het gemiddelde. En de knoppen bleken al snel."
+  ],
+  "kort": "Vergelijk het met een kassamedewerker die bij elk gescand product de hele bon opnieuw uitrekent. Eén product scannen voelt dan traag, terwijl op 'betalen' drukken snel gaat. INP kijkt naar elke klik, tik en toetsaanslag, en meldt ongeveer de traagste. Test je alleen de knoppen, dan mis je het typen.",
+  "begrippen": [
+    { "term": "INP", "uitleg": "Interaction to Next Paint: hoe lang het duurt voordat het scherm verandert nadat je klikt, tikt of een toets indrukt." },
+    { "term": "Velddata", "uitleg": "metingen bij echte bezoekers op hun eigen apparaat, zoals Search Console die toont." },
+    { "term": "Script", "uitleg": "een stukje JavaScript dat iets doet op de pagina, zoals een adres opzoeken bij een postcode." }
+  ],
+  "uitleg": "**Hoe INP rekent**\nINP volgt alle klikken, tikken en toetsaanslagen tijdens een bezoek. Gerapporteerd wordt de langste, waarbij per 50 interacties de uitschieter wordt genegeerd. Bij een formulier is dat dus vaak gewoon de traagste toetsaanslag. Search Console kijkt naar het 75e percentiel: tot 200 ms is goed, tot 500 ms verbetering nodig, daarboven slecht.\n\n**Drie stukken per interactie**\n- wachttijd voordat het script begint (input delay);\n- de tijd dat het script zelf draait (processing);\n- de tijd tot het nieuwe beeld er staat (presentation delay).\n\n**Aanpak bij dit formulier**\nTest typen op een trage telefoon of met een vertraagde CPU in Chrome DevTools. Laat het opzoeken pas starten als de postcode compleet is, niet bij elk teken. Controleer het hele formulier pas bij verlaten van een veld of bij verzenden.",
+  "kernpunt": "Test de INP van een formulier altijd ook door te typen, niet alleen door knoppen te klikken.",
+  "toepassing": "Open vandaag de offertepagina van één leadgen-klant in Chrome. Zet in DevTools bij Performance de CPU op 4x trager, typ een postcode en kijk of de live INP-waarde boven de 200 ms komt.",
+  "bron": {
+    "titel": "web.dev: Interaction to Next Paint (INP)",
+    "url": "https://web.dev/articles/inp"
+  }
+}

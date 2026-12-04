@@ -1,0 +1,48 @@
+{
+  "id": "20261204-hypotheekadviseur-claims-controleerbaar",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "E-E-A-T verbeteren bij een financieel dienstverlener: claims controleerbaar maken",
+  "matrix": ["11.1.5", "11.1.4"],
+  "cel": "leadgen",
+  "titel": "Hypotheekadviseur zakt weg: welke E-E-A-T-aanbeveling eerst?",
+  "intro": "Een hypotheekadviseur met drie vestigingen zakte weg op zijn dienstpagina's. Uit je audit: de Over ons-pagina noemt '25 jaar ervaring', maar niet wie er adviseert. Er staat geen structured data op de site. Reviews staan alleen in een eigen widget. De blog krijgt drie artikelen per jaar. Er is budget voor één verbeterronde.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanbeveling geef je als eerste om de E-E-A-T van deze site te verbeteren?",
+    "opties": [
+      "Bovenaan elke dienstpagina een blok met '25 jaar ervaring' en 'beste adviseur van de regio', zodat het vertrouwen meteen in beeld is.",
+      "Person- en Organization-markup met awards en vakgebieden toevoegen, zodat Google de deskundigheid van het kantoor zelf kan uitlezen.",
+      "De adviseurs met naam en achtergrond tonen, plus het AFM-vergunningnummer en externe reviews, zodat bezoekers de claims kunnen nagaan.",
+      "Elke week een AI-blog over de rentestand publiceren onder de kantoornaam, zodat de site een autoriteit wordt op het onderwerp hypotheken."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij financieel advies weegt vertrouwen het zwaarst. Dat groeit als een bezoeker zelf kan nagaan wie adviseert en wat anderen over het kantoor zeggen.",
+  "afleiders": [
+    "**Ervaring bovenaan zetten:** het lijkt logisch om vertrouwen groot in beeld te zetten. Maar wat een kantoor over zichzelf zegt, kan een bezoeker niet controleren. Meer van dezelfde claims helpt dus niet.",
+    "**Markup met awards:** markup beschrijft alleen wat al op de pagina staat. Staat nergens wie er adviseert, dan maakt code dat niet geloofwaardiger.",
+    "",
+    "**Wekelijks een AI-blog:** meer artikelen zonder zichtbare deskundige maken de site niet betrouwbaarder. Content die vooral voor zoekverkeer gemaakt is, gaat zelfs in tegen de richtlijnen van Google."
+  ],
+  "kort": "Vergelijk het met een nieuwe huisarts kiezen. Een bordje 'beste dokter van de stad' op de deur overtuigt niemand. Je kijkt of hij echt arts is en wat andere patiënten zeggen. Google stelt bij geldzaken dezelfde vraag: vertrouwt iemand die het kantoor natrekt, het daarna? Claims die je kunt controleren tellen, claims die alleen het kantoor zelf doet nauwelijks.",
+  "begrippen": [
+    { "term": "E-E-A-T", "uitleg": "ervaring, deskundigheid, gezag en betrouwbaarheid: de vier dingen waarmee Google kijkt of content te vertrouwen is." },
+    { "term": "YMYL", "uitleg": "Your Money or Your Life: onderwerpen die grote gevolgen kunnen hebben voor iemands geld, gezondheid of veiligheid, zoals een hypotheek." },
+    { "term": "AFM-vergunningnummer", "uitleg": "het nummer waarmee iedereen in het openbare register van de AFM kan opzoeken of een adviseur mag adviseren over hypotheken." },
+    { "term": "Markup", "uitleg": "extra code die zoekmachines in vaste velden vertelt wat er op een pagina staat." }
+  ],
+  "uitleg": "**Waarom vertrouwen voorgaat**\nGoogle noemt vertrouwen het belangrijkste deel van E-E-A-T. Bij YMYL-onderwerpen, zoals geldzaken, krijgt content met sterke E-E-A-T meer gewicht.\n\n**De vraag uit de zelftoets van Google**\nAls iemand het kantoor natrekt, houdt hij dan de indruk over dat het betrouwbaar is? Daarom werken signalen die je kunt controleren:\n- adviseurs met naam, foto en achtergrond, ook als auteur onder de blogs;\n- het vergunningnummer, dat iedereen in het register van de AFM kan opzoeken;\n- reviews op onafhankelijke platforms, waar het kantoor niet kiest wat er staat.\n\n**Daarna pas de rest**\nMarkup kan daarna, als beschrijving van wat al zichtbaar is. De kwaliteitsbeoordelaars van Google (quality raters) bepalen geen posities; hun oordeel helpt Google zijn systemen te testen. E-E-A-T is dus geen score die je met één ingreep verhoogt.",
+  "kernpunt": "Bij geldzaken en gezondheid: maak elke claim controleerbaar, met namen, registraties en reviews die het kantoor niet zelf beheert.",
+  "toepassing": "Open vandaag de Over ons-pagina van één leadgen-klant. Streep elke claim aan die een bezoeker niet zelf kan nagaan, en noteer bij twee ervan wat er nodig is om ze controleerbaar te maken.",
+  "bron": {
+    "titel": "Google Search Central: Creating helpful, reliable, people-first content",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  "video": {
+    "titel": "7 Proven E-E-A-T Strategies to Rank Higher",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=fzH-P1feVz8"
+  }
+}

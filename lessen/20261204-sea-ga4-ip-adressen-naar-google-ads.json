@@ -1,0 +1,43 @@
+{
+  "id": "20261204-sea-ga4-ip-adressen-naar-google-ads",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "GA4 stuurt vanaf februari 2027 IP-adressen uit Europa naar gekoppelde Google Ads-accounts",
+  "matrix": ["sea:9.2.2", "sea:5.2.5"],
+  "cel": "alle",
+  "titel": "Vanaf februari krijgt Google Ads IP-adressen uit GA4: wat nu?",
+  "intro": "Google Analytics mailde op 2 december: vanaf 1 februari 2027 gaan IP-adressen van bezoekers uit de EER, het VK en Zwitserland, verzameld door de GA4-tag, ook naar het gekoppelde Google Ads-account. Google Ads mag ze gebruiken voor advertentiemeting en personalisatie. Een klant met een gekoppelde GA4-property vraagt wat hij moet doen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je als eerste stap?",
+    "opties": [
+      "Niets aanpassen, want GA4 gooit IP-adressen uit Europa direct na de locatiebepaling weg, dus voor Google Ads verandert er eigenlijk niets.",
+      "De cookiebanner laten vermelden dat IP-adressen voor advertentiemeting en personalisatie dienen, want daarvoor is in de EER toestemming nodig.",
+      "De koppeling tussen GA4 en Google Ads verbreken, want zo stopt de stroom en houd je de geïmporteerde conversies en doelgroepen gewoon.",
+      "Overstappen op serverside tagging, want dan loopt de meting via een eigen server en is toestemming van de bezoeker niet meer nodig."
+    ],
+    "juist": 1
+  },
+  "kern": "Google vraagt in de EER en het VK toestemming voor het gebruik van IP-adressen voor advertentiemeting en personalisatie, net als voor cookies. De banner moet dat dus noemen.",
+  "afleiders": [
+    "**Niets aanpassen:** GA4 bewaart de adressen zelf nog steeds niet, maar stuurt ze vanaf februari wel door naar Google Ads. Dat doorsturen is nieuw.",
+    "",
+    "**Koppeling verbreken:** dan verlies je juist de geïmporteerde GA4-conversies en gedeelde doelgroepen. Dat is een paardenmiddel voor een probleem dat de banner oplost.",
+    "**Serverside tagging:** een eigen server geeft meer controle over wat je doorstuurt, maar toestemming blijft nodig. De regels kijken naar wat je doet, niet naar hoe."
+  ],
+  "kort": "Vergelijk het met de portier van een feest. Tot nu toe keek hij op je briefje alleen naar je woonplaats en gooide het daarna weg. Vanaf februari geeft hij het briefje ook door aan de organisatie die de uitnodigingen voor het volgende feest verstuurt. Gasten moeten dan weten dat dat gebeurt, en nee kunnen zeggen. Daarom draait het om de banner, niet om de techniek.",
+  "begrippen": [
+    { "term": "EER", "uitleg": "de Europese Economische Ruimte: de EU plus Noorwegen, IJsland en Liechtenstein." },
+    { "term": "IP-adres", "uitleg": "het internetadres van het apparaat of netwerk van een bezoeker. Het verraadt ongeveer waar iemand is." },
+    { "term": "Consent Mode", "uitleg": "de manier waarop de cookiebanner aan Google-tags doorgeeft wat een bezoeker wel en niet toestaat." },
+    { "term": "Serverside tagging", "uitleg": "meetdata gaan eerst naar een eigen server, die ze doorstuurt naar Google en andere platformen." }
+  ],
+  "uitleg": "Wat er verandert:\n- Vanaf 1 februari 2027 gaan IP-adressen die de GA4-tag en de Firebase SDK verzamelen naar het gekoppelde Google Ads-account, voor sites en apps. Google zegt dat ze versleuteld worden opgeslagen.\n- GA4 zelf gebruikt ze nog steeds alleen voor de locatie en bewaart ze niet.\n- Er is geen nieuwe schakelaar om dit uit te zetten.\n\nWat Google verwacht (EU User Consent Policy):\n- Toestemming voor IP-gebruik voor advertentiemeting en personalisatie in de EER en het VK.\n- Voor EER-verkeer geef je de keuze door via Consent Mode of TCF.\n- Wie zich er niet aan houdt, kan personalisatie, remarketing en conversiemeting kwijtraken.\n\nChecklist: zoek in GA4 alle Google Ads-koppelingen op, laat de bannertekst nalopen, test dat 'weigeren' doorkomt en noteer de conversies per land rond 1 februari als nulmeting.",
+  "kernpunt": "Gaat er een nieuw soort gegeven naar Google Ads, controleer dan eerst of de cookiebanner het noemt en of 'weigeren' echt doorkomt.",
+  "toepassing": "Open vandaag bij één klant in GA4 Beheer > Productkoppelingen > Google Ads-koppelingen, en lees na of de cookiebanner advertentiemeting en IP-adressen noemt.",
+  "bron": {
+    "titel": "Google Ads gets European visitor IP addresses from Analytics in 2027 - PPC Land",
+    "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/"
+  }
+}

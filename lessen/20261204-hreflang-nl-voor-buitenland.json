@@ -1,0 +1,42 @@
+{
+  "id": "20261204-hreflang-nl-voor-buitenland",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Hreflang: een algemene taalversie (nl) naast nl-NL en nl-BE, en het verschil met x-default",
+  "matrix": ["1.3.5", "2.1.17"],
+  "cel": "ecom",
+  "titel": "Nederlanders in Spanje krijgen de Belgische shop: wat ontbreekt er?",
+  "intro": "Een webshop in campingspullen heeft een Nederlandse versie (nl-NL) en een Belgische (nl-BE), met hreflang die netjes heen en terug verwijst. Alleen de Nederlandse versie verzendt ook naar Spanje en Frankrijk. Toch zien Nederlandstalige zoekers in Spanje vaak de Belgische versie. De shop heeft geen aparte Spaanse of Franse versie.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing in de hreflang lost dit het best op?",
+    "opties": [
+      "Een hreflang met alleen de landcode 'ES' naar de Nederlandse versie, zodat alle zoekers uit Spanje de shop krijgen die daarheen verzendt.",
+      "Een hreflang 'nl' naar de Nederlandse versie, zodat Nederlandstaligen buiten Nederland en België een vaste versie krijgen.",
+      "De x-default naar de Nederlandse versie laten wijzen, zodat Nederlandstaligen die niet in Nederland of België wonen die versie krijgen.",
+      "Hreflang weghalen en op IP-adres doorsturen naar een versie, zodat elke bezoeker uit Spanje automatisch bij de juiste shop uitkomt."
+    ],
+    "juist": 1
+  },
+  "kern": "Een code met alleen de taal vangt sprekers van die taal op in elk land dat geen eigen versie heeft. Zonder zo'n vangnet kiest Google zelf tussen nl-NL en nl-BE.",
+  "afleiders": [
+    "**Alleen 'ES':** een hreflang begint altijd met een taal. Een landcode op zichzelf is ongeldig, dus Google negeert die regel.",
+    "",
+    "**X-default:** die lijkt een vangnet, maar is bedoeld voor zoekers van wie de taal nergens past, zoals een Engelstalige in Spanje. Een Nederlandstalige past al bij een taal.",
+    "**Doorsturen op IP-adres:** dat voelt slim, maar Googlebot crawlt vaak vanaf Amerikaanse IP-adressen. Zo kan Google versies missen; Google raadt aparte URL's per versie aan."
+  ],
+  "kort": "Vergelijk het met een hotel met een balie voor Nederlanders en een balie voor Belgen. Komt er een Nederlandstalige uit Spanje binnen, dan weet niemand waar die heen moet, en de portier kiest maar wat. Een bordje 'Nederlandstalig, overige landen' lost dat op. De algemene taalcode is dat bordje. X-default is de balie voor wie helemaal geen van de talen spreekt.",
+  "begrippen": [
+    { "term": "Hreflang", "uitleg": "een verwijzing die Google vertelt welke versie van een pagina bij welke taal en welk land hoort." },
+    { "term": "X-default", "uitleg": "de reserveversie voor zoekers van wie de taal en het land bij geen enkele versie passen, vaak een taalkeuzepagina." },
+    { "term": "Landcode", "uitleg": "twee letters voor een land, zoals NL, BE of ES, die in hreflang achter de taal komen." }
+  ],
+  "uitleg": "**Wat Google zegt**\nHeb je voor één taal meerdere landversies, dan raadt Google aan om ook een algemene URL voor die taal op te geven: een vangnet voor sprekers in landen zonder eigen versie. X-default is er voor als geen taal of land past, en is bedoeld voor taalkeuzepagina's.\n\n**Zo ziet de set eruit**\n- nl-NL naar de Nederlandse versie;\n- nl-BE naar de Belgische versie;\n- nl ook naar de Nederlandse versie, want die verzendt internationaal;\n- x-default naar een taalkeuze- of Engelse pagina, als die er is.\n\nElke versie noemt de hele set, inclusief zichzelf. Eén URL mag bij meerdere codes staan.\n\n**Veelgemaakte fouten**\n- alleen een landcode (ES, UK);\n- x-default gebruiken als 'overige landen' voor dezelfde taal;\n- de set niet op elke versie herhalen, waardoor Google de verwijzingen negeert.",
+  "kernpunt": "Heb je meerdere landversies in één taal, geef dan ook een algemene taalcode op voor de rest van de wereld.",
+  "toepassing": "Bekijk vandaag de broncode van de homepage van één internationale klant. Staan er meerdere landversies in dezelfde taal, kijk dan of er ook een code met alleen die taal is.",
+  "bron": {
+    "titel": "Tell Google about localized versions of your page | Google Search Central",
+    "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+  }
+}
