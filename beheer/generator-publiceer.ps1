@@ -53,10 +53,19 @@ try {
     }
 
     # 2. Elke les controleren: verplichte velden, lengtes en alleen https-bronnen (lessen gaan naar alle laptops)
-    $fouten = @()
+    #     Een afgekeurde nieuwe les (nog niet in git) wordt weggelaten, zodat niemand door één fout geen les krijgt.
+    $nieuweLessen = @(); if (Test-Path (Join-Path $App '.git')) { $nieuweLessen = @(git -C $App ls-files --others --exclude-standard -- lessen | ForEach-Object { Split-Path $_ -Leaf }) }
+    $fouten = @(); $weggelaten = @()
     foreach ($f in Get-ChildItem (Join-Path $App 'lessen') -Filter *.json | Where-Object Name -ne 'index.json') {
-        try { $l = [IO.File]::ReadAllText($f.FullName, [Text.Encoding]::UTF8) | ConvertFrom-Json } catch { $fouten += "$($f.Name): geen geldige JSON"; continue }
-        foreach ($fout in (Test-DlLes $l $f.BaseName ([IO.File]::ReadAllText($f.FullName)).Length)) { $fouten += "$($f.Name): $fout" }
+        $lesFouten = @()
+        try { $l = [IO.File]::ReadAllText($f.FullName, [Text.Encoding]::UTF8) | ConvertFrom-Json } catch { $l = $null; $lesFouten = @('geen geldige JSON') }
+        if ($l) { $lesFouten = Test-DlLes $l $f.BaseName ([IO.File]::ReadAllText($f.FullName)).Length }   # geeft de lijst als één geheel terug
+        if (-not $lesFouten.Count) { continue }
+        if ($nieuweLessen -contains $f.Name) {
+            Remove-Item $f.FullName -Force; $weggelaten += $f.BaseName
+            "Les weggelaten (afgekeurd): $($f.Name): $($lesFouten -join '; ')" | ForEach-Object { Write-Host "  $_"; if ($env:GITHUB_STEP_SUMMARY) { Add-Content $env:GITHUB_STEP_SUMMARY $_ -Encoding UTF8 } }
+        }
+        else { foreach ($fout in $lesFouten) { $fouten += "$($f.Name): $fout" } }
     }
     if ($fouten.Count) { throw "Lessen afgekeurd, niets gepubliceerd:`n  $($fouten -join "`n  ")" }
 
@@ -70,7 +79,7 @@ try {
     # 3. Wachtrijen versleutelen en ondertekenen met de generatorsleutel
     $w = Get-Content (Join-Path $Map 'wachtrijen.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     foreach ($p in $w.PSObject.Properties) {
-        $id = $p.Name; $lijst = @($p.Value | Where-Object { $_ })
+        $id = $p.Name; $lijst = @($p.Value | Where-Object { $_ -and $weggelaten -notcontains $_ })
         $onbekend = @($lijst | Where-Object { $bekend -notcontains $_ })
         if ($onbekend.Count) { throw "Onbekende les-id's voor ${id}: $($onbekend -join ', ')" }
         $uit = @($lijst | Where-Object { $inactief -contains $_ })
