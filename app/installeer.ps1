@@ -184,7 +184,7 @@ Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
       <StackPanel x:Name="P2" Visibility="Collapsed">
         <TextBlock FontSize="13" Foreground="#5c5c5c">Je voornaam (zichtbaar voor jou en je leidinggevenden)</TextBlock>
         <TextBox x:Name="Naam" FontSize="14" Padding="8" Margin="0,4,0,14"/>
-        <CheckBox x:Name="Lessen" FontSize="14" Margin="0,0,0,12" Visibility="Collapsed" IsChecked="False">Ik wil ook de dagelijkse lessen (vrijblijvend: een les overslaan kan altijd)</CheckBox>
+        <CheckBox x:Name="Lessen" FontSize="14" Margin="0,0,0,12" Visibility="Collapsed" IsChecked="True">Ik wil ook de dagelijkse lessen (vrijblijvend: een les overslaan kan altijd)</CheckBox>
         <StackPanel x:Name="XlsxRij">
           <TextBlock x:Name="XlsxLabel" FontSize="13" Foreground="#5c5c5c">Je ingevulde skilllijst (Excel, optioneel: kan ook later op de website)</TextBlock>
           <DockPanel Margin="0,4,0,0">
@@ -197,7 +197,7 @@ Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
       <StackPanel x:Name="P2b" Visibility="Collapsed">
         <TextBlock FontSize="13" Foreground="#5c5c5c">Je code van zes woorden</TextBlock>
         <TextBox x:Name="Code" FontSize="16" Padding="8" Margin="0,4,0,12"/>
-        <CheckBox x:Name="Lessen2" FontSize="14" Margin="0,0,0,10" Visibility="Collapsed">Ik wil (ook) de dagelijkse lessen</CheckBox>
+        <CheckBox x:Name="Lessen2" FontSize="14" Margin="0,0,0,10" Visibility="Collapsed" IsChecked="True">Ik wil (ook) de dagelijkse lessen</CheckBox>
         <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#5c5c5c">Je skilllijst en voortgang staan al in je account; die hoef je hier niet opnieuw te kiezen.</TextBlock>
       </StackPanel>
 
@@ -259,7 +259,8 @@ $e.Volgende.Add_Click({
             2 {
                 if (-not $e.Naam.Text.Trim()) { throw 'Vul je voornaam in.' }
                 Werk 'Je sleutels worden gemaakt en je skilllijst versleuteld opgeslagen. Dit duurt even…'
-                $lessenKeuze = $(if ($script:leren -eq 'optioneel') { [bool]$e.Lessen.IsChecked } else { $true })
+                # Bij "Code kwijt" is het vinkje verborgen: dan lessen aan, anders staat de pop-up daarna stil uit
+                $lessenKeuze = $(if ($script:leren -eq 'optioneel' -and -not $e.KKwijt.IsChecked) { [bool]$e.Lessen.IsChecked } else { $true })
                 $r = Install-Nieuw $script:u $e.Naam.Text.Trim() $(if ($e.Xlsx.Text -and (Test-Path $e.Xlsx.Text)) { $e.Xlsx.Text } else { '' }) -herstel:([bool]$e.KKwijt.IsChecked) -lessen:$lessenKeuze
                 Register-DlTaak; Klaar
                 $e.CodeToon.Text = $r.code; $e.Controle.Text = $r.controlewoorden
