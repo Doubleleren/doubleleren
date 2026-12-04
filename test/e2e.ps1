@@ -396,6 +396,13 @@ $p5 = Publiceer @('20261019-srm', '20261019-query-fan-out')
 $idxA = Get-Content "$A\lessen\index.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $wD = Read-DlVersleuteld $cd.data $cd.id 'wachtrij' $sD $cd.publiek
 Controleer ($p5.ok -and $p5.uit -match 'uit de roulatie' -and ($idxA.lessen | Where-Object id -eq '20261019-srm').actief -eq $false -and $wD.obj.lessen -notcontains '20261019-srm' -and $wD.obj.lessen -contains '20261019-query-fan-out') 'Les uit de roulatie: in de index gemarkeerd en uit de wachtrij gehaald'
+# Afgekeurde nieuwe lessen (te lange kern, kapotte JSON): weggelaten en uit de wachtrij, de rest gaat gewoon door
+$lang = (Get-Content "$A\lessen\20261019-query-fan-out.json" -Raw -Encoding UTF8 | ConvertFrom-Json); $lang.id = '20261021-te-lang'; $lang | Add-Member kern ('Te lang. ' * 40) -Force
+[IO.File]::WriteAllText("$A\lessen\20261021-te-lang.json", ($lang | ConvertTo-Json -Depth 6), (New-Object Text.UTF8Encoding($false)))
+[IO.File]::WriteAllText("$A\lessen\20261021-kapot.json", '{ kapot', (New-Object Text.UTF8Encoding($false)))
+$p10 = Publiceer @('20261021-te-lang', '20261021-kapot', '20261019-query-fan-out')
+$wD = Read-DlVersleuteld $cd.data $cd.id 'wachtrij' $sD $cd.publiek
+Controleer ($p10.ok -and $p10.uit -match 'weggelaten \(afgekeurd\): 20261021-te-lang\.json' -and $p10.uit -match 'weggelaten \(afgekeurd\): 20261021-kapot\.json' -and -not (Test-Path "$A\lessen\20261021-te-lang.json") -and -not (Test-Path "$A\lessen\20261021-kapot.json") -and @($wD.obj.lessen) -join ',' -eq '20261019-query-fan-out') 'Afgekeurde nieuwe les: weggelaten en uit de wachtrij, de rest wordt gewoon gepubliceerd'
 Remove-Item "$A\.git" -Recurse -Force
 
 Write-Host '17. Regelaar: plan per persoon, werkbestand zonder scores, cel en regels bij het toewijzen'
