@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-optimalisatiescore-aanbevelingen-marge",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Aanbevelingen en optimalisatiescore kritisch beoordelen",
+  "matrix": ["sea:1.1.5"],
+  "cel": "ecom",
+  "titel": "Optimalisatiescore 64%: moet je naar 100%?",
+  "intro": "Een webshop in tuinmeubelen haalt in Google Ads een optimalisatiescore van 64%. De klant kreeg een mail van Google en vraagt waarom het niet 100% is. Bovenaan staan twee aanbevelingen: 'Verhoog uw budget' en 'Voeg zoekwoorden met breed zoeken toe'. De campagnes halen nu precies de doel-ROAS die bij de marge past.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen de klant?",
+    "opties": [
+      "Alles toepassen, want een hogere optimalisatiescore verbetert de kwaliteitsscore, dus de klikken worden goedkoper en de ROAS stijgt vanzelf.",
+      "Alles toepassen, want Google kent het account het best, dus de aanbevelingen van Google leveren bij deze webshop altijd meer winst op.",
+      "Alles negeren, want aanbevelingen zijn bedoeld om meer uit te geven, dus een score onder de 70% is voor een webshop juist een goed teken.",
+      "Elke aanbeveling beoordelen op marge en doel, want de score laat zien hoeveel adviezen je oppakte, niet hoeveel winst het account maakt."
+    ],
+    "juist": 3
+  },
+  "kern": "Een aanbeveling is een voorstel, geen opdracht. De score gaat over het opvolgen van Google's adviezen, niet over de winst van de klant.",
+  "afleiders": [
+    "**Hogere kwaliteitsscore:** Google zegt zelf dat de optimalisatiescore niet meetelt voor de kwaliteitsscore. Klikken worden er niet goedkoper van.",
+    "**Google kent het account het best:** Google kent de veilingen, maar niet de marge, voorraad of winstgrens van je klant. 'Altijd meer winst' kan het systeem niet weten.",
+    "**Alles negeren:** sommige aanbevelingen zijn nuttig, bijvoorbeeld bij een probleem met de meting. Blind weigeren is net zo slordig als blind accepteren.",
+    ""
+  ],
+  "kort": "Denk aan de navigatie in je auto die steeds een snellere route voorstelt. Soms is dat slim, soms loopt die route over een tolweg die jij niet wilt betalen. Je kijkt dus per voorstel of het bij jouw reis past. Google Ads werkt net zo: de aanbevelingen kennen het systeem, maar niet de marge van je klant.",
+  "begrippen": [
+    { "term": "Optimalisatiescore", "uitleg": "een percentage in Google Ads dat schat hoe goed je account is ingericht volgens Google. Het stijgt als je aanbevelingen toepast of afwijst." },
+    { "term": "Breed zoeken", "uitleg": "een zoekwoordtype waarbij je advertentie ook verschijnt bij zoekopdrachten die verwant zijn, niet alleen bij de woorden zelf." },
+    { "term": "Doel-ROAS", "uitleg": "de omzet per euro advertentiegeld die je Google laat nastreven, bijvoorbeeld 500% = €5 omzet per €1." }
+  ],
+  "uitleg": "Zo beoordeel je een aanbeveling:\n- **Past het bij het doel?** 'Verhoog uw budget' kan kloppen als de campagne beperkt wordt door budget én de extra omzet boven de break-even ROAS blijft. Reken dat eerst uit.\n- **Wat verandert er?** Breed zoeken met Smart Bidding kan werken, maar haalt ook nieuwe zoektermen binnen. Test het liever in een experiment dan in één klik.\n- **Niet relevant?** Wijs de aanbeveling af. Ook afwijzen verandert de score. Een afgewezen aanbeveling kan later terugkomen als hij weer relevant wordt.\n\nAutomatisch toepassen van aanbevelingen zet je alleen aan voor soorten die je bewust gekozen hebt, en je controleert het regelmatig. Gebruik de score nooit als KPI in een klantrapport.",
+  "kernpunt": "Beoordeel elke aanbeveling op de marge en het doel van de klant; de optimalisatiescore is geen resultaat.",
+  "toepassing": "Open vandaag bij één webshopklant de pagina Aanbevelingen en wijs er één af die niet bij het doel past, met een korte notitie waarom.",
+  "bron": {
+    "titel": "About optimization score - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9061546?hl=en"
+  }
+}

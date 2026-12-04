@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-03T04:04:06",
+    "bijgewerkt":  "2026-12-04T06:34:18",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -800,7 +800,7 @@
                        "matrix":  [
                                       "2.2.2"
                                   ],
-                       "kernpunt":  "VideoObject vraagt minimaal name, thumbnailUrl en uploadDate, op een pagina waar de video echt te bekijken is. Voor tijdstempels in Google gebruik je Clip (zelf fragmenten opgeven) of SeekToAction (Google bepaalt ze).",
+                       "kernpunt":  "Zet video-markup alleen op de pagina waar de video echt speelt, en vul daar minstens titel, plaatje en datum in.",
                        "bron":  {
                                     "titel":  "Video (VideoObject, Clip, BroadcastEvent) Schema Markup | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/appearance/structured-data/video"
@@ -808,7 +808,8 @@
                        "video":  null,
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "leadgen"
+                       "cel":  "leadgen",
+                       "herzien":  "2026-12-04"
                    },
                    {
                        "id":  "20261021-clarity-via-gtm",
@@ -821,7 +822,7 @@
                                       "3.2.3",
                                       "7.1.5"
                                   ],
-                       "kernpunt":  "Andere tools zet je via GTM bij voorkeur met een officiële template of ingebouwde integratie, niet met losse Custom HTML. Trigger: All Pages, maar pas vuren na toestemming.",
+                       "kernpunt":  "Zet een nieuwe tool in GTM met een officiële koppeling of template, en laat hem pas vuren na toestemming.",
                        "bron":  {
                                     "titel":  "How to install Clarity on Google Tag Manager? | Microsoft Learn",
                                     "url":  "https://learn.microsoft.com/en-us/clarity/third-party-integrations/google-tag-manager"
@@ -833,7 +834,8 @@
                                  },
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-12-04"
                    },
                    {
                        "id":  "20261021-core-vs-spam-update",
@@ -9956,6 +9958,458 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-accept-edits-teksten-nalezen-in-diff",
+                       "titel":  "120 productteksten herschrijven: bij elk bestand \u0027mag dit?\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De juiste permissiestand per klus: acceptEdits voor werk dat je achteraf naleest",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.4",
+                                      "coderen-met-ai:1.2.3"
+                                  ],
+                       "kernpunt":  "Wil je achteraf alles in één keer nalezen, commit dan eerst en zet Claude op acceptEdits.",
+                       "bron":  {
+                                    "titel":  "Permission modes | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permission-modes"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-ai-gesprek-eerlijk-meepraten",
+                       "titel":  "Twintig accounts die positief over je klant posten: goed voor AI Mode?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Zichtbaar worden in AI-antwoorden: het advies van Google van 1 december 2026 over eerlijk meepraten op fora en platforms",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.3",
+                                      "12.1.2"
+                                  ],
+                       "kernpunt":  "Wil een klant genoemd worden in AI-antwoorden, laat hem dan zelf en herkenbaar meepraten, en koop nooit verzwegen lof in.",
+                       "bron":  {
+                                    "titel":  "Google Search Central Blog: How to be heard within the AI search conversation",
+                                    "url":  "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261204-bestaand-project-lege-repo-aanmaken",
+                       "titel":  "Je aanvragenscript naar GitHub: wat vink je aan bij een nieuwe repo?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een repository aanmaken voor een project dat al op je laptop staat",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.3.1"
+                                  ],
+                       "kernpunt":  "Heeft je project al commits, maak de repository op GitHub dan helemaal leeg aan.",
+                       "bron":  {
+                                    "titel":  "Adding locally hosted code to GitHub | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-compact-voor-de-lunch",
+                       "titel":  "Anderhalf uur lunch midden in je klus: wat doe je met de sessie?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Contextbeheer: zelf samenvatten met /compact voordat de cache verloopt",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2"
+                                  ],
+                       "kernpunt":  "Ga je lang weg midden in een klus, vat het gesprek dan zelf samen voordat je gaat, met een focus op wat moet blijven.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-content-visibility-productrijen",
+                       "titel":  "Lange categoriepagina\u0027s sneller met één CSS-regel: wat moet erbij?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "CSS voor snelheid: content-visibility op lange categoriepagina\u0027s",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "5.3.6"
+                                  ],
+                       "kernpunt":  "Zet je content-visibility op blokken buiten beeld, geef ze dan altijd een geschatte hoogte mee.",
+                       "bron":  {
+                                    "titel":  "web.dev: content-visibility: the new CSS property that boosts your rendering performance",
+                                    "url":  "https://web.dev/articles/content-visibility"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-hreflang-nl-voor-buitenland",
+                       "titel":  "Nederlanders in Spanje krijgen de Belgische shop: wat ontbreekt er?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Hreflang: een algemene taalversie (nl) naast nl-NL en nl-BE, en het verschil met x-default",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.3.5",
+                                      "2.1.17"
+                                  ],
+                       "kernpunt":  "Heb je meerdere landversies in één taal, geef dan ook een algemene taalcode op voor de rest van de wereld.",
+                       "bron":  {
+                                    "titel":  "Tell Google about localized versions of your page | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/specialty/international/localized-versions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-hypotheekadviseur-claims-controleerbaar",
+                       "titel":  "Hypotheekadviseur zakt weg: welke E-E-A-T-aanbeveling eerst?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "E-E-A-T verbeteren bij een financieel dienstverlener: claims controleerbaar maken",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "11.1.5",
+                                      "11.1.4"
+                                  ],
+                       "kernpunt":  "Bij geldzaken en gezondheid: maak elke claim controleerbaar, met namen, registraties en reviews die het kantoor niet zelf beheert.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Creating helpful, reliable, people-first content",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+                                },
+                       "video":  {
+                                     "titel":  "7 Proven E-E-A-T Strategies to Rank Higher",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=fzH-P1feVz8"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-inp-typen-postcodeveld",
+                       "titel":  "Alle knoppen reageren direct, toch is de INP van de offertepagina 380 ms",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core Web Vitals: INP op een offerteformulier, ook typen telt mee",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.2.4",
+                                      "5.2.5"
+                                  ],
+                       "kernpunt":  "Test de INP van een formulier altijd ook door te typen, niet alleen door knoppen te klikken.",
+                       "bron":  {
+                                    "titel":  "web.dev: Interaction to Next Paint (INP)",
+                                    "url":  "https://web.dev/articles/inp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-leadtelling-fout-zelf-melden",
+                       "titel":  "Drie weken te weinig aanvragen geteld, en de klant merkte niets",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Zorgvuldig zijn: een fout na de livegang herstellen en zelf melden",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:6.1.4"
+                                  ],
+                       "kernpunt":  "Vind je een fout in iets wat je opleverde, herstel hem dan en vertel het de klant zelf, met wat het voor hem betekent.",
+                       "bron":  {
+                                    "titel":  "AI Fluency for builders | Claude Academy",
+                                    "url":  "https://academy.claude.com/courses/ai-fluency-for-builders"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-metabeschrijvingen-tekens-laten-tellen",
+                       "titel":  "\u0027Alle teksten onder 155 tekens\u0027, zegt Claude. Drie van de tien niet",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wat AI goed kan en waar het voorspelbaar misgaat: precies tellen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.4",
+                                      "coderen-met-ai:3.3.3"
+                                  ],
+                       "kernpunt":  "Moet iets precies kloppen, zoals een aantal tekens, laat dan een script tellen in plaats van Claude.",
+                       "bron":  {
+                                    "titel":  "AI capabilities and limitations | Claude Academy",
+                                    "url":  "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-chatgpt-conversiedoel-betalen-per-klik",
+                       "titel":  "\u0027We kozen toch voor afspraken? Waarom betaal ik voor 171 klikken?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: bij conversieoptimalisatie betaal je per klik of vertoning, niet per conversie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.2.2"
+                                  ],
+                       "kernpunt":  "Vraag bij een conversiedoel altijd twee dingen na: waarop het systeem stuurt, en waarvoor je betaalt.",
+                       "bron":  {
+                                    "titel":  "Conversion-optimized Campaigns | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-sea-clarity-shopping-productpagina",
+                       "titel":  "Veel Shopping-klikken, bijna niemand in de winkelwagen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Gedragsdata uit Microsoft Clarity gebruiken voor betaald verkeer",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.2.2"
+                                  ],
+                       "kernpunt":  "Filter in Clarity eerst op de groep en de pagina met het probleem, en kijk pas daarna naar opnames.",
+                       "bron":  {
+                                    "titel":  "Filters overview - Microsoft Clarity | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/clarity/filters/clarity-filters"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-cmp-standaard-na-eerste-tag",
+                       "titel":  "Weigeren werkt, maar de eerste pageview ging al de deur uit",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Cookiebanner (CMP) koppelen aan GTM: de volgorde van de standaardinstelling",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.2.2"
+                                  ],
+                       "kernpunt":  "Controleer bij elke nieuwe banner of de standaardinstelling vóór de eerste tag staat, niet alleen of \u0027Weigeren\u0027 werkt.",
+                       "bron":  {
+                                    "titel":  "Set up consent mode on websites - Google Tag Platform",
+                                    "url":  "https://developers.google.com/tag-platform/security/guides/consent"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-consent-ad-user-data-enhanced-conversions",
+                       "titel":  "\u0027Alles accepteren\u0027 geklikt, toch staan twee signalen op denied",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Consent Mode v2: welk signaal regelt enhanced conversions",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.2.1"
+                                  ],
+                       "kernpunt":  "Controleer bij elke nieuwe cookiebanner alle vier de signalen na \u0027Alles accepteren\u0027, niet alleen de twee oudste.",
+                       "bron":  {
+                                    "titel":  "Consent mode overview - Google Tag Platform",
+                                    "url":  "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-demand-gen-frequentie-videocampagne",
+                       "titel":  "\u0027Ik zie die jassen echt overal\u0027: hooguit 3 keer per week, kan dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Frequentie sturen: wat kan in Demand Gen en wat in videocampagnes",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:6.2.4"
+                                  ],
+                       "kernpunt":  "Vraagt een klant om een harde frequentiegrens, kies dan een campagnetype met die knop, in plaats van te sturen via budget of doelgroep.",
+                       "bron":  {
+                                    "titel":  "Use frequency capping - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6034106?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-dubbele-aankoopacties-primair",
+                       "titel":  "Google Ads telt 410 aankopen, de webshop 212",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Dubbele telling door twee primaire aankoopacties (Google Ads-tag en GA4-import)",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.9"
+                                  ],
+                       "kernpunt":  "Meet je dezelfde aankoop op twee manieren, laat er dan precies één primair staan.",
+                       "bron":  {
+                                    "titel":  "About primary and secondary conversion actions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/11461796?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-ga4-ip-adressen-naar-google-ads",
+                       "titel":  "Vanaf februari krijgt Google Ads IP-adressen uit GA4: wat nu?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "GA4 stuurt vanaf februari 2027 IP-adressen uit Europa naar gekoppelde Google Ads-accounts",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.2",
+                                      "sea:5.2.5"
+                                  ],
+                       "kernpunt":  "Gaat er een nieuw soort gegeven naar Google Ads, controleer dan eerst of de cookiebanner het noemt en of \u0027weigeren\u0027 echt doorkomt.",
+                       "bron":  {
+                                    "titel":  "Google Ads gets European visitor IP addresses from Analytics in 2027 - PPC Land",
+                                    "url":  "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261204-sea-maandagochtend-prioriteren-accounts",
+                       "titel":  "Maandag 9:00, negen accounts, drie uur: waar begin je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Prioriteren over meerdere accounts: wat eerst als alles tegelijk komt",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:8.3.3"
+                                  ],
+                       "kernpunt":  "Begin bij wat elk uur erger wordt als je niets doet; deadlines en kansen plan je daarna in.",
+                       "bron":  {
+                                    "titel":  "Use data exclusions for conversion data outages - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10276486?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261204-sea-marginale-roas-lager-doel",
+                       "titel":  "Doel-ROAS verlaagd, omzet +24%: verdient de koffieshop meer?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Marginale ROAS na het verlagen van de doel-ROAS",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.7.4"
+                                  ],
+                       "kernpunt":  "Beoordeel een lager doel op wat de extra euro\u0027s opleveren, en leg die marginale ROAS naast de break-even.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-optimalisatiescore-aanbevelingen-marge",
+                       "titel":  "Optimalisatiescore 64%: moet je naar 100%?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Aanbevelingen en optimalisatiescore kritisch beoordelen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.1.5"
+                                  ],
+                       "kernpunt":  "Beoordeel elke aanbeveling op de marge en het doel van de klant; de optimalisatiescore is geen resultaat.",
+                       "bron":  {
+                                    "titel":  "About optimization score - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9061546?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-sea-serverside-tagging-geen-consent-omweg",
+                       "titel":  "\u0027Met serverside tagging meet je weer alles\u0027: klopt dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Serverside tagging (sGTM): wat het wel en niet oplost",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.8"
+                                  ],
+                       "kernpunt":  "Beoordeel serverside tagging op controle en betrouwbaarheid, nooit als manier om weigeraars toch te meten.",
+                       "bron":  {
+                                    "titel":  "Google Tag Manager Server-side Tagging - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/introduction-to-google-tag-manager-server-side-tagging/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261204-vestiging-toevoegen-eerst-verkennen",
+                       "titel":  "Een vierde vestiging in het leadrapport, in code die je niet kent",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een taak in vaste stappen: verkennen, plannen, bouwen en committen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.1.1",
+                                      "coderen-met-ai:3.2.1"
+                                  ],
+                       "kernpunt":  "Ken je de code niet, laat Claude dan eerst zoeken en plannen voordat er iets verandert.",
+                       "bron":  {
+                                    "titel":  "Claude Code 101 | Claude Academy",
+                                    "url":  "https://academy.claude.com/courses/claude-code-101"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

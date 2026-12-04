@@ -1,0 +1,42 @@
+{
+  "id": "20261204-ai-gesprek-eerlijk-meepraten",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Zichtbaar worden in AI-antwoorden: het advies van Google van 1 december 2026 over eerlijk meepraten op fora en platforms",
+  "matrix": ["12.1.3", "12.1.2"],
+  "cel": "alle",
+  "titel": "Twintig accounts die positief over je klant posten: goed voor AI Mode?",
+  "intro": "Een klant ziet dat concurrenten vaker als bron in AI Mode verschijnen. Een bureau biedt aan om voor €800 per maand met twintig accounts positieve berichten over de klant te plaatsen op fora en reviewsites. 'Dan noemt de AI ons vanzelf,' zegt de klant. Op 1 december 2026 publiceerde Google advies over zichtbaar worden in AI-zoeken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant, in lijn met het nieuwe advies van Google?",
+    "opties": [
+      "Akkoord, maar laat de accounts elke maand wisselen, want dan ziet Google geen patroon en tellen de berichten als echte klantervaringen.",
+      "Niet doen: steek alles in de eigen site, want voor AI-antwoorden gebruikt Google alleen websites en geen berichten van fora of platforms.",
+      "Niet doen: laat medewerkers herkenbaar meepraten op fora, binnen de regels daar, want verzwegen betaalde berichten noemt Google niet authentiek.",
+      "Akkoord, mits de berichten in een forum op de eigen site komen, want tekst op je eigen domein telt bij Google altijd als eigen ervaring."
+    ],
+    "juist": 2
+  },
+  "kern": "Meepraten op fora en platforms kan je zichtbaar maken in AI-antwoorden, maar alleen eerlijk: wie betaald wordt of bij het bedrijf werkt, zegt dat erbij.",
+  "afleiders": [
+    "**Accounts laten wisselen:** dat verbergt alleen beter dat het betaald is. Juist het verzwijgen noemt Google het probleem, en fora verbieden het meestal ook.",
+    "**Alleen de eigen site:** het klinkt veilig, maar Google zegt dat ervaringen op sociale en videoplatforms in AI-antwoorden terecht kunnen komen. Je laat dan een kans liggen.",
+    "",
+    "**Forum op de eigen site:** wie zelf discussies host, moet volgens Google juist spam van gebruikers tegengaan. Zelfgeschreven berichten zijn geen ervaringen van klanten."
+  ],
+  "kort": "Vergelijk het met een verjaardag waar iedereen over aannemers praat. Een buurman die over zijn eigen verbouwing vertelt, wordt geloofd. Blijkt dat de aannemer hem betaalde, dan is het vertrouwen weg, in hem én in de aannemer. AI-antwoorden van Google halen ook ervaringen van fora en platforms op. Die zijn alleen iets waard als ze echt zijn.",
+  "begrippen": [
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." },
+    { "term": "Authentiek", "uitleg": "echt: een bericht van iemand die zegt wie hij is en of hij ergens voor betaald wordt." },
+    { "term": "UGC-spam", "uitleg": "spam in content die bezoekers zelf plaatsen, zoals reacties, reviews of forumberichten." }
+  ],
+  "uitleg": "**Het advies van 1 december 2026**\nDanny Sullivan van Google schreef hoe je onderdeel wordt van het 'gesprek' in AI Overviews en AI Mode. De basis blijft gewone SEO: die AI-functies draaien op de bestaande ranking- en kwaliteitssystemen. Daarnaast noemt Google onder meer:\n- unieke content met eigen ervaring, geen tekst die overal al staat;\n- beeld en video, want ongeveer één op de vijf AI Mode-zoekopdrachten gebruikt spraak, foto's of documenten;\n- actief zijn op sociale en videoplatforms, en die accounts koppelen in Search Console;\n- eerlijk meepraten in fora, reacties en reviews, met vermelding van betaalde deelname en binnen de regels van elk platform.\n\n**Voor je klant**\nHost de klant zelf een forum of reviews, dan volgt hij de richtlijnen van Google tegen UGC-spam. In Search Console laat het Insights-rapport nu per groep zoekopdrachten zien hoe vaak de klant in AI-antwoorden verschijnt. Zo zie je waar hij nog ontbreekt.",
+  "kernpunt": "Wil een klant genoemd worden in AI-antwoorden, laat hem dan zelf en herkenbaar meepraten, en koop nooit verzwegen lof in.",
+  "toepassing": "Zoek vandaag de belangrijkste dienst of het belangrijkste product van één klant op in AI Mode. Noteer welke fora, reviewsites of video's als bron verschijnen: daar kan de klant eerlijk meepraten.",
+  "bron": {
+    "titel": "Google Search Central Blog: How to be heard within the AI search conversation",
+    "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+  }
+}

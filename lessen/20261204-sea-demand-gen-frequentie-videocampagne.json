@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-demand-gen-frequentie-videocampagne",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Frequentie sturen: wat kan in Demand Gen en wat in videocampagnes",
+  "matrix": ["sea:6.2.4"],
+  "cel": "ecom",
+  "titel": "'Ik zie die jassen echt overal': hooguit 3 keer per week, kan dat?",
+  "intro": "Een webshop in winterjassen draait sinds drie weken een Demand Gen-campagne op YouTube en Gmail. Een paar klanten mailen dat ze de advertentie 'echt overal' zien. De eigenaar wil dat één persoon de advertentie hooguit drie keer per week ziet, en vraagt jou dat vandaag in te stellen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "In de Demand Gen-campagne een frequentielimiet van 3 per week instellen, want die instelling staat bij elke campagne onder Instellingen.",
+      "Het dagbudget flink verlagen, want met minder budget ziet dezelfde persoon de advertentie vanzelf niet vaker dan drie keer per week.",
+      "Uitleggen dat Demand Gen geen frequentielimiet heeft, en een videocampagne voorstellen als een harde grens nodig is, want die kan dat wel.",
+      "De doelgroep verbreden met gelijkende segmenten, want dan verdeelt Google dezelfde vertoningen over meer mensen en is het opgelost."
+    ],
+    "juist": 2
+  },
+  "kern": "Demand Gen ondersteunt geen frequentielimiet: Google stuurt de frequentie daar zelf. Een harde grens kan alleen in Display- en videocampagnes.",
+  "afleiders": [
+    "**Limiet instellen in Demand Gen:** die instelling bestaat niet. Google schrijft letterlijk dat Demand Gen geen frequentielimiet ondersteunt.",
+    "**Budget verlagen:** minder budget geeft minder vertoningen in totaal, maar zegt niets over hoe ze over mensen verdeeld worden. Eén persoon kan ze nog steeds vaak zien.",
+    "",
+    "**Doelgroep verbreden:** dat kan het gemiddelde wat drukken, maar het is geen grens. Bovendien verander je wie je bereikt, terwijl de klant om iets anders vroeg."
+  ],
+  "kort": "Het lijkt op een taxi met een automatische route. Je kiest de bestemming, maar niet elke afslag. Demand Gen is zo'n automatische rit: Google bepaalt zelf hoe vaak iemand je advertentie ziet. Wil de klant zelf aan het stuur, dan heb je een ander soort campagne nodig, waarin die knop wel zit.",
+  "begrippen": [
+    { "term": "Demand Gen", "uitleg": "een campagnetype dat beeld- en videoadvertenties toont op onder meer YouTube, Gmail en Discover, vooral voor bereik en overweging." },
+    { "term": "Frequentielimiet", "uitleg": "een grens aan hoe vaak dezelfde persoon je advertentie ziet, per dag, week of maand." },
+    { "term": "Videocampagne", "uitleg": "een campagnetype voor advertenties op YouTube, waarin je bereik en frequentie zelf kunt sturen." }
+  ],
+  "uitleg": "Frequentielimieten (frequency capping) in Google Ads:\n- Kunnen in Display- en videocampagnes.\n- Bij video stel je ze in op campagneniveau, op vertoningen, weergaven of beide, per dag, week of maand. Vertoningen van dezelfde video in andere videocampagnes tellen mee.\n- Demand Gen ondersteunt ze niet.\n\nWat kun je wel bij Demand Gen?\n- Kijk eerst naar de cijfers voor bereik en frequentie (unieke gebruikers en gemiddelde frequentie). Een paar mails zeggen nog niet dat het gemiddelde hoog is.\n- Ververs de creatives, zodat herhaling minder irriteert.\n\nLet op: een doelfrequentie in een videocampagne voor bereik is een streefwaarde, geen plafond. Wil de klant een echte bovengrens, gebruik dan de frequentielimiet.",
+  "kernpunt": "Vraagt een klant om een harde frequentiegrens, kies dan een campagnetype met die knop, in plaats van te sturen via budget of doelgroep.",
+  "toepassing": "Zet vandaag bij één klant met Demand Gen de kolommen voor unieke gebruikers en gemiddelde frequentie aan, en kijk of een klacht over herhaling in de cijfers terugkomt.",
+  "bron": {
+    "titel": "Use frequency capping - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6034106?hl=en"
+  }
+}

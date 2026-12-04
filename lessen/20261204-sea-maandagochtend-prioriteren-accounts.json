@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-maandagochtend-prioriteren-accounts",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Prioriteren over meerdere accounts: wat eerst als alles tegelijk komt",
+  "matrix": ["sea:8.3.3"],
+  "cel": "leadgen",
+  "titel": "Maandag 9:00, negen accounts, drie uur: waar begin je?",
+  "intro": "Je beheert negen leadgen-accounts en hebt vandaag drie uur. Op je lijst: (1) een installateur heeft sinds zaterdag 0 aanvragen in Google Ads, terwijl de mailbox vol zit; de campagnes draaien op doel-CPA. (2) Een advocaat wil woensdag het maandrapport. (3) Een makelaar staat op 'beperkt door budget'. (4) Bij een schoonmaakbedrijf steeg de CPL vorige week met 12%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar begin je, en wat doe je daar?",
+    "opties": [
+      "Bij het rapport voor de advocaat, want een klant die op een afspraak wacht gaat voor, en de rest kan tot na woensdag zonder grote schade wachten.",
+      "Bij de makelaar: het budget verhogen, want 'beperkt door budget' betekent dat er vandaag aanvragen blijven liggen die je later niet terugkrijgt.",
+      "Bij het schoonmaakbedrijf, want 12% stijging in één week is vaak het eerste teken van een trend, en die moet je stoppen voordat hij doorzet.",
+      "Bij de installateur: de meting herstellen en een gegevensuitsluiting instellen voor de getroffen dagen, want doel-CPA leert nu van nul aanvragen."
+    ],
+    "juist": 3
+  },
+  "kern": "Een kapotte meting onder Smart Bidding wordt elk uur duurder: het systeem denkt dat niets werkt en gaat anders bieden. Eerst herstellen, dan de foute dagen uitsluiten.",
+  "afleiders": [
+    "**Rapport eerst:** het rapport is pas woensdag nodig en kost een uur. Elke dag dat de meting stuk is, stuurt de biedstrategie verder de verkeerde kant op.",
+    "**Budget verhogen:** 'beperkt door budget' is een kans, geen lek. Eerst rekenen of extra budget rendeert, en dat kan later deze week.",
+    "**CPL +12%:** één week is vaak ruis. Het is het bekijken waard, maar minder dringend dan een account dat op foute data stuurt.",
+    ""
+  ],
+  "kort": "Vergelijk het met een stuurautomaat waarvan de hoogtemeter kapot is. Hij stuurt op foute cijfers, en dat wordt elk uur erger. Een rapport voor woensdag is een geplande landing; die kan nog even wachten. Je pakt eerst wat vanzelf verder misgaat als je niets doet.",
+  "begrippen": [
+    { "term": "Gegevensuitsluiting", "uitleg": "een instelling in Google Ads die Smart Bidding vertelt dat het de data van bepaalde dagen moet negeren, bijvoorbeeld bij een meetstoring." },
+    { "term": "Doel-CPA", "uitleg": "een biedstrategie waarbij Google biedt om een gekozen gemiddeld bedrag per conversie te halen." },
+    { "term": "Conversievertraging", "uitleg": "de tijd tussen een klik en de conversie die erbij hoort. Een aanvraag van vandaag kan bij een klik van vorige week horen." }
+  ],
+  "uitleg": "Prioriteren over accounts: **schade per dag × kans dat het erger wordt**. Een meetstoring onder Smart Bidding scoort op beide hoog. Een deadline scoort laag zolang er tijd is.\n\nGoogle's aanpak bij een conversiestoring:\n- Stel de gegevensuitsluiting zo snel mogelijk in, op klikdatums, niet op conversiedatums.\n- Neem de conversievertraging mee: bij vijf dagen vertraging sluit je ook de klikken van vijf dagen vóór de storing uit. Google adviseert minstens 90% van de getroffen klikken uit te sluiten.\n- Achteraf conversies uploaden (backfill) raadt Google meestal af.\n- Gebruik uitsluitingen niet vaak of lang; dat schaadt Smart Bidding.\n\nDaarna: rapport op dinsdag inplannen, de budgetvraag doorrekenen met de simulator, de CPL volgen. Kun je delegeren, geef dan het rapport weg, niet de storing.",
+  "kernpunt": "Begin bij wat elk uur erger wordt als je niets doet; deadlines en kansen plan je daarna in.",
+  "toepassing": "Maak vandaag bij één klant een automatische regel die je mailt als de conversies van gisteren op 0 staan.",
+  "bron": {
+    "titel": "Use data exclusions for conversion data outages - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10276486?hl=en"
+  }
+}

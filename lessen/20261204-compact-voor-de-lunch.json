@@ -1,0 +1,42 @@
+{
+  "id": "20261204-compact-voor-de-lunch",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Contextbeheer: zelf samenvatten met /compact voordat de cache verloopt",
+  "matrix": ["coderen-met-ai:3.2.2"],
+  "cel": "ecom",
+  "titel": "Anderhalf uur lunch midden in je klus: wat doe je met de sessie?",
+  "intro": "Het is 12.00 uur. Je werkt sinds 9.00 uur in één Claude Code-sessie aan het feedscript van een webshop in fietsonderdelen. Volgens /context staat het gesprek op 300k tokens: veel debuguitvoer, maar ook vijf afspraken over uitzonderingen. Na een lunch van anderhalf uur ga je verder met dezelfde klus. Je werkt met een abonnement.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je vóór de lunch?",
+    "opties": [
+      "Niets, en na de lunch /compact typen, want dan vat Claude het gesprek pas samen als je het echt weer nodig hebt.",
+      "Nu /compact met een focus op de vijf afspraken, want dan bepaal jij wat blijft en is samenvatten nog goedkoper.",
+      "Nu /clear typen, want na de lunch begint Claude dan schoon en zonder de debuguitvoer die je niet meer nodig hebt.",
+      "Na de lunch met /btw vragen wat de afspraken waren, want dat antwoord komt niet in het gesprek en kost dus niets."
+    ],
+    "juist": 1
+  },
+  "kern": "Zolang de cache nog geldig is, kost samenvatten minder. Met een focus bepaal jij welke afspraken in de samenvatting blijven.",
+  "afleiders": [
+    "**Na de lunch /compact:** dat klinkt zuinig. Maar een stilstaande sessie boven ongeveer 200K tokens wordt kort voor het verlopen van de cache al vanzelf samengevat, zonder jouw focus. En samenvatten zonder cache kost meer.",
+    "",
+    "**/clear:** de debuguitvoer ben je dan kwijt, dat klopt. Maar de vijf afspraken ook. Na de lunch moet je alles opnieuw uitleggen voor dezelfde klus.",
+    "**/btw na de lunch:** een /btw-antwoord komt inderdaad niet in je gesprek. Maar daarom helpt het hier ook niet. Claude werkt verder met een samenvatting waarvan jij niet bepaalde wat erin bleef."
+  ],
+  "kort": "Vergelijk het met je bureau opruimen voor de lunch. Nu weet je nog precies welke vijf briefjes belangrijk zijn. Na de lunch heeft de schoonmaker misschien al opgeruimd, zonder te weten wat jij wilde bewaren. En alles opnieuw doorzoeken kost dan meer tijd.",
+  "begrippen": [
+    { "term": "/compact", "uitleg": "vat het gesprek tot nu toe samen. Met tekst erachter, zoals /compact houd de afspraken over uitzonderingen, zeg je wat zeker moet blijven." },
+    { "term": "Cache", "uitleg": "Claude Code bewaart je gesprek even, zodat het niet steeds helemaal opnieuw verwerkt hoeft te worden. Dat scheelt kosten. Op een abonnement duurt dat ongeveer een uur." },
+    { "term": "Token", "uitleg": "een stukje tekst, ongeveer driekwart woord. Zo meet Claude Code hoe groot het gesprek is." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:**\n- /compact leest het hele gesprek om het samen te vatten. Bij een lange sessie is dat zelf een groot verzoek, en nog groter als de cache verlopen is.\n- De cache duurt op een abonnement ongeveer een uur. Met een API-sleutel is dat vijf minuten.\n- Een sessie boven ongeveer 200K tokens die stilstaat, wordt kort voor het verlopen van de cache automatisch samengevat. Na de lunch ga je dan verder vanaf een samenvatting.\n\n**Zo doe je het:** typ vóór je pauze bijvoorbeeld /compact houd de vijf afspraken over uitzonderingen en de testcommando's. Vraag daarna even of de afspraken erin staan.\n\n**Moeten de afspraken ook morgen gelden?** Zet ze dan in CLAUDE.md.\n\n**Heb je de geschiedenis helemaal niet meer nodig?** Dan is een nieuwe sessie nog goedkoper.",
+  "kernpunt": "Ga je lang weg midden in een klus, vat het gesprek dan zelf samen voordat je gaat, met een focus op wat moet blijven.",
+  "toepassing": "Typ vandaag vóór je lunch in een lange Claude Code-sessie /context. Staat hij boven 200k tokens, typ dan /compact met de afspraken die moeten blijven.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

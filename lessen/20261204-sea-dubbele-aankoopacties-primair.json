@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-dubbele-aankoopacties-primair",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Dubbele telling door twee primaire aankoopacties (Google Ads-tag en GA4-import)",
+  "matrix": ["sea:5.1.9"],
+  "cel": "ecom",
+  "titel": "Google Ads telt 410 aankopen, de webshop 212",
+  "intro": "Sinds een week telt Google Ads bij een webshop in keukenapparatuur 410 aankopen, terwijl de webshop er 212 verwerkte. Onder Doelen > Conversies staan twee acties: 'Purchase' via de Google Ads-tag en 'purchase (GA4)', geïmporteerd uit Analytics. Een collega zette de GA4-actie vorige week op primair. Beide horen bij het doel Aankopen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak, en wat doe je?",
+    "opties": [
+      "Gemodelleerde conversies: door Consent Mode schat Google extra aankopen bij, dus het verschil is normaal en de instellingen kunnen zo blijven.",
+      "Een te lang conversievenster: Google Ads telt aankopen van 90 dagen terug mee, dus verkort het venster naar 7 dagen om gelijk te komen.",
+      "Dubbele telling: beide acties meten dezelfde aankoop en staan op primair, dus zet er één op secundair, zodat elke aankoop één keer meetelt.",
+      "Een fout in de transactie-ID: de webshop stuurt steeds een nieuwe ID mee, dus laat de developer de ID weghalen zodat Google ontdubbelt."
+    ],
+    "juist": 2
+  },
+  "kern": "Twee primaire acties voor dezelfde aankoop tellen elke aankoop twee keer, in de kolom Conversies én in wat Smart Bidding leert. Eén bron hoort primair te zijn.",
+  "afleiders": [
+    "**Gemodelleerde conversies:** modellering vult gaten op, maar verdubbelt de aantallen niet in één week. Een sprong precies na een wijziging wijst op de instelling.",
+    "**Conversievenster:** een venster bepaalt hoe lang na een klik een aankoop meetelt, maar maakt van 212 geen 410. Het venster stond er ook al voor de sprong.",
+    "",
+    "**Transactie-ID weghalen:** een transactie-ID voorkomt juist dubbele tellingen binnen één actie. Over twee aparte acties heen ontdubbelt hij niet."
+  ],
+  "kort": "Het is alsof twee kassières dezelfde bon aanslaan. De klant betaalt één keer, maar de kassa denkt dat er twee verkopen waren. Aan het eind van de dag klopt de omzet niet meer. Je laat dus één kassière tellen en de ander alleen meekijken.",
+  "begrippen": [
+    { "term": "Primaire conversieactie", "uitleg": "een actie die meetelt in de kolom Conversies en die Smart Bidding gebruikt om te bieden." },
+    { "term": "Secundaire conversieactie", "uitleg": "een actie die je alleen ziet in de kolom Alle conversies, ter observatie. Het bieden houdt er geen rekening mee." },
+    { "term": "Transactie-ID", "uitleg": "een uniek ordernummer dat je meestuurt, zodat Google dezelfde aankoop binnen één actie niet twee keer telt." }
+  ],
+  "uitleg": "Primair of secundair:\n- **Primair:** telt in de kolom Conversies en wordt gebruikt voor bieden, als het doel voor bieden gebruikt wordt.\n- **Secundair:** alleen ter observatie, in de kolom Alle conversies. Uitzondering: acties in een aangepast doel tellen wel mee voor bieden, ook als ze secundair zijn.\n- GA4-conversies zijn na import standaard secundair. Op primair zetten kan alleen in Google Ads.\n\nWelke houd je primair? Vaak de Google Ads-tag: die volgt de attributie en het venster van Google Ads. Is de GA4-import je enige goede bron, kies dan die. Maak de keuze bewust en leg hem vast.\n\nNa de fix: Smart Bidding leerde een week lang van dubbele aantallen. Overweeg een gegevensuitsluiting voor die dagen en houd de ROAS de komende dagen in de gaten.",
+  "kernpunt": "Meet je dezelfde aankoop op twee manieren, laat er dan precies één primair staan.",
+  "toepassing": "Open vandaag bij één webshopklant Doelen > Conversies en controleer of er meer dan één primaire aankoopactie in hetzelfde doel staat.",
+  "bron": {
+    "titel": "About primary and secondary conversion actions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/11461796?hl=en"
+  }
+}

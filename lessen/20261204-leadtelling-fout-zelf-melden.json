@@ -1,0 +1,42 @@
+{
+  "id": "20261204-leadtelling-fout-zelf-melden",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Zorgvuldig zijn: een fout na de livegang herstellen en zelf melden",
+  "matrix": ["coderen-met-ai:6.1.4"],
+  "cel": "leadgen",
+  "titel": "Drie weken te weinig aanvragen geteld, en de klant merkte niets",
+  "intro": "Je bouwde met Claude Code een dashboard dat voor een keten van fysiotherapeuten de aanvragen per vestiging telt. De klant verdeelt er elke maand zijn advertentiebudget mee. Vandaag zie je dat aanvragen via het nieuwe afspraakformulier al drie weken niet worden meegeteld. De klant heeft niets gemerkt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "De fout stil herstellen, want de klant heeft niets gemerkt en het dashboard klopt vanaf vandaag gewoon weer.",
+      "Herstellen, een test toevoegen en de klant melden wat sinds wanneer mis was, want hij stuurt op die cijfers.",
+      "Het dashboard offline halen tot de klant reageert, want met foute cijfers kun je beter helemaal geen cijfers tonen.",
+      "De klant melden dat Claude de fout maakte, want de code komt van de agent en jij gaf alleen de opdracht."
+    ],
+    "juist": 1
+  },
+  "kern": "Wat je oplevert, is van jou, ook na de livegang. Herstel het, zorg dat het niet terugkomt en vertel de klant wat er misging en sinds wanneer.",
+  "afleiders": [
+    "**Stil herstellen:** dat voorkomt een lastig gesprek. Maar de klant verdeelde drie weken budget op te lage cijfers. Zonder jouw melding kan hij dat niet rechtzetten.",
+    "",
+    "**Offline halen:** geen cijfers lijkt veiliger dan foute. Maar de oorzaak is bekend en te herstellen. Offline halen zet de cijfers van de afgelopen weken niet recht.",
+    "**Claude de schuld geven:** de code kwam inderdaad van de agent. Maar jij koos ervoor hem op te leveren. Voor de klant ben jij degene die ervoor staat."
+  ],
+  "kort": "Vergelijk het met een boekhouder die ontdekt dat hij een factuur vergat in de aangifte. De klant heeft niets gemerkt. Toch belt een goede boekhouder: dit ging mis, zo los ik het op, zo voorkom ik het voortaan. Hij zegt niet dat het aan zijn rekenprogramma lag. Hij tekende ervoor, dus hij staat ervoor.",
+  "begrippen": [
+    { "term": "Livegang", "uitleg": "het moment dat iets echt in gebruik gaat bij de klant." },
+    { "term": "Test", "uitleg": "een korte controle die automatisch kijkt of het script nog goed telt, bijvoorbeeld met een paar voorbeeldaanvragen waarvan je de uitkomst weet." },
+    { "term": "Diligence", "uitleg": "zorgvuldigheid, een van de vier D's: je staat achter wat je oplevert, van het bouwen tot ver na de livegang." }
+  ],
+  "uitleg": "**Wat de cursus zegt:** in het 4D-framework is Diligence eigenaarschap van wat je oplevert. Dat loopt van de vraag of iets moet bestaan tot de vraag of het na de livegang nog goed werkt voor de gebruikers. Bij een probleem kies je: laten draaien, repareren of stoppen. Terugkoppeling en tests zijn je vangnet.\n\n**Zo pak je het aan:**\n- laat Claude de oorzaak zoeken en herstel de telling;\n- reken de drie weken opnieuw uit, zodat de klant de echte cijfers heeft;\n- voeg een test toe met een aanvraag uit elk formulier;\n- meld de klant kort wat er mis was, sinds wanneer, wat de juiste cijfers zijn en wat je deed zodat het niet terugkomt.\n\n**Stoppen is soms wél de juiste keuze:** als je de oorzaak niet snel vindt en de klant er vandaag beslissingen op neemt. Zeg dat dan ook.",
+  "kernpunt": "Vind je een fout in iets wat je opleverde, herstel hem dan en vertel het de klant zelf, met wat het voor hem betekent.",
+  "toepassing": "Kies vandaag een script of dashboard dat je voor een klant opleverde. Schrijf op hoe jij zou merken dat het verkeerd telt. Weet je dat niet, laat Claude er dan een test voor toevoegen.",
+  "bron": {
+    "titel": "AI Fluency for builders | Claude Academy",
+    "url": "https://academy.claude.com/courses/ai-fluency-for-builders"
+  }
+}

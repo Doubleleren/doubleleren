@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-clarity-shopping-productpagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Gedragsdata uit Microsoft Clarity gebruiken voor betaald verkeer",
+  "matrix": ["sea:7.2.2"],
+  "cel": "ecom",
+  "titel": "Veel Shopping-klikken, bijna niemand in de winkelwagen",
+  "intro": "Een webshop in matrassen haalt veel klikken uit Shopping, maar bijna niemand van die bezoekers legt iets in de winkelwagen. Microsoft Clarity staat op de site en de advertentielinks hebben UTM-parameters. Je hebt een half uur om te ontdekken wat Shopping-bezoekers op de productpagina tegenhoudt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe pak je dat aan in Clarity?",
+    "opties": [
+      "De heatmap van de productpagina bekijken voor alle bezoekers samen, want hoe meer sessies erin zitten, hoe betrouwbaarder het beeld wordt.",
+      "De tien langste opnames van de hele site bekijken, want wie het langst blijft, laat het beste zien wat er op een productpagina misgaat.",
+      "De gemiddelde scrolldiepte op het dashboard noteren, want een lage scrolldiepte bewijst dat de productbeschrijving op de pagina te lang is.",
+      "Opnames filteren op Shopping-verkeer en productpagina's, en daarbinnen op rage clicks, want zo zie je waar juist die bezoekers vastlopen."
+    ],
+    "juist": 3
+  },
+  "kern": "Kijk naar het gedrag van precies de groep met het probleem, op precies die pagina. Filters op bron, pagina en frustratiesignalen maken van duizend opnames er tien.",
+  "afleiders": [
+    "**Alle bezoekers samen:** dan mengt het gedrag van vaste klanten en organische bezoekers met dat van Shopping. Het probleem van één groep verdwijnt in het gemiddelde.",
+    "**Langste opnames:** lange sessies zijn vaak juist geïnteresseerde bezoekers die verder klikken. Wie snel afhaakt, zie je dan niet.",
+    "**Gemiddelde scrolldiepte:** één gemiddelde over de hele site zegt niets over deze pagina of deze bezoekers. Weinig scrollen kan ook betekenen dat de knop meteen in beeld staat.",
+    ""
+  ],
+  "kort": "Denk aan een winkel waar klanten bij één rek steeds weglopen. Je gaat niet de hele dag naar alle klanten kijken. Je gaat bij dat rek staan en let op de mensen die met de folder binnenkwamen. Clarity werkt net zo: eerst filteren op wie en waar, dan pas kijken.",
+  "begrippen": [
+    { "term": "Rage clicks", "uitleg": "een bezoeker klikt snel achter elkaar op dezelfde plek, meestal uit frustratie omdat er niets gebeurt." },
+    { "term": "Dead clicks", "uitleg": "een klik op iets wat er klikbaar uitziet maar niet reageert." },
+    { "term": "UTM-parameters", "uitleg": "labels achter een link (zoals utm_source en utm_medium) die vertellen waar een bezoeker vandaan kwam." }
+  ],
+  "uitleg": "Een vaste aanpak in Clarity:\n- **Wie:** filter onder Traffic op bron, medium of campagne (UTM), op het kanaal PaidSearch, of op Ad campaign als de advertentieaccounts gekoppeld zijn.\n- **Waar:** filter onder Path op de entry-URL van de productpagina's. Reguliere expressies mogen, bijvoorbeeld voor alles onder /matrassen/.\n- **Wat:** voeg onder Insights rage clicks, dead clicks of quick backs toe (snel terug naar de vorige pagina).\n- Bekijk daarna de click- en scrollmap met dezelfde filters, en vijf tot tien opnames.\n- Sla de combinatie op als segment, dan kun je na een aanpassing vergelijken.\n\nNoteer per probleem wat je zag, hoe vaak, en een hypothese. Daarmee schrijf je een test of een briefing voor de developer.",
+  "kernpunt": "Filter in Clarity eerst op de groep en de pagina met het probleem, en kijk pas daarna naar opnames.",
+  "toepassing": "Maak vandaag in Clarity bij één webshopklant een opgeslagen segment voor betaald zoekverkeer op productpagina's.",
+  "bron": {
+    "titel": "Filters overview - Microsoft Clarity | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/clarity/filters/clarity-filters"
+  }
+}

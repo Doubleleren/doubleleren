@@ -1,0 +1,42 @@
+{
+  "id": "20261204-sea-cmp-standaard-na-eerste-tag",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Cookiebanner (CMP) koppelen aan GTM: de volgorde van de standaardinstelling",
+  "matrix": ["sea:5.2.2"],
+  "cel": "ecom",
+  "titel": "Weigeren werkt, maar de eerste pageview ging al de deur uit",
+  "intro": "Een webshop in fietsaccessoires krijgt een nieuwe cookiebanner via GTM. In Tag Assistant zie je op de eerste pagina: eerst gaat de Google Ads-tag af met een pageview, en pas daarna verschijnt de standaardinstelling van Consent Mode, met alles op denied. Na een klik op 'Weigeren' gaan er geen tags meer af.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt deze koppeling?",
+    "opties": [
+      "Nee, want de standaardinstelling moet vóór de eerste tag staan, anders gaat die eerste pageview af zonder dat er een toestemmingsstatus bekend is.",
+      "Ja, want na 'Weigeren' gaan er geen tags meer af, en dat is het enige wat een cookiebanner hoeft te regelen om aan de regels te voldoen.",
+      "Ja, want de standaardinstelling mag op elk moment op de pagina komen, zolang die er maar staat voordat de bezoeker zelf op de banner klikt.",
+      "Nee, want de standaardinstelling hoort op granted te staan, zodat de eerste pageview gemeten wordt en een weigering die daarna terugdraait."
+    ],
+    "juist": 0
+  },
+  "kern": "De standaardstatus van Consent Mode moet er staan vóór welke meting dan ook. Hier ging de eerste tag af voordat bekend was wat mocht.",
+  "afleiders": [
+    "",
+    "**Weigeren werkt toch:** dat klopt voor alles daarna. Maar die allereerste pageview ging al af voordat er een toestemmingsstatus was.",
+    "**Mag op elk moment:** Google schrijft dat de standaard vóór elke opdracht moet staan die meetdata verstuurt. Komt hij later, dan werkt hij niet.",
+    "**Standaard op granted:** wie toestemming nodig heeft, zet de standaard op denied tot de bezoeker kiest. Granted met terugdraaien achteraf is de omgekeerde volgorde."
+  ],
+  "kort": "Vergelijk het met een slagboom bij een parkeerplaats. Die moet dicht zijn voordat de eerste auto aankomt. Gaat hij pas omlaag als er al een auto doorheen reed, dan staat die auto al binnen. Bij Consent Mode is de standaardinstelling die slagboom.",
+  "begrippen": [
+    { "term": "CMP", "uitleg": "consent management platform: de software achter de cookiebanner die keuzes van bezoekers vastlegt en doorgeeft." },
+    { "term": "Standaardinstelling (default)", "uitleg": "de toestemmingsstatus die geldt zolang de bezoeker nog niets gekozen heeft." },
+    { "term": "Tag Assistant", "uitleg": "een gratis hulpmiddel van Google waarmee je per pagina ziet welke tags afgaan en in welke volgorde." }
+  ],
+  "uitleg": "Zo hoort de volgorde:\n- **Standaard (default):** op elke pagina, vóór elke tag die meet. Bijvoorbeeld ad_storage op denied.\n- **Update:** zodra de bezoeker kiest, stuurt de CMP de nieuwe status door. Consent Mode onthoudt zelf niets: de CMP moet de keuze op volgende pagina's opnieuw doorgeven.\n- **wait_for_update:** laadt de banner asynchroon, dan geef je met deze waarde (bijvoorbeeld 500 ms) de banner tijd om de update te sturen voordat tags data versturen.\n\nIn GTM: gebruik de template van de CMP met de trigger 'Consent Initialization - All Pages'. Die gaat vóór alle andere triggers af, ook vóór 'Initialization' en 'All Pages'.\n\nControleer daarna in Tag Assistant op de eerste pagina van een nieuw bezoek of de consentregel bovenaan staat.",
+  "kernpunt": "Controleer bij elke nieuwe banner of de standaardinstelling vóór de eerste tag staat, niet alleen of 'Weigeren' werkt.",
+  "toepassing": "Open vandaag bij één klant Tag Assistant in een nieuw incognitovenster en kijk op de eerste pagina of de consent-standaard vóór de eerste Google-tag staat.",
+  "bron": {
+    "titel": "Set up consent mode on websites - Google Tag Platform",
+    "url": "https://developers.google.com/tag-platform/security/guides/consent"
+  }
+}
