@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-pmax-kanaalrapport-discover-nul",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Performance Max doorlichten met het kanaalrapport",
+  "matrix": ["sea:1.3.4"],
+  "cel": "ecom",
+  "titel": "Discover krijgt €0 van Performance Max: is er iets kapot?",
+  "intro": "Een webshop in tuinmeubelen draait Performance Max met een productfeed, beelden en een video. In het kanaalrapport van de laatste 30 dagen ziet de klant dat Search en YouTube budget krijgen, maar Discover €0. De status van Discover is 'Geschikt'. De klant schrijft: 'Discover werkt toch prima voor tuinmeubelen? Kun je dat repareren?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Er ontbreken beelden voor Discover, want zonder liggende en vierkante beelden slaat Performance Max dat kanaal stil over.",
+      "Er is niets kapot, want bij die status kiest Performance Max nu kanalen waar het meer rendement verwacht dan Discover.",
+      "Er is een fout in de campagne, want een kanaal met de status 'Geschikt' hoort altijd een deel van het budget te krijgen.",
+      "Er is te weinig budget, want Performance Max vult eerst Search en YouTube en verdeelt pas daarna over de andere kanalen."
+    ],
+    "juist": 1
+  },
+  "kern": "Met de status 'Geschikt' kan Discover advertenties tonen. Krijgt het toch niets, dan biedt Performance Max nu liever op kanalen die meer opleveren.",
+  "afleiders": [
+    "**Beelden ontbreken:** dan had het rapport de status 'Vereiste assets ontbreken' getoond. Bij 'Geschikt' zijn de nodige assets er al.",
+    "",
+    "**Altijd een deel van het budget:** 'Geschikt' betekent dat het kanaal mag meedoen, niet dat het iets moet krijgen. Er is geen vaste verdeling per kanaal.",
+    "**Te weinig budget:** er is geen vaste volgorde waarin kanalen gevuld worden. Performance Max kiest per veiling waar een euro het meest oplevert."
+  ],
+  "kort": "Vergelijk het met een inkoper op een markt met vijf kramen. Alle kramen zijn open, maar hij koopt vandaag alleen bij de twee met de beste prijs-kwaliteit. Dat de derde kraam niets verkoopt, betekent niet dat die dicht is. Het kanaalrapport laat eerst zien of een kraam open is. Pas daarna kun je zeggen of er iets mis is.",
+  "begrippen": [
+    { "term": "Kanaalrapport", "uitleg": "het rapport 'Kanaalprestaties' in Google Ads: per kanaal (Search, YouTube, Discover en meer) wat Performance Max daar uitgaf en opleverde." },
+    { "term": "Discover", "uitleg": "de feed met artikelen en video's in de Google-app en op de startpagina van Google op mobiel; Performance Max kan er advertenties tonen." },
+    { "term": "Status 'Geschikt'", "uitleg": "het kanaal heeft geen problemen en kan advertenties tonen." },
+    { "term": "Rendement", "uitleg": "wat een euro advertentie oplevert, bijvoorbeeld in aankopen of omzet." }
+  ],
+  "uitleg": "**Waar staat het rapport?** In het menu Campagnes onder Kanaalprestaties. Het werkt voor Performance Max en Demand Gen.\n\n**De vier statussen:**\n- **Niet geschikt:** het kanaal kan geen advertenties tonen.\n- **Geschikt (beperkt):** er zijn problemen die bepalen waar en wanneer advertenties verschijnen.\n- **Vereiste assets ontbreken:** voeg de assets voor dat kanaal toe.\n- **Geschikt:** geen problemen. Geen uitgaven? Dan kiest het systeem nu kanalen met meer rendement.\n\n**Handig:** segmenteer de tabel op 'Advertenties met productgegevens' om te zien waar je Shopping-advertenties verschijnen.\n\n**Sturen:** een budget per kanaal instellen kan niet. Je beïnvloedt de verdeling met assets, doelgroepsignalen, conversiemeting en zoekthema's. Wil de klant Discover echt testen, kijk dan naar een Demand Gen-campagne met een eigen budget en doel.",
+  "kernpunt": "Kijk bij een kanaal zonder uitgaven eerst naar de status; pas bij 'Niet geschikt', 'Beperkt' of 'Assets ontbreken' is er iets om te repareren.",
+  "toepassing": "Open vandaag bij één webshopklant het kanaalrapport van Performance Max en noteer per kanaal de status en het aandeel in de kosten.",
+  "bron": {
+    "titel": "About the channel performance report - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/16260130?hl=en"
+  }
+}

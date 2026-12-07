@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-merchant-center-schorsing-eerst-site",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een schorsing van Merchant Center aanpakken",
+  "matrix": ["sea:1.8.6"],
+  "cel": "leadgen",
+  "titel": "Merchant Center geschorst en de klant wil het vandaag opgelost",
+  "intro": "Een installateur van airco's krijgt vooral offerteaanvragen, maar verkoopt ook twintig airco's met montagepakket via Shopping. Vanochtend is het Merchant Center-account geschorst wegens 'Onjuiste voorstelling'. Shopping staat stil. De eigenaar belt: 'We zijn een echt bedrijf, dit is een fout van Google. Regel het vandaag.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je als eerste?",
+    "opties": [
+      "Meteen 'Ik ben het niet eens' kiezen en een review aanvragen, want een echt bedrijf valt nooit onder deze schorsing.",
+      "Een nieuw Merchant Center-account openen voor alle airco's, want dan staan ze vandaag weer online zonder schorsing.",
+      "Eerst de site nalopen op contactgegevens, prijzen en verificatie, want een review telt pas als alles klopt met de feed.",
+      "Alle producten uit de feed halen en opnieuw uploaden, want een nieuwe upload laat Google het account herbeoordelen."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij 'Onjuiste voorstelling' wil Google zien dat de winkel eerlijk en herkenbaar is. Repareer dat eerst op de site; een review zonder reparatie kost alleen kansen en tijd.",
+  "afleiders": [
+    "**Meteen 'Niet eens':** je krijgt maar één kans om het oneens te zijn. Gebruik je die zonder iets te repareren, dan is hij op en komt een wachtperiode zonder reviews dichterbij.",
+    "**Nieuw account:** een schorsing omzeilen met een nieuw account is zelf een zware overtreding. Google schorst dan ook dat account, zonder waarschuwing.",
+    "",
+    "**Opnieuw uploaden:** een schorsing geldt voor het hele account, niet voor losse producten. Een nieuwe upload verandert niets aan wat Google op de site zag."
+  ],
+  "kort": "Vergelijk het met een winkel die door de keuring is gezakt. Je kunt meteen om een herkeuring vragen, maar de keurder ziet dan dezelfde winkel. Je kunt ook onder een andere naam opnieuw opengaan, maar dan sluit hij je helemaal. Pas als de deur, het bord en de prijskaartjes kloppen, heeft een herkeuring zin.",
+  "begrippen": [
+    { "term": "Merchant Center", "uitleg": "de omgeving van Google waarin je producten aanlevert voor Shopping-advertenties en gratis productvermeldingen." },
+    { "term": "Onjuiste voorstelling", "uitleg": "een beleidsregel van Google (Misrepresentation): de winkel moet eerlijk zijn over wie hij is, wat hij verkoopt en voor welke prijs." },
+    { "term": "Review", "uitleg": "een verzoek aan Google om het account of de producten opnieuw te beoordelen." },
+    { "term": "Wachtperiode", "uitleg": "een tijd waarin de knop voor een nieuwe review grijs is. De support van Google kan die niet inkorten." }
+  ],
+  "uitleg": "**Wat Google vraagt vóór een review bij 'Onjuiste voorstelling':**\n- Rond de verificatie van de verkoper af (kijk onder 'Aandacht vereist').\n- Zorg dat contactgegevens zichtbaar zijn op de site en gelijk zijn aan Merchant Center.\n- Zorg dat prijs, beschikbaarheid en productgegevens in de feed precies gelijk zijn aan de site.\n\n**Twee knoppen, twee situaties:**\n- 'Ik heb het probleem opgelost': na reparatie.\n- 'Ik ben het niet eens': alleen als je zeker weet dat Google zich vergist. Die kans krijg je maar één keer.\n\n**Tijd:** een review duurt ongeveer 7 werkdagen, soms tot 2 weken. Na elke mislukte review kan de wachtperiode langer worden.\n\n**Let op:** een geschorst Google Ads-account dat gekoppeld is aan Merchant Center moet eerst zelf hersteld worden.",
+  "kernpunt": "Vraag bij een schorsing pas om een review als de site aantoonbaar klopt met de feed; elke mislukte poging maakt de volgende lastiger.",
+  "toepassing": "Open vandaag bij één klant met Merchant Center 'Aandacht vereist' en kijk of er een open verificatie of een waarschuwing op accountniveau staat.",
+  "bron": {
+    "titel": "Request a review of your issues - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/13585221?hl=en"
+  }
+}

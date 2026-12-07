@@ -1,0 +1,42 @@
+{
+  "id": "20261207-productfotos-als-css-achtergrond",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Afbeeldingen optimaliseren: productfoto's als img-element, niet als CSS-achtergrond",
+  "matrix": ["2.1.14"],
+  "cel": "ecom",
+  "titel": "Nieuw productsjabloon, en het verkeer uit Google Afbeeldingen zakt",
+  "intro": "Een webshop in verlichting heeft een nieuw productsjabloon met een zoomfunctie. Daarvoor staat de grote productfoto nu als achtergrond in de CSS van een blok. Sinds de livegang daalt het verkeer uit Google Afbeeldingen elke week. De developer zegt: 'De foto's staan er nog gewoon, het zijn dezelfde bestanden.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak van de daling?",
+    "opties": [
+      "De foto's moeten opnieuw worden ingediend, want Google indexeert een foto op een nieuw sjabloon pas na een nieuwe sitemap.",
+      "De zoomfunctie maakt de pagina trager, want Google Afbeeldingen toont alleen foto's van pagina's met goede Core Web Vitals.",
+      "De foto's staan nu als achtergrond in de CSS, want afbeeldingen die alleen in CSS staan, neemt Google niet op in de index.",
+      "De zoomfunctie laadt de foto's groter, want Google Afbeeldingen slaat bestanden over die op mobiel niet snel genoeg laden."
+    ],
+    "juist": 2
+  },
+  "kern": "Google indexeert geen CSS-afbeeldingen. Een productfoto die gevonden moet worden, hoort in een img-element met een src en een alt-tekst.",
+  "afleiders": [
+    "**Opnieuw indienen:** een sitemap helpt Google foto's te vinden die hij mist. Maar hier zijn de foto's niet verdwenen; ze staan alleen op een andere manier in de pagina.",
+    "**Trager door zoom:** Google laat foto's niet uit Google Afbeeldingen weg omdat een pagina wat trager is. Wat samenvalt met de daling, is de CSS-achtergrond.",
+    "",
+    "**Groter geladen:** het zijn dezelfde bestanden als vóór de livegang. Het gewicht van de foto's verklaart de daling dus niet."
+  ],
+  "kort": "Vergelijk het met een winkel. Een schilderij dat aan de muur hangt met een prijskaartje, ziet iedereen als iets wat te koop is. Hetzelfde schilderij als behang op de achtermuur ziet niemand zo: het is decoratie. Voor Google is een img-element het schilderij aan de muur en een CSS-achtergrond het behang. Daarom neemt Google achtergronden niet op in Google Afbeeldingen.",
+  "begrippen": [
+    { "term": "CSS", "uitleg": "de code die bepaalt hoe een pagina eruitziet: kleuren, maten en achtergronden." },
+    { "term": "img-element", "uitleg": "de gewone HTML-code voor een afbeelding, met in src het adres van de foto." },
+    { "term": "Alt-tekst", "uitleg": "een korte beschrijving van wat er op een afbeelding staat, voor zoekmachines en schermlezers." }
+  ],
+  "uitleg": "Google zegt het letterlijk in de richtlijnen voor Google Afbeeldingen: CSS-afbeeldingen worden niet geïndexeerd. Gewone HTML-afbeeldingen helpen crawlers juist om foto's te vinden en te verwerken.\n\nWat werkt voor een productfoto:\n- Een **img-element** met een src, ook als je srcset of picture gebruikt. Google raadt aan altijd een src als terugval te geven.\n- Een **alt-tekst** die zegt wat er op de foto staat. Volgens Google het belangrijkste extra gegeven bij een afbeelding.\n- **Korte, beschrijvende bestandsnamen**.\n\nEen zoomfunctie kan prima met een img-element: de gewone foto staat in de HTML, de grote versie laad je pas bij het inzoomen. Decoratieve beelden, zoals een achtergrondpatroon, mogen gewoon in CSS blijven.\n\nControleer het met de URL-inspectie in Search Console: staat de productfoto als img in de gerenderde HTML?",
+  "kernpunt": "Moet een foto gevonden worden in Google, zet hem dan als img-element in de HTML en niet alleen als CSS-achtergrond.",
+  "toepassing": "Open vandaag bij een webshopklant een productpagina, klik met rechts op de hoofdfoto en kies 'Inspecteren'. Kijk of je een img-element ziet of een background-image.",
+  "bron": {
+    "titel": "Google image SEO best practices | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/google-images"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-mcc-uitsluitingslijst-niet-gekoppeld",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Gedeelde uitsluitingslijsten in een managersaccount",
+  "matrix": ["sea:1.2.5"],
+  "cel": "ecom",
+  "titel": "Lijst in het MCC gemaakt, toch klikken op 'vacature'",
+  "intro": "Je bureau beheert twaalf webshops vanuit één managersaccount (MCC). Vorige week maakte je in het MCC een uitsluitingslijst met 'vacature', 'gratis' en 'zelf maken'. Je verwachtte dat het lek daarmee bij alle twaalf dicht was. Vandaag zie je in het zoektermenrapport van een webshop in keukenapparatuur nog klikken op 'vacature verkoper keukenwinkel'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "Een lijst uit het MCC werkt alleen voor zoekcampagnes, dus de klikken kwamen via de Shopping-campagne van de webshop.",
+      "Een wijziging in het MCC gaat pas na zeven dagen in, dus de klikken vielen nog binnen de wachttijd van de nieuwe lijst.",
+      "De lijst staat in de bibliotheek van elk account, maar werkt pas als je hem daar aan de campagnes van de webshop koppelt.",
+      "Een lijst uit het MCC sluit alleen exacte zoektermen uit, dus 'vacature' moet als woordgroep in elk account apart erbij."
+    ],
+    "juist": 2
+  },
+  "kern": "Een lijst die je in het MCC maakt, verschijnt in de gedeelde bibliotheek van elk klantaccount. Hij doet pas iets als je hem daar aan campagnes koppelt.",
+  "afleiders": [
+    "**Alleen zoekcampagnes:** uitsluitingslijsten kun je ook aan Shopping-campagnes koppelen. Het type campagne is hier niet het probleem.",
+    "**Zeven dagen wachten:** er is geen wachttijd. Een gekoppelde lijst werkt meteen, en latere wijzigingen gelden direct voor alle campagnes die hem gebruiken.",
+    "",
+    "**Alleen exact:** in een uitsluitingslijst kies je per woord zelf het matchtype: breed, woordgroep of exact. Dat hangt niet af van waar je de lijst maakte."
+  ],
+  "kort": "Vergelijk het met een hoofdkantoor dat een nieuwe huisregel naar alle filialen mailt. De mail komt overal aan, maar hangt nog nergens aan de muur. Pas als het filiaal hem ophangt, gaat hij gelden. Zo werkt een lijst uit het MCC: hij komt in elk account binnen, maar je moet hem nog aan de campagnes hangen.",
+  "begrippen": [
+    { "term": "Managersaccount (MCC)", "uitleg": "een overkoepelend Google Ads-account waarmee je meerdere klantaccounts vanaf één plek beheert." },
+    { "term": "Uitsluitingslijst", "uitleg": "een lijst met uitsluitingszoekwoorden die je in één keer aan meerdere campagnes koppelt." },
+    { "term": "Gedeelde bibliotheek", "uitleg": "de plek in een account met lijsten en instellingen die je in meerdere campagnes kunt gebruiken." },
+    { "term": "Zoektermenrapport", "uitleg": "het rapport met de echte zoekopdrachten waarop je advertenties verschenen." }
+  ],
+  "uitleg": "**Zo werkt een lijst uit het MCC:**\n- Je maakt en beheert hem in het MCC, onder Tools > Gedeelde bibliotheek > Uitsluitingslijsten.\n- Hij verschijnt standaard in de gedeelde bibliotheek van alle klantaccounts.\n- In elk klantaccount koppel je hem aan campagnes: kies de lijst en 'Toepassen op campagnes'.\n- Pas je de lijst later aan in het MCC, dan geldt dat voor alle campagnes die hem al gebruiken.\n\n**Grenzen:** hooguit 20 uitsluitingslijsten per account, met elk tot 5.000 zoekwoorden.\n\n**Twee alternatieven:**\n- **Uitsluitingen op accountniveau:** één lijst per account die meteen geldt voor zoek- en Shopping-verkeer, ook in Performance Max.\n- **Plaatsingsuitsluitingen vanuit het MCC** kun je wel direct op accountniveau aan klantaccounts koppelen.\n\n**Tip:** gebruik in het MCC een vaste naam, zoals 'MCC - altijd uitsluiten', zodat iedereen ziet waar hij vandaan komt.",
+  "kernpunt": "Maak je een lijst in het MCC, controleer dan in elk klantaccount of hij echt aan de campagnes hangt.",
+  "toepassing": "Open vandaag in één klantaccount de gedeelde bibliotheek, kies een uitsluitingslijst uit het MCC en kijk aan hoeveel campagnes hij gekoppeld is.",
+  "bron": {
+    "titel": "Use negative keyword lists across your accounts - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7519927?hl=en"
+  }
+}

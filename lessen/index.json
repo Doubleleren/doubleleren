@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-04T06:34:18",
+    "bijgewerkt":  "2026-12-07T05:27:48",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -1038,7 +1038,7 @@
                                       "12.1.5",
                                       "12.1.1"
                                   ],
-                       "kernpunt":  "Met een AI-samenvatting klikte men in het Pew-onderzoek bijna de helft minder op gewone resultaten (8% tegen 15%), en op de bronlinks in de samenvatting maar 1%. Stijgende vertoningen met dalende CTR is bij informatieve zoekwoorden dus te verwachten.",
+                       "kernpunt":  "Daalt de CTR van informatieve pagina\u0027s terwijl de vertoningen stijgen, kijk dan eerst of er een AI-samenvatting boven staat voordat je van een rankingprobleem spreekt.",
                        "bron":  {
                                     "titel":  "Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results",
                                     "url":  "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
@@ -1050,7 +1050,8 @@
                                  },
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-12-07"
                    },
                    {
                        "id":  "20261022-503-bij-php-onderhoud",
@@ -10410,6 +10411,373 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-agent-past-zelf-bestanden-aan",
+                       "titel":  "\u0027Aangepast in 38 bestanden\u0027, terwijl je om uitleg vroeg",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Het verschil tussen een chatassistent en een codeeragent: de agent past zelf aan",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.1",
+                                      "coderen-met-ai:3.3.1"
+                                  ],
+                       "kernpunt":  "Meldt een agent dat hij iets heeft aangepast, ga er dan van uit dat het echt in je bestanden staat, en bekijk de wijzigingen voordat je verdergaat.",
+                       "bron":  {
+                                    "titel":  "How Claude Code works | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-dienstpagina-1800-woorden",
+                       "titel":  "\u0027De top 10 heeft gemiddeld 1.800 woorden\u0027, zegt de contenttool",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Body copy: een dienstpagina beoordelen op wat de klant mist, niet op het aantal woorden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.13",
+                                      "2.1.5"
+                                  ],
+                       "kernpunt":  "Adviseert een tool een aantal woorden, zoek dan de vraag die nog niet beantwoord is en schrijf alleen dat erbij.",
+                       "bron":  {
+                                    "titel":  "Creating helpful, reliable, people-first content | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-export-punt-als-duizendtal",
+                       "titel":  "Het script telt ruim € 300 omzet, Excel ruim € 300.000",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een export laten verwerken: Nederlandse getallen goed inlezen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.1.1",
+                                      "coderen-met-ai:6.1.3"
+                                  ],
+                       "kernpunt":  "Scheelt een totaal een ronde factor, zoals duizend, kijk dan eerst hoe het script punten en komma\u0027s leest.",
+                       "bron":  {
+                                    "titel":  "pandas.read_csv | pandas documentation",
+                                    "url":  "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-morgen-verder-met-continue",
+                       "titel":  "Gisteren halverwege gestopt. Hoe ga je vanochtend verder?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een sessie van gisteren weer oppakken met claude --continue",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2"
+                                  ],
+                       "kernpunt":  "Ga je verder met dezelfde klus, start dan in dezelfde map met claude --continue. Begin je iets nieuws, start dan schoon.",
+                       "bron":  {
+                                    "titel":  "Common workflows | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/common-workflows"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261207-productfotos-als-css-achtergrond",
+                       "titel":  "Nieuw productsjabloon, en het verkeer uit Google Afbeeldingen zakt",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Afbeeldingen optimaliseren: productfoto\u0027s als img-element, niet als CSS-achtergrond",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.14"
+                                  ],
+                       "kernpunt":  "Moet een foto gevonden worden in Google, zet hem dan als img-element in de HTML en niet alleen als CSS-achtergrond.",
+                       "bron":  {
+                                    "titel":  "Google image SEO best practices | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/google-images"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-screenshot-foutmelding-meegeven",
+                       "titel":  "De klant mailt een screenshot van een foutmelding. Hoe begin je?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een eerste opdracht geven: geef mee wat je al hebt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.2.2",
+                                      "coderen-met-ai:3.1.2"
+                                  ],
+                       "kernpunt":  "Heb je al iets wat de fout laat zien, geef het Claude dan mee in plaats van het te omschrijven.",
+                       "bron":  {
+                                    "titel":  "Common workflows | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/common-workflows"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-sea-breed-zoeken-eerlijk-testen",
+                       "titel":  "Breed zoeken proberen zonder te gokken: hoe test je het eerlijk?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Matchtypes testen met een experiment",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.4.6"
+                                  ],
+                       "kernpunt":  "Wil je weten wat één wijziging doet, verander dan alleen die en laat hem tegelijk met het origineel draaien.",
+                       "bron":  {
+                                    "titel":  "Set up a custom experiment - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6261395?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-sea-klantdoel-naar-doel-roas",
+                       "titel":  "\u0027€60.000 omzet uit €12.000 budget\u0027: welk doel-ROAS stel je in?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een klantdoel vertalen naar doel-ROAS",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.3.1"
+                                  ],
+                       "kernpunt":  "Reken een klantdoel eerst om naar omzet per euro (doel-ROAS), en toets dat daarna aan de marge en aan wat de campagne al haalde.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-sea-mcc-uitsluitingslijst-niet-gekoppeld",
+                       "titel":  "Lijst in het MCC gemaakt, toch klikken op \u0027vacature\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Gedeelde uitsluitingslijsten in een managersaccount",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.2.5"
+                                  ],
+                       "kernpunt":  "Maak je een lijst in het MCC, controleer dan in elk klantaccount of hij echt aan de campagnes hangt.",
+                       "bron":  {
+                                    "titel":  "Use negative keyword lists across your accounts - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7519927?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261207-sea-merchant-center-schorsing-eerst-site",
+                       "titel":  "Merchant Center geschorst en de klant wil het vandaag opgelost",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een schorsing van Merchant Center aanpakken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.6"
+                                  ],
+                       "kernpunt":  "Vraag bij een schorsing pas om een review als de site aantoonbaar klopt met de feed; elke mislukte poging maakt de volgende lastiger.",
+                       "bron":  {
+                                    "titel":  "Request a review of your issues - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/13585221?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-sea-pmax-doelgroepsignaal-geen-grens",
+                       "titel":  "Klantenlijst als signaal, toch kopen vooral onbekenden",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Doelgroepsignalen in Performance Max",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.3.3"
+                                  ],
+                       "kernpunt":  "Beloof een klant nooit dat Performance Max alleen de mensen uit een signaal bereikt; een signaal stuurt de start, niet de grens.",
+                       "bron":  {
+                                    "titel":  "About audience signals for Performance Max campaigns - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14530785?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-sea-pmax-kanaalrapport-discover-nul",
+                       "titel":  "Discover krijgt €0 van Performance Max: is er iets kapot?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Performance Max doorlichten met het kanaalrapport",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.3.4"
+                                  ],
+                       "kernpunt":  "Kijk bij een kanaal zonder uitgaven eerst naar de status; pas bij \u0027Niet geschikt\u0027, \u0027Beperkt\u0027 of \u0027Assets ontbreken\u0027 is er iets om te repareren.",
+                       "bron":  {
+                                    "titel":  "About the channel performance report - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/16260130?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-sea-purchase-zonder-valuta-omzet-nul",
+                       "titel":  "38 cursussen verkocht, maar GA4 toont €0 omzet",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Conversiewaarde controleren in het purchase-event",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.1.5"
+                                  ],
+                       "kernpunt":  "Zie je aankopen zonder omzet, kijk dan eerst of elk event met een value ook een currency meestuurt.",
+                       "bron":  {
+                                    "titel":  "Recommended events: purchase - Google Analytics",
+                                    "url":  "https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtag#purchase"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-sea-wijzigingsgeschiedenis-roas-daling",
+                       "titel":  "ROAS zakt sinds donderdag en vier partijen werken in het account",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De wijzigingsgeschiedenis gebruiken om een afwijking te herleiden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.1.6"
+                                  ],
+                       "kernpunt":  "Zoek bij een plotselinge afwijking eerst in de wijzigingsgeschiedenis wat er in je eigen account veranderde, vóór je de markt de schuld geeft.",
+                       "bron":  {
+                                    "titel":  "Review your account history - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2454137?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261207-vertrouwensvraag-repo-freelancer",
+                       "titel":  "\u0027Vertrouw je deze map?\u0027 vraagt Claude Code bij de repo van de freelancer",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De vertrouwensvraag bij een repository van iemand anders",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.3",
+                                      "coderen-met-ai:1.2.2"
+                                  ],
+                       "kernpunt":  "Zegt Claude Code dat een map regels meebrengt, lees ze dan voordat je ja zegt. Ja betekent: deze regels gelden nu ook voor jou.",
+                       "bron":  {
+                                    "titel":  "Configure permissions | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permissions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-vestigingen-alleen-via-postcodezoeker",
+                       "titel":  "38 vestigingen in de sitemap, maar 7 in Google",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Navigatie: pagina\u0027s die je alleen via een zoekveld of formulier bereikt, missen interne links",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.2.5",
+                                      "1.2.1"
+                                  ],
+                       "kernpunt":  "Bereik je een pagina alleen via een formulier of zoekveld, geef hem dan ook een gewone link vanaf een andere pagina.",
+                       "bron":  {
+                                    "titel":  "Link best practices for Google | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-videositemap-bedrijfsfilm-elke-pagina",
+                       "titel":  "Dezelfde bedrijfsfilm bij alle 45 dienstpagina\u0027s in de videositemap",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Videositemap: welke video\u0027s horen bij een pagina, en welke niet",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.4.3"
+                                  ],
+                       "kernpunt":  "Komt dezelfde video op veel pagina\u0027s terug, zet hem dan alleen in de sitemap bij de pagina waar hij de hoofdzaak is.",
+                       "bron":  {
+                                    "titel":  "Video sitemaps | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261207-videositemap-youtube-productvideos",
+                       "titel":  "Productvideo\u0027s op YouTube: wat zet je in de videositemap?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Videositemap voor video\u0027s die op YouTube staan: player_loc in plaats van een eigen videobestand",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.4.3"
+                                  ],
+                       "kernpunt":  "Staat een video op YouTube of Vimeo, vul dan player_loc in met de embed-URL en laat content_loc weg.",
+                       "bron":  {
+                                    "titel":  "Video sitemaps | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

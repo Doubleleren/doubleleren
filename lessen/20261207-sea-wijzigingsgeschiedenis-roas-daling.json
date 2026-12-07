@@ -1,0 +1,42 @@
+{
+  "id": "20261207-sea-wijzigingsgeschiedenis-roas-daling",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De wijzigingsgeschiedenis gebruiken om een afwijking te herleiden",
+  "matrix": ["sea:1.1.6"],
+  "cel": "ecom",
+  "titel": "ROAS zakt sinds donderdag en vier partijen werken in het account",
+  "intro": "Een webshop in babyspullen ziet de ROAS van de Shopping-campagne sinds donderdag dalen van 610% naar 380%. In het account werken twee collega's van jullie bureau en een marketeer van de klant. Daarnaast past Google sommige aanbevelingen automatisch toe. Iedereen zegt: 'Ik heb niets bijzonders gedaan.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar begin je om de oorzaak te vinden?",
+    "opties": [
+      "Bij de veilinginzichten van die campagne, want een daling van ROAS komt meestal door een nieuwe concurrent in de veiling.",
+      "Bij de pagina met automatisch toegepaste aanbevelingen, want daar staat alles wat er sinds donderdag in het account veranderde.",
+      "Bij de wijzigingsgeschiedenis, gefilterd op die campagne en dag, want daar staat elke wijziging met de gebruiker of de tool.",
+      "Bij een mail aan iedereen met toegang, want alleen zij weten welke instelling ze sinds donderdag in het account aanpasten."
+    ],
+    "juist": 2
+  },
+  "kern": "De wijzigingsgeschiedenis legt elke wijziging vast, van mensen en van tools. Zo zie je wat er donderdag veranderde, ook als niemand het zich herinnert.",
+  "afleiders": [
+    "**Veilinginzichten:** een nieuwe concurrent kan, maar dat is een gok. Eerst uitsluiten wat je eigen account deed: dat is sneller en zekerder.",
+    "**Automatische aanbevelingen:** daar staan alleen wijzigingen van Google zelf. Wat de collega's of de klant deden, zie je daar niet.",
+    "",
+    "**Iedereen mailen:** mensen vergeten kleine wijzigingen, en tools en regels veranderen ook dingen. Het logboek heeft het antwoord al."
+  ],
+  "kort": "Vergelijk het met een gedeelde auto die opeens meer brandstof verbruikt. Je kunt iedereen vragen wat ze deden, maar wie weet nog dat hij de bandenspanning aanpaste? Een rittenboekje waarin alles automatisch staat, is sneller en eerlijker. De wijzigingsgeschiedenis is dat rittenboekje van je account.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "omzet gedeeld door advertentiekosten, maal 100%. 610% betekent €6,10 omzet per euro advertentie." },
+    { "term": "Wijzigingsgeschiedenis", "uitleg": "het logboek van Google Ads (change history) met elke wijziging in het account, met datum, gebruiker en tool." },
+    { "term": "Automatisch toegepaste aanbevelingen", "uitleg": "voorstellen van Google die het account zelf doorvoert, als iemand dat ooit heeft aangezet." }
+  ],
+  "uitleg": "**Filters in de wijzigingsgeschiedenis:**\n- **Campagne** en **advertentiegroep**: alleen wat daar veranderde.\n- **Type wijziging**: bijvoorbeeld budget, bod of biedstrategie.\n- **Gebruiker**: wie de wijziging deed.\n- **Tool**: waarmee het gebeurde, zoals de webinterface, Editor, een script of een automatische regel.\n- **Item gewijzigd** en **campagne-experiment**.\n\nJe ziet wijzigingen van de afgelopen 2 jaar. De meeste wijzigingen van de laatste 30 dagen kun je ongedaan maken.\n\n**Aanpak in vier stappen:**\n- Kies de dag waarop de daling begon, plus een paar dagen ervoor.\n- Filter op de campagne en kijk eerst naar bod, doel-ROAS, budget en conversie-instellingen.\n- Kijk ook in Merchant Center: prijzen en afgekeurde producten staan niet in dit logboek.\n- Vind je niets, ga dan pas naar buiten: veilinginzichten, seizoen, voorraad.",
+  "kernpunt": "Zoek bij een plotselinge afwijking eerst in de wijzigingsgeschiedenis wat er in je eigen account veranderde, vóór je de markt de schuld geeft.",
+  "toepassing": "Open vandaag bij één webshopklant de wijzigingsgeschiedenis van de laatste 7 dagen en filter op Tool: kijk welke wijzigingen niet via de webinterface gingen.",
+  "bron": {
+    "titel": "Review your account history - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2454137?hl=en"
+  }
+}

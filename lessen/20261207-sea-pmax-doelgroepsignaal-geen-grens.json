@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-pmax-doelgroepsignaal-geen-grens",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Doelgroepsignalen in Performance Max",
+  "matrix": ["sea:1.3.3"],
+  "cel": "ecom",
+  "titel": "Klantenlijst als signaal, toch kopen vooral onbekenden",
+  "intro": "Een webshop in hardloopschoenen start met Performance Max. In de assetgroep zet je als doelgroepsignaal de klantenlijst en het segment 'in de markt voor hardloopschoenen'. De eigenaar ging ervan uit dat de advertenties alleen die mensen bereiken. Na drie weken blijkt ruim de helft van de aankopen te komen van mensen die op geen van beide lijsten staan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe leg je dit uit aan de eigenaar?",
+    "opties": [
+      "De signalen gaan pas na de leerfase gelden, want in de eerste weken zoekt Performance Max bewust buiten de lijsten.",
+      "De klantenlijst is te klein, want onder de 1.000 leden zet Performance Max het signaal uit en toont het aan iedereen.",
+      "Het signaal hoort op campagneniveau, want alleen een signaal boven de assetgroepen beperkt wie de advertentie ziet.",
+      "De signalen zijn een startpunt, want Performance Max toont ook buiten de lijsten als iemand waarschijnlijk koopt."
+    ],
+    "juist": 3
+  },
+  "kern": "Een doelgroepsignaal vertelt Performance Max waar het moet beginnen zoeken, niet waar het moet stoppen. Koopt iemand buiten de lijst waarschijnlijk ook, dan krijgt die de advertentie.",
+  "afleiders": [
+    "**Pas na de leerfase:** er is geen moment waarop de signalen een grens worden. Ook na de leerfase mag Performance Max buiten de lijsten adverteren.",
+    "**Lijst te klein:** een kleine lijst geeft een zwakkere hint, maar maakt van het signaal geen grens of een uitzetknop. Het blijft een hint.",
+    "**Op campagneniveau:** signalen horen juist bij de assetgroep. Op geen enkel niveau beperken ze wie je advertentie ziet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een nieuwe verkoper die je een lijst geeft met je beste klanten. Hij begint bij die mensen, want dan leert hij snel wie er koopt. Maar komt er iemand anders binnen die duidelijk wil kopen, dan helpt hij die ook. De lijst is een tip om mee te beginnen, geen gastenlijst bij de deur.",
+  "begrippen": [
+    { "term": "Performance Max", "uitleg": "een campagnetype dat met één set teksten, beelden en producten op alle plekken van Google adverteert en zelf kiest waar." },
+    { "term": "Doelgroepsignaal", "uitleg": "een hint aan Performance Max over wie waarschijnlijk koopt, bijvoorbeeld een klantenlijst of een zelfgemaakt segment." },
+    { "term": "Assetgroep", "uitleg": "een bundel van teksten, beelden en signalen binnen Performance Max, vaak per productgroep of thema." },
+    { "term": "Klantenlijst", "uitleg": "e-mailadressen of telefoonnummers van bestaande klanten die je veilig uploadt, zodat Google ze kan herkennen." }
+  ],
+  "uitleg": "**Wat Google zegt:** signalen zijn optioneel. Ze helpen het systeem sneller te leren, maar Performance Max kan advertenties tonen aan relevante mensen buiten je signalen als die waarschijnlijk converteren.\n\n**Welke signalen helpen het meest:**\n- Eigen data: websitebezoekers, klantenlijsten, app-gebruikers, videokijkers.\n- Eigen segmenten op basis van zoekwoorden, URL's of apps.\n- Daarna pas segmenten van Google, zoals in-market en affiniteit.\n\n**Wil de klant echt sturen op wie hij bereikt?**\n- Alleen nieuwe klanten: gebruik het klantdoel voor nieuwe klanten, niet een signaal.\n- Bepaalde mensen uitsluiten: dat kan niet met een signaal.\n- Alleen bestaande klanten bereiken: dan is Performance Max het verkeerde middel; kies een campagne met echte doelgroeptargeting.\n\n**Leg het vooraf uit**, vóór de eerste rapportage. Dan wordt 'kopers buiten de lijst' een goed teken in plaats van een fout.",
+  "kernpunt": "Beloof een klant nooit dat Performance Max alleen de mensen uit een signaal bereikt; een signaal stuurt de start, niet de grens.",
+  "toepassing": "Open vandaag bij één webshopklant de doelgroepsignalen van een Performance Max-assetgroep en kijk of er eigen data in staat, zoals een klantenlijst of websitebezoekers.",
+  "bron": {
+    "titel": "About audience signals for Performance Max campaigns - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14530785?hl=en"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261207-videositemap-youtube-productvideos",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Videositemap voor video's die op YouTube staan: player_loc in plaats van een eigen videobestand",
+  "matrix": ["1.4.3"],
+  "cel": "ecom",
+  "titel": "Productvideo's op YouTube: wat zet je in de videositemap?",
+  "intro": "Een webshop in tuingereedschap heeft bij 60 producten een uitlegvideo. De video's staan op YouTube en zijn met een iframe in de productpagina ingesloten. Het team wil een videositemap maken. De developer twijfelt: 'Er staat geen videobestand op onze eigen server. Wat vullen we dan in?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke link zet je per video in de videositemap, zodat die aan de eisen van Google voldoet?",
+    "opties": [
+      "De URL van de productpagina in player_loc, want daar speelt de video af en haalt Google de speler zelf op.",
+      "De embed-URL van YouTube in player_loc, want bij een ingesloten speler vervangt die tag het videobestand.",
+      "Geen enkele, want video's die op YouTube staan, mag je niet in de videositemap van je eigen site zetten.",
+      "De kijk-URL van YouTube in loc, want dat is de pagina waar de video echt gehost wordt en afgespeeld."
+    ],
+    "juist": 1
+  },
+  "kern": "Voor een video die je met een iframe insluit, zoals van YouTube of Vimeo, geef je de embed-URL op in player_loc. Een eigen videobestand is dan niet nodig.",
+  "afleiders": [
+    "**Productpagina als speler:** logisch, want daar speelt de video. Maar Google verbiedt dat player_loc hetzelfde is als de pagina-URL in loc.",
+    "",
+    "**Mag niet van YouTube:** het klinkt alsof een video dan niet van jou is. Maar Google noemt YouTube en Vimeo juist als voorbeeld bij player_loc.",
+    "**YouTube-URL in loc:** in loc hoort de pagina op jouw eigen site waar de video staat. De pagina op YouTube is niet jouw pagina."
+  ],
+  "kort": "Denk aan een tv in een winkel die een programma van een omroep laat zien. Het bordje zegt in welke afdeling de tv staat en welk kanaal er speelt. De winkel hoeft het programma niet zelf te maken. Zo werkt een videositemap ook: loc is de afdeling (je productpagina) en player_loc is het kanaal (de speler van YouTube).",
+  "begrippen": [
+    { "term": "Iframe", "uitleg": "een venster in je pagina dat inhoud van een andere site toont, zoals een YouTube-speler." },
+    { "term": "Embed-URL", "uitleg": "het adres van de speler zelf, zoals https://www.youtube.com/embed/… Je vindt het in de src van de iframe." },
+    { "term": "player_loc", "uitleg": "de tag in de videositemap met de link naar de speler." },
+    { "term": "content_loc", "uitleg": "de tag met de link naar het videobestand zelf, bijvoorbeeld een .mp4 op je eigen server." }
+  ],
+  "uitleg": "Per video vraagt Google minimaal: thumbnail_loc, title, description, en content_loc **of** player_loc.\n\n- **content_loc** is de link naar het videobestand. Google raadt die aan als je hem hebt, omdat Google de video zo het makkelijkst ophaalt.\n- **player_loc** is de link naar de speler. Meestal is dat wat in de src van de iframe of embed staat. Voor YouTube, Vimeo en andere platforms die je met een iframe insluit, gebruik je deze tag in plaats van content_loc.\n- Geen van beide mag gelijk zijn aan de pagina-URL in loc.\n\nLet verder op:\n- Zet alleen video's in de sitemap die bij de inhoud van die pagina horen.\n- Laat titel en beschrijving in de sitemap passen bij wat er op de pagina staat.\n- De video-tags mogen in je gewone sitemap of in een aparte videositemap.",
+  "kernpunt": "Staat een video op YouTube of Vimeo, vul dan player_loc in met de embed-URL en laat content_loc weg.",
+  "toepassing": "Open vandaag bij een klant met ingesloten video's de videositemap of de instellingen van de plugin. Controleer bij drie video's dat player_loc een embed-URL is en niet de URL van de pagina zelf.",
+  "bron": {
+    "titel": "Video sitemaps | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261207-vestigingen-alleen-via-postcodezoeker",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Navigatie: pagina's die je alleen via een zoekveld of formulier bereikt, missen interne links",
+  "matrix": ["1.2.5", "1.2.1"],
+  "cel": "leadgen",
+  "titel": "38 vestigingen in de sitemap, maar 7 in Google",
+  "intro": "Een rijschoolketen heeft 38 vestigingspagina's, elk met eigen instructeurs, tarieven en lesgebied. Op de homepage vullen bezoekers hun postcode in; een script stuurt ze dan naar de dichtstbijzijnde vestiging. In het menu staat de knop 'Vind je rijschool', die naar dat postcodeveld scrolt. Alle vestigingen staan in de sitemap. Na drie maanden zijn er 7 geïndexeerd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pak je als eerste aan?",
+    "opties": [
+      "Een overzichtspagina met gewone links naar alle 38 vestigingen, want een postcodeveld is voor Google geen link om te volgen.",
+      "De sitemap opnieuw indienen met een nieuwe lastmod, want dan ziet Google dat de vestigingspagina's opnieuw bekeken moeten worden.",
+      "Alle 38 pagina's laten indexeren via de URL-inspectie, want zo'n verzoek dwingt Google om ze direct in de index op te nemen.",
+      "Per vestiging 500 woorden extra tekst schrijven, want Google indexeert dunne pagina's pas als ze genoeg unieke inhoud hebben."
+    ],
+    "juist": 0
+  },
+  "kern": "Google vindt pagina's en schat hun belang in via links. Een postcodeveld is geen link, dus de vestigingen hangen los van de rest van de site.",
+  "afleiders": [
+    "",
+    "**Sitemap opnieuw indienen:** Google kent de pagina's al uit de sitemap. Het probleem is niet het vinden, maar dat geen enkele pagina op de site ernaar linkt.",
+    "**Laten indexeren:** een verzoek is geen garantie, en er geldt een maximum aan verzoeken. Zonder links blijven de pagina's los van de site hangen.",
+    "**Meer tekst:** de pagina's hebben al eigen instructeurs, tarieven en lesgebied. Extra tekst lost niet op dat er geen links naartoe gaan."
+  ],
+  "kort": "Stel je een winkelcentrum voor waar je 38 winkels alleen bereikt door bij de ingang je postcode in te typen. Een wandelaar die door de gangen loopt, komt ze nooit tegen. Google is zo'n wandelaar: hij gaat van link naar link en typt niets in. De sitemap is een plattegrond bij de ingang. Maar winkels zonder gang ernaartoe lijken voor niemand belangrijk.",
+  "begrippen": [
+    { "term": "Interne link", "uitleg": "een link van de ene pagina op je site naar een andere pagina op dezelfde site." },
+    { "term": "Sitemap", "uitleg": "een bestand met de adressen van je pagina's, zodat Google weet welke er zijn." },
+    { "term": "URL-inspectie", "uitleg": "een tool in Search Console waarmee je één pagina controleert en Google kunt vragen hem opnieuw te bekijken." },
+    { "term": "Geïndexeerd", "uitleg": "opgenomen in de database van Google, zodat de pagina in de zoekresultaten kan verschijnen." }
+  ],
+  "uitleg": "Google gebruikt links om nieuwe pagina's te vinden en om in te schatten hoe relevant ze zijn. Volgens Google moet elke pagina die je belangrijk vindt een link hebben vanaf minstens één andere pagina op je site. Een link is voor Google een a-element met een href. Een zoekveld of postcodeformulier is dat niet.\n\nWat je doet:\n- Maak een **overzichtspagina** met alle vestigingen, bijvoorbeeld per provincie, en link die vanuit het menu of de footer.\n- Link vanaf **dienstpagina's** naar de vestigingen die die dienst geven.\n- Laat vestigingen naar **buurvestigingen** linken.\n\nDe postcodezoeker mag blijven, want voor bezoekers is hij handig. Hij vervangt alleen geen links.\n\nIndexeringsverzoeken via de URL-inspectie hebben een quotum, en Google zegt zelf dat een verzoek niet garandeert dat een pagina wordt opgenomen.",
+  "kernpunt": "Bereik je een pagina alleen via een formulier of zoekveld, geef hem dan ook een gewone link vanaf een andere pagina.",
+  "toepassing": "Crawl vandaag de site van een klant met vestigingen in Screaming Frog, vanaf de homepage. Tel of de crawler alle vestigingspagina's vindt.",
+  "bron": {
+    "titel": "Link best practices for Google | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+  }
+}

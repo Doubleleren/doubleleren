@@ -10,7 +10,6 @@
   ],
   "cel": "alle",
   "titel": "Hoeveel minder wordt er geklikt als er een AI-samenvatting staat?",
-  "volgorde": "opdracht-eerst",
   "intro": "Een klant ziet in Search Console dat de vertoningen van zijn informatieve blogs stijgen, maar de CTR daalt. Hij vraagt of dat door de AI-samenvattingen komt en wil een cijfer horen in plaats van een gevoel.",
   "opdracht": {
     "soort": "zoek-op",
@@ -18,11 +17,18 @@
     "minTekens": 120,
     "hint": "Zoek op pewresearch.org naar 'Google users are less likely to click on links when an AI summary appears'."
   },
-  "modelantwoord": "Bij zoekopdrachten met een AI-samenvatting klikten gebruikers in 8% van de bezoeken op een gewoon zoekresultaat, zonder samenvatting in 15%. Op een link in de samenvatting zelf werd maar in 1% van de bezoeken geklikt. Ook stopten mensen vaker met browsen na een pagina met samenvatting (26% tegen 16%). Beperking: het gaat om 900 Amerikaanse volwassenen in maart 2025, dus andere markt, andere periode en een gemiddelde over alle soorten zoekopdrachten. Het zegt niets over een specifieke niche of zoekwoord van de klant.",
-  "kort": "In een onderzoek van Pew klikten mensen veel minder door als Google een AI-samenvatting toonde. Op een gewoon zoekresultaat klikte dan 8%, zonder samenvatting 15%. Op links in de samenvatting zelf klikte maar 1%. Let op: het ging om 900 Amerikanen, dus het zegt niets zeker over jouw klant.",
-  "uitleg": "**Zero-click** betekent dat iemand zijn antwoord in de zoekresultaten krijgt en niet doorklikt. AI Overviews versterken dat effect.\n\nPew Research Center volgde in maart 2025 het browsegedrag van **900 Amerikaanse volwassenen** (68.879 zoekopdrachten). Ongeveer een op de vijf zoekopdrachten toonde een AI-samenvatting. De uitkomsten:\n- **8%** klikte op een gewoon resultaat als er een AI-samenvatting stond, tegen **15%** zonder\n- maar **1%** klikte op een link in de samenvatting zelf\n- na een pagina met samenvatting stopte **26%** met browsen, tegen 16% zonder\n\nWat betekent dit voor je klant?\n- **Vertoningen omhoog, CTR omlaag** is bij informatieve zoekwoorden een logisch patroon en niet per se een rankingprobleem.\n- Meet daarom niet alleen klikken, maar ook zichtbaarheid: word je geciteerd in de AI-samenvatting?\n- Kijk naar je zoekwoordmix: commerciële en transactionele zoekopdrachten raken minder klikken kwijt dan simpele vraag-antwoordzoekopdrachten.\n\nGebruik zulke cijfers als **indicatie**, niet als voorspelling: het is één onderzoek, in de VS, over alle soorten zoekopdrachten heen.",
-  "kernpunt": "Met een AI-samenvatting klikte men in het Pew-onderzoek bijna de helft minder op gewone resultaten (8% tegen 15%), en op de bronlinks in de samenvatting maar 1%. Stijgende vertoningen met dalende CTR is bij informatieve zoekwoorden dus te verwachten.",
-  "toepassing": "Filter in Search Console de informatieve zoekwoorden van een klant (bijvoorbeeld met de regex wat|hoe|waarom) en vergelijk CTR en vertoningen met dezelfde periode vorig jaar. Leg het verschil met commerciële zoekwoorden ernaast.",
+  "modelantwoord": "**De kern:** met een AI-samenvatting klikte 8% op een gewoon resultaat, zonder 15%. Op een link in de samenvatting zelf maar 1%. Beperking: het gaat om Amerikanen in maart 2025, dus het is een indicatie, geen voorspelling voor deze klant.\n\nWaarom dit telt: de daling van de CTR bij stijgende vertoningen past bij wat Pew zag. Het is dus niet per se een rankingprobleem.\n\nGoed om erbij te noemen: na een pagina met samenvatting stopten mensen ook vaker met zoeken (26% tegen 16%).\n\nVeelgemaakte fouten:\n- het cijfer brengen als 'zo gaat het bij jou ook': het is een gemiddelde over alle soorten zoekopdrachten, in een andere markt;\n- vergeten dat de 1% over links ín de samenvatting gaat, en de 8% over gewone resultaten eronder.",
+  "kort": "Vergelijk het met een etalage waarin het antwoord al op een bordje staat. Veel voorbijgangers lezen het bordje en lopen door, zonder de winkel in te gaan. Zo werkt een AI-samenvatting ook: de zoeker krijgt het antwoord al bovenaan. Je pagina wordt vaker gezien, maar minder vaak bezocht. Daarom kunnen vertoningen stijgen terwijl de CTR daalt.",
+  "begrippen": [
+    { "term": "Zero-click", "uitleg": "een zoekopdracht waarbij iemand zijn antwoord al in Google krijgt en nergens op klikt." },
+    { "term": "AI-samenvatting", "uitleg": "het AI-antwoord bovenaan de zoekresultaten van Google (AI Overview), met links naar bronnen." },
+    { "term": "CTR", "uitleg": "click-through rate: welk deel van de vertoningen een klik oplevert." }
+  ],
+  "uitleg": "Pew Research Center volgde in maart 2025 het browsegedrag van **900 Amerikaanse volwassenen**, samen 68.879 Google-zoekopdrachten. Bij 18% daarvan stond een AI-samenvatting.\n\nWat betekent dit voor je klant?\n- **Vertoningen omhoog, CTR omlaag** is bij informatieve zoekwoorden een logisch patroon, en niet per se een rankingprobleem.\n- Meet daarom niet alleen klikken, maar ook zichtbaarheid: word je als bron in de samenvatting genoemd?\n- Kijk naar de zoekwoordmix: vergelijk informatieve vragen met commerciële zoekwoorden voordat je conclusies trekt.\n\nGebruik zulke cijfers als **indicatie**. Het is één onderzoek, in de VS, over alle soorten zoekopdrachten heen.",
+  "kernpunt": "Daalt de CTR van informatieve pagina's terwijl de vertoningen stijgen, kijk dan eerst of er een AI-samenvatting boven staat voordat je van een rankingprobleem spreekt.",
+  "toepassing": "Filter vandaag in Search Console de informatieve zoekwoorden van een klant (bijvoorbeeld met de regex wat|hoe|waarom). Vergelijk hun CTR met die van de commerciële zoekwoorden.",
+  "herzien": "2026-12-07",
+  "wijziging": "Modelantwoord eenvoudiger gemaakt en uitleg in de vaste opbouw gezet.",
   "bron": {
     "titel": "Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results",
     "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"

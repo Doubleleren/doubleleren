@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-klantdoel-naar-doel-roas",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een klantdoel vertalen naar doel-ROAS",
+  "matrix": ["sea:7.3.1"],
+  "cel": "ecom",
+  "titel": "'€60.000 omzet uit €12.000 budget': welk doel-ROAS stel je in?",
+  "intro": "Een webshop in fietsaccessoires wil volgend kwartaal per maand €60.000 omzet uit Google Ads halen. Het advertentiebudget is €12.000 per maand. De gemiddelde brutomarge is 40%. De campagnes draaien op doel-ROAS en je moet een doel instellen dat past bij wat de klant vraagt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk doel-ROAS hoort bij deze afspraak?",
+    "opties": [
+      "250%, want bij een marge van 40% is dat het punt waarop de advertenties hun eigen kosten precies terugverdienen.",
+      "500%, want €60.000 omzet gedeeld door €12.000 budget is de omzet die de klant per euro advertentie verwacht.",
+      "20%, want €12.000 is een vijfde van €60.000, en Google rekent doel-ROAS uit als het aandeel kosten in de omzet.",
+      "200%, want je deelt de gewenste brutowinst van €24.000 door het budget, en Google stuurt doel-ROAS op winst."
+    ],
+    "juist": 1
+  },
+  "kern": "Doel-ROAS is omzet gedeeld door advertentiekosten, maal 100%. Wie €60.000 omzet wil uit €12.000, vraagt dus om €5 per euro: 500%.",
+  "afleiders": [
+    "**250%:** dat is de break-evengrens. Daarboven verdient de klant iets, maar het haalt niet de €60.000 die hij vraagt; daarvoor is 500% nodig.",
+    "",
+    "**20%:** dat is het kostenaandeel, de omgekeerde som. Google rekent ROAS als omzet gedeeld door kosten, niet andersom.",
+    "**200%:** Google stuurt op de conversiewaarde die je meestuurt, en dat is meestal omzet. Bieden op winst kan wel, maar dan moet je winst als waarde meesturen."
+  ],
+  "kort": "Vergelijk het met een bakker die zegt: 'Ik wil €600 verkopen en heb €120 voor folders.' Dan moet elke folder-euro €5 aan verkoop opleveren. Dat is het doel. Of er na de inkoop van meel en boter genoeg overblijft, is een tweede vraag. Die vraag stel je apart, met de marge erbij.",
+  "begrippen": [
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij je Google vertelt hoeveel omzet je per euro advertentie wilt. 500% betekent €5 omzet per €1." },
+    { "term": "Brutomarge", "uitleg": "het deel van de verkoopprijs dat overblijft na inkoop van het product." },
+    { "term": "Break-even", "uitleg": "het punt waarop de brutowinst precies de advertentiekosten dekt: geen winst, geen verlies." },
+    { "term": "Conversiewaarde", "uitleg": "de waarde die je bij een conversie meestuurt, meestal de orderwaarde." }
+  ],
+  "uitleg": "**Rekenen:** doel-ROAS = omzet ÷ advertentiekosten × 100%. Hier: 60.000 ÷ 12.000 × 100% = 500%.\n\n**Toets het aan de marge:** bij 40% marge is de break-even 1 ÷ 0,40 = 250%. Bij 500% blijft er €24.000 brutowinst over, min €12.000 advertenties: €12.000 vóór overige kosten. Bespreek met de klant of dat genoeg is.\n\n**Toets het aan het verleden:** kijk welke ROAS de campagnes de afgelopen weken haalden, zonder de laatste dagen waarin nog conversies binnenkomen. Ligt dat ver onder 500%, zeg dat dan vooraf.\n\n**Let op:** een te hoog doel beperkt het verkeer. Het budget wordt dan misschien niet uitgegeven, en dan haal je ook de omzet niet. Verander het doel stap voor stap, niet in één keer.\n\n**Leg de afspraak vast** als drie getallen: omzet, budget en doel-ROAS. Dan weet iedereen waarop je stuurt.",
+  "kernpunt": "Reken een klantdoel eerst om naar omzet per euro (doel-ROAS), en toets dat daarna aan de marge en aan wat de campagne al haalde.",
+  "toepassing": "Zoek vandaag bij één webshopklant de afgesproken omzet en het budget op, reken het bijbehorende doel-ROAS uit en vergelijk het met het doel dat nu is ingesteld.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+  }
+}

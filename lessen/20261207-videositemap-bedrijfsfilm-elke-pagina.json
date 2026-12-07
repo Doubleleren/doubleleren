@@ -1,0 +1,41 @@
+{
+  "id": "20261207-videositemap-bedrijfsfilm-elke-pagina",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Videositemap: welke video's horen bij een pagina, en welke niet",
+  "matrix": ["1.4.3"],
+  "cel": "leadgen",
+  "titel": "Dezelfde bedrijfsfilm bij alle 45 dienstpagina's in de videositemap",
+  "intro": "Een installatiebedrijf heeft 45 dienstpagina's, over onder meer warmtepompen, zonnepanelen en cv-onderhoud. Bovenaan elke pagina staat een eigen uitlegvideo. Onderaan, onder de tekst, staat op alle pagina's dezelfde bedrijfsfilm van een minuut. Een plugin zet bij elke dienstpagina beide video's in de videositemap: 90 vermeldingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je voor de videositemap?",
+    "opties": [
+      "Alles laten staan, want hoe vaker de bedrijfsfilm in de sitemap staat, hoe groter de kans dat Google hem toont.",
+      "Per dienstpagina alleen de eigen uitlegvideo laten staan, want de bedrijfsfilm is daar een bijzaak naast de tekst.",
+      "Alleen de bedrijfsfilm laten staan, want een video die op elke pagina terugkomt, ziet Google als de belangrijkste.",
+      "De hele videositemap weghalen, want twee video's bij één pagina mag niet en geeft een fout in Search Console."
+    ],
+    "juist": 1
+  },
+  "kern": "Zet in een videositemap alleen video's die bij de hoofdinhoud van die pagina horen. Een algemene film onder de tekst is daar een bijzaak.",
+  "afleiders": [
+    "**Alles laten staan:** vaker noemen lijkt meer kans te geven. Maar Google vraagt juist om video's die los staan van de hoofdtekst niet te noemen.",
+    "",
+    "**Alleen de bedrijfsfilm:** dat hij overal staat, maakt hem niet belangrijk. Op een pagina over warmtepompen gaat de uitlegvideo over het onderwerp, de film niet.",
+    "**Alles weghalen:** meer video's bij één pagina mag gewoon. Je geeft dan elke video een eigen blok bij die pagina."
+  ],
+  "kort": "Een videositemap is als de inhoudsopgave van een kookboek met filmpjes. Bij het recept voor appeltaart noem je het filmpje waarin de taart gebakken wordt. De reclamefilm van de uitgever die achter elk recept staat, noem je daar niet. Die zegt niets over appeltaart. Zo helpt de sitemap Google de juiste video bij de juiste pagina te vinden.",
+  "begrippen": [
+    { "term": "Videositemap", "uitleg": "een lijst waarmee je Google per pagina vertelt welke video's erop staan en waar ze over gaan." },
+    { "term": "Plugin", "uitleg": "een uitbreiding voor je CMS, zoals WordPress, die iets automatisch regelt, bijvoorbeeld een sitemap maken." }
+  ],
+  "uitleg": "Google geeft voor videositemaps een paar eigen regels:\n- Noem bij een pagina elke video die er echt bij hoort, elk met een eigen video:video-blok. Meer video's bij één pagina mag.\n- Noem geen video's die niet bij de inhoud van de pagina passen. Google geeft als voorbeeld een video die een kleine toevoeging is, of die los staat van de hoofdtekst.\n- Laat titel en beschrijving passen bij wat er op de pagina staat.\n\nVoor dit installatiebedrijf betekent dat: 45 vermeldingen, één uitlegvideo per dienstpagina. Heeft de bedrijfsfilm een eigen plek waar hij de hoofdzaak is, zoals een pagina 'Over ons', dan kan hij daar wel in de sitemap.\n\nEen plugin kan elke ingesloten video automatisch opnemen, ook die uit een vaste footer of zijbalk. Controleer dat nadat je hem hebt ingesteld.",
+  "kernpunt": "Komt dezelfde video op veel pagina's terug, zet hem dan alleen in de sitemap bij de pagina waar hij de hoofdzaak is.",
+  "toepassing": "Open vandaag de videositemap van een klant en zoek een video die bij veel pagina's terugkomt. Noteer bij welke pagina's hij een bijzaak is.",
+  "bron": {
+    "titel": "Video sitemaps | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps"
+  }
+}

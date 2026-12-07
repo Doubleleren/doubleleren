@@ -1,0 +1,42 @@
+{
+  "id": "20261207-morgen-verder-met-continue",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een sessie van gisteren weer oppakken met claude --continue",
+  "matrix": ["coderen-met-ai:3.2.2"],
+  "cel": "alle",
+  "titel": "Gisteren halverwege gestopt. Hoe ga je vanochtend verder?",
+  "intro": "Gisteren werkte je een uur met Claude Code aan een script dat redirects controleert. Halverwege spraken jullie af dat URL's met een vraagteken worden overgeslagen. Om vijf uur sloot je de terminal. Vanochtend open je de terminal weer in dezelfde projectmap. Je wilt verder waar je bleef.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe start je het best?",
+    "opties": [
+      "Gewoon claude typen en 'ga verder waar we gisteren waren' zeggen, want Claude onthoudt elk gesprek in dezelfde map.",
+      "Twee keer Esc drukken om terug te spoelen naar gisteren, want dat haalt een eerder gesprek met zijn afspraken terug.",
+      "Met claude --continue starten, want dat opent het laatste gesprek in deze map weer, met de afspraak van gisteren erin.",
+      "Het gesprek van gisteren opnieuw voeren, want een sessie die je afsluit, is daarna niet meer terug te halen."
+    ],
+    "juist": 2
+  },
+  "kern": "claude --continue pakt het laatste gesprek in deze map weer op. De afspraak over URL's met een vraagteken staat er dan gewoon nog in.",
+  "afleiders": [
+    "**Gewoon claude:** het voelt alsof Claude je kent. Maar een nieuwe sessie begint zonder het gesprek van gisteren. Auto memory bewaart soms een losse les, niet jullie hele gesprek.",
+    "**Twee keer Esc:** terugspoelen gaat terug binnen het gesprek dat open staat. In een nieuwe sessie is er nog niets om naar terug te gaan.",
+    "",
+    "**Opnieuw voeren:** het voelt logisch dat een gesloten venster weg is. Maar Claude Code slaat elk gesprek op je computer op. Opnieuw beginnen kost tijd, en een afspraak vergeet je snel."
+  ],
+  "kort": "Vergelijk het met een boek met een bladwijzer. Je begint niet opnieuw en je hoeft niet te raden waar je was. Je slaat het open op de bladzijde waar je stopte. Claude Code bewaart elk gesprek, en --continue is de bladwijzer.",
+  "begrippen": [
+    { "term": "Sessie", "uitleg": "één gesprek met Claude Code, van starten tot afsluiten. Een nieuwe sessie begint zonder wat er eerder gezegd is." },
+    { "term": "claude --continue", "uitleg": "start Claude Code met het laatste gesprek uit de map waarin je staat." },
+    { "term": "Auto memory", "uitleg": "losse lessen die Claude Code zelf bewaart, zoals je voorkeuren. Het is geen kopie van je gesprekken." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Claude Code slaat elk gesprek op je computer op. *claude --continue* opent het meest recente gesprek in de map waarin je staat. Is daar nog geen gesprek, dan meldt het 'No conversation found to continue'. Start dus in dezelfde projectmap als gisteren.\n\n**Een ouder gesprek?** Met *claude --resume*, of */resume* in een sessie, kies je uit een lijst.\n\n**Wanneer juist schoon beginnen?**\n- Je begint aan een andere klus.\n- Het gesprek van gisteren staat vol foutmeldingen en geprobeerde oplossingen die je niet meer nodig hebt. Dan is een nieuwe sessie met een korte samenvatting goedkoper en rustiger.\n\n**Moet een afspraak altijd gelden**, ook in nieuwe sessies? Zet hem dan in CLAUDE.md.",
+  "kernpunt": "Ga je verder met dezelfde klus, start dan in dezelfde map met claude --continue. Begin je iets nieuws, start dan schoon.",
+  "toepassing": "Ga vandaag naar een projectmap waarin je eerder met Claude Code werkte en typ claude --resume. Kijk welke gesprekken er staan en open het laatste.",
+  "bron": {
+    "titel": "Common workflows | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/common-workflows"
+  }
+}
