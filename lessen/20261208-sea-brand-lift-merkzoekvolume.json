@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-brand-lift-merkzoekvolume",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Het effect van branding meten: merkzoekvolume en Brand Lift",
+  "matrix": ["sea:6.3.2"],
+  "cel": "ecom",
+  "titel": "YouTube-campagne in november: werd het merk sterker?",
+  "intro": "Een webshop in matrassen draait in oktober en november een YouTube-campagne voor naamsbekendheid. De eigenaar wil weten of het merk er sterker van werd. Een collega stelt voor: 'We vergelijken gewoon het merkzoekvolume van september met dat van november.' Jij stelt een Brand Lift-onderzoek voor.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom geeft een Brand Lift-onderzoek hier een eerlijker antwoord?",
+    "opties": [
+      "Omdat het telt hoeveel kijkers na de video op de site kochten, en een aankoop is een hardere maat dan zoeken op de merknaam.",
+      "Omdat het de kijkduur per video meet, en wie langer kijkt, onthoudt het merk aantoonbaar beter dan wie de video snel overslaat.",
+      "Omdat het kijkers van de advertentie vergelijkt met een vergelijkbare groep zonder advertentie, en dat allebei in dezelfde weken.",
+      "Omdat het de merkzoekopdrachten corrigeert voor Black Friday, door november te vergelijken met dezelfde maand vorig jaar."
+    ],
+    "juist": 2
+  },
+  "kern": "Brand Lift legt een korte enquête voor aan mensen die je advertentie zagen en aan een controlegroep die hem niet zag. Het verschil is het effect van de campagne, los van seizoen of acties.",
+  "afleiders": [
+    "**Aankopen tellen:** Brand Lift meet geen verkopen, maar antwoorden op vragen als 'Kent u dit merk?'. Aankopen meet je met conversies.",
+    "**Kijkduur:** kijkduur zegt iets over de video, maar niet of mensen het merk daarna beter kennen. Brand Lift vraagt dat direct.",
+    "",
+    "**Vergelijken met vorig jaar:** Brand Lift kijkt niet naar zoekopdrachten van vorig jaar. Ook zo'n vergelijking blijft gevoelig voor andere veranderingen, zoals een nieuwe concurrent."
+  ],
+  "kort": "Vergelijk het met een medicijnproef. Je geeft de ene groep het middel en de andere niet, in dezelfde weken. Wat de ene groep beter doet, komt door het middel. Meet je alleen 'voor en na', dan weet je niet of de verbetering door het middel kwam of door het seizoen. Zo werkt Brand Lift: twee groepen tegelijk.",
+  "begrippen": [
+    { "term": "Brand Lift", "uitleg": "een onderzoek van Google dat met korte vragen op YouTube meet of je advertentie de bekendheid of voorkeur voor een merk verhoogt." },
+    { "term": "Controlegroep", "uitleg": "mensen die de advertentie hadden kunnen zien maar hem niet kregen, om mee te vergelijken." },
+    { "term": "Merkzoekvolume", "uitleg": "hoe vaak mensen op de naam van het merk zoeken." }
+  ],
+  "uitleg": "**Hoe Brand Lift werkt** (volgens Google):\n- Mensen zien vóór een YouTube-video een korte enquête. Een deel zag je advertentie, een deel niet.\n- Het verschil in antwoorden is de lift, bijvoorbeeld in naamsbekendheid of overweging.\n- Het werkt voor video- en Demand Gen-campagnes.\n- Je hebt een minimale besteding binnen 10 dagen nodig, en je vraagt het aan via je contactpersoon bij Google.\n- Uitkomsten zijn onder meer absolute lift, relatieve lift en kosten per 'lifted user'.\n\n**Merkzoekvolume blijft nuttig** als tweede signaal, maar vergelijk dan slim: met een regio zonder campagne, of met de trend van eerdere jaren. In november stijgt het zoeken op bijna elk merk door Black Friday en de feestdagen.\n\n**Plan vooraf:** kies één vraag die past bij het doel (bekendheid of overweging) en spreek met de klant af welke lift genoeg is.",
+  "kernpunt": "Meet het effect van branding met een vergelijkingsgroep in dezelfde periode, niet met een 'voor en na' rond een drukke maand.",
+  "toepassing": "Kijk vandaag bij één klant met video- of Demand Gen-campagnes of Brand Lift in het account beschikbaar is, en noteer welke vraag je zou willen meten.",
+  "bron": {
+    "titel": "About Brand Lift - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9049825"
+  }
+}

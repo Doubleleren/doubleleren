@@ -1,0 +1,42 @@
+{
+  "id": "20261208-claude-md-nadruk-te-breed-toegepast",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een CLAUDE.md-regel die Claude te breed toepast",
+  "matrix": ["coderen-met-ai:4.1.1", "coderen-met-ai:1.1.4"],
+  "cel": "ecom",
+  "titel": "'Rond NOOIT af!!!' en nu staat 14,2857% in het weekrapport",
+  "intro": "In de CLAUDE.md van de repository van een webshop staat: 'BELANGRIJK: rond NOOIT bedragen af!!!' Die regel schreef je voor de prijzen in de productfeed, die op ,95 moeten eindigen. In dezelfde repository maakt Claude ook het weekrapport voor de klant. Daarin staan nu bedragen als € 12.483,27 en kortingen als 14,2857%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe pas je de regel het best aan?",
+    "opties": [
+      "Er een tweede regel in hoofdletters naast zetten, 'MAAR rapporten WEL afronden', zodat de twee regels elkaar in evenwicht houden.",
+      "De regel gewoon en precies opschrijven: feedprijzen niet afronden, rapporten op hele euro's, zodat Claude weet waar hij geldt.",
+      "De regel uit CLAUDE.md halen en hem elke sessie in de chat typen, zodat Claude hem alleen ziet als je met de feed bezig bent.",
+      "Er een deny-regel in de instellingen van maken, zodat Claude Code het afronden van bedragen voortaan technisch blokkeert."
+    ],
+    "juist": 1
+  },
+  "kern": "Huidige modellen volgen een gewone, precieze zin goed. Nadruk met hoofdletters en uitroeptekens laat Claude een regel juist breder toepassen dan je bedoelde.",
+  "afleiders": [
+    "**Tegenregel in hoofdletters:** zo bestrijd je nadruk met nog meer nadruk. Twee regels die elkaar tegenspreken maken het onduidelijker. Claude moet dan zelf raden welke voorgaat.",
+    "",
+    "**Elke sessie in de chat:** dan hangt het ervan af of jij het niet vergeet. Bij het samenvatten van een lange sessie kan zo'n afspraak uit de chat ook wegvallen.",
+    "**Deny-regel:** die blokkeert acties, zoals een bestand lezen of een commando uitvoeren. Afronden is geen actie maar een manier van rekenen. Dat kan een deny-regel niet tegenhouden."
+  ],
+  "kort": "Vergelijk het met een briefje op de koelkast: 'NOOIT SUIKER!!!'. Het was bedoeld voor de thee van opa. Maar wie het leest, durft nu ook geen taart meer te bakken. Een duidelijk briefje zegt waar het om gaat: 'Opa drinkt thee zonder suiker.' Hoe harder je schreeuwt, hoe meer mensen het op alles betrekken.",
+  "begrippen": [
+    { "term": "CLAUDE.md", "uitleg": "een bestand in je project met vaste afspraken, dat Claude Code aan het begin van elke sessie leest." },
+    { "term": "Deny-regel", "uitleg": "een instelling die Claude Code een bepaalde actie verbiedt, zoals een bestand lezen of een commando uitvoeren." },
+    { "term": "Samenvatten", "uitleg": "Claude Code vat een lange sessie samen om ruimte te maken. Details uit de chat kunnen daarbij wegvallen." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** oudere modellen hadden soms IMPORTANT of hoofdletters nodig. Huidige modellen volgen een gewoon geschreven regel. Veel nadruk zorgt er vooral voor dat Claude de regel te vaak toepast.\n\n**Een goede regel:**\n- zegt waar hij geldt: 'In feed/: prijzen nooit afronden, ze eindigen op ,95';\n- zegt wat er elders moet: 'In rapporten: bedragen op hele euro's, percentages op één decimaal';\n- staat onder een kopje bij het onderdeel waar hij over gaat.\n\n**Wordt een regel toch genegeerd?** Dan helpt nadruk meestal niet. Ofwel is de CLAUDE.md te lang geworden en raakt de regel zoek. Ofwel moet de regel altijd gelden, zonder uitzondering. Dan hoort hij in een hook of een deny-regel, als dat bij die regel kan.\n\nMet /doctor prompt-audit laat je instructies zoeken die voor oudere modellen geschreven zijn of elkaar tegenspreken.",
+  "kernpunt": "Schrijf een CLAUDE.md-regel gewoon en precies, met waar hij geldt. Hoofdletters en uitroeptekens maken een regel breder, niet sterker.",
+  "toepassing": "Open vandaag de CLAUDE.md van een project en zoek een regel met hoofdletters, IMPORTANT of uitroeptekens. Herschrijf hem als gewone zin die zegt waar hij geldt.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-offline-import-klik-te-oud",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Offline conversies importeren: de termijn na de klik",
+  "matrix": ["sea:5.1.7"],
+  "cel": "ecom",
+  "titel": "Order betaald na vier maanden: 'This click is too old'",
+  "intro": "Een zakelijke webshop in kantoorinrichting krijgt grote orders via de knop 'Offerte op maat'. Het CRM bewaart bij elke aanvraag de GCLID. Een order wordt meestal drie tot vijf maanden na de klik betaald. Je uploadt 'order betaald' als offline conversie, maar Google Ads weigert de meeste regels met de melding 'This click is too old'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste oplossing?",
+    "opties": [
+      "Het klikvenster van de importactie op 180 dagen zetten, want dan bewaart Google de GCLID langer voor de upload van de order.",
+      "Overstappen op enhanced conversions for leads, want die koppelen op e-mailadres en hebben daardoor geen termijn na de klik.",
+      "Elke dag uploaden in plaats van wekelijks, want dan komt elke betaalde order binnen de bewaartermijn van de GCLID binnen.",
+      "Een eerdere stap zoals 'offerte geaccepteerd' importeren, want die valt meestal nog binnen 90 dagen na de klik op de advertentie."
+    ],
+    "juist": 3
+  },
+  "kern": "Google bewaart een GCLID 90 dagen. Gebeurt de conversie later, dan importeer je een eerdere stap in het verkoopproces die wel binnen die termijn valt.",
+  "afleiders": [
+    "**180 dagen:** zo lang kan het venster niet. Het maximum is 90 dagen, en de GCLID wordt ook niet langer bewaard.",
+    "**Enhanced conversions for leads:** ook die hebben een termijn, en die is korter: uploads met klantgegevens kunnen tot 63 dagen terug.",
+    "**Vaker uploaden:** dat helpt als je te laat uploadt. Hier gebeurt de betaling zelf pas na drie tot vijf maanden, dus elke upload is te laat.",
+    ""
+  ],
+  "kort": "Vergelijk het met een parkeerbon die na 90 dagen vervalt. Betaal je pas na vier maanden, dan neemt de automaat de bon niet meer aan. De oplossing is niet sneller naar de automaat lopen, maar een moment kiezen dat eerder valt. Zo werkt offline importeren: je meet de stap die nog binnen de termijn ligt.",
+  "begrippen": [
+    { "term": "GCLID", "uitleg": "een unieke code die Google aan elke advertentieklik hangt. Het CRM bewaart hem, zodat je een latere order aan de klik kunt koppelen." },
+    { "term": "Offline conversie", "uitleg": "een resultaat dat buiten de website gebeurt, zoals een betaalde order in het CRM, en dat je achteraf naar Google Ads stuurt." },
+    { "term": "Enhanced conversions for leads", "uitleg": "de nieuwere manier van offline importeren, waarbij je versleutelde klantgegevens zoals een e-mailadres meestuurt." }
+  ],
+  "uitleg": "**Termijnen** (FAQ van Google):\n- Een conversie met GCLID kun je uploaden tot 90 dagen na de klik.\n- Met klantgegevens voor enhanced conversions tot 63 dagen.\n- Een conversie kan niet vóór de klik liggen. Krijg je die melding, controleer dan de tijdzone.\n- Er moet een importactie ('Import from clicks') bestaan op het moment van de klik.\n- Wacht na het aanmaken van een nieuwe actie 4 tot 6 uur voor de eerste upload.\n\n**Bij lange verkooptrajecten:**\n- Importeer de stap die binnen de termijn valt, zoals 'offerte geaccepteerd'.\n- Geef die stap een waarde die past bij de gemiddelde orderwaarde maal de kans op betaling.\n- Upload vaak, bijvoorbeeld dagelijks, zodat Smart Bidding snel leert.\n- Houd 'order betaald' bij in je eigen rapportage, ook al kan Google Ads hem niet meer koppelen.",
+  "kernpunt": "Ligt de echte verkoop meer dan 90 dagen na de klik, importeer dan de laatste stap die er nog binnen valt.",
+  "toepassing": "Vraag vandaag bij één klant met offerteorders na hoeveel dagen een offerte meestal geaccepteerd en betaald wordt, en zet dat naast de grens van 90 dagen.",
+  "bron": {
+    "titel": "Offline conversion imports FAQs - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10029210?hl=en"
+  }
+}

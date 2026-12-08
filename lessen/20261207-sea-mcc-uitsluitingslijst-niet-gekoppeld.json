@@ -14,7 +14,7 @@
     "opties": [
       "Een lijst uit het MCC werkt alleen voor zoekcampagnes, dus de klikken kwamen via de Shopping-campagne van de webshop.",
       "Een wijziging in het MCC gaat pas na zeven dagen in, dus de klikken vielen nog binnen de wachttijd van de nieuwe lijst.",
-      "De lijst staat in de bibliotheek van elk account, maar werkt pas als je hem daar aan de campagnes van de webshop koppelt.",
+      "Een lijst uit het MCC komt alleen in de bibliotheek van elk account, dus hij moet daar nog aan de campagnes gekoppeld worden.",
       "Een lijst uit het MCC sluit alleen exacte zoektermen uit, dus 'vacature' moet als woordgroep in elk account apart erbij."
     ],
     "juist": 2
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Use negative keyword lists across your accounts - Google Ads Help",
     "url": "https://support.google.com/google-ads/answer/7519927?hl=en"
-  }
+  },
+  "herzien": "2026-12-08",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

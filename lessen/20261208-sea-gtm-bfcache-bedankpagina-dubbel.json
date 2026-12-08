@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-gtm-bfcache-bedankpagina-dubbel",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Tag Manager telt paginaweergaven uit de back/forward cache van de browser",
+  "matrix": ["sea:9.2.2", "sea:5.1.1"],
+  "cel": "alle",
+  "titel": "Meer conversies sinds november, maar de klant telt er niet meer",
+  "intro": "Een klant meet conversies in GA4 met een key event op de paginaweergave van /bedankt. Dat key event is geïmporteerd in Google Ads. Sinds half november ziet hij meer paginaweergaven per sessie en iets meer conversies. Het eigen systeem van de klant telt evenveel als in oktober. Aan de site en de tags is niets veranderd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke verklaring?",
+    "opties": [
+      "De Google-tag is in november een Tag Manager-container geworden, dus elke paginaweergave wordt nu door twee tags apart geteld.",
+      "Tag Manager telt nu ook pagina's die terugkomen uit de terug-cache van de browser, dus terugkeren naar /bedankt kan opnieuw tellen.",
+      "Enhanced conversions vullen sinds november gemiste conversies aan, dus GA4 krijgt extra paginaweergaven van die bezoekers erbij.",
+      "Chrome laadt de bedankpagina nu vooraf op de achtergrond, dus GA4 telt hem al voordat iemand het formulier echt verstuurt."
+    ],
+    "juist": 1
+  },
+  "kern": "Sinds de release van 9 november 2026 registreren meettags een paginaweergave als een pagina terugkomt uit de back/forward cache. Wie terugbladert naar /bedankt, kan dus een tweede key event opleveren.",
+  "afleiders": [
+    "**Google-tag wordt container:** die wijziging bestaat, maar Google schrijft er uitdrukkelijk bij dat het gedrag op de pagina niet verandert. Er komt geen tweede telling bij.",
+    "",
+    "**Enhanced conversions:** die koppelen versleutelde klantgegevens aan conversies in Google Ads. Ze maken geen paginaweergaven aan in GA4.",
+    "**Vooraf laden:** een bedankpagina komt pas na het versturen van een formulier. Die kan de browser niet van tevoren klaarzetten."
+  ],
+  "kort": "Denk aan een kassa die een klant telt bij elke keer dat hij door de deur loopt. Loopt hij even terug naar binnen omdat hij zijn sjaal vergat, dan telt de kassa hem twee keer. Zo werkt het nu met de terug-knop: de browser haalt de bedankpagina uit zijn geheugen, en de meting ziet dat als een nieuwe weergave. Meet je een conversie op een paginaweergave, dan telt die mee.",
+  "begrippen": [
+    { "term": "Back/forward cache (bfcache)", "uitleg": "het geheugen van de browser dat een pagina in één keer terugzet als je op terug of vooruit klikt, zonder hem opnieuw te laden." },
+    { "term": "Key event", "uitleg": "een gebeurtenis die je in GA4 als belangrijk markeert, zoals een aanvraag of aankoop. Je kunt hem als conversie in Google Ads importeren." },
+    { "term": "Paginaweergave bij geschiedeniswijziging", "uitleg": "een instelling waarmee een meettag ook een weergave telt als de URL verandert zonder dat de pagina opnieuw laadt." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de release notes van Tag Manager (9 november 2026) registreren meettags die luisteren naar 'page view on history change' voortaan ook een weergave als een pagina uit de bfcache komt. Google noemt geen einddatum voor de uitrol en zegt niet of de tags van Google Ads zelf meetellen.\n\n**Wie raakt het vooral:**\n- Conversies op basis van een paginaweergave van een bedank- of bevestigingspagina.\n- Rapporten met paginaweergaven per sessie: die stijgen zonder ander gedrag.\n- Sites die al een eigen pageshow-event sturen: die kunnen nu dubbel tellen.\n\n**Wat je doet:**\n- Meet conversies liever met een event bij het versturen van het formulier of de bestelling, niet met een paginaweergave.\n- Zet de telmethode van een lead-conversie in Google Ads op 'Eén'.\n- Zet een notitie op november 2026 in rapporten en dashboards.",
+  "kernpunt": "Stijgen conversies op een bedankpagina zonder dat de klant meer verkoopt of aanvragen krijgt, kijk dan eerst of de meting ook teruggebladerde pagina's telt.",
+  "toepassing": "Open vandaag bij één klant de conversieacties in Google Ads en kijk welke op een paginaweergave van een bedankpagina draaien, en met welke telmethode.",
+  "bron": {
+    "titel": "Tag Manager release notes - Tag Manager Help",
+    "url": "https://support.google.com/tagmanager/answer/4620708"
+  }
+}

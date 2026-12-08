@@ -1,0 +1,44 @@
+{
+  "id": "20261208-mapnaam-met-spaties-aanhalingstekens",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "In de terminal naar een map met spaties in de naam gaan",
+  "matrix": ["coderen-met-ai:2.1.1", "coderen-met-ai:2.1.2"],
+  "cel": "leadgen",
+  "titel": "'Leads export 2026' bestaat echt, maar cd vindt hem niet",
+  "intro": "Je collega zette de aanvragenexports van een installatiebedrijf in de map 'Leads export 2026', in je map Documents. Je opent PowerShell en typt: cd Documents\\Leads export 2026. Je krijgt een rode melding: 'A positional parameter cannot be found that accepts argument export'. In de Verkenner zie je de map gewoon staan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de snelste oplossing?",
+    "opties": [
+      "Claude Code alvast starten en vragen de map zelf te zoeken, want Claude kan door alle mappen op je computer bladeren.",
+      "Het pad tussen aanhalingstekens zetten, want PowerShell leest elke spatie anders als het begin van een nieuw onderdeel.",
+      "PowerShell als administrator openen, want de melding betekent dat je nog geen rechten hebt om die map te mogen openen.",
+      "Alle backslashes in het pad vervangen door gewone slashes, want PowerShell herkent een pad met backslashes niet goed."
+    ],
+    "juist": 1,
+    "hint": "Kijk welk woord PowerShell in de melding noemt."
+  },
+  "kern": "Voor PowerShell begint na een spatie iets nieuws. Met aanhalingstekens eromheen leest het de hele mapnaam als één geheel: cd \"Documents\\Leads export 2026\".",
+  "afleiders": [
+    "**Claude laten zoeken:** dat voelt handig. Maar dan start Claude in de verkeerde map en zoekt het door veel meer dan dit project. Start liever meteen op de goede plek.",
+    "",
+    "**Administrator:** een rode melding lijkt op 'geen toegang'. Maar dan zou er iets over rechten of toegang staan. Hier noemt PowerShell het losse woord 'export': het pad is in stukken geknipt.",
+    "**Slashes:** PowerShell kan met beide soorten slashes overweg. De spaties blijven staan, dus het pad wordt nog steeds in drie stukken geknipt."
+  ],
+  "kort": "Vergelijk het met iemand die een boodschappenlijstje voorleest dat met spaties is geschreven. 'Leads export 2026' hoort hij als drie losse boodschappen. Zet je de naam tussen aanhalingstekens, dan hoort hij één ding. PowerShell knipt een commando op dezelfde manier op bij elke spatie. Het eerste stuk ziet het als de map, de rest als extra onderdelen waar cd niets mee kan.",
+  "begrippen": [
+    { "term": "PowerShell", "uitleg": "het venster op Windows waarin je de computer opdrachten geeft door ze te typen." },
+    { "term": "cd", "uitleg": "het commando om naar een andere map te gaan. Met cd .. ga je een map terug." },
+    { "term": "Pad", "uitleg": "het adres van een map of bestand op je computer, zoals Documents\\Leads export 2026." },
+    { "term": "Administrator", "uitleg": "een account met extra rechten op de computer. Nodig om programma's voor iedereen te installeren, niet om een map te openen." }
+  ],
+  "uitleg": "**Wat Microsoft zegt:** bevat een argument spaties, zoals een pad, dan moet je het tussen aanhalingstekens zetten. Enkele en dubbele aanhalingstekens werken allebei.\n\n**Sneller dan typen:**\n- typ cd Doc en druk op Tab: PowerShell vult de mapnaam aan en zet er bij spaties zelf aanhalingstekens omheen;\n- druk nog eens op Tab om door de mappen te bladeren die met dezelfde letters beginnen.\n\n**Op een Mac** werkt het net zo: aanhalingstekens om het pad, of een backslash vóór elke spatie.\n\n**Voortaan:** geef mappen voor scripts en exports een naam zonder spaties, zoals leads-export-2026. Dan gaat het ook goed als jij of Claude die naam later in een commando of script gebruikt.\n\n**Daarna:** controleer met ls dat de exports er staan en start pas dan claude.",
+  "kernpunt": "Staat er een spatie in een map- of bestandsnaam, zet het pad dan tussen aanhalingstekens, of laat Tab het voor je aanvullen.",
+  "toepassing": "Open vandaag PowerShell, typ cd en de eerste letters van een map met een spatie, en druk op Tab. Kijk hoe PowerShell de aanhalingstekens zelf toevoegt.",
+  "bron": {
+    "titel": "about_Quoting_Rules - PowerShell | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261208-shopify-redirect-oude-pagina-bestaat-nog",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Shopify: hoe URL-doorverwijzingen werken bij een gewone pagina",
+  "matrix": ["5.1.6"],
+  "cel": "leadgen",
+  "titel": "Redirect ingesteld in Shopify, toch opent de oude offertepagina",
+  "intro": "Een installatiebedrijf verkoopt niets online, maar draait zijn site wel op Shopify. Aanvragen komen binnen via de pagina /pages/offerte. Er is nu een nieuwe, betere pagina: /pages/offerte-aanvragen. Je collega zette in Shopify onder URL-doorverwijzingen een redirect van /pages/offerte naar de nieuwe pagina. Toch opent de oude URL nog steeds de oude pagina.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom werkt de doorverwijzing niet, en wat doe je?",
+    "opties": [
+      "Shopify stuurt pas door als de redirect ook in robots.txt.liquid staat, dus voeg daar een regel toe voor de oude offertepagina.",
+      "Doorverwijzingen worden pas actief na een nieuwe crawl van Google, dus wacht een paar dagen en vraag indexering aan voor de oude URL.",
+      "Een redirect werkt in Shopify alleen tussen producten en collecties, dus zet de offertepagina eerst om naar een product.",
+      "De oude pagina bestaat nog, en Shopify stuurt alleen door vanaf een URL die niets meer laadt, dus verwijder eerst de oude pagina."
+    ],
+    "juist": 3
+  },
+  "kern": "Een URL-doorverwijzing in Shopify werkt alleen vanaf een adres dat kapot is. Zolang de oude pagina nog bestaat, toont Shopify gewoon die pagina.",
+  "afleiders": [
+    "**Regel in robots.txt.liquid:** dat bestand vertelt zoekmachines welke URL's ze niet mogen crawlen. Het stuurt geen bezoekers door, dus de oude pagina blijft gewoon openen.",
+    "**Wachten op Google:** een doorverwijzing is een instelling op je eigen site. Die werkt meteen voor iedereen, ook zonder Google. Hier werkt hij voor niemand.",
+    "**Alleen producten en collecties:** je kunt in Shopify ook doorverwijzen vanaf een gewone pagina. Een dienst als product neerzetten maakt de site alleen onduidelijker.",
+    ""
+  ],
+  "kort": "Vergelijk het met een bordje 'Wij zijn verhuisd' op een winkeldeur. Dat bordje hang je pas op als de oude winkel leeg is. Zolang die nog open is, lopen mensen gewoon naar binnen en zien ze het bordje niet. Shopify doet hetzelfde: eerst kijkt het of de pagina nog bestaat. Pas als er niets meer staat, volgt het de doorverwijzing.",
+  "begrippen": [
+    { "term": "URL-doorverwijzing", "uitleg": "een instelling die bezoekers en zoekmachines van een oud webadres automatisch naar een nieuw adres stuurt (een redirect)." },
+    { "term": "Handle", "uitleg": "het laatste deel van een Shopify-adres dat je zelf kiest, zoals 'offerte' in /pages/offerte." },
+    { "term": "robots.txt.liquid", "uitleg": "het bestand in een Shopify-thema waarmee je de regels voor crawlers aanpast." }
+  ],
+  "uitleg": "**Hoe Shopify adressen opbouwt**\nShopify kent vaste soorten inhoud, elk met een eigen vast deel in de URL: producten (/products/), collecties (/collections/), blogs (/blogs/) en gewone pagina's (/pages/). Bij een leadgen-site staan dienst-, contact- en offertepagina's meestal onder Online Store → Pages. Alleen de handle na /pages/ kun je zelf kiezen.\n\n**Doorverwijzen in Shopify**\n- Onder URL-doorverwijzingen stuur je verkeer van een oud adres naar een nieuw adres. Volgens Shopify werkt dat alleen vanaf een kapotte URL: laadt het oude adres nog een pagina, dan gebeurt er niets.\n- Wijzig je de handle van een pagina, dan biedt Shopify een vinkje 'Create a URL redirect' aan. Laat dat aan staan, dan maakt Shopify de doorverwijzing zelf.\n\n**Hier**\nVerwijder de oude offertepagina. Test daarna /pages/offerte in een privévenster. Pas ook de links in het menu en de footer aan, zodat ze direct naar de nieuwe pagina gaan.",
+  "kernpunt": "Werkt een redirect in Shopify niet, kijk dan eerst of de oude pagina nog bestaat.",
+  "toepassing": "Open vandaag bij een Shopify-klant de lijst met URL-doorverwijzingen. Test drie oude adressen in een privévenster en noteer welke nog een pagina tonen in plaats van door te sturen.",
+  "bron": {
+    "titel": "Shopify Help Center: URL redirects",
+    "url": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+  }
+}

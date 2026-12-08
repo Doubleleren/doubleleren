@@ -1,0 +1,42 @@
+{
+  "id": "20261208-een-wijziging-uit-gecombineerde-commit-terug",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat een commit is en waarom je per wijziging commit",
+  "matrix": ["coderen-met-ai:2.2.1", "coderen-met-ai:3.1.1"],
+  "cel": "ecom",
+  "titel": "Drie wijzigingen in één commit, en de klant wil er één terug",
+  "intro": "Vanochtend liet je Claude Code drie dingen aanpassen in het feedscript van een webshop: de verzendkosten, een nieuwe kolom voor de levertijd en kortere producttitels. Alles staat in feed.py, in één commit met het bericht 'Feedscript bijgewerkt'. Die staat al op GitHub. Nu wil de klant de oude titels terug. Verzendkosten en levertijd moeten blijven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is nu de veiligste aanpak?",
+    "opties": [
+      "Git revert op die ene commit draaien, want dat maakt een nieuwe commit die precies de ingekorte titels weer ongedaan maakt.",
+      "Claude alleen de titelwijziging laten terugdraaien in een nieuwe commit, want revert neemt alle drie de wijzigingen mee.",
+      "Met git reset --hard terug naar de vorige commit gaan, want dan verdwijnt alleen de laatste wijziging uit de geschiedenis.",
+      "Het feedscript van gisteren van GitHub downloaden en over het huidige zetten, want daarin staan de oude titels nog gewoon."
+    ],
+    "juist": 1
+  },
+  "kern": "Git draait een commit altijd in zijn geheel terug. Zitten er drie wijzigingen in, dan maak je de ene ongedaan in een nieuwe commit en laat je de rest staan.",
+  "afleiders": [
+    "**Git revert:** dat is wel het commando om een commit terug te draaien. Maar het draait de hele commit terug. Verzendkosten en levertijd verdwijnen dus ook.",
+    "",
+    "**Git reset --hard:** dat klinkt als 'één stap terug'. Maar de laatste commit bevat alle drie de wijzigingen, en die gooi je dan allemaal weg. Omdat de commit al op GitHub staat, herschrijf je ook gedeelde geschiedenis.",
+    "**Oud bestand terugzetten:** daarin staan inderdaad de oude titels. Maar ook de oude verzendkosten, zonder de kolom voor de levertijd. Je gooit dus twee goede wijzigingen weg."
+  ],
+  "kort": "Vergelijk een commit met een pakketje dat je op de post doet. Doe je drie cadeaus in één doos, dan kan de ontvanger alleen de hele doos terugsturen. Wil hij één cadeau ruilen, dan moet iemand de doos openmaken en uitzoeken wat eruit moet. Drie losse pakketjes had dat bespaard.",
+  "begrippen": [
+    { "term": "Commit", "uitleg": "een opgeslagen wijziging in een repository, met een korte beschrijving erbij. Je kunt altijd terug naar een eerdere commit." },
+    { "term": "Git revert", "uitleg": "een commando dat een nieuwe commit maakt die een eerdere commit ongedaan maakt. De geschiedenis blijft staan." },
+    { "term": "Git reset --hard", "uitleg": "een commando dat je terugzet naar een eerdere commit en alles daarna weggooit, ook wijzigingen die je nog niet had opgeslagen." }
+  ],
+  "uitleg": "**Wat Git zegt:** git revert maakt nieuwe commits die het effect van eerdere commits terugdraaien. Het werkt per commit, niet per regel. git reset en git restore kunnen wijzigingen die je nog niet hebt gecommit weggooien. Wees daar voorzichtig mee.\n\n**De aanpak nu:** vraag Claude om alleen de titels terug te zetten zoals ze vóór die commit waren. Laat het de diff tonen voordat het commit. Daarin mogen alleen titelregels veranderen.\n\n**Voortaan:**\n- één wijziging, één commit, met een bericht over wat en waarom;\n- zeg het Claude in je opdracht: 'maak per onderdeel een aparte commit';\n- of commit zelf na elk onderdeel dat werkt.\n\nZo kan een losse wijziging later met één git revert terug, zonder handwerk.",
+  "kernpunt": "Doe één wijziging per commit. Dan kun je elke wijziging los terugdraaien, zonder de rest mee te nemen.",
+  "toepassing": "Vraag Claude vandaag bij je volgende klus met meerdere onderdelen: 'Maak na elk onderdeel een aparte commit met een duidelijk bericht.' Bekijk daarna de geschiedenis.",
+  "bron": {
+    "titel": "git-revert Documentation | Git",
+    "url": "https://git-scm.com/docs/git-revert"
+  }
+}

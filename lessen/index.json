@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-07T05:27:48",
+    "bijgewerkt":  "2026-12-08T05:29:20",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -10595,7 +10595,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-08"
                    },
                    {
                        "id":  "20261207-sea-merchant-center-schorsing-eerst-site",
@@ -10773,6 +10773,417 @@
                        "bron":  {
                                     "titel":  "Video sitemaps | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-claude-md-nadruk-te-breed-toegepast",
+                       "titel":  "\u0027Rond NOOIT af!!!\u0027 en nu staat 14,2857% in het weekrapport",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een CLAUDE.md-regel die Claude te breed toepast",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.1.1",
+                                      "coderen-met-ai:1.1.4"
+                                  ],
+                       "kernpunt":  "Schrijf een CLAUDE.md-regel gewoon en precies, met waar hij geldt. Hoofdletters en uitroeptekens maken een regel breder, niet sterker.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-crawlreacties-404-of-5xx",
+                       "titel":  "Een kwart 404 in de Crawlstatistieken: daar eerst mee aan de slag?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Crawlstatistieken in Search Console: crawlreacties lezen (404 of 5xx)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.5.4",
+                                      "1.1.1"
+                                  ],
+                       "kernpunt":  "Lees in de Crawlstatistieken eerst de slechte reacties, zoals 5xx. Een 404 op een bewust verwijderde pagina mag.",
+                       "bron":  {
+                                    "titel":  "Search Console Help: Crawl Stats report",
+                                    "url":  "https://support.google.com/webmasters/answer/9679690?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-een-wijziging-uit-gecombineerde-commit-terug",
+                       "titel":  "Drie wijzigingen in één commit, en de klant wil er één terug",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wat een commit is en waarom je per wijziging commit",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.1",
+                                      "coderen-met-ai:3.1.1"
+                                  ],
+                       "kernpunt":  "Doe één wijziging per commit. Dan kun je elke wijziging los terugdraaien, zonder de rest mee te nemen.",
+                       "bron":  {
+                                    "titel":  "git-revert Documentation | Git",
+                                    "url":  "https://git-scm.com/docs/git-revert"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-letselschade-ervaring-of-deskundigheid",
+                       "titel":  "Ervaringsverhalen in plaats van de jurist: sterker voor E-E-A-T?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "E-E-A-T bij YMYL: wanneer telt ervaring en wanneer deskundigheid?",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "11.1.3"
+                                  ],
+                       "kernpunt":  "Vraag bij YMYL-content eerst welk soort kennis de lezer nodig heeft: deskundigheid voor feiten en bedragen, ervaring voor hoe iets verloopt.",
+                       "bron":  {
+                                    "titel":  "Google Search Central Blog: Our latest update to the quality rater guidelines: E-A-T gets an extra E for Experience",
+                                    "url":  "https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-mapnaam-met-spaties-aanhalingstekens",
+                       "titel":  "\u0027Leads export 2026\u0027 bestaat echt, maar cd vindt hem niet",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "In de terminal naar een map met spaties in de naam gaan",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.1.1",
+                                      "coderen-met-ai:2.1.2"
+                                  ],
+                       "kernpunt":  "Staat er een spatie in een map- of bestandsnaam, zet het pad dan tussen aanhalingstekens, of laat Tab het voor je aanvullen.",
+                       "bron":  {
+                                    "titel":  "about_Quoting_Rules - PowerShell | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-m-dot-ontbrekende-producten-naar-homepage",
+                       "titel":  "4.000 producten ontbreken op m-dot en zakken weg uit Google",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Aparte mobiele site (m-dot): ontbrekende pagina\u0027s doorsturen naar de mobiele homepage",
+                       "type":  "herhaling",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "8.2.2"
+                                  ],
+                       "kernpunt":  "Stuurt een mobiele site pagina\u0027s door die op desktop wel bestaan, dan raakt Google die pagina\u0027s kwijt. Geef elke pagina een gelijkwaardige mobiele versie.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Mobile site and mobile-first indexing best practices",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+                                },
+                       "video":  {
+                                     "titel":  "Mobile-First Indexing",
+                                     "kanaal":  "Google Search Central",
+                                     "url":  "https://www.youtube.com/watch?v=TTUzxHdx2jY"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-projectfotos-css-achtergrond-google-afbeeldingen",
+                       "titel":  "40 projectfoto\u0027s, en geen enkele in Google Afbeeldingen",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "HTML: afbeeldingen als img-element of als CSS-achtergrond (vindbaarheid in Google Afbeeldingen)",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.3.2"
+                                  ],
+                       "kernpunt":  "Moet een foto gevonden worden, zet hem dan als img met alt-tekst in de HTML. Een CSS-achtergrond is alleen voor decoratie.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: Google image SEO best practices",
+                                    "url":  "https://developers.google.com/search/docs/appearance/google-images"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-pull-request-wijzigingen-vragen",
+                       "titel":  "In de pull request van je collega tellen chataanvragen dubbel",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een pull request reviewen en een fout terugmelden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.3.2",
+                                      "coderen-met-ai:3.3.1"
+                                  ],
+                       "kernpunt":  "Zie je een fout in een pull request, wijs dan de regel aan en kies Request changes. Goedkeuren doe je pas als het klopt.",
+                       "bron":  {
+                                    "titel":  "Reviewing proposed changes in a pull request | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-python-gtin-voorloopnullen",
+                       "titel":  "2.700 producten zonder match na het koppelen op GTIN",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Python (pandas): productcodes als tekst inlezen zodat voorloopnullen blijven staan",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.3.5"
+                                  ],
+                       "kernpunt":  "Lees codes die met een nul kunnen beginnen altijd als tekst in. Achteraf omzetten haalt de nul niet terug.",
+                       "bron":  {
+                                    "titel":  "pandas documentation: pandas.read_csv",
+                                    "url":  "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-ads-api-testtoegang-cloud-project",
+                       "titel":  "De tool werkt op het testaccount, maar niet bij de webshops",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De Google Ads API gebruiken: toegangsniveaus per Cloud-project",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.3.3"
+                                  ],
+                       "kernpunt":  "Weigert de API echte accounts terwijl testaccounts werken, kijk dan eerst naar het toegangsniveau van het Cloud-project.",
+                       "bron":  {
+                                    "titel":  "API access levels - Google Ads API",
+                                    "url":  "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-afbeeldingsassets-logo-nieuw-account",
+                       "titel":  "Vier tuinfoto\u0027s met logo, en de klant wil ze morgen live",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Afbeeldingsassets in zoekcampagnes: voorwaarden voor account en beeld",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.5.2"
+                                  ],
+                       "kernpunt":  "Brief afbeeldingen voor zoekadvertenties als pure foto\u0027s, en controleer eerst of het account er al voor in aanmerking komt.",
+                       "bron":  {
+                                    "titel":  "About image assets - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9566341"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-sea-betaald-organisch-advertentie-stoppen",
+                       "titel":  "\u0027We staan toch al bovenaan\u0027: stop je de advertentie dan?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het samenspel tussen SEA en SEO: advertenties naast een organische toppositie",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:7.4.3"
+                                  ],
+                       "kernpunt":  "Beslis over advertenties naast een organische toppositie pas op het totaal van betaald en organisch, na een nulmeting en een test.",
+                       "bron":  {
+                                    "titel":  "About the paid and organic report - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/3097241"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-sea-brand-lift-merkzoekvolume",
+                       "titel":  "YouTube-campagne in november: werd het merk sterker?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het effect van branding meten: merkzoekvolume en Brand Lift",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.3.2"
+                                  ],
+                       "kernpunt":  "Meet het effect van branding met een vergelijkingsgroep in dezelfde periode, niet met een \u0027voor en na\u0027 rond een drukke maand.",
+                       "bron":  {
+                                    "titel":  "About Brand Lift - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9049825"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-chatgpt-contexthints-geen-zoekwoorden",
+                       "titel":  "\u0027Dus we verschijnen precies als iemand die zin typt?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Contexthints in ChatGPT Ads: sturing, geen exacte targeting",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.1.4"
+                                  ],
+                       "kernpunt":  "Behandel contexthints als een richting voor het systeem, niet als een zoekwoordenlijst, en beoordeel ze op de resultaten per advertentiegroep.",
+                       "bron":  {
+                                    "titel":  "Ads in ChatGPT: The Basics - OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-conversievenster-lange-aankoop",
+                       "titel":  "De bank wordt pas na acht weken gekocht, Google Ads ziet het niet",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Attributiemodellen en conversievensters kiezen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.3.3"
+                                  ],
+                       "kernpunt":  "Hoort een lange beslistijd bij het product, zet dan eerst het klikvenster goed; een ander attributiemodel verlengt de termijn niet.",
+                       "bron":  {
+                                    "titel":  "About conversion windows - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/3123169"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-gtm-bfcache-bedankpagina-dubbel",
+                       "titel":  "Meer conversies sinds november, maar de klant telt er niet meer",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Tag Manager telt paginaweergaven uit de back/forward cache van de browser",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.2",
+                                      "sea:5.1.1"
+                                  ],
+                       "kernpunt":  "Stijgen conversies op een bedankpagina zonder dat de klant meer verkoopt of aanvragen krijgt, kijk dan eerst of de meting ook teruggebladerde pagina\u0027s telt.",
+                       "bron":  {
+                                    "titel":  "Tag Manager release notes - Tag Manager Help",
+                                    "url":  "https://support.google.com/tagmanager/answer/4620708"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261208-sea-offline-import-klik-te-oud",
+                       "titel":  "Order betaald na vier maanden: \u0027This click is too old\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Offline conversies importeren: de termijn na de klik",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.7"
+                                  ],
+                       "kernpunt":  "Ligt de echte verkoop meer dan 90 dagen na de klik, importeer dan de laatste stap die er nog binnen valt.",
+                       "bron":  {
+                                    "titel":  "Offline conversion imports FAQs - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10029210?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-sea-veilinginzichten-concurrent-prijs",
+                       "titel":  "Nieuwe concurrent in de veiling: \u0027Moeten wij nu omlaag met de prijs?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Veilinginzichten gebruiken in je advies over het aanbod",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.1.2"
+                                  ],
+                       "kernpunt":  "Gebruik veilinginzichten om te zien wie er in je veilingen meedoet; de reden waarom hij wint zoek je daarna op zijn site.",
+                       "bron":  {
+                                    "titel":  "About the auction insights report - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2579754"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261208-shopify-redirect-oude-pagina-bestaat-nog",
+                       "titel":  "Redirect ingesteld in Shopify, toch opent de oude offertepagina",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Shopify: hoe URL-doorverwijzingen werken bij een gewone pagina",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.1.6"
+                                  ],
+                       "kernpunt":  "Werkt een redirect in Shopify niet, kijk dan eerst of de oude pagina nog bestaat.",
+                       "bron":  {
+                                    "titel":  "Shopify Help Center: URL redirects",
+                                    "url":  "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261208-twee-sessies-zelfde-map-worktree",
+                       "titel":  "Twee sessies, één feedscript: na een uur draait niets meer",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Twee Claude-sessies tegelijk laten werken zonder dat ze botsen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.2",
+                                      "coderen-met-ai:3.1.1"
+                                  ],
+                       "kernpunt":  "Wil je twee klussen tegelijk laten doen, geef dan elke sessie een eigen worktree. Eén map is voor één sessie.",
+                       "bron":  {
+                                    "titel":  "Run parallel sessions with worktrees | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/worktrees"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

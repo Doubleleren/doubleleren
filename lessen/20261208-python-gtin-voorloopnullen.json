@@ -1,0 +1,43 @@
+{
+  "id": "20261208-python-gtin-voorloopnullen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Python (pandas): productcodes als tekst inlezen zodat voorloopnullen blijven staan",
+  "matrix": ["5.3.5"],
+  "cel": "ecom",
+  "titel": "2.700 producten zonder match na het koppelen op GTIN",
+  "intro": "Je wilt in Python zien welke producten met voorraad nog geen klikken krijgen. De productfeed haal je op als JSON; daarin is de GTIN tekst. De voorraad komt uit een CSV-export van het kassasysteem, die je inleest met pandas.read_csv. Je koppelt op GTIN. Van de 9.000 producten vinden er 2.700 geen match. Een voorbeeld: in de feed staat 08712345678906, in de koppeling 8712345678906.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste oplossing?",
+    "opties": [
+      "De GTIN-kolom van de CSV na het inlezen omzetten met astype(str), zodat beide kolommen tekst zijn en het koppelen lukt.",
+      "De CSV inlezen met dtype={'gtin': str}, zodat pandas de codes als tekst laat staan en de voorloopnullen bewaard blijven.",
+      "De CSV eerst in Excel openen en opslaan als .xlsx, zodat pandas de codes overneemt zoals ze in het werkblad staan.",
+      "Koppelen met how='outer' in plaats van een inner join, zodat de 2.700 producten zonder match ook in het resultaat staan."
+    ],
+    "juist": 1
+  },
+  "kern": "pandas leest een kolom met alleen cijfers als getal, en een getal heeft geen voorloopnul. Vertel bij het inlezen dat de GTIN tekst is.",
+  "afleiders": [
+    "**Achteraf astype(str):** dit lijkt het probleem op te lossen, want daarna zijn beide kolommen tekst. Maar de nul is bij het inlezen al weggevallen. Je maakt van 8712345678906 alleen de tekst '8712345678906'.",
+    "",
+    "**Via Excel opslaan:** Excel ziet zo'n code ook als getal en haalt de nul er net zo goed af. Het probleem verhuist dan alleen naar een ander programma.",
+    "**Outer join:** daarmee blijven de 2.700 producten in het resultaat, maar ze zijn nog steeds niet gekoppeld. Je ziet er alleen lege kolommen naast."
+  ],
+  "kort": "Vergelijk het met een telefoonnummer dat je als bedrag in een kassa intikt. Van 0612345678 maakt de kassa 612.345.678, want een bedrag begint nooit met een nul. Daarna kun je de nul niet meer terugtoveren. pandas doet hetzelfde met een kolom vol cijfers. Zeg je vooraf dat het tekst is, dan blijft de code heel.",
+  "begrippen": [
+    { "term": "GTIN", "uitleg": "het wereldwijde productnummer onder de streepjescode, ook bekend als EAN. Het kan met een of meer nullen beginnen." },
+    { "term": "pandas", "uitleg": "een veelgebruikte Python-bibliotheek om tabellen, zoals CSV-bestanden, in te lezen, te koppelen en te bewerken." },
+    { "term": "dtype", "uitleg": "het soort gegevens van een kolom in pandas, bijvoorbeeld getal of tekst." },
+    { "term": "Join", "uitleg": "twee tabellen koppelen op een gemeenschappelijke kolom, zoals een productcode." }
+  ],
+  "uitleg": "**Wat er gebeurt**\nread_csv raadt per kolom het type. Staan er alleen cijfers in, dan wordt het een getal en vallen voorloopnullen weg. In de JSON is de GTIN al tekst, dus die houdt de nul. Gevolg: '08712345678906' en 8712345678906 zijn voor pandas twee verschillende waarden.\n\n**De oplossing**\n- Lees de kolom als tekst: pd.read_csv('voorraad.csv', dtype={'gtin': str}). De documentatie van pandas raadt str of object aan om het type niet te laten raden.\n- Doe hetzelfde bij andere codes: postcodes, artikelnummers, telefoonnummers.\n- Controleer na het koppelen altijd hoeveel rijen een match hebben, bijvoorbeeld met merge(..., indicator=True).\n\n**Al verloren nullen herstellen?**\nAlleen als je zeker weet hoe lang elke code hoort te zijn, bijvoorbeeld met zfill(14) voor GTIN-14. Bij een mix van GTIN-8, -12, -13 en -14 werkt dat niet. Opnieuw inlezen als tekst is dan veiliger.",
+  "kernpunt": "Lees codes die met een nul kunnen beginnen altijd als tekst in. Achteraf omzetten haalt de nul niet terug.",
+  "toepassing": "Open vandaag een script of notebook waarin je exports koppelt. Zoek elke read_csv met een kolom met codes en zet er dtype={'kolom': str} bij.",
+  "bron": {
+    "titel": "pandas documentation: pandas.read_csv",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+  }
+}

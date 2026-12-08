@@ -1,0 +1,43 @@
+{
+  "id": "20261208-sea-ads-api-testtoegang-cloud-project",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De Google Ads API gebruiken: toegangsniveaus per Cloud-project",
+  "matrix": ["sea:4.3.3"],
+  "cel": "ecom",
+  "titel": "De tool werkt op het testaccount, maar niet bij de webshops",
+  "intro": "Een developer bouwt voor je bureau een tool die elke nacht de Shopping-resultaten van dertig webshops ophaalt. Hij zette de Google Ads API aan in een nieuw Google Cloud-project. Op een testaccount werkt alles. Bij de echte klantaccounts weigert de API elk verzoek.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "Er ontbreekt een developer token uit het MCC, dus je moet in het API-centrum van het managersaccount eerst een token aanvragen.",
+      "Het project heeft alleen testtoegang, dus je moet in de Cloud Console een hoger toegangsniveau aanvragen voor de echte accounts.",
+      "De API werkt maar op één account per keer, dus voor dertig webshops moet je dertig aparte Cloud-projecten laten aanmaken.",
+      "Shopping-cijfers zitten niet in de API, dus de tool moet die resultaten via een script uit Google Ads naar een spreadsheet halen."
+    ],
+    "juist": 1
+  },
+  "kern": "Wie de Google Ads API aanzet, krijgt eerst alleen toegang tot testaccounts. Voor echte klantaccounts vraag je een hoger niveau aan, per Google Cloud-project.",
+  "afleiders": [
+    "**Developer token:** dat was de oude route. Google heeft developer tokens op 9 september 2026 afgeschaft; de toegang loopt nu per Cloud-project.",
+    "",
+    "**Eén account per keer:** één project met de juiste toegang kan meerdere klantaccounts bevragen, bijvoorbeeld via een managersaccount.",
+    "**Geen Shopping in de API:** de API levert ook prestaties van Shopping en Performance Max. Een script is een andere route, geen noodzaak."
+  ],
+  "kort": "Vergelijk het met een nieuw toegangspasje op kantoor. Op de eerste dag opent het alleen de oefenruimte. Voor de echte vergaderzalen vraag je een hoger niveau aan bij de beveiliging. Zo werkt de API: eerst een zandbak, en pas na een aanvraag de echte accounts.",
+  "begrippen": [
+    { "term": "Google Ads API", "uitleg": "een koppeling waarmee software zelf gegevens uit Google Ads kan ophalen en wijzigingen kan doorvoeren, zonder de website." },
+    { "term": "Google Cloud-project", "uitleg": "de plek bij Google Cloud waar een developer instelt welke API's een tool mag gebruiken." },
+    { "term": "Testaccount", "uitleg": "een Google Ads-account zonder echte advertenties of kosten, om software veilig mee te testen." },
+    { "term": "Operatie", "uitleg": "één verzoek of wijziging via de API. Per dag mag een project er een beperkt aantal doen." }
+  ],
+  "uitleg": "**Toegangsniveaus per Cloud-project:**\n- **Test:** alleen testaccounts, 15.000 operaties per dag. Dit krijg je als je de API aanzet.\n- **Explorer:** ook echte accounts, maar 2.880 operaties per dag en een paar beperkte functies, zoals accounts aanmaken en gebruikersbeheer.\n- **Basic:** 15.000 operaties per dag op test- en echte accounts. Vereist eerst een merkverificatie van het project.\n- **Standard:** onbeperkt aantal operaties, na een handmatige controle door Google.\n\n**Aanvragen** doe je op de overzichtspagina van de Google Ads API in de Cloud Console. Een stap hoger kan pas vanaf het niveau eronder.\n\n**Voor dertig webshops** is Explorer vaak al genoeg om elke nacht cijfers op te halen. Wil de tool ook veel wijzigingen doen, plan dan Basic.",
+  "kernpunt": "Weigert de API echte accounts terwijl testaccounts werken, kijk dan eerst naar het toegangsniveau van het Cloud-project.",
+  "toepassing": "Vraag vandaag aan wie bij jullie met de Google Ads API werkt welk toegangsniveau jullie Cloud-project heeft, en of dat past bij het aantal accounts.",
+  "bron": {
+    "titel": "API access levels - Google Ads API",
+    "url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-conversievenster-lange-aankoop",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Attributiemodellen en conversievensters kiezen",
+  "matrix": ["sea:5.3.3"],
+  "cel": "ecom",
+  "titel": "De bank wordt pas na acht weken gekocht, Google Ads ziet het niet",
+  "intro": "Een webshop in maatwerk-banken verkoopt vooral na lang vergelijken. Uit de bestelgegevens blijkt dat veel kopers pas zes tot tien weken na hun enige klik op een advertentie bestellen. Tussendoor klikken ze niet meer op een advertentie. De aankoopactie in Google Ads staat nog op de standaardinstellingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing zorgt ervoor dat Google Ads die aankopen voortaan meetelt?",
+    "opties": [
+      "Het klikvenster van de aankoopactie op 90 dagen zetten, want het staat standaard op 30 dagen en telt latere aankopen niet mee.",
+      "Het attributiemodel op laatste klik zetten, want dan krijgt de laatste klik voor de aankoop het krediet, hoe oud die klik ook is.",
+      "Het view-through-venster op 30 dagen zetten, want dan tellen ook kopers mee die de advertentie eerder zagen en later bestelden.",
+      "Het attributiemodel op eerste klik zetten, want dat model geeft juist het krediet aan de vroege klik waarmee deze kopers begonnen."
+    ],
+    "juist": 0
+  },
+  "kern": "Het conversievenster bepaalt hoe lang na een klik een aankoop nog meetelt. Standaard is dat 30 dagen; voor zoekcampagnes kun je kiezen voor 60 of 90 dagen.",
+  "afleiders": [
+    "",
+    "**Laatste klik:** een attributiemodel verdeelt het krediet over klikken binnen het venster. Valt de aankoop buiten het venster, dan is er niets te verdelen.",
+    "**View-through-venster:** dat gaat over mensen die een advertentie zagen zonder te klikken. Deze kopers klikten wel; hun probleem is de termijn na de klik.",
+    "**Eerste klik:** dat model ondersteunt Google niet meer. Bovendien lost een ander model het venster niet op."
+  ],
+  "kort": "Vergelijk het met een bonnetje met een ruiltermijn van 30 dagen. Kom je na acht weken terug, dan telt het bonnetje niet meer, hoe je het ook bekijkt. Wil je dat het wel telt, dan moet de termijn langer. Zo werkt het conversievenster: het attributiemodel kiest welke klik krediet krijgt, maar alleen binnen de termijn.",
+  "begrippen": [
+    { "term": "Conversievenster", "uitleg": "het aantal dagen na een klik waarin een aankoop nog aan die klik wordt toegerekend." },
+    { "term": "Attributiemodel", "uitleg": "de regel die bepaalt hoe het krediet voor een aankoop over de klikken ervoor wordt verdeeld." },
+    { "term": "View-through-conversie", "uitleg": "een aankoop van iemand die je advertentie zag maar er niet op klikte." }
+  ],
+  "uitleg": "**Vensters in Google Ads:**\n- Klikvenster: standaard 30 dagen. Voor Search en Display kies je 1 tot 30, 60 of 90 dagen.\n- Engaged-view (video): standaard 3 dagen.\n- View-through: standaard 1 dag.\n\n**Modellen:** Google Ads biedt nog twee modellen: datagedreven (de standaard) en laatste klik. Eerste klik, lineair, tijdsverval en positiegebaseerd worden niet meer ondersteund.\n\n**Niet met terugwerkende kracht:** een nieuw venster of model geldt alleen voor conversies vanaf de wijziging. Oudere aankopen buiten het venster worden niet alsnog geteld.\n\n**Gevolg voor het bieden:** met een langer venster ziet Smart Bidding meer aankopen, maar ze komen later binnen. Recente dagen lijken daardoor eerst zwakker. Beoordeel resultaten dus niet op de laatste paar dagen.",
+  "kernpunt": "Hoort een lange beslistijd bij het product, zet dan eerst het klikvenster goed; een ander attributiemodel verlengt de termijn niet.",
+  "toepassing": "Open vandaag bij één webshop met dure producten de instellingen van de aankoopactie en kijk welk klikvenster er staat.",
+  "bron": {
+    "titel": "About conversion windows - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/3123169"
+  }
+}
