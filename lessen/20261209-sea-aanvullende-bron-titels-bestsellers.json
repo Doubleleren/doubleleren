@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-aanvullende-bron-titels-bestsellers",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Feedoptimalisaties uitvoeren met een aanvullende bron in Merchant Center",
+  "matrix": ["sea:1.8.8"],
+  "cel": "ecom",
+  "titel": "Betere titels voor 30 pannen, maar de developer kan pas in februari",
+  "intro": "Een webshop in kookgerei heeft producttitels als 'Pan 28 cm'. Merk, materiaal en geschikt voor inductie ontbreken. De titels komen uit het CMS, en de developer heeft pas in februari tijd. Je wilt nu voor de 30 bestverkopende pannen betere titels proberen, zonder de webshop zelf aan te passen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe pas je de titels van die 30 producten het beste aan?",
+    "opties": [
+      "Een tweede primaire bron met de 30 pannen en hun nieuwe titels uploaden, zodat Merchant Center die nieuwere versie van elk product gebruikt.",
+      "De koppen in de assetgroep van Performance Max herschrijven, zodat de Shopping-advertenties van die pannen de nieuwe tekst als titel tonen.",
+      "Een Google Sheet met alleen de kolommen id en title als aanvullende bron aan de primaire bron koppelen, zodat alleen die titels wijzigen.",
+      "De nieuwe titels in een Google Sheet zonder id-kolom zetten, zodat Merchant Center ze op productnaam aan de juiste pannen koppelt."
+    ],
+    "juist": 2
+  },
+  "kern": "Een aanvullende bron overschrijft per product alleen de velden die erin staan. De webshop en de rest van de feed blijven zoals ze zijn.",
+  "afleiders": [
+    "**Tweede primaire bron:** een primaire bron voegt producten toe of haalt ze weg. Hij is niet bedoeld om velden uit een andere bron te overschrijven, dus je beheert dezelfde pannen dan op twee plekken.",
+    "**Koppen in Performance Max:** Shopping-advertenties tonen de titel uit Merchant Center. Koppen uit een assetgroep vervangen die producttitel niet.",
+    "",
+    "**Sheet zonder id:** een aanvullende bron koppelt elke regel via het id aan een product. Matchen op de titel die je juist wilt vervangen, kan niet."
+  ],
+  "kort": "Vergelijk het met een geeltje op een document. Het document zelf, de feed uit de webshop, blijft hetzelfde. Op het geeltje staat alleen wat anders moet, met het paginanummer erbij. Merchant Center leest het document en plakt de geeltjes erop. Haal je het geeltje weg, dan staat de oude tekst er weer.",
+  "begrippen": [
+    { "term": "Primaire bron", "uitleg": "de hoofdfeed in Merchant Center. Alleen een primaire bron kan producten toevoegen of verwijderen." },
+    { "term": "Aanvullende bron", "uitleg": "een extra bron (bestand of Google Sheet) die velden van bestaande producten aanvult of overschrijft. Hij voegt zelf geen producten toe." },
+    { "term": "id", "uitleg": "het unieke nummer van een product in de feed. Daarmee weet Merchant Center bij welk product een regel hoort." }
+  ],
+  "uitleg": "**Zo zet je het op:**\n- Ga in Merchant Center naar Instellingen > Gegevensbronnen (Data sources), tabblad Aanvullende bronnen.\n- Kies Aanvullende productgegevens toevoegen, en daarna een bestand of Google Sheets.\n- Zet in de sheet alleen id en de kolommen die je wilt overschrijven, hier title.\n- Koppel de bron aan de primaire bron. Het id en het feedlabel moeten precies gelijk zijn aan die van de primaire bron.\n\n**Daarna:**\n- Controleer bij een paar producten of de nieuwe titel echt wordt gebruikt.\n- Houd een groep vergelijkbare pannen ongewijzigd. Zo zie je of een verschil door de titel komt en niet door de week.\n- Leg de nieuwe titels ook vast voor de developer, zodat de winnaars in februari in het CMS komen en de sheet weg kan.",
+  "kernpunt": "Wil je feedvelden snel aanpassen zonder de webshop aan te raken, gebruik dan een aanvullende bron met het id en alleen de velden die je wijzigt.",
+  "toepassing": "Open vandaag bij één webshopklant in Merchant Center de gegevensbronnen en kijk of er al aanvullende bronnen zijn, en welke velden ze overschrijven.",
+  "bron": {
+    "titel": "Create a product data source - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/14990942?hl=en"
+  }
+}

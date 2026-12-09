@@ -1,0 +1,43 @@
+{
+  "id": "20261209-accept-edits-mv-geplande-run",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code 2.1.340: acceptEdits vraagt nu om akkoord vóór elke mv",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:3.2.4"],
+  "cel": "alle",
+  "titel": "Sinds gisteren stopt het nachtscript bij het verplaatsen van de export",
+  "intro": "Elke nacht draait bij een collega een geplande taak met claude -p en --permission-mode acceptEdits. Claude schoont de nieuwe Search Console-export op, schrijft rapport.csv en verplaatst de export met mv naar de map archief. Sinds de update van Claude Code van gisteren staat de export er 's ochtends nog. In de uitvoer staat dat mv niet is toegestaan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan zodat de taak weer helemaal doorloopt?",
+    "opties": [
+      "Overstappen op bypassPermissions, zodat Claude in deze nachtelijke run niets meer hoeft te vragen of te laten weigeren.",
+      "In de opdracht zetten dat Claude mv zonder vragen mag gebruiken, zodat hij weet dat het verplaatsen is toegestaan.",
+      "Een allow-regel Bash(mv *) aan de run meegeven, zodat alleen dit verplaatsen vooraf is goedgekeurd naast acceptEdits.",
+      "De run op Manual zetten, zodat Claude bij het verplaatsen eerst om akkoord vraagt in plaats van het te weigeren."
+    ],
+    "juist": 2
+  },
+  "kern": "Sinds versie 2.1.340 vraagt acceptEdits om akkoord vóór elke mv. Zonder venster kan niemand dat geven, dus geef je die ene toestemming vooraf mee.",
+  "afleiders": [
+    "**bypassPermissions:** dan stopt er niets meer, dat klopt. Maar dan mag Claude ook alles wat je niet bedoelde. Volgens de documentatie hoort die stand alleen in een afgeschermde wegwerpomgeving.",
+    "**Toestemming in de opdracht:** dat voelt als een duidelijke afspraak. Maar wat zonder vragen mag, regelt Claude Code zelf, niet het model. Een zin in de prompt verandert dat niet.",
+    "",
+    "**Manual:** vragen klinkt beter dan weigeren. Maar in een run met -p is er niemand om te antwoorden, dus wordt de vraag toch geweigerd. In Manual vraagt Claude bovendien ook bij het schrijven van rapport.csv."
+  ],
+  "kort": "Vergelijk het met een sleutelkastje op je werk. Vroeger zat de sleutel van het archief aan dezelfde bos als die van je kantoor. Nu hangt hij apart, en moet je erom vragen. 's Nachts is er niemand om hem te geven. Dus leg je vooraf precies die ene sleutel klaar, niet de hele bos.",
+  "begrippen": [
+    { "term": "acceptEdits", "uitleg": "een stand waarin Claude bestanden in je projectmap mag aanmaken en aanpassen zonder per keer te vragen." },
+    { "term": "mv", "uitleg": "het terminalcommando om een bestand te verplaatsen of een andere naam te geven." },
+    { "term": "Allow-regel", "uitleg": "een vaste regel in je instellingen of in het commando die een bepaalde actie vooraf goedkeurt, zodat Claude Code er niet om vraagt." },
+    { "term": "claude -p", "uitleg": "Claude Code laten werken zonder venster, bijvoorbeeld in een script of geplande taak waar niemand bij is." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.340 (8 december 2026) vraagt de stand accept edits nu om akkoord vóór elke mv. Runs zonder venster, op de achtergrond of op een schema hebben in die stand een allow-regel nodig, zoals Bash(mv *). De pagina over permissiestanden noemt mv nog bij de commando's die acceptEdits zonder vragen toestaat. De changelog is nieuwer.\n\n**Zo geef je de regel mee:**\n- in het commando: --allowedTools \"Bash(mv *)\";\n- of vast in .claude/settings.json van het project, onder permissions en dan allow.\n\n**Geef niet meer dan nodig.** Alleen mv toestaan is iets anders dan alle terminalcommando's toestaan.\n\n**Controleer je geplande taken:** zoek in je scripts naar mv. Laat het script ook nakijken of de export echt verplaatst is, en geef een melding als dat niet zo is.",
+  "kernpunt": "Na een update van Claude Code: kijk in de changelog naar wijzigingen in permissies, en controleer of je geplande taken nog doorlopen.",
+  "toepassing": "Zoek vandaag in je scripts en geplande taken met claude -p naar mv. Gebruikt een run acceptEdits, voeg dan --allowedTools \"Bash(mv *)\" toe en draai hem één keer met de hand.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-pmax-uitsluiting-niet-op-youtube",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Uitsluitingszoekwoorden in Performance Max: waar ze wel en niet werken",
+  "matrix": ["sea:1.1.2"],
+  "cel": "ecom",
+  "titel": "'Reparatie' uitgesloten: zijn we nu ook weg bij reparatievideo's?",
+  "intro": "Een webshop in telefoons verkoopt alleen nieuwe toestellen. In het zoektermenrapport van Performance Max zie je veel zoekopdrachten met 'reparatie'. Een collega zet 'reparatie' als uitsluitingszoekwoord op accountniveau. Hij zegt: 'Nu verschijnen we ook niet meer bij YouTube-video's over reparaties.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt wat je collega zegt?",
+    "opties": [
+      "Ja, want een uitsluiting op accountniveau geldt voor alle kanalen van Performance Max, omdat het één campagne is met één set signalen.",
+      "Nee, want uitsluitingen op accountniveau gelden niet voor Performance Max; daar werken alleen merkuitsluitingen en uitgesloten URL's.",
+      "Nee, want uitsluitingszoekwoorden werken in Performance Max alleen op zoek- en Shopping-plekken; video en Display regel je anders.",
+      "Ja, maar pas na de leerfase, want Performance Max past een nieuwe uitsluiting pas na ongeveer twee weken toe op alle kanalen."
+    ],
+    "juist": 2
+  },
+  "kern": "Een uitsluitingszoekwoord blokkeert zoekopdrachten. Bij YouTube-video's en banners typt de bezoeker geen zoekopdracht, dus daar doet het niets.",
+  "afleiders": [
+    "**Alle kanalen:** Performance Max is één campagne, maar uitsluitingszoekwoorden werken alleen waar iemand iets typt: zoeken en Shopping.",
+    "**Alleen merkuitsluitingen:** uitsluitingen op accountniveau gelden wel voor Performance Max, op zoek- en Shopping-plekken. Je kunt ze ook per campagne toevoegen.",
+    "",
+    "**Pas na de leerfase:** er is geen wachttijd van weken. Maar ook na die twee weken werkt de uitsluiting alleen op zoek- en Shopping-plekken."
+  ],
+  "kort": "Vergelijk het met een filter op je e-mail. Het houdt mails met 'reparatie' tegen, maar de folders in je brievenbus blijven gewoon komen. Een uitsluitingszoekwoord is zo'n mailfilter: het werkt op wat mensen typen. Video's en banners komen via een andere brievenbus binnen, en daar heb je een andere instelling voor.",
+  "begrippen": [
+    { "term": "Uitsluitingszoekwoord", "uitleg": "een woord waarbij je advertentie niet mag verschijnen als iemand het in een zoekopdracht gebruikt." },
+    { "term": "Accountniveau", "uitleg": "een instelling die voor alle campagnes in het account tegelijk geldt." },
+    { "term": "Uitgesloten contentzoekwoorden", "uitleg": "een instelling voor geschikte content: onderwerpen van video's en sites waarnaast je advertentie niet mag verschijnen." }
+  ],
+  "uitleg": "**Waar uitsluitingszoekwoorden werken:**\n- Op accountniveau: automatisch voor alle zoek- en Shopping-plekken, ook in Performance Max. Je kunt er hooguit 1.000 kwijt.\n- Per Performance Max-campagne kun je ze ook toevoegen, los of via een lijst.\n- Ze blokkeren alleen de woorden zoals je ze invoert, dus denk aan meervoud en schrijfvarianten.\n\n**Voor video en Display:** daar gelden de instellingen voor geschikte content, zoals uitgesloten contentzoekwoorden, en het uitsluiten van plaatsingen. Kijk eerst in het rapport met plaatsingen waar de advertenties echt verschijnen, voordat je iets uitsluit.\n\n**Twee plekken, één onderwerp:** wil je een onderwerp echt kwijt in Performance Max, regel het dan op beide plekken.",
+  "kernpunt": "Wil je een onderwerp kwijt in Performance Max, regel het dan op twee plekken: uitsluitingszoekwoorden voor zoeken en Shopping, contentinstellingen voor video en Display.",
+  "toepassing": "Bekijk vandaag bij één webshopklant de uitsluitingen op accountniveau en kijk of je voor dezelfde onderwerpen ook iets hebt ingesteld voor video en Display.",
+  "bron": {
+    "titel": "Negative keywords in Performance Max campaigns - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/15726455?hl=en"
+  }
+}

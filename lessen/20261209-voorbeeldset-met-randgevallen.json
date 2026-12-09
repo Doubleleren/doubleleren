@@ -1,0 +1,42 @@
+{
+  "id": "20261209-voorbeeldset-met-randgevallen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Vooraf een controle bedenken: welke voorbeelden test je?",
+  "matrix": ["coderen-met-ai:3.1.3", "coderen-met-ai:3.3.3"],
+  "cel": "ecom",
+  "titel": "Tien testproducten voor het btw-script: welke kies je?",
+  "intro": "Een webshop in fietsonderdelen levert prijzen zonder btw aan. Claude Code gaat een script schrijven dat ze voor de productfeed omrekent naar prijzen met 21% btw. Je geeft vooraf tien producten mee, met de prijs die eruit moet komen. Claude draait het script tot die tien kloppen. De feed telt 8.000 producten uit twaalf categorieën.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke tien producten zet je in de voorbeeldset?",
+    "opties": [
+      "De tien bestverkochte producten, want daar zit de meeste omzet en een fout in die prijzen kost dus het meest.",
+      "Tien willekeurige producten uit de feed, want een toevallige greep geeft het eerlijkste beeld van alle 8.000.",
+      "Eén product uit tien verschillende categorieën, want dan test je het script op alle soorten fietsonderdelen.",
+      "Een paar gewone prijzen en de lastige gevallen, want fouten zitten vooral in lege, nul- of vreemd geschreven prijzen."
+    ],
+    "juist": 3
+  },
+  "kern": "Een voorbeeldset is pas een goede controle als hij de gevallen bevat waar het script kan breken. Gewone prijzen gaan bijna altijd goed.",
+  "afleiders": [
+    "**Bestverkochte producten:** daar zit wel de omzet. Maar die prijzen zijn meestal net zo gewoon als de rest. Het script slaagt, en de fout zit in een product dat je niet testte.",
+    "**Willekeurige greep:** dat voelt eerlijk. Maar bij tien uit 8.000 is de kans klein dat er een lege of vreemd geschreven prijs tussen zit. Juist die gaan mis.",
+    "**Eén per categorie:** dat lijkt breed. Maar voor de btw-berekening maakt de soort onderdeel niet uit. Wat telt, is hoe de prijs in het bestand staat.",
+    ""
+  ],
+  "kort": "Vergelijk het met een rijexamen. De examinator laat je niet tien keer rechtdoor rijden op een lege weg. Hij kiest een rotonde, een voorrangskruising en inparkeren. Daar gaat het mis als je het niet beheerst. Een goede voorbeeldset werkt net zo: je test op de lastige plekken.",
+  "begrippen": [
+    { "term": "Voorbeeldset", "uitleg": "een klein aantal regels met de uitkomst die je verwacht. Het script moet precies die uitkomst geven." },
+    { "term": "Randgeval", "uitleg": "een ongewone maar mogelijke invoer, zoals een lege prijs of een prijs van € 0. Daar gaat een script het vaakst mis." },
+    { "term": "Productfeed", "uitleg": "een bestand met al je producten en hun gegevens, dat bijvoorbeeld naar Google Shopping gaat." }
+  ],
+  "uitleg": "**Waarom een voorbeeldset:** volgens de best practices van Claude Code stopt Claude als het werk er klaar uitziet. Geef je iets mee wat slaagt of zakt, zoals een script dat de uitkomst vergelijkt met een vaste uitkomst, dan test en verbetert Claude zelf. Die controle is zo goed als de voorbeelden erin.\n\n**Randgevallen in een prijsfeed:**\n- een lege prijs of een prijs van € 0;\n- een komma in plaats van een punt, of een punt als duizendtal;\n- bedragen waar afronden het verschil maakt;\n- een prijs met een valutateken of spatie erin.\n\n**Bepaal vooraf wat er moet gebeuren.** Moet een lege prijs een fout geven, of moet het product eruit? Dat is een keuze voor jou of de klant, niet voor Claude.\n\n**Zoek ze in de echte feed:** laat Claude eerst tellen hoe de prijzen in de kolom geschreven zijn. Dan zie je welke vormen er echt in staan.",
+  "kernpunt": "Kies testvoorbeelden op waar het script kan breken, niet op wat het vaakst voorkomt.",
+  "toepassing": "Open vandaag een export die je vaak met een script bewerkt. Zoek in één kolom drie rare waarden, zoals leeg, nul of een andere schrijfwijze, en noteer wat er met elk moet gebeuren.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

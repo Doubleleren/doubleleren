@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-ads-meer-aankopen-dan-ga4-maandgrens",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Verschillen tussen Google Ads en GA4 verklaren: klikdatum en conversiedatum",
+  "matrix": ["sea:5.3.2"],
+  "cel": "ecom",
+  "titel": "Google Ads 412 aankopen, GA4 371: 'Rekent Google zich rijk?'",
+  "intro": "Een webshop in winterjassen draaide een grote actie van 24 november tot en met 1 december. In de rapportage over november telt Google Ads 412 aankopen, GA4 voor het kanaal Google Ads 371. De klant vraagt of Google Ads zichzelf rijk rekent. Beide meten dezelfde aankoop, en er is niets aan de tags veranderd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat check je als eerste?",
+    "opties": [
+      "Of het attributiemodel op laatste klik staat, omdat Google Ads met datagedreven attributie standaard meer aankopen telt dan er echt waren.",
+      "De kolom Conversies (op conversietijd) erbij, omdat Google Ads een aankoop op de dag van de klik telt en GA4 op de dag van de aankoop.",
+      "Of de tag in GA4 op de bedankpagina dubbel vuurt, omdat een verschil van ruim tien procent tussen beide altijd op een meetfout wijst.",
+      "Of consent mode in GA4 aanstaat, omdat GA4 zonder toestemming geen aankopen meet en Google Ads die dan volledig zelf modelleert."
+    ],
+    "juist": 1
+  },
+  "kern": "Google Ads zet een aankoop op de dag van de klik, GA4 op de dag van de aankoop. Rond een maandgrens vallen ze dan in verschillende maanden.",
+  "afleiders": [
+    "**Attributiemodel:** een model verdeelt het krediet over klikken, maar telt geen extra aankopen bij. Het verklaart niet dat november er meer heeft.",
+    "",
+    "**Dubbel vurende tag:** dan zou GA4 juist te veel tellen, niet te weinig. En kleine verschillen tussen de twee zijn normaal, want ze tellen anders.",
+    "**Consent mode:** dat kan een deel van een verschil verklaren, maar het is niet de eerste check. Eerst zet je beide op dezelfde datum, anders vergelijk je twee periodes."
+  ],
+  "kort": "Denk aan een bestelling in een restaurant op oudejaarsavond. De ober noteert hem bij het bestellen, om 23:55. De kassa telt hem bij het betalen, na middernacht. Dan staat dezelfde bestelling in twee verschillende jaren. Beide kloppen; ze tellen alleen vanaf een ander moment.",
+  "begrippen": [
+    { "term": "Klikdatum", "uitleg": "de dag waarop iemand op de advertentie klikte. Google Ads zet de conversie standaard op die dag." },
+    { "term": "Conversies (op conversietijd)", "uitleg": "een kolom in Google Ads die conversies telt op de dag van de aankoop, zoals GA4 doet. In het Engels: by conv. time." },
+    { "term": "Attributiemodel", "uitleg": "de regel die bepaalt welke klik of welk kanaal krediet krijgt voor een aankoop." }
+  ],
+  "uitleg": "**Waarom de cijfers verschillen:**\n- Datum: Google Ads rapporteert op de dag van de advertentie-interactie, GA4 op de dag van de conversie. Een klik op 30 november met een aankoop op 2 december valt in Google Ads in november en in GA4 in december.\n- Google Ads doet dit zodat kosten en opbrengst op dezelfde dag staan.\n- Attributie: Google Ads telt alleen conversies na interacties met zijn eigen advertenties; GA4 verdeelt krediet over alle kanalen.\n- Ook vensters, telmethode, gemodelleerde conversies en verwerkingstijd geven verschil.\n\n**Zo vergelijk je eerlijk:**\n- Voeg de kolom Conversies (op conversietijd) toe.\n- Vergelijk dezelfde conversieactie over dezelfde periode.\n- Leg de klant uit waarom Google Ads op klikdatum rapporteert. Een klein verschil blijft altijd; dat is geen fout.",
+  "kernpunt": "Vergelijk Google Ads en GA4 rond een maandgrens met de kolom op conversietijd, anders vergelijk je twee verschillende periodes.",
+  "toepassing": "Zet vandaag bij één webshopklant de kolom Conversies (op conversietijd) in het campagneoverzicht en bekijk het verschil met de gewone kolom over vorige maand.",
+  "bron": {
+    "titel": "Data discrepancies: Factors and troubleshooting - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7457111?hl=en"
+  }
+}

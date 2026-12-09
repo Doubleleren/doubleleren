@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-ai-titels-structured-title-genegeerd",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "AI-producttitels met menselijke controle: structured_title in Merchant Center",
+  "matrix": ["sea:4.3.4", "sea:1.8.3"],
+  "cel": "ecom",
+  "titel": "2.000 AI-titels aangeleverd, de advertenties tonen nog de oude",
+  "intro": "Een webshop in tuingereedschap liet een AI-workflow 2.000 nieuwe producttitels schrijven. Een collega controleerde 100 titels tegen de productdata en verbeterde er acht. De titels staan nu in een aanvullende bron als structured_title, met trained_algorithmic_media. De oude titels uit de webshop staan nog in de primaire feed. Twee weken later tonen de advertenties nog steeds de oude titels.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "De steekproef was te klein, omdat Google bij AI-teksten eerst elke titel door een medewerker laat controleren voordat hij live mag gaan.",
+      "Titels met trained_algorithmic_media komen niet in advertenties, omdat Google AI-teksten alleen toelaat in de gratis productvermeldingen.",
+      "Een aanvullende bron kan geen titels overschrijven, omdat de titel een verplicht veld is dat alleen uit de primaire bron mag komen.",
+      "Elk product heeft nu twee titelvelden, en dan gebruikt Merchant Center het gewone veld title, dus de oude titel uit de webshop wint."
+    ],
+    "juist": 3
+  },
+  "kern": "Lever je zowel title als structured_title aan, dan gebruikt Google alleen title. Voor de AI-titels moet het gewone titelveld dus weg.",
+  "afleiders": [
+    "**Controle door Google:** zo'n handmatige controle per titel is er niet. Jullie steekproef is een goede eigen controle, maar verklaart niet waarom de oude titels blijven.",
+    "**Alleen gratis vermeldingen:** AI-titels mogen ook in advertenties, als je ze als AI-tekst aanlevert. Dat deed je goed.",
+    "**Aanvullende bron en titels:** titels overschrijven is juist een veelgebruikte toepassing van een aanvullende bron.",
+    ""
+  ],
+  "kort": "Denk aan een formulier met twee vakjes voor je naam, waarbij de balie altijd eerst het bovenste vakje leest. Zet je je nieuwe naam in het onderste vakje en laat je de oude boven staan, dan blijft de balie je oude naam gebruiken. Zo werkt het hier ook: het gewone titelveld gaat voor.",
+  "begrippen": [
+    { "term": "structured_title", "uitleg": "een veld in Merchant Center voor de titel, waarin je ook aangeeft of de tekst met AI is gemaakt." },
+    { "term": "trained_algorithmic_media", "uitleg": "de waarde die je in structured_title zet om aan te geven dat de titel met generatieve AI is geschreven." },
+    { "term": "Aanvullende bron", "uitleg": "een extra bron in Merchant Center die velden van bestaande producten aanvult of overschrijft." }
+  ],
+  "uitleg": "**Regels voor AI-titels in Merchant Center:**\n- Titels die met generatieve AI zijn gemaakt, lever je aan in structured_title, met digital_source_type trained_algorithmic_media en de titel in content.\n- Gewone titels mogen in title of in structured_title.\n- Staan beide velden er, dan gebruikt Google alleen title.\n- Voor beschrijvingen geldt hetzelfde met structured_description. Met AI gemaakte afbeeldingen krijgen een IPTC-label in de metadata.\n\n**Menselijke controle in de workflow:**\n- Controleer een steekproef tegen de productdata: verzon de AI een maat, materiaal of merk?\n- Zorg dat producten met een AI-titel geen gewoon title-veld meer meekrijgen, in de feedtool of in Merchant Center.\n- Controleer na het live gaan bij een paar producten welke titel Merchant Center echt gebruikt.\n- Leg vast welke prompt en welke steekproef bij welke upload hoorden.",
+  "kernpunt": "Controleer na elke AI-feedupdate welke titel Merchant Center echt gebruikt, niet alleen of de nieuwe titels zijn aangeleverd.",
+  "toepassing": "Open vandaag bij één webshopklant een product in Merchant Center en kijk of er zowel title als structured_title binnenkomt, en welke titel wordt gebruikt.",
+  "bron": {
+    "titel": "Title [title] and structured title [structured_title] - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/6324415?hl=en"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261209-videomarkup-productpagina-geen-miniatuur",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Video-markup op productpagina's: wanneer Google een videominiatuur toont",
+  "matrix": ["2.2.2"],
+  "cel": "ecom",
+  "titel": "Videomarkup op 300 productpagina's: komt er nu een miniatuur in Google?",
+  "intro": "Een webshop in keukenapparatuur heeft bij 300 blenders en mixers een demovideo van 40 seconden, onder de productfoto's. De developer zet VideoObject-markup met naam, thumbnail en uploaddatum op alle productpagina's. De Rich Results Test geeft geen fouten. De marketeer verwacht nu bij die producten een videominiatuur in de gewone zoekresultaten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vertel je de marketeer?",
+    "opties": [
+      "Die miniatuur komt er binnen een paar dagen, want met naam, thumbnail en uploaddatum zijn alle verplichte velden ingevuld.",
+      "Die miniatuur komt er alleen als de video's op YouTube staan, want Google toont geen video's die op een eigen server staan.",
+      "Die miniatuur komt er waarschijnlijk niet, want de pagina draait om het product, en Google toont hem vooral bij videopagina's.",
+      "Die miniatuur komt er pas met een videositemap, want zonder sitemap leest Google de markup op productpagina's niet uit."
+    ],
+    "juist": 2
+  },
+  "kern": "Google toont een videominiatuur vooral bij een kijkpagina: een pagina die bedoeld is om één video te bekijken. Een productpagina met een korte demo is dat niet.",
+  "afleiders": [
+    "**Alle verplichte velden:** de markup klopt inderdaad. Maar goede markup maakt een pagina alleen geschikt. Of Google een miniatuur toont, hangt ook af van waar de pagina om draait.",
+    "**Alleen via YouTube:** Google toont ook video's van eigen servers. Waar het bestand staat, bepaalt niet of je een miniatuur krijgt.",
+    "",
+    "**Eerst een videositemap:** een sitemap helpt Google video's vinden, maar is geen voorwaarde om markup te lezen. Ook met sitemap blijft het een productpagina."
+  ],
+  "kort": "Denk aan een bioscoop en een elektronicawinkel. In de bioscoop kom je om een film te zien, dus staat de film op de affiche. In de winkel draait een demofilmpje bij de blender, maar je komt voor de blender. Google werkt net zo. Gaat een pagina vooral om de video, dan krijgt die een videominiatuur. Is de video een extraatje bij een product, dan blijft het een gewoon resultaat.",
+  "begrippen": [
+    { "term": "VideoObject-markup", "uitleg": "structured data die een video beschrijft, met onder meer de naam, een plaatje (thumbnail) en de datum waarop de video online kwam." },
+    { "term": "Kijkpagina", "uitleg": "een pagina die vooral bedoeld is om één video te bekijken, zoals een pagina met alleen een uitlegvideo en wat tekst erbij (watch page)." },
+    { "term": "Videominiatuur", "uitleg": "het kleine stilstaande beeld van een video naast een zoekresultaat in Google." }
+  ],
+  "uitleg": "**Wat Google zegt**\nVoor videofuncties in de zoekresultaten raadt Google een aparte kijkpagina per video aan. Een kijkpagina is er vooral om één video te tonen. Google noemt zelf een productpagina met een 360-gradenvideo als voorbeeld van een pagina die géén kijkpagina is.\n\n**Wat de markup dan nog doet**\n- De pagina kan gewoon als tekstresultaat verschijnen.\n- De video kan in Google Afbeeldingen een videolabel krijgen.\n- Google begrijpt beter wat er op de pagina staat.\n\n**Voorwaarden voor elke video**\n- De video is zichtbaar en zit niet verstopt achter andere elementen.\n- Hij laadt zonder dat de bezoeker eerst moet klikken, swipen of typen.\n\n**Wil de shop wel videoresultaten?**\nMaak dan voor de sterkste video's een eigen pagina, zoals 'Zo maak je een smoothie met de X200'. Daar is de video de hoofdzaak. Link die pagina vanaf het product en andersom.",
+  "kernpunt": "Wil een klant videominiaturen in Google, vraag dan eerst of de video de hoofdzaak van de pagina is. Zo niet, denk dan aan een aparte kijkpagina.",
+  "toepassing": "Zoek vandaag bij een webshopklant één productvideo op in Google. Kijk of het resultaat een videominiatuur heeft, en of de pagina een productpagina of een aparte videopagina is.",
+  "bron": {
+    "titel": "Video SEO best practices | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/video"
+  }
+}

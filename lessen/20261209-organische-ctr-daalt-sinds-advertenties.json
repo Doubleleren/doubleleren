@@ -1,0 +1,42 @@
+{
+  "id": "20261209-organische-ctr-daalt-sinds-advertenties",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "SEO en PPC uitleggen: minder organische klikken sinds de start van advertenties",
+  "matrix": ["9.2.1", "9.2.2"],
+  "cel": "ecom",
+  "titel": "25% minder organische klikken sinds de Ads-campagne: gaat SEO mis?",
+  "intro": "Een webshop in tuinmeubelen startte op 1 oktober een zoekcampagne met tekstadvertenties op de twintig grootste categoriezoekwoorden, zoals 'loungeset'. Sindsdien zijn de organische klikken op die woorden in Search Console 25% lager. De gemiddelde positie (rond 1,8) en het aantal vertoningen zijn gelijk gebleven. De eigenaar mailt: 'Gaat het mis met onze SEO?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste uitleg aan de eigenaar?",
+    "opties": [
+      "De SEO is verslechterd, want als de CTR daalt bij een gelijke positie, vindt Google de pagina's kennelijk minder relevant.",
+      "Er zit een fout in Search Console, want organische klikken kunnen niet dalen zolang positie en vertoningen gelijk blijven.",
+      "Stop de advertenties op deze woorden, want dan gaan de klikken op de advertenties vanzelf terug naar het organische resultaat.",
+      "Zoekers klikken nu deels op de advertentie, want positie en vertoningen bleven gelijk, dus beoordeel betaald en organisch samen."
+    ],
+    "juist": 3
+  },
+  "kern": "Staat je advertentie boven je eigen organische resultaat, dan kiest een deel van de zoekers de advertentie. Organisch daalt dan, terwijl het totaal kan stijgen.",
+  "afleiders": [
+    "**SEO verslechterd:** een lagere CTR voelt als een slechter signaal. Maar positie en vertoningen bleven gelijk. Er veranderde iets op de pagina met resultaten: er staat nu een advertentie van de shop zelf boven.",
+    "**Fout in Search Console:** het klinkt logisch dat klikken bij dezelfde positie gelijk blijven. Maar de CTR hangt ook af van wat er boven je resultaat staat, zoals advertenties.",
+    "**Advertenties stoppen:** een deel van de klikken gaat dan wel terug naar organisch, maar niet alles. Google vond dat bij een organische positie 2 tot 4 gemiddeld 82% van de advertentieklikken extra verkeer was.",
+    ""
+  ],
+  "kort": "Denk aan een winkelstraat waar je twee deuren hebt: je eigen winkel en een kraam ervoor op de stoep. Sinds de kraam er staat, lopen minder mensen door de winkeldeur. Toch kunnen er in totaal meer klanten zijn. Een deel koopt nu bij de kraam, en een deel dat eerst doorliep, stopt nu wel. Tel je alleen de winkeldeur, dan lijkt het slechter te gaan.",
+  "begrippen": [
+    { "term": "CTR", "uitleg": "click-through rate: het deel van de mensen dat een resultaat ziet en erop klikt." },
+    { "term": "Incrementeel", "uitleg": "extra: klikken die er zonder de advertentie niet waren geweest, ook niet via het gratis resultaat." },
+    { "term": "Rapport Betaald en organisch", "uitleg": "een rapport in Google Ads dat per zoekterm laat zien hoe vaak je advertentie en je gewone resultaat verschenen en werden aangeklikt." }
+  ],
+  "uitleg": "**Waarom de CTR daalt**\nGoogle zegt: investeren in betaald zoeken heeft geen invloed op je organische positie. De positie bleef hier dan ook gelijk. Maar je advertentie staat boven je organische resultaat. Een deel van de klikken verschuift dus.\n\n**Hoeveel is extra?**\nGoogle onderzocht 390 studies waarin adverteerders hun zoekadvertenties pauzeerden:\n- organisch op 1: gemiddeld 50% van de advertentieklikken extra\n- organisch op 2 tot 4: 82%\n- organisch lager: 96%\nHet gaat om klikken, niet om omzet, en het zijn gemiddelden.\n\n**Zo leg je het uit**\n- Koppel Search Console aan Google Ads en open het rapport Betaald en organisch. Kijk naar 'Advertenties en organische klikken' samen.\n- Let op: dat rapport telt alleen tekstadvertenties, geen Shopping. En de organische data begint pas bij de koppeling.\n- Beslis over budget met een test, niet op organische klikken alleen.",
+  "kernpunt": "Dalen organische klikken bij gelijke positie sinds er advertenties lopen, rapporteer dan betaald en organisch samen voordat je over SEO oordeelt.",
+  "toepassing": "Zoek vandaag bij een webshopklant met Google Ads één categoriezoekwoord op waar ook een advertentie op loopt. Leg in Search Console de organische CTR van vóór en na de start van die campagne naast elkaar.",
+  "bron": {
+    "titel": "About the paid and organic report - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/3097241"
+  }
+}

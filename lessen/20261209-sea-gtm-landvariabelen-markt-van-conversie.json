@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-gtm-landvariabelen-markt-van-conversie",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Nieuwe landvariabelen in Google Tag Manager: waar ze wel en niet voor dienen",
+  "matrix": ["sea:5.1.9", "sea:5.1.2"],
+  "cel": "alle",
+  "titel": "Nieuw in Tag Manager: het land van de bezoeker. Lost dat dit op?",
+  "intro": "Sinds 8 december heeft Google Tag Manager nieuwe variabelen: Visitor Country, Visitor Region en Geographic Match. Een klant heeft één site met /nl/ en /be/ en een Google Ads-account per land. Op de bedankpagina vuren nu beide conversietags, dus elk account telt elke aanvraag of bestelling. Een collega wil dit oplossen met de nieuwe variabelen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je ervoor dat elke conversie in het juiste account komt?",
+    "opties": [
+      "Elke tag een trigger met Geographic Match geven (NL voor het ene, BE voor het andere account), omdat GTM nu zelf ziet in welk land de bezoeker is.",
+      "Beide tags laten vuren en de actie in het Belgische account op secundair zetten, omdat dan alleen het Nederlandse account op deze conversies stuurt.",
+      "Beide tags laten vuren en in de maandrapportage de conversies van beide accounts halveren, omdat elke conversie nu precies twee keer wordt geteld.",
+      "Elke tag alleen laten vuren bij het eigen landdeel (/nl/ of /be/) of de markt in de dataLayer, omdat de conversie hoort bij de site waar ze gebeurde."
+    ],
+    "juist": 3
+  },
+  "kern": "De nieuwe variabelen schatten waar de bezoeker nu is, niet in welke markt hij koopt. Voor het juiste account telt de markt van de site of de bestelling.",
+  "afleiders": [
+    "**Geographic Match:** die schat waar iemand nu is. Een Belg die vanaf kantoor in Breda op /be/ bestelt, telt dan voor het Nederlandse account. En de schatting is niet altijd juist.",
+    "**Secundair in België:** dan stuurt het Belgische account op niets, en het Nederlandse account telt Belgische conversies mee die het niet verdiende.",
+    "**Halveren in de rapportage:** de biedstrategieën in beide accounts leren dan nog steeds van verkeerde aantallen. Het rapport klopt, het bieden niet.",
+    ""
+  ],
+  "kort": "Denk aan iemand die op vakantie in Frankrijk iets bestelt bij een Nederlandse webshop. Hij zit in Frankrijk, maar de bestelling hoort bij de Nederlandse winkel. Een postbode die kijkt waar je bent in plaats van naar het adres op de bestelling, stuurt het pakket de verkeerde kant op. Het account hoort bij de bestelling, niet bij de plek van de klant.",
+  "begrippen": [
+    { "term": "Geographic Match", "uitleg": "een nieuwe variabele in GTM die 'waar' of 'niet waar' geeft, afhankelijk van of de bezoeker in de landen of regio's zit die jij kiest." },
+    { "term": "Visitor Country", "uitleg": "een nieuwe ingebouwde variabele in GTM met de landcode van de bezoeker, zoals NL of BE. Het is een schatting." },
+    { "term": "Secundaire conversieactie", "uitleg": "een actie die Google Ads wel toont, maar niet gebruikt om op te bieden." }
+  ],
+  "uitleg": "**Wat is er nieuw (release notes 8 december 2026):**\n- Visitor Country en Visitor Region: ingebouwde variabelen (onder Hulpprogramma's) met de landcode, bijvoorbeeld NL, en de regiocode, bijvoorbeeld NL-NH.\n- Geographic Match: een eigen variabele die true of false geeft als de bezoeker in de gekozen landen of regio's zit.\n- Alleen voor webcontainers. Google noemt geen nauwkeurigheid. Volgens kenners komt de locatie uit het IP-adres, dus wie via een VPN surft, krijgt het land van die VPN.\n\n**Waar ze goed voor zijn:** gedrag sturen op waar de bezoeker is, bijvoorbeeld een tag alleen laden in landen waar de klant levert.\n\n**Waar niet:** gegevens die bij de conversie zelf horen, zoals het account, de valuta of de markt. Die haal je uit de URL of de dataLayer, want die zeggen waar de bestelling of aanvraag echt is gedaan.\n\n**Controleer na de wijziging** in Preview op /nl/ en /be/ dat per bedankpagina maar één conversietag vuurt.",
+  "kernpunt": "Gebruik de nieuwe landvariabelen voor waar de bezoeker is, en de URL of dataLayer voor waar de conversie bij hoort.",
+  "toepassing": "Kijk vandaag bij een klant met meerdere landen welke conversietags op de bedankpagina vuren, en of elke tag alleen vuurt bij zijn eigen markt.",
+  "bron": {
+    "titel": "Tag Manager release notes - Tag Manager Help",
+    "url": "https://support.google.com/tagmanager/answer/4620708"
+  }
+}

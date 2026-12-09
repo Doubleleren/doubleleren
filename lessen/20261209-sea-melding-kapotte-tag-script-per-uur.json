@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-melding-kapotte-tag-script-per-uur",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatische meldingen: regels en scripts voor een uitgevallen aankooptag",
+  "matrix": ["sea:4.3.2"],
+  "cel": "ecom",
+  "titel": "Aankooptag valt uit op Black Friday: wie merkt het binnen het uur?",
+  "intro": "Een webshop in elektronica draait op Black Friday drie keer het normale budget. Vorig jaar viel de aankooptag 's ochtends uit na een update van de site, en dat zag pas iemand om vier uur 's middags. De klant wil dit jaar binnen ongeveer een uur een seintje als er wel klikken binnenkomen maar geen aankopen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet past het best bij die wens?",
+    "opties": [
+      "Een automatische regel 'E-mail verzenden' die dagelijks om 12:00 kijkt of er vandaag klikken zijn zonder conversies, omdat een regel direct reageert.",
+      "Een script dat elk uur draait en mailt als er de afgelopen uren klikken zijn maar geen aankopen, omdat je een script per uur kunt laten draaien.",
+      "Vier regels verspreid over de dag die alle campagnes pauzeren bij klikken zonder conversies, omdat je dan geen budget verspilt aan een kapotte meting.",
+      "Wachten op de status 'Geen recente conversies' bij de conversieactie, omdat Google Ads die meteen toont zodra de tag geen aankopen meer doorgeeft."
+    ],
+    "juist": 1
+  },
+  "kern": "Een script kan elk uur draaien en zelf vergelijken. Een regel draait alleen op de tijden die je instelt, en soms tot twee uur later.",
+  "afleiders": [
+    "**Regel om 12:00:** een regel draait alleen op de tijden die je instelt, en kan tot twee uur na dat tijdstip uitvoeren. Een storing om 08:00 zie je dan pas rond de middag.",
+    "",
+    "**Campagnes pauzeren:** bij een kapotte tag gaat de verkoop gewoon door; alleen de meting is stuk. Pauzeren kost dan juist omzet op de drukste dag.",
+    "**Status afwachten:** die status betekent dat er zeven dagen niets is gemeten. Voor een storing op één dag komt hij veel te laat."
+  ],
+  "kort": "Vergelijk het met een rookmelder en een bewaker die twee keer per dag een ronde loopt. De bewaker ziet een brand misschien pas uren later. De rookmelder let steeds op en piept zodra het misgaat. Voor een storing die je snel wilt zien, heb je de rookmelder nodig: iets wat elk uur zelf kijkt.",
+  "begrippen": [
+    { "term": "Automatische regel", "uitleg": "een instelling in Google Ads die op vaste momenten iets doet als aan een voorwaarde is voldaan, zoals een e-mail sturen of een campagne pauzeren." },
+    { "term": "Google Ads-script", "uitleg": "een stukje JavaScript in je account dat gegevens ophaalt, vergelijkt en acties uitvoert, op een schema dat je kiest." },
+    { "term": "Geen recente conversies", "uitleg": "een status van een conversieactie: de tag is gezien, maar er is zeven dagen geen conversie gemeten." }
+  ],
+  "uitleg": "**Regels en scripts naast elkaar:**\n- Automatische regels stel je in zonder code. Ze draaien eenmalig, dagelijks of wekelijks op een vast tijdstip, en kunnen tot twee uur na dat tijdstip uitvoeren. Wil je vaker controleren, dan maak je meerdere regels.\n- Scripts schrijf je in JavaScript. Je plant ze per uur, dag, week of maand. Ze kunnen cijfers vergelijken, bijvoorbeeld met hetzelfde uur vorige week, en een e-mail sturen.\n\n**Een goede melding voor een uitgevallen tag:**\n- Kijk over een venster van een paar uur, want conversies komen niet altijd meteen binnen.\n- Vergelijk met een normale dag, zodat een rustig nachtuur geen vals alarm geeft.\n- Stuur de melding naar een mailbox die op die dag echt iemand leest.\n- Test het script vooraf met een voorbeeldrun, zodat je zeker weet dat de mail aankomt.",
+  "kernpunt": "Moet een storing binnen het uur opvallen, gebruik dan een script dat elk uur kijkt; een regel is voor controles op vaste tijden.",
+  "toepassing": "Kijk vandaag bij één webshopklant welke regels en scripts er draaien, en of er iets is dat waarschuwt als de aankooptag uitvalt.",
+  "bron": {
+    "titel": "Common ways to use automated rules - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2497710?hl=en"
+  }
+}

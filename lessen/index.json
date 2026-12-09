@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-08T05:29:20",
+    "bijgewerkt":  "2026-12-09T05:32:13",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -449,7 +449,7 @@
                        "matrix":  [
                                       "8.2.2"
                                   ],
-                       "kernpunt":  "Bij een m-dot-site wijst de desktoppagina met rel=alternate naar mobiel en de mobiele pagina met rel=canonical naar desktop. Door mobile-first indexing moet de mobiele versie minstens even compleet zijn; responsive is de aanbevolen oplossing.",
+                       "kernpunt":  "Kom je een m-dot-site tegen, controleer dan eerst of elk paar pagina\u0027s met alternate en canonical aan elkaar hangt en even compleet is.",
                        "bron":  {
                                     "titel":  "Mobile site and mobile-first indexing best practices",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
@@ -461,7 +461,8 @@
                                  },
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-12-09"
                    },
                    {
                        "id":  "20261020-og-tags-deelpreview",
@@ -11189,6 +11190,419 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-accept-edits-mv-geplande-run",
+                       "titel":  "Sinds gisteren stopt het nachtscript bij het verplaatsen van de export",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code 2.1.340: acceptEdits vraagt nu om akkoord vóór elke mv",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.2",
+                                      "coderen-met-ai:3.2.4"
+                                  ],
+                       "kernpunt":  "Na een update van Claude Code: kijk in de changelog naar wijzigingen in permissies, en controleer of je geplande taken nog doorlopen.",
+                       "bron":  {
+                                    "titel":  "Changelog | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/changelog"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261209-claude-md-900-regels-rules-per-kanaal",
+                       "titel":  "De CLAUDE.md telt 900 regels en elke sessie raakt snel vol",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Contextbeheer: een te grote CLAUDE.md opsplitsen met regels per map",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:4.1.2"
+                                  ],
+                       "kernpunt":  "Geldt een regel maar voor een deel van de repo, geef hem dan een paths-filter in plaats van een plek in CLAUDE.md.",
+                       "bron":  {
+                                    "titel":  "How Claude remembers your project | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/memory"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-organische-ctr-daalt-sinds-advertenties",
+                       "titel":  "25% minder organische klikken sinds de Ads-campagne: gaat SEO mis?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "SEO en PPC uitleggen: minder organische klikken sinds de start van advertenties",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "9.2.1",
+                                      "9.2.2"
+                                  ],
+                       "kernpunt":  "Dalen organische klikken bij gelijke positie sinds er advertenties lopen, rapporteer dan betaald en organisch samen voordat je over SEO oordeelt.",
+                       "bron":  {
+                                    "titel":  "About the paid and organic report - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/3097241"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-aanvullende-bron-titels-bestsellers",
+                       "titel":  "Betere titels voor 30 pannen, maar de developer kan pas in februari",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Feedoptimalisaties uitvoeren met een aanvullende bron in Merchant Center",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.8"
+                                  ],
+                       "kernpunt":  "Wil je feedvelden snel aanpassen zonder de webshop aan te raken, gebruik dan een aanvullende bron met het id en alleen de velden die je wijzigt.",
+                       "bron":  {
+                                    "titel":  "Create a product data source - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/14990942?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-ads-meer-aankopen-dan-ga4-maandgrens",
+                       "titel":  "Google Ads 412 aankopen, GA4 371: \u0027Rekent Google zich rijk?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Verschillen tussen Google Ads en GA4 verklaren: klikdatum en conversiedatum",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.3.2"
+                                  ],
+                       "kernpunt":  "Vergelijk Google Ads en GA4 rond een maandgrens met de kolom op conversietijd, anders vergelijk je twee verschillende periodes.",
+                       "bron":  {
+                                    "titel":  "Data discrepancies: Factors and troubleshooting - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7457111?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-ai-titels-structured-title-genegeerd",
+                       "titel":  "2.000 AI-titels aangeleverd, de advertenties tonen nog de oude",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "AI-producttitels met menselijke controle: structured_title in Merchant Center",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:4.3.4",
+                                      "sea:1.8.3"
+                                  ],
+                       "kernpunt":  "Controleer na elke AI-feedupdate welke titel Merchant Center echt gebruikt, niet alleen of de nieuwe titels zijn aangeleverd.",
+                       "bron":  {
+                                    "titel":  "Title [title] and structured title [structured_title] - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/6324415?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-calendly-iframe-geboekte-afspraak",
+                       "titel":  "De agenda zit vol, maar Google Ads telt nul geboekte gesprekken",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Debuggen met GTM Preview: conversies in een ingesloten agenda (iframe)",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:5.1.4"
+                                  ],
+                       "kernpunt":  "Zie je bij een ingesloten tool niets in de tijdlijn, zoek dan naar de berichten die de tool naar de pagina stuurt, in plaats van een trigger op klik of formulier.",
+                       "bron":  {
+                                    "titel":  "Track Calendly with Google Tag Manager and GA4 - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/how-to-track-calendly-with-google-tag-manager-and-google-analytics-4/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261209-sea-customer-match-uitsluiten-wel-targeten-niet",
+                       "titel":  "3.000 klanten op een lijst: alleen hen een aanbod tonen, kan dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Customer Match: wat een account mag met een klantenlijst",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.2.1"
+                                  ],
+                       "kernpunt":  "Check bij Customer Match eerst wat het account mag: uitsluiten en Observatie kan altijd, Targeting pas na 90 dagen en $50.000.",
+                       "bron":  {
+                                    "titel":  "Customer Match policy - Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/6299717?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-ga4-import-nul-zonder-autotagging",
+                       "titel":  "GA4 ziet 61 aankopen via Google Ads, de import staat op nul",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "GA4-conversies importeren in Google Ads: de voorwaarden",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.3.1"
+                                  ],
+                       "kernpunt":  "Blijven geïmporteerde GA4-conversies op nul terwijl GA4 betaalde aankopen ziet, controleer dan eerst of autotagging aanstaat.",
+                       "bron":  {
+                                    "titel":  "Create conversions from Google Analytics events in Google Ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2375435?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-gtm-landvariabelen-markt-van-conversie",
+                       "titel":  "Nieuw in Tag Manager: het land van de bezoeker. Lost dat dit op?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Nieuwe landvariabelen in Google Tag Manager: waar ze wel en niet voor dienen",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.9",
+                                      "sea:5.1.2"
+                                  ],
+                       "kernpunt":  "Gebruik de nieuwe landvariabelen voor waar de bezoeker is, en de URL of dataLayer voor waar de conversie bij hoort.",
+                       "bron":  {
+                                    "titel":  "Tag Manager release notes - Tag Manager Help",
+                                    "url":  "https://support.google.com/tagmanager/answer/4620708"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261209-sea-leadinfo-thuis-bestellen-niet-herkend",
+                       "titel":  "Leadinfo staat erop, maar vaste zakelijke klanten ontbreken",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Leadinfo: hoe het bedrijven herkent en welke bezoekers het mist",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.2.1"
+                                  ],
+                       "kernpunt":  "Lees Leadinfo als een deel van de bezoeken vanaf bedrijfsnetwerken, niet als een volledige lijst van zakelijke bezoekers.",
+                       "bron":  {
+                                    "titel":  "Identify website visitors without cookies: how it works and what you trade off - Leadinfo",
+                                    "url":  "https://www.leadinfo.com/en/blog/identifying-website-visitors-without-cookies-heres-how-it-works/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-melding-kapotte-tag-script-per-uur",
+                       "titel":  "Aankooptag valt uit op Black Friday: wie merkt het binnen het uur?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatische meldingen: regels en scripts voor een uitgevallen aankooptag",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:4.3.2"
+                                  ],
+                       "kernpunt":  "Moet een storing binnen het uur opvallen, gebruik dan een script dat elk uur kijkt; een regel is voor controles op vaste tijden.",
+                       "bron":  {
+                                    "titel":  "Common ways to use automated rules - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2497710?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-pmax-uitsluiting-niet-op-youtube",
+                       "titel":  "\u0027Reparatie\u0027 uitgesloten: zijn we nu ook weg bij reparatievideo\u0027s?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Uitsluitingszoekwoorden in Performance Max: waar ze wel en niet werken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.1.2"
+                                  ],
+                       "kernpunt":  "Wil je een onderwerp kwijt in Performance Max, regel het dan op twee plekken: uitsluitingszoekwoorden voor zoeken en Shopping, contentinstellingen voor video en Display.",
+                       "bron":  {
+                                    "titel":  "Negative keywords in Performance Max campaigns - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/15726455?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-sea-titeltest-controlegroep-producten",
+                       "titel":  "Merk vooraan in de titel: hoe weet je of het echt beter werkt?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Feedoptimalisaties eerlijk testen: test- en controlegroep van producten",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.8.8"
+                                  ],
+                       "kernpunt":  "Test een feedwijziging met een controlegroep van vergelijkbare producten in dezelfde periode, nooit met voor en na.",
+                       "bron":  {
+                                    "titel":  "Tips to optimize your product data - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/7380908?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261209-site-reputation-pagina-s-van-derden",
+                       "titel":  "Een vergelijker wil 30 pagina\u0027s over leningen op de webshop zetten",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Spambeleid: pagina\u0027s van derden op een sterk domein (site reputation abuse)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.7",
+                                      "10.1.1"
+                                  ],
+                       "kernpunt":  "Wil een partij content op het domein van je klant zetten, vraag dan: zou dit hier staan als het domein niet goed rankte?",
+                       "bron":  {
+                                    "titel":  "Spam policies for Google web search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/essentials/spam-policies"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-spam-update-december-dag-een",
+                       "titel":  "Spam update gestart, dag één 20% minder klikken: wat doe je vandaag?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "De December 2026 spam update: wat doe je tijdens de uitrol?",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "10.1.1"
+                                  ],
+                       "kernpunt":  "Daalt het verkeer tijdens een spam update, wacht dan de uitrol af en zoek daarna welke pagina\u0027s geraakt zijn voordat je iets verandert.",
+                       "bron":  {
+                                    "titel":  "Google Search spam updates and your site | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/spam-updates"
+                                },
+                       "video":  {
+                                     "titel":  "Recover From ANY Google Algorithm Update",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=Qcd_2W5na60"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261209-subagent-paginacheck-kort-resultaat",
+                       "titel":  "De paginacheck werkt, maar stuurt 60 lange verslagen terug",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een subagent maken met een duidelijk resultaatformaat",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.2",
+                                      "coderen-met-ai:4.3.1"
+                                  ],
+                       "kernpunt":  "Geef elke subagent een vast, kort resultaatformaat: alleen wat jij nodig hebt om verder te kunnen.",
+                       "bron":  {
+                                    "titel":  "Create custom subagents | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sub-agents"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261209-videomarkup-productpagina-geen-miniatuur",
+                       "titel":  "Videomarkup op 300 productpagina\u0027s: komt er nu een miniatuur in Google?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Video-markup op productpagina\u0027s: wanneer Google een videominiatuur toont",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.2.2"
+                                  ],
+                       "kernpunt":  "Wil een klant videominiaturen in Google, vraag dan eerst of de video de hoofdzaak van de pagina is. Zo niet, denk dan aan een aparte kijkpagina.",
+                       "bron":  {
+                                    "titel":  "Video SEO best practices | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/video"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-voorbeeldset-met-randgevallen",
+                       "titel":  "Tien testproducten voor het btw-script: welke kies je?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Vooraf een controle bedenken: welke voorbeelden test je?",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.1.3",
+                                      "coderen-met-ai:3.3.3"
+                                  ],
+                       "kernpunt":  "Kies testvoorbeelden op waar het script kan breken, niet op wat het vaakst voorkomt.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261209-wordpress-bijlagepaginas-projectfotos",
+                       "titel":  "Honderden pagina\u0027s met alleen een projectfoto in Google",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "WordPress: bijlagepagina\u0027s van afbeeldingen als dunne pagina\u0027s",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.1.4",
+                                      "2.1.7"
+                                  ],
+                       "kernpunt":  "Zie je bij een oudere WordPress-site losse pagina\u0027s per foto in Google, zet dan de bijlagepagina\u0027s uit in plaats van ze te blokkeren of te vullen.",
+                       "bron":  {
+                                    "titel":  "Changes to attachment pages | Make WordPress Core",
+                                    "url":  "https://make.wordpress.org/core/2023/10/16/changes-to-attachment-pages/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

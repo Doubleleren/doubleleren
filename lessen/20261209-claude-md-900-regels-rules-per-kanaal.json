@@ -1,0 +1,43 @@
+{
+  "id": "20261209-claude-md-900-regels-rules-per-kanaal",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Contextbeheer: een te grote CLAUDE.md opsplitsen met regels per map",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:4.1.2"],
+  "cel": "ecom",
+  "titel": "De CLAUDE.md telt 900 regels en elke sessie raakt snel vol",
+  "intro": "De repo van een webshop bevat scripts voor de feeds van Google Shopping, Microsoft en drie vergelijkingssites. De CLAUDE.md is in een jaar gegroeid tot 900 regels: per kanaal de regels voor titels, prijzen en uitsluitingen. Met /context zie je dat dit bestand een groot deel van het venster inneemt. Sessies worden steeds vroeger samengevat, ook bij een klusje aan één feed.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je om ruimte te winnen, zonder regels kwijt te raken?",
+    "opties": [
+      "De regels per kanaal in losse bestanden zetten en met @-imports laden, zodat de CLAUDE.md zelf kort en overzichtelijk wordt.",
+      "Per kanaal een bestand in .claude/rules/ maken met een paths-filter, zodat de regels alleen laden bij werk aan dat kanaal.",
+      "Vaker zelf /compact typen tijdens het werk, zodat het gesprek klein blijft en de CLAUDE.md meer ruimte overhoudt.",
+      "Met /autocompact het venster op 1M zetten, zodat er ook in lange sessies genoeg ruimte blijft voor alle regels."
+    ],
+    "juist": 1
+  },
+  "kern": "Regels met een paths-filter laden pas als Claude een bestand in die map leest of aanpast. Bij een klus aan één feed laadt dus alleen dat ene kanaal.",
+  "afleiders": [
+    "**@-imports:** de CLAUDE.md oogt dan kort. Maar ingeladen bestanden laden altijd mee met de CLAUDE.md die ernaar verwijst. Het kost dus net zoveel ruimte.",
+    "",
+    "**Vaker /compact:** dat maakt het gesprek kleiner. Maar na het samenvatten leest Claude Code de CLAUDE.md opnieuw in. Die 900 regels staan er dus meteen weer.",
+    "**/autocompact 1M:** dan wordt er later samengevat. Maar de 900 regels nemen bij elke klus nog evenveel ruimte in. En een lang bestand volgt Claude minder goed."
+  ],
+  "kort": "Vergelijk het met een monteur die bij elke klus de handboeken van alle automerken meesleept. Zijn bus zit vol voor hij iets doet. Slimmer is een kast in de werkplaats, met per merk één map. Hij pakt alleen de map van de auto die op de brug staat. Een paths-filter werkt als die kast.",
+  "begrippen": [
+    { "term": "Contextvenster", "uitleg": "alles wat Claude in één sessie tegelijk kan meenemen: je gesprek, de bestanden die hij las en vaste instructies." },
+    { "term": "Paths-filter", "uitleg": "een regel bovenaan een bestand in .claude/rules/ die zegt voor welke mappen of bestanden de instructies gelden." },
+    { "term": "@-import", "uitleg": "een verwijzing in CLAUDE.md naar een ander bestand, dat dan altijd wordt meegeladen." },
+    { "term": "/context", "uitleg": "een opdracht die laat zien wat het venster vult, zoals het gesprek, bestanden en instructiebestanden." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** houd elke CLAUDE.md onder de 200 regels. Langere bestanden kosten meer ruimte en worden minder goed gevolgd. Imports helpen bij het ordenen, maar besparen niets: ze laden mee met de CLAUDE.md die ernaar verwijst.\n\n**Zo bouw je het om:**\n- Maak per kanaal een bestand, zoals .claude/rules/shopping.md.\n- Zet bovenaan, tussen twee regels met ---, een veld paths met de map, bijvoorbeeld feeds/shopping/**.\n- Houd in de CLAUDE.md alleen wat bij elke klus telt, zoals hoe je een feed test.\n\n**Wanneer laadt zo'n regel?** Als Claude een bestand in die map leest of aanpast. Na samenvatten laadt hij opnieuw zodra Claude daar weer een bestand opent.\n\n**Procedures** die je af en toe draait, zoals een nieuwe vergelijkingssite toevoegen, passen beter in een skill.\n\n**Controle:** met /context all zie je welke instructiebestanden bij de start geladen zijn.",
+  "kernpunt": "Geldt een regel maar voor een deel van de repo, geef hem dan een paths-filter in plaats van een plek in CLAUDE.md.",
+  "toepassing": "Typ vandaag /context in een repo waar je veel werkt. Kijk hoeveel ruimte de instructiebestanden innemen, en markeer in de CLAUDE.md de regels die maar voor één map gelden.",
+  "bron": {
+    "titel": "How Claude remembers your project | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/memory"
+  }
+}
