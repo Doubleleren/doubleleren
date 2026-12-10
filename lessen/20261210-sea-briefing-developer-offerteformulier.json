@@ -1,0 +1,41 @@
+{
+  "id": "20261210-sea-briefing-developer-offerteformulier",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een verbeterbriefing voor een landingspagina opstellen",
+  "matrix": ["sea:7.2.3"],
+  "cel": "leadgen",
+  "titel": "Het offerteformulier moet beter: wat zet je in de briefing?",
+  "intro": "Een keukenrenovatiebedrijf krijgt veel klikken via Google Ads, maar op mobiel vult maar 1,2% het offerteformulier in. Op desktop is dat 4%. Het formulier heeft 11 velden, staat onderaan de pagina en de knop zegt 'Verzenden'. De developer van de klant heeft volgende week twee dagen tijd en vraagt om een briefing.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke briefing stuur je de developer?",
+    "opties": [
+      "'Het formulier converteert slecht op mobiel. Kun je kijken wat beter kan? Jij weet het best wat technisch haalbaar is en wat er snel kan.'",
+      "'Bouw de pagina opnieuw op in de stijl van de beste concurrent, met meer foto's en reviews, zodat bezoekers meer vertrouwen krijgen.'",
+      "'Maak het formulier korter en zet het hoger, want mobiel blijft achter. Verder mag je zelf kiezen wat je nog meer aanpast op de pagina.'",
+      "'Mobiel 1,2%, desktop 4%. Formulier naar 5 velden en bovenaan, knop: Plan je gratis advies. Na livegang moet de aanvraag nog meten.'"
+    ],
+    "juist": 3
+  },
+  "kern": "Een goede briefing noemt het probleem met cijfers, de precieze wijziging en wat er na livegang moet blijven werken, zoals de meting van de aanvraag.",
+  "afleiders": [
+    "**Kun je kijken wat beter kan:** dit legt al het denkwerk bij de developer. Die weet niet waar het probleem zit en heeft maar twee dagen.",
+    "**Herbouwen als de concurrent:** dit is een grote klus zonder onderbouwing. Je weet daarna ook niet welke wijziging iets deed.",
+    "**Korter en hoger, de rest mag je kiezen:** de richting klopt, maar hoeveel velden en welke? Zonder grens kan de developer ook dingen veranderen die de meting breken.",
+    ""
+  ],
+  "kort": "Denk aan een aannemer die je vraagt 'maak de keuken mooier'. Je krijgt dan iets, maar misschien niet wat je wilde. Zeg je 'het aanrecht moet 20 cm lager, de kraan blijft waar hij zit', dan weet hij precies wat hij moet doen. Een briefing voor een developer werkt net zo. Hoe concreter het probleem en de wijziging, hoe minder er mis kan gaan.",
+  "begrippen": [
+    { "term": "Conversieratio", "uitleg": "het deel van de bezoekers dat de gewenste actie doet, hier het formulier invullen." },
+    { "term": "Livegang", "uitleg": "het moment dat de wijziging op de echte site staat en bezoekers hem zien." }
+  ],
+  "uitleg": "Een bruikbare briefing heeft vier delen:\n- **Probleem met bewijs:** welke pagina, welk apparaat, welke cijfers (conversieratio, aantal klikken).\n- **Wijziging:** precies wat er verandert. Welke velden blijven (bijvoorbeeld naam, telefoon, postcode, wens), waar het formulier komt, welke tekst de knop krijgt.\n- **Waarom:** de verwachting die je toetst. Bijvoorbeeld: minder velden en een zichtbaar formulier geven meer aanvragen op mobiel.\n- **Randvoorwaarden en controle:** wat niet mag breken, zoals de conversietag, de bedankpagina of het event, en hoe je na livegang test.\n\nGoogle adviseert zelf om belangrijke informatie bovenaan te zetten, bezoekers niet te laten zoeken en de pagina te laten aansluiten op de advertentie. Zet in de briefing ook wie het resultaat na twee tot vier weken bekijkt.",
+  "kernpunt": "Schrijf een briefing zo dat de developer niets hoeft te raden: probleem in cijfers, precieze wijziging, en wat moet blijven meten.",
+  "toepassing": "Kies vandaag bij één leadgenklant de landingspagina met het grootste verschil tussen mobiel en desktop, en schrijf er de eerste regel van een briefing voor: het probleem in cijfers.",
+  "bron": {
+    "titel": "Optimize your ads and landing pages - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6238826?hl=en"
+  }
+}

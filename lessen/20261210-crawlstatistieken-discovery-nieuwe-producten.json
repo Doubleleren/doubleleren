@@ -1,0 +1,42 @@
+{
+  "id": "20261210-crawlstatistieken-discovery-nieuwe-producten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawlstatistieken in Search Console: het doel van crawls lezen (Discovery en Refresh)",
+  "matrix": ["1.5.4", "1.1.1"],
+  "cel": "ecom",
+  "titel": "1.500 nieuwe producten, maar Discovery blijft op 2%",
+  "intro": "Een webshop in sportvoeding zette vorige week via een import 1.500 nieuwe producten online. Er staan er nog maar een paar in Google. In de Crawlstatistieken van Search Console kijk je naar het doel van de crawls. Discovery (URL's die Google nog nooit ophaalde) blijft rond de 2%, net als in de weken ervoor. Refresh (bekende pagina's opnieuw ophalen) is 98%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je als eerste?",
+    "opties": [
+      "Een hogere crawlsnelheid aanvragen in Search Console, want Google crawlt dan meer en komt zo vanzelf bij de nieuwe producten.",
+      "Niets, want bij een bestaande webshop is Refresh altijd veruit het grootst, dus 2% Discovery zegt hier helemaal niets.",
+      "Controleren of de nieuwe producten in de sitemap staan en vanuit categorieën gelinkt zijn, want Google moet ze eerst vinden.",
+      "Alle 1.500 producten via URL-inspectie laten indexeren, want een indexeringsverzoek is de snelste weg naar een plek in Google."
+    ],
+    "juist": 2
+  },
+  "kern": "Na veel nieuwe pagina's hoort het deel Discovery op te lopen. Blijft dat uit, dan vindt Google de nieuwe URL's waarschijnlijk niet.",
+  "afleiders": [
+    "**Hogere crawlsnelheid aanvragen:** die instelling heeft Google begin 2024 uit Search Console gehaald. En meer crawlen helpt niet als Google de nieuwe URL's niet kent.",
+    "**Niets doen:** dat Refresh meestal veel groter is, klopt. Maar na 1.500 nieuwe pagina's hoort Discovery tijdelijk te stijgen, en dat gebeurt hier niet.",
+    "",
+    "**Alles via URL-inspectie:** voor een paar pagina's werkt dat. Maar je kunt per dag maar een beperkt aantal verzoeken doen, en het lost niet op dat Google de producten zelf niet vindt."
+  ],
+  "kort": "Vergelijk het met een postbode die al jaren dezelfde wijk loopt. Er komt een nieuwe straat bij, maar die staat niet op zijn kaart en er hangt geen bordje. Hij loopt elke dag zijn vaste route, dus de nieuwe huizen krijgen niets. Google werkt ook zo: hij komt vooral terug bij pagina's die hij al kent. Nieuwe pagina's vindt hij via links en de sitemap.",
+  "begrippen": [
+    { "term": "Crawlstatistieken", "uitleg": "het rapport in Search Console (onder Instellingen) dat laat zien hoe vaak en hoe Googlebot je site bezocht." },
+    { "term": "Discovery en Refresh", "uitleg": "Discovery: Google haalt een URL voor het eerst op. Refresh: Google haalt een pagina die hij al kent opnieuw op." },
+    { "term": "Sitemap", "uitleg": "een bestand met de URL's die je in Google wilt, zodat Google ze makkelijker vindt." }
+  ],
+  "uitleg": "**Wat het rapport laat zien**\nDe Crawlstatistieken splitsen de verzoeken van Googlebot op naar reactie, bestandstype, doel en Googlebot-type. Bij het doel betekent Discovery een URL die Google nog nooit ophaalde, en Refresh een nieuw bezoek aan een bekende pagina.\n\nNa veel nieuwe content of een nieuwe sitemap zou je volgens Google een stijging in Discovery moeten zien. Blijft die uit, controleer dan:\n- staan de nieuwe URL's in de sitemap, en heeft Search Console die sitemap zonder fouten gelezen?\n- linken categoriepagina's of het menu met gewone links naar de producten?\n- laat robots.txt de nieuwe URL's toe?\n\nKlik in het rapport op Discovery voor voorbeeld-URL's. Het rapport is er alleen voor property's op hoofdniveau (domein of root), niet voor een map.",
+  "kernpunt": "Zet je veel nieuwe pagina's live, kijk dan na een paar dagen of Discovery oploopt. Zo niet, zorg eerst dat Google de pagina's kan vinden.",
+  "toepassing": "Open vandaag bij één webshopklant Instellingen > Crawlstatistieken, klik op Discovery en kijk of de nieuwste producten in de voorbeeldlijst staan.",
+  "bron": {
+    "titel": "Crawl Stats report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/9679690"
+  }
+}

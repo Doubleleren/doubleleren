@@ -1,0 +1,42 @@
+{
+  "id": "20261210-btw-zijvraag-zonder-ruis",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een zijvraag stellen met /btw zonder je sessie te onderbreken",
+  "matrix": ["coderen-met-ai:3.2.2"],
+  "cel": "ecom",
+  "titel": "Claude is bezig, en jij weet ineens een bestandsnaam niet meer",
+  "intro": "Je werkt al twee uur in één Claude Code-sessie aan het feedscript van een webshop in keukenspullen. Claude voert net een lange aanpassing door. Jij weet ineens niet meer in welk bestand jullie vanochtend de lijst met uitgesloten merken zetten. Je wilt het nu weten, zonder Claude te onderbreken. Het antwoord heb je verder niet nodig in het gesprek.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe stel je die vraag het handigst?",
+    "opties": [
+      "/btw met je vraag typen, want die beantwoordt hem uit het gesprek tot nu toe en houdt de vraag erbuiten.",
+      "Eerst op Esc drukken en dan je vraag stellen, want Claude bewaart zijn werk en pakt het daarna vanzelf op.",
+      "Claude vragen een subagent te starten die het opzoekt, want die werkt apart en houdt je hoofdgesprek leeg.",
+      "/clear typen en de vraag opnieuw stellen, want in een leeg gesprek krijg je sneller en goedkoper antwoord."
+    ],
+    "juist": 0
+  },
+  "kern": "/btw beantwoordt een zijvraag uit wat al in het gesprek staat. Claude werkt intussen door, en vraag en antwoord komen niet in de geschiedenis.",
+  "afleiders": [
+    "",
+    "**Esc en dan vragen:** Esc stopt Claude midden in zijn werk. Daarna moet je hem zelf weer op gang helpen, en je vraag staat voortaan in het gesprek.",
+    "**Een subagent:** die begint zonder jullie gesprek en moet het opnieuw uitzoeken. Dat kost meer tijd en tokens, voor iets wat Claude al weet.",
+    "**/clear:** dan is het hele gesprek weg, ook de afspraak van vanochtend. Claude kan het antwoord dan alleen nog in de bestanden zoeken."
+  ],
+  "kort": "Vergelijk het met een collega die aan het bellen is. Je schuift een briefje toe: welk bestand was het ook alweer? Hij krabbelt het antwoord terug en praat gewoon door. Het telefoongesprek verandert er niet door. /btw is dat briefje.",
+  "begrippen": [
+    { "term": "/btw", "uitleg": "een opdracht in Claude Code voor een korte zijvraag. Claude antwoordt in een apart venstertje, en vraag en antwoord komen niet in het gesprek." },
+    { "term": "Subagent", "uitleg": "een aparte hulp-Claude die een deeltaak uitvoert met een eigen, leeg gesprek en daarna een resultaat teruggeeft." },
+    { "term": "Gespreksgeschiedenis", "uitleg": "alles wat in de sessie gezegd en gelezen is. Claude leest het bij elk nieuw bericht opnieuw mee." }
+  ],
+  "uitleg": "**Wat /btw kan:**\n- Het antwoordt uit alles wat al in het gesprek staat: je berichten, de antwoorden van Claude en wat hij al las.\n- Het werkt ook terwijl Claude bezig is. De hoofdtaak loopt gewoon door.\n- Het antwoord verschijnt in een venstertje dat je sluit met Esc, Enter of de spatiebalk. Vraag en antwoord komen niet in de gespreksgeschiedenis.\n- Zolang de cache warm is, kost een zijvraag weinig meer dan het antwoord zelf.\n\n**Wat /btw niet kan:** het heeft geen tools. Het leest dus geen nieuwe bestanden en draait niets. Staat het antwoord nog niet in het gesprek, dan krijg je het niet. Wil je toch verder zoeken, druk dan op f. Dat start een aparte subagent met een kopie van het gesprek, die wel tools heeft.\n\n**Vuistregel uit de documentatie:** /btw voor wat Claude al weet, een subagent voor iets nieuws.",
+  "kernpunt": "Weet Claude het antwoord al uit dit gesprek, stel je vraag dan met /btw. Zo blijft je hoofdtaak schoon.",
+  "toepassing": "Typ vandaag in je eerstvolgende Claude Code-sessie, terwijl Claude bezig is: /btw welke bestanden heb je tot nu toe aangepast? Sluit het antwoord met Esc en kijk of de hoofdtaak gewoon doorliep.",
+  "bron": {
+    "titel": "Interactive mode: Side questions with /btw | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/interactive-mode"
+  }
+}

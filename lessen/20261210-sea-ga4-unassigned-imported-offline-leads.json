@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-ga4-unassigned-imported-offline-leads",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "GA4 zet geïmporteerde offline key events sinds 7 december 2026 in een eigen kanaal: (unassigned imported)",
+  "matrix": ["sea:5.3.2", "sea:9.2.2"],
+  "cel": "alle",
+  "titel": "Nieuwe rij '(unassigned imported)' in GA4: is de meting kapot?",
+  "intro": "Een klant importeert sinds een maand verkochte offertes uit het CRM in GA4. Deze week staat in het rapport Verkeersacquisitie ineens een nieuwe rij: '(unassigned imported)', met 40 key events. Tegelijk telt Paid Search in GA4 minder offertes dan Google Ads zelf. De klant mailt: 'Is onze meting stuk?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Er gaat iets mis met de tag, want bij een goede import koppelt GA4 elke offerte uit het CRM aan het bezoek waar hij vandaan kwam.",
+      "Dit is spamverkeer dat via de import binnenkomt, dus je sluit de rij uit met een filter en daarna kloppen de kanalen weer.",
+      "Dit is het nieuwe kanaal voor geïmporteerde events zonder online bezoek, dus de rij laat juist zien dat de import werkt.",
+      "Dit zijn klikken uit Google Ads die kwijt zijn geraakt, dus je moet de koppeling tussen GA4 en Google Ads opnieuw maken."
+    ],
+    "juist": 2
+  },
+  "kern": "Sinds 7 december 2026 zet GA4 geïmporteerde key events die niet bij een lopend bezoek horen in een eigen kanaal. Een groeiende rij betekent dat de import aankomt.",
+  "afleiders": [
+    "**Tag stuk:** een offerte uit het CRM komt dagen later binnen, zonder lopend bezoek op de site. GA4 kan hem dus niet aan een online kanaal hangen, hoe goed de tag ook staat.",
+    "**Spam uitfilteren:** het zijn echte offertes die je zelf importeert. Wegfilteren gooit juist de waardevolste data weg.",
+    "",
+    "**Koppeling opnieuw maken:** de koppeling is niet het probleem. GA4 houdt geïmporteerde events bewust apart van de online kanalen."
+  ],
+  "kort": "Denk aan een winkel die zijn kassabonnen per ingang telt: voordeur, zijdeur, parkeergarage. Een bestelling die later per telefoon binnenkomt, kwam door geen enkele deur. De winkel legt die bon daarom op een aparte stapel. GA4 doet nu hetzelfde met offertes die je achteraf importeert: ze krijgen een eigen rij in plaats van een gok.",
+  "begrippen": [
+    { "term": "Key event", "uitleg": "een actie in GA4 die je als belangrijk markeert, zoals een aanvraag of aankoop. Vroeger heette dat een conversie." },
+    { "term": "Importeren", "uitleg": "gegevens die niet via de site binnenkomen maar die je later aanlevert, bijvoorbeeld uit het CRM met een upload of koppeling." },
+    { "term": "Sessie", "uitleg": "één bezoek aan de site. GA4 hangt het kanaal (zoals Paid Search) aan de sessie." }
+  ],
+  "uitleg": "Volgens de release notes van GA4 (7 december 2026) komen geïmporteerde key events die niet aan een actieve online sessie te koppelen zijn in het kanaal **(unassigned imported)** in de acquisitierapporten. Het gaat om data die niet via de Google-tag of een SDK binnenkomt, zoals offline of back-office conversies.\n\nGevolgen voor je rapportage:\n- De online kanalen tellen samen minder dan het totaal. Het verschil staat in de nieuwe rij.\n- Google zegt zelf: een stijgend aantal in deze rij betekent dat de import werkt.\n- Een geïmporteerde conversie met een GCLID kan Google Ads nog steeds aan de klik koppelen. In GA4 telt hij niet mee bij Paid Search. Dat verklaart een deel van het verschil tussen beide platformen.\n\nNog niet duidelijk is of oudere imports met terugwerkende kracht verschuiven. Noteer daarom de datum in je rapportage.",
+  "kernpunt": "Vergelijk geïmporteerde leads in Google Ads met Google Ads zelf; zoek ze in GA4 niet bij Paid Search, maar in de rij (unassigned imported).",
+  "toepassing": "Open vandaag bij één klant met een CRM-import in GA4 het rapport Verkeersacquisitie, en zet een notitie in het klantdossier als de nieuwe rij er staat.",
+  "bron": {
+    "titel": "What's new in Google Analytics - Analytics Help",
+    "url": "https://support.google.com/analytics/answer/9164320"
+  }
+}

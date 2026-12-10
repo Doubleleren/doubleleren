@@ -1,0 +1,47 @@
+{
+  "id": "20261210-pagina-indexering-welke-canonical-rij",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Pagina-indexering lezen: welke reden voor niet-indexeren vraagt actie?",
+  "matrix": ["1.5.3", "1.5.1"],
+  "cel": "ecom",
+  "titel": "3.400, 1.200 of 85: welke rij in Pagina-indexering open je eerst?",
+  "intro": "Een webshop in badkamerkranen verkoopt elk model in vier kleuren. Elke kleur heeft een eigen URL met een canonical naar de hoofdversie van het product. De filterpagina's kregen dit voorjaar bewust een noindex. In het rapport Pagina-indexering van Search Console staan onder meer deze redenen:\n\n- Alternatieve pagina met juiste canonieke tag: 3.400\n- URL gemarkeerd met 'noindex': 1.200\n- Duplicaat, Google heeft een andere canonieke pagina gekozen dan de gebruiker: 85",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke rij bekijk je als eerste?",
+    "opties": [
+      "De 3.400 alternatieve pagina's, want dat is de grootste groep en die kleurvarianten ontbreken dus allemaal in Google.",
+      "De 1.200 noindex-pagina's, want ze staan onder 'niet geïndexeerd', dus Google ziet de bewuste noindex als een fout.",
+      "De 85 duplicaten, want daar koos Google een andere hoofdversie dan jij aangaf, dus mogelijk de verkeerde productpagina.",
+      "Geen enkele rij, want niet-geïndexeerde pagina's zijn normaal, dus zolang het totaal niet stijgt is er niets te doen."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij die 85 volgt Google jouw canonical niet. Dan kan er een andere URL in Google staan dan de productpagina die jij wilt.",
+  "afleiders": [
+    "**De grootste groep:** een groot getal voelt urgent. Maar deze kleurvarianten wijzen netjes naar de hoofdversie, en die staat in Google. Google zegt zelf: niets aan doen.",
+    "**Noindex als fout:** 'niet geïndexeerd' klinkt als een probleem. Maar hier deed Google precies wat de tag vraagt. Alleen een noindex die er per ongeluk staat, vraagt actie.",
+    "",
+    "**Niets doen:** voor de meeste rijen klopt dat, want niet elke URL hoort in Google. Maar bij deze ene rij gaat Google tegen jouw keuze in, en dat zie je niet aan het totaal."
+  ],
+  "kort": "Vergelijk het met een verhuisbericht bij de post. Bij 3.400 brieven bracht de post ze netjes naar het adres dat jij opgaf: prima. Bij 85 brieven koos de post zelf een ander adres. Daar wil je weten waarom. Het rapport zet beide groepen onder 'niet geïndexeerd', maar alleen bij de tweede gaat Google tegen jouw keuze in.",
+  "begrippen": [
+    { "term": "Canonical", "uitleg": "een tag waarmee je aangeeft welke URL de hoofdversie is als meerdere URL's (bijna) dezelfde inhoud tonen." },
+    { "term": "Pagina-indexering", "uitleg": "het rapport in Search Console dat laat zien welke URL's in Google staan en waarom andere er niet in staan." },
+    { "term": "URL-inspectie", "uitleg": "de tool in Search Console die per URL laat zien wat Google weet, ook welke canonical Google zelf koos." }
+  ],
+  "uitleg": "**Niet geïndexeerd is niet vanzelf fout**\nGoogle zegt: verwacht niet dat elke URL geïndexeerd wordt. Kijk per reden of hij past bij wat je wilt. De tabel 'Waarom pagina's niet worden geïndexeerd' is ook geen lijst met fouten.\n\n**Drie redenen die op elkaar lijken**\n- *Alternate page with proper canonical tag*: de pagina wijst naar een hoofdversie die geïndexeerd is. Niets doen.\n- *Duplicate without user-selected canonical*: er is geen canonical, Google koos zelf. Geen fout, wel een kans om zelf te kiezen.\n- *Duplicate, Google chose different canonical than user*: Google vindt een andere URL een betere hoofdversie. Vergelijk in URL-inspectie de canonical van Google met de jouwe. Vaak wijzen interne links, de sitemap of redirects naar die andere URL.\n\n**Let op:** per reden toont het rapport hooguit 1.000 voorbeeld-URL's, niet altijd allemaal.",
+  "kernpunt": "Lees Pagina-indexering niet op 'welke rij is het grootst?', maar op 'waar gaat Google tegen mijn keuze in?'.",
+  "toepassing": "Open vandaag bij één webshopklant Pagina-indexering. Staat de reden 'Duplicaat, Google heeft een andere canonieke pagina gekozen dan de gebruiker' erin? Haal drie voorbeelden door URL-inspectie en noteer welke canonical Google koos.",
+  "bron": {
+    "titel": "Page indexing report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/7440203"
+  },
+  "video": {
+    "titel": "Google Search Console Indexing Report - How To Understand How Google Indexes Your Website",
+    "kanaal": "Patrick Rice",
+    "url": "https://www.youtube.com/watch?v=O9xkp0X0eJY"
+  }
+}

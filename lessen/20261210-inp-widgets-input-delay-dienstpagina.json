@@ -1,0 +1,42 @@
+{
+  "id": "20261210-inp-widgets-input-delay-dienstpagina",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Core Web Vitals: INP verbeteren als de input delay hoog is (scripts van derden)",
+  "matrix": ["5.2.5", "5.2.4"],
+  "cel": "leadgen",
+  "titel": "Trage tikken op 'Offerte aanvragen', vooral in de eerste seconden",
+  "intro": "Een installateur van warmtepompen heeft op mobiel een INP van 340 ms op zijn dienstpagina's. De velddata, per fase uitgesplitst, laten zien: de trage interacties vallen vooral in de eerste vijf seconden na het openen van de pagina. De input delay is daar rond de 250 ms. Op de pagina draaien een chatwidget, een reviewwidget, een heatmaptool en de cookiebanner.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de developer als eerste?",
+    "opties": [
+      "De klikscripts op de pagina korter maken, want lange code na een tik zorgt dat het nieuwe beeld te laat verschijnt.",
+      "De chat- en reviewwidget pas starten als iemand ze nodig heeft, want hun scripts bezetten de browser als iemand tikt.",
+      "Minder HTML-elementen op de pagina zetten, want een grote pagina maakt elk nieuw beeld na een tik duurder om te tekenen.",
+      "De hosting sneller maken, want bij een trage server is de pagina later klaar met laden en moeten tikken dus wachten."
+    ],
+    "juist": 1
+  },
+  "kern": "Een hoge input delay betekent: de browser was nog met ander werk bezig toen iemand tikte. Hier is dat werk van de widgets.",
+  "afleiders": [
+    "**Klikscripts korter:** dat helpt als de code na de tik zelf lang duurt (processing). Hier zit de tijd juist vóórdat die code begint.",
+    "",
+    "**Minder HTML:** een kleinere pagina maakt het tekenen na de tik sneller (presentation delay). Maar het wachten zit hier aan het begin.",
+    "**Snellere hosting:** dat versnelt het laden van de pagina. Maar de tik wacht hier op scripts die in de browser draaien, niet op de server."
+  ],
+  "kort": "Denk aan een receptioniste die net een stapel post sorteert als jij binnenkomt. Ze helpt je pas als de stapel weg is, ook al is jouw vraag kort. De widgets zijn die stapel: ze laden en rekenen juist in de eerste seconden. Wie dan op 'Offerte aanvragen' tikt, moet wachten. Laat de widgets later beginnen, dan is de receptie vrij.",
+  "begrippen": [
+    { "term": "INP", "uitleg": "Interaction to Next Paint: hoe lang het duurt voordat het scherm verandert nadat je klikt, tikt of een toets indrukt. Tot 200 ms is goed." },
+    { "term": "Input delay", "uitleg": "de wachttijd tussen de tik en het moment dat de code voor die tik mag beginnen." },
+    { "term": "Widget", "uitleg": "een kant-en-klaar onderdeel van een andere partij op je pagina, zoals een chatvenster of een blok met reviews." }
+  ],
+  "uitleg": "**Waar input delay vandaan komt**\nVolgens web.dev komt een lange input delay vaak door ander werk in de browser: scripts die laden, worden ingelezen en gecompileerd, timers en eerdere interacties. Dat werk is het zwaarst kort na het openen van de pagina, precies wanneer bezoekers vaak al tikken.\n\n**Aanpak**\n- Neem in Chrome DevTools (Performance) de eerste seconden op en zoek de lange taken. Van welk script komen ze?\n- Laad onderdelen die niet direct nodig zijn later. Een chat kan bijvoorbeeld pas laden na een tik op het chaticoon.\n- Knip eigen lange taken op met setTimeout, zodat de browser tussendoor kan reageren.\n\n**Controleer daarna** of vooral de input delay van vroege interacties daalt. Search Console kijkt naar de velddata van de afgelopen 28 dagen, dus de verbetering wordt daar pas na een paar weken helemaal zichtbaar.",
+  "kernpunt": "Is de input delay hoog, zoek dan wat de browser al aan het doen was toen iemand tikte, niet wat de tik zelf doet.",
+  "toepassing": "Open vandaag een dienstpagina van één leadgen-klant in Chrome DevTools. Neem bij Performance de eerste vijf seconden op en noteer welke scripts van derden de langste taken hebben.",
+  "bron": {
+    "titel": "Optimize Interaction to Next Paint | web.dev",
+    "url": "https://web.dev/articles/optimize-inp"
+  }
+}

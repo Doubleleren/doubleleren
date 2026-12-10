@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-automatisch-toegepast-leads-verwaterd",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatisch toegepaste aanbevelingen herleiden en begrenzen",
+  "matrix": ["sea:1.1.5"],
+  "cel": "leadgen",
+  "titel": "40% meer leads, maar de helft is onbruikbaar: wie zette wat aan?",
+  "intro": "Een accountantskantoor krijgt sinds vijf weken 40% meer aanvragen via Google Ads. Volgens de klant gaat de helft over vacatures of komt van studenten. Er is niets met de hand gewijzigd. Je ziet dat een oud-collega ooit 'Aanbevelingen automatisch toepassen' heeft aangezet met de bundel 'Uw bedrijf laten groeien'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste aanpak?",
+    "opties": [
+      "Automatisch toepassen uitzetten, want daarmee draait Google ook de wijzigingen terug die het de afgelopen weken heeft doorgevoerd.",
+      "In de geschiedenis nagaan wat is toegepast en verbredingen terugdraaien, want daar zit de bron van de vele onbruikbare aanvragen.",
+      "Alles laten staan en de doel-CPA verlagen, want dan zoekt Smart Bidding zelf de betere aanvragen en vallen de slechte vanzelf af.",
+      "Alle aanbevelingen voortaan afwijzen en het automatisch toepassen uitzetten, want Google weet bij leadgen niet welke leads goed zijn."
+    ],
+    "juist": 1
+  },
+  "kern": "Zoek eerst uit welke aanbevelingen automatisch zijn toegepast. Draai terug wat het bereik verbreedde, en laat alleen soorten automatisch lopen die je bewust kiest.",
+  "afleiders": [
+    "**Uitzetten draait terug:** uitzetten stopt alleen nieuwe toepassingen. Wat al is doorgevoerd, zoals extra zoekwoorden, blijft staan tot jij het terugdraait.",
+    "",
+    "**Doel-CPA verlagen:** Smart Bidding ziet elke aanvraag als even waardevol. Een lagere CPA levert dus vooral meer goedkope aanvragen op, niet betere.",
+    "**Alles afwijzen:** het klopt dat Google de kwaliteit van leads niet kent. Maar sommige aanbevelingen zijn nuttig, zoals betere conversiemeting. Alles weigeren is net zo blind als alles accepteren."
+  ],
+  "kort": "Denk aan een tuinman met een sleutel die zelf mag beslissen wat er groeit. Na een paar weken staat de tuin vol, maar ook vol onkruid. De sleutel inleveren haalt het onkruid niet weg. Je loopt eerst na wat hij plantte, trekt eruit wat niet hoort, en spreekt af wat hij voortaan zelf mag doen.",
+  "begrippen": [
+    { "term": "Automatisch toepassen", "uitleg": "een instelling waarmee Google bepaalde aanbevelingen zelf doorvoert, zonder dat jij per keer op 'toepassen' klikt." },
+    { "term": "Wijzigingsgeschiedenis", "uitleg": "een overzicht in Google Ads van alle wijzigingen in het account: wie, wat en wanneer." },
+    { "term": "Smart Bidding", "uitleg": "automatisch bieden door Google op basis van de kans op een conversie." }
+  ],
+  "uitleg": "Waar je het vindt:\n- **Aanbevelingen > Automatisch toepassen > Geschiedenis:** een overzicht van recent toegepaste aanbevelingen.\n- **Wijzigingsgeschiedenis:** per toegepaste aanbeveling de details, en daar draai je hem terug.\n- **Wachtrij** onderaan de pagina Aanbevelingen: wat binnenkort wordt toegepast. Daar wijs je af wat niet past.\n\nBij de soorten die Google automatisch kan toepassen, zitten er die het bereik vergroten: zoekwoorden met breed zoeken, zoekpartners, uitbreiding van de targeting en Display-uitbreiding. Ook CPA- of ROAS-doelen aanpassen hoort erbij. Google controleert dagelijks of een aanbeveling in aanmerking komt.\n\nBij leadgen ligt de kern dieper. Zolang elk formulier als even goede conversie telt, gaan automatisering en aanbevelingen voor volume. Importeer gekwalificeerde leads uit het CRM als primaire conversie. Daarna wordt het automatisch toepassen van biedaanbevelingen pas zinvol.",
+  "kernpunt": "Laat Google alleen automatisch toepassen wat je per soort bewust hebt gekozen, en kijk na elke onverklaarde verschuiving eerst in de geschiedenis.",
+  "toepassing": "Open vandaag bij één leadgenklant Aanbevelingen > Automatisch toepassen, en noteer welke soorten aanstaan en wie ze heeft aangezet.",
+  "bron": {
+    "titel": "About applying recommendations automatically - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10279006?hl=en"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261210-sea-prijsafkeuring-structured-data-excl-btw",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een prijsafkeuring in Merchant Center herleiden en oplossen",
+  "matrix": ["sea:1.8.5"],
+  "cel": "ecom",
+  "titel": "Feed en pagina tonen €59,95, toch een prijsafkeuring",
+  "intro": "Bij een webshop in fietsaccessoires zijn 300 producten afgekeurd met de melding 'Niet-overeenkomende waarde (paginacrawl) [prijs]'. De klant controleert een fietstas: in de feed €59,95, op de productpagina ook €59,95. De feed is vier dagen geleden voor het laatst geüpload. In de broncode van de pagina staat in de productmarkup: price 49.55.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar los je dit op?",
+    "opties": [
+      "In de feed, door de prijs naar €49,55 te zetten, want Google leest de prijs uit de broncode en die is leidend.",
+      "In de productmarkup van de pagina, door de prijs inclusief btw te tonen, zodat hij gelijk is aan feed en pagina.",
+      "In Merchant Center, door een bezwaar in te dienen, want feed en zichtbare prijs zijn gelijk en dus is het een fout.",
+      "In de feed, door hem opnieuw te uploaden, want na een nieuwe upload controleert Google alle prijzen nog een keer."
+    ],
+    "juist": 1
+  },
+  "kern": "De prijs in de productmarkup (€49,55, zonder btw) wijkt af van de zichtbare prijs. Google ziet dan twee prijzen. Maak de markup gelijk aan feed en pagina.",
+  "afleiders": [
+    "**Feed naar €49,55:** dan klopt de feed niet meer met de prijs die de klant betaalt. De afkeuring verschuift alleen.",
+    "",
+    "**Bezwaar indienen:** Google vergist zich niet: de pagina geeft echt twee prijzen af. Een bezwaar zonder reparatie wordt afgewezen.",
+    "**Opnieuw uploaden:** de feed is niet het probleem. Na een nieuwe upload leest Google dezelfde foute markup opnieuw."
+  ],
+  "kort": "Denk aan een prijskaartje in de winkel waar op de voorkant €59,95 staat en op de achterkant €49,55. De kassa weet dan niet wat te rekenen en houdt het product apart. Google leest zowel de zichtbare prijs als de verborgen markup. Wijken die af, dan vertrouwt Google de prijs niet.",
+  "begrippen": [
+    { "term": "Productmarkup", "uitleg": "code in de pagina (structured data) die zoekmachines vertelt wat het product is en wat het kost. Bezoekers zien hem niet." },
+    { "term": "Paginacrawl", "uitleg": "Google bezoekt de productpagina en vergelijkt wat daar staat met de feed." }
+  ],
+  "uitleg": "De troubleshooter van Merchant Center voor prijsafkeuringen loopt deze vragen af:\n- Klopt de btw-instelling voor het land?\n- Gebruik je een actieprijs, en klopt die in de definitieve kenmerken?\n- Komt de prijs in de definitieve kenmerken overeen met de pagina?\n- Is de feed langer dan 48 uur geleden geüpload?\n- Heb je markup, en is die prijs gelijk aan de zichtbare prijs?\n\nHier gaat de laatste vraag mis. Het thema of de plug-in zet de prijs zonder btw in de markup. Laat de developer de markupprijs gelijk maken aan de zichtbare prijs, inclusief btw. Controleer daarna één pagina met de broncode of de test voor rich results. Google crawlt de pagina's daarna opnieuw en heft de afkeuringen per product op.",
+  "kernpunt": "Zie je een prijsafkeuring terwijl feed en pagina gelijk lijken, kijk dan in de markup: daar staat vaak een derde prijs.",
+  "toepassing": "Zoek vandaag bij één webshopklant in Merchant Center naar prijsafkeuringen, en vergelijk bij één product de prijs in de feed, op de pagina en in de markup.",
+  "bron": {
+    "titel": "I need help fixing my price issue - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/troubleshooter/14280358?hl=en"
+  }
+}

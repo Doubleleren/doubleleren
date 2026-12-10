@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-09T05:32:13",
+    "bijgewerkt":  "2026-12-10T05:29:38",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -11603,6 +11603,499 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-btw-zijvraag-zonder-ruis",
+                       "titel":  "Claude is bezig, en jij weet ineens een bestandsnaam niet meer",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een zijvraag stellen met /btw zonder je sessie te onderbreken",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2"
+                                  ],
+                       "kernpunt":  "Weet Claude het antwoord al uit dit gesprek, stel je vraag dan met /btw. Zo blijft je hoofdtaak schoon.",
+                       "bron":  {
+                                    "titel":  "Interactive mode: Side questions with /btw | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/interactive-mode"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-crawlstatistieken-discovery-nieuwe-producten",
+                       "titel":  "1.500 nieuwe producten, maar Discovery blijft op 2%",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Crawlstatistieken in Search Console: het doel van crawls lezen (Discovery en Refresh)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.5.4",
+                                      "1.1.1"
+                                  ],
+                       "kernpunt":  "Zet je veel nieuwe pagina\u0027s live, kijk dan na een paar dagen of Discovery oploopt. Zo niet, zorg eerst dat Google de pagina\u0027s kan vinden.",
+                       "bron":  {
+                                    "titel":  "Crawl Stats report - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/9679690"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-deny-regel-script-leest-klantmap",
+                       "titel":  "De klantmap staat op deny, en toch las een script hem uit",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Waar een deny-regel ophoudt: scripts die zelf bestanden openen",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.3",
+                                      "coderen-met-ai:6.2.2"
+                                  ],
+                       "kernpunt":  "Moet een map echt dicht blijven, ook voor scripts die Claude schrijft, combineer de deny-regel dan met de sandbox in strikte stand.",
+                       "bron":  {
+                                    "titel":  "Configure permissions: What Read and Edit rules cover | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permissions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-gsc-api-ai-data-welke-tegel",
+                       "titel":  "AI-cijfers nu via de Search Console-API: welke dashboardtegel kan al?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "AI-cijfers uit Search Console via de Search Analytics API (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "4.1.2",
+                                      "12.1.6"
+                                  ],
+                       "kernpunt":  "Beloof een nieuwe dashboardtegel pas als je weet welke cijfers, uitsplitsingen en periode de API echt levert.",
+                       "bron":  {
+                                    "titel":  "Generative AI performance data and platform properties in the Search Console API | Google Search Central Blog",
+                                    "url":  "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261210-inp-widgets-input-delay-dienstpagina",
+                       "titel":  "Trage tikken op \u0027Offerte aanvragen\u0027, vooral in de eerste seconden",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core Web Vitals: INP verbeteren als de input delay hoog is (scripts van derden)",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.2.5",
+                                      "5.2.4"
+                                  ],
+                       "kernpunt":  "Is de input delay hoog, zoek dan wat de browser al aan het doen was toen iemand tikte, niet wat de tik zelf doet.",
+                       "bron":  {
+                                    "titel":  "Optimize Interaction to Next Paint | web.dev",
+                                    "url":  "https://web.dev/articles/optimize-inp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-inp-winkelwagen-tekenen-overzicht",
+                       "titel":  "INP 460 ms bij \u0027In winkelwagen\u0027: welke fix pakt de developer eerst?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core Web Vitals: INP per fase lezen en de juiste oplossing kiezen (presentation delay)",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "5.2.4",
+                                      "5.2.5"
+                                  ],
+                       "kernpunt":  "Kijk bij een slechte INP eerst welke fase de meeste tijd kost, en kies pas daarna de oplossing.",
+                       "bron":  {
+                                    "titel":  "Optimize Interaction to Next Paint | web.dev",
+                                    "url":  "https://web.dev/articles/optimize-inp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-nachtrun-zonder-plafond",
+                       "titel":  "Vannacht 400 dienstpagina\u0027s: wat als Claude op één pagina blijft hangen?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een onbewaakte run met claude -p een grens geven: --max-turns en --max-budget-usd",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.2"
+                                  ],
+                       "kernpunt":  "Geef een nachtrun altijd een plafond voor stappen of kosten mee. Er kijkt niemand mee om hem te stoppen.",
+                       "bron":  {
+                                    "titel":  "CLI reference | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/cli-reference"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-pagina-indexering-welke-canonical-rij",
+                       "titel":  "3.400, 1.200 of 85: welke rij in Pagina-indexering open je eerst?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Pagina-indexering lezen: welke reden voor niet-indexeren vraagt actie?",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.5.3",
+                                      "1.5.1"
+                                  ],
+                       "kernpunt":  "Lees Pagina-indexering niet op \u0027welke rij is het grootst?\u0027, maar op \u0027waar gaat Google tegen mijn keuze in?\u0027.",
+                       "bron":  {
+                                    "titel":  "Page indexing report - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/7440203"
+                                },
+                       "video":  {
+                                     "titel":  "Google Search Console Indexing Report - How To Understand How Google Indexes Your Website",
+                                     "kanaal":  "Patrick Rice",
+                                     "url":  "https://www.youtube.com/watch?v=O9xkp0X0eJY"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-plan-bijsturen-voor-akkoord",
+                       "titel":  "Het plan klopt, op stap 4 na: de mail van de klant",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een plan uit plan mode bijsturen voordat je akkoord geeft",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.1"
+                                  ],
+                       "kernpunt":  "Geef pas akkoord op een plan als elke stap klopt. Wat eruit moet, haal je eruit vóór het bouwen.",
+                       "bron":  {
+                                    "titel":  "Choose a permission mode: Plan mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permission-modes"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-review-23-punten-alleen-wat-telt",
+                       "titel":  "De review gaf 23 punten. Welke laat je oplossen?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een review richting geven: tegen de eisen, zonder stijlpunten",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.3.2",
+                                      "coderen-met-ai:6.1.3"
+                                  ],
+                       "kernpunt":  "Vraag een reviewer niet om alle problemen, maar om wat afwijkt van de eisen. Stijl laat je erbuiten.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code: Review against your spec | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-sea-advertentievariatie-offertekop-testen",
+                       "titel":  "\u0027Gratis offerte\u0027 of \u0027Offerte binnen 24 uur\u0027: hoe test je dat eerlijk?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een A/B-test op advertentieteksten opzetten met advertentievariaties",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.5.4"
+                                  ],
+                       "kernpunt":  "Test één tekstwijziging tegelijk met een advertentievariatie, en kies de winnaar op aanvragen, niet op klikken.",
+                       "bron":  {
+                                    "titel":  "Set up an ad variation - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7439892?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-sea-automatisch-toegepast-leads-verwaterd",
+                       "titel":  "40% meer leads, maar de helft is onbruikbaar: wie zette wat aan?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatisch toegepaste aanbevelingen herleiden en begrenzen",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.1.5"
+                                  ],
+                       "kernpunt":  "Laat Google alleen automatisch toepassen wat je per soort bewust hebt gekozen, en kijk na elke onverklaarde verschuiving eerst in de geschiedenis.",
+                       "bron":  {
+                                    "titel":  "About applying recommendations automatically - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10279006?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-sea-biedstrategie-nieuwe-webshop-weinig-conversies",
+                       "titel":  "Negen bestellingen per maand en de klant wil een ROAS van 600%",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De biedstrategie kiezen op basis van doel en conversievolume",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.6.2"
+                                  ],
+                       "kernpunt":  "Kies eerst een strategie die waarde verzamelt; zet pas een ROAS-doel als er minstens 15 conversies per 30 dagen zijn.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-briefing-developer-offerteformulier",
+                       "titel":  "Het offerteformulier moet beter: wat zet je in de briefing?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een verbeterbriefing voor een landingspagina opstellen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.2.3"
+                                  ],
+                       "kernpunt":  "Schrijf een briefing zo dat de developer niets hoeft te raden: probleem in cijfers, precieze wijziging, en wat moet blijven meten.",
+                       "bron":  {
+                                    "titel":  "Optimize your ads and landing pages - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6238826?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-sea-doel-roas-stapsgewijs-verlagen",
+                       "titel":  "Doel-ROAS 550%, break-even 250%: hoe groei je zonder verlies?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Doel-ROAS onderbouwen met marge en stapsgewijs bijsturen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.6.3"
+                                  ],
+                       "kernpunt":  "Verlaag een doel-ROAS in stappen, wacht per stap 1–2 conversiecycli, en zet vooraf de ondergrens vast.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-experiment-offline-leads-te-vroeg-beslist",
+                       "titel":  "Experiment na drie weken \u0027significant slechter\u0027: stoppen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een nieuwe functie testen bij trage offline conversies: wanneer lees je het experiment uit?",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:9.2.1"
+                                  ],
+                       "kernpunt":  "Lees een experiment pas uit als de opstart voorbij is en de leads van de laatste dagen voor minstens 90% binnen zijn.",
+                       "bron":  {
+                                    "titel":  "Test your bid strategy - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6167141?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261210-sea-ga4-unassigned-imported-offline-leads",
+                       "titel":  "Nieuwe rij \u0027(unassigned imported)\u0027 in GA4: is de meting kapot?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "GA4 zet geïmporteerde offline key events sinds 7 december 2026 in een eigen kanaal: (unassigned imported)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.3.2",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Vergelijk geïmporteerde leads in Google Ads met Google Ads zelf; zoek ze in GA4 niet bij Paid Search, maar in de rij (unassigned imported).",
+                       "bron":  {
+                                    "titel":  "What\u0027s new in Google Analytics - Analytics Help",
+                                    "url":  "https://support.google.com/analytics/answer/9164320"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261210-sea-gtin-eigen-merk-artikelnummer",
+                       "titel":  "Eigen artikelnummer als GTIN, bij A-merk én eigen merk",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het GTIN-attribuut juist vullen: A-merken en eigen merk",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.2"
+                                  ],
+                       "kernpunt":  "Vul in het GTIN-veld alleen de echte code van de fabrikant in; geen code is beter dan een verzonnen code.",
+                       "bron":  {
+                                    "titel":  "GTIN [gtin] - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/6324461?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-inkoopprijs-feed-bieden-op-winst",
+                       "titel":  "Inkoopprijs in de feed gezet: biedt Google nu op winst?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Bieden op winst: inkoopprijs in de feed of winst als conversiewaarde",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.7.2"
+                                  ],
+                       "kernpunt":  "Google biedt op de conversiewaarde die je meestuurt; wil je winst, stuur dan winst mee of zet doelen per margegroep.",
+                       "bron":  {
+                                    "titel":  "Cost of goods (cogs) [cost_of_goods_sold] - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/9017895"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-pmax-merkuitsluiting-eigen-merk",
+                       "titel":  "Performance Max haalt zijn ROAS vooral uit je eigen merknaam",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Merkverkeer scheiden met merkuitsluitingen in Performance Max",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.1.3"
+                                  ],
+                       "kernpunt":  "Houd merkzoekopdrachten in één campagne, dan zie je per campagne wat nieuw is en wat er toch al was.",
+                       "bron":  {
+                                    "titel":  "Apply brand exclusions to Performance Max or Search campaigns - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14505308?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-prijsafkeuring-structured-data-excl-btw",
+                       "titel":  "Feed en pagina tonen €59,95, toch een prijsafkeuring",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een prijsafkeuring in Merchant Center herleiden en oplossen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.5"
+                                  ],
+                       "kernpunt":  "Zie je een prijsafkeuring terwijl feed en pagina gelijk lijken, kijk dan in de markup: daar staat vaak een derde prijs.",
+                       "bron":  {
+                                    "titel":  "I need help fixing my price issue - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/troubleshooter/14280358?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-verzendkosten-feed-overschrijft-account",
+                       "titel":  "Gratis verzending ingesteld, toch €4,95 in de Shopping-advertentie",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Verzendinstellingen in Merchant Center: account of feed",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.1"
+                                  ],
+                       "kernpunt":  "Zet verzendkosten op één plek: wat de feed per product meestuurt, wint altijd van de accountinstelling.",
+                       "bron":  {
+                                    "titel":  "Set up shipping settings for an entire account - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/6069284?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-sea-wijnwebshop-advertentiekoppen-beleid",
+                       "titel":  "Vier koppen voor een wijnwebshop: welke komt door de keuring?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads-beleid voor alcohol toepassen op advertentieteksten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.10.1"
+                                  ],
+                       "kernpunt":  "Lees bij alcohol elke tekst na op drie beloftes die nooit mogen: gezonder, populairder, of \u0027nog eentje\u0027.",
+                       "bron":  {
+                                    "titel":  "Alcohol - Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/6012382?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261210-worktree-mist-env-bestand",
+                       "titel":  "In de worktree faalt het voorraadscript: de API-sleutel ontbreekt",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Genegeerde bestanden zoals .env meenemen naar een worktree",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.2",
+                                      "coderen-met-ai:6.2.1"
+                                  ],
+                       "kernpunt":  "Mist een worktree een geheim bestand, zet het dan in .worktreeinclude, nooit in Git of in CLAUDE.md.",
+                       "bron":  {
+                                    "titel":  "Run parallel sessions with worktrees: Copy gitignored files into worktrees | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/worktrees"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-advertentievariatie-offertekop-testen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een A/B-test op advertentieteksten opzetten met advertentievariaties",
+  "matrix": ["sea:1.5.4"],
+  "cel": "leadgen",
+  "titel": "'Gratis offerte' of 'Offerte binnen 24 uur': hoe test je dat eerlijk?",
+  "intro": "Een installateur van warmtepompen heeft zes zoekcampagnes, één per regio. In alle advertenties staat de kop 'Vraag een gratis offerte aan'. De klant denkt dat 'Offerte binnen 24 uur' meer aanvragen oplevert en wil dat weten voordat hij het overal verandert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe test je de nieuwe kop het best?",
+    "opties": [
+      "De kop meteen in alle advertenties vervangen en de aanvragen van deze maand vergelijken met die van de maand ervoor.",
+      "Beide koppen in dezelfde advertenties zetten en na een week kijken welke kop het beste label krijgt bij de assets.",
+      "Een advertentievariatie voor alle zes campagnes maken die de kop vervangt, en het verkeer verdelen over oud en nieuw.",
+      "In elke advertentiegroep een tweede advertentie met de nieuwe kop zetten en na een week de hoogste CTR laten winnen."
+    ],
+    "juist": 2
+  },
+  "kern": "Een advertentievariatie vervangt één tekst in alle gekozen campagnes en laat een deel van het verkeer de nieuwe versie zien. Zo vergelijk je oud en nieuw in dezelfde periode.",
+  "afleiders": [
+    "**Maand voor en na:** twee maanden verschillen ook in weer, seizoen en concurrentie. Voor warmtepompen scheelt dat veel. Je weet dan niet wat door de kop kwam.",
+    "**Beide koppen in één advertentie:** Google combineert de koppen zelf en toont ze niet eerlijk om en om. Een label zegt iets over vertoningen, niet over aanvragen.",
+    "",
+    "**Hoogste CTR na een week:** meer klikken is nog geen meer aanvragen. Een week is bovendien te kort voor genoeg leads."
+  ],
+  "kort": "Denk aan een bakker die wil weten of een nieuw bord bij de deur meer klanten trekt. Hangt hij het bord in december op en vergelijkt hij met november, dan telt de kerstdrukte mee. Beter hangt hij het nieuwe bord in de helft van zijn winkels, in dezelfde weken. Een advertentievariatie doet dat: een deel van de zoekers ziet de nieuwe kop, de rest de oude.",
+  "begrippen": [
+    { "term": "Advertentievariatie", "uitleg": "een test in Google Ads (onder Experimenten) die één wijziging in advertenties over meerdere campagnes test, bijvoorbeeld een tekst vervangen." },
+    { "term": "Responsive zoekadvertentie", "uitleg": "een zoekadvertentie waarin je meerdere koppen en beschrijvingen opgeeft. Google kiest zelf welke combinatie het toont." },
+    { "term": "CTR", "uitleg": "klikfrequentie: het deel van de mensen dat de advertentie ziet en erop klikt." }
+  ],
+  "uitleg": "Een advertentievariatie maak je onder **Campagnes > Experimenten > Advertentievariaties**. Je kiest:\n- **Bereik:** alle campagnes, één campagne of een eigen selectie.\n- **Soort wijziging:** zoeken en vervangen (let op: hoofdlettergevoelig), tekst bijwerken (koppen toevoegen, verwijderen of vastzetten) of URL's bijwerken.\n- **Verdeling:** welk deel van het budget naar de variatie gaat. De verdeling werkt met cookies, dus één zoeker ziet steeds dezelfde versie.\n\nNa de start kun je alleen nog de naam en de data aanpassen. Laat de test lopen tot er genoeg aanvragen zijn en beoordeel hem op conversies, niet alleen op klikken. Bevalt de nieuwe versie, dan pas je hem toe: de bestaande advertenties worden vervangen of er komen nieuwe bij.\n\nWil je meerdere dingen tegelijk testen in een kleiner deel van het account, dan past een custom experiment beter.",
+  "kernpunt": "Test één tekstwijziging tegelijk met een advertentievariatie, en kies de winnaar op aanvragen, niet op klikken.",
+  "toepassing": "Kies vandaag bij één leadgenklant één kop die in veel advertenties staat, en schrijf het alternatief op dat je als advertentievariatie zou testen.",
+  "bron": {
+    "titel": "Set up an ad variation - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7439892?hl=en"
+  }
+}

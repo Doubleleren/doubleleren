@@ -1,0 +1,43 @@
+{
+  "id": "20261210-inp-winkelwagen-tekenen-overzicht",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Core Web Vitals: INP per fase lezen en de juiste oplossing kiezen (presentation delay)",
+  "matrix": ["5.2.4", "5.2.5"],
+  "cel": "ecom",
+  "titel": "INP 460 ms bij 'In winkelwagen': welke fix pakt de developer eerst?",
+  "intro": "Een tuinwebshop heeft op mobiel een INP van 460 ms op categoriepagina's met 120 producten. Het meetscript splitst de traagste interactie, de klik op 'In winkelwagen', in drie fasen: input delay 30 ms, processing 50 ms, presentation delay 380 ms. Het klikscript voegt het product toe, werkt het winkelwagenicoon bij en bouwt het productoverzicht opnieuw op om een label 'Toegevoegd' te tonen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing levert hier de grootste winst op?",
+    "opties": [
+      "Het klikscript opknippen met setTimeout, want zo houdt één lang script de browser na de klik niet zo lang bezig.",
+      "Scripts van derden pas na het laden starten, want die houden de browser bezig, zodat een klik eerst moet wachten.",
+      "Alleen het icoon en het label van dat ene product bijwerken, want het overzicht opnieuw tekenen kost de meeste tijd.",
+      "De server sneller laten bevestigen dat het product in de winkelwagen zit, want pas daarna verandert het beeld."
+    ],
+    "juist": 2
+  },
+  "kern": "Bijna alle tijd zit in de presentation delay: het tekenen ná het script. Minder opnieuw opbouwen maakt dat nieuwe beeld veel goedkoper.",
+  "afleiders": [
+    "**Script opknippen:** dat helpt als het script zelf lang duurt. Hier duurt het script maar 50 ms; de 380 ms zit in het tekenen erna.",
+    "**Scripts van derden later:** die vergroten de wachttijd vóór het klikscript begint (input delay). Die is hier maar 30 ms.",
+    "",
+    "**Snellere server:** INP stopt bij het eerstvolgende beeld na de klik. Wachten op het netwerk houdt de browser niet bezig en telt dus niet mee."
+  ],
+  "kort": "Denk aan een etalage. Je verkoopt één jas en wilt er een bordje 'verkocht' bij zetten. Ruim je daarvoor eerst de hele etalage leeg en richt je hem opnieuw in, dan zien voorbijgangers lang niets veranderen. Dat doet deze webshop na elke klik met het hele overzicht. Verander alleen wat echt anders wordt, dan staat het nieuwe beeld er snel.",
+  "begrippen": [
+    { "term": "INP", "uitleg": "Interaction to Next Paint: hoe lang het duurt voordat het scherm verandert nadat je klikt, tikt of een toets indrukt. Tot 200 ms is goed." },
+    { "term": "Input delay", "uitleg": "de wachttijd tussen de klik en het moment dat de code voor die klik mag beginnen." },
+    { "term": "Presentation delay", "uitleg": "de tijd tussen het einde van de code en het moment dat de browser het nieuwe beeld op het scherm zet." },
+    { "term": "DOM", "uitleg": "alle HTML-elementen van een pagina zoals de browser ze bijhoudt. Hoe meer elementen, hoe meer werk elk nieuw beeld kost." }
+  ],
+  "uitleg": "**Eerst de fase, dan de oplossing**\nElke interactie bestaat uit input delay, processing duration en presentation delay. Elke fase heeft een eigen soort oplossing. Opknippen met setTimeout (yielding) helpt vooral bij een lange processing. Scripts bij het laden uitstellen helpt bij input delay.\n\n**Wat presentation delay groot maakt** (volgens web.dev)\n- een grote DOM: elk nieuw beeld kost dan meer reken- en tekenwerk;\n- HTML die met JavaScript in de pagina wordt gezet: de browser parseert en tekent die in één keer, zonder tussendoor te reageren;\n- layout thrashing: stijlen wijzigen en direct daarna maten opvragen in dezelfde taak.\n\n**Oplossingen**\nWerk alleen de elementen bij die veranderen. Gebruik content-visibility voor wat buiten beeld staat. Stel niet-zichtbaar werk uit tot na het volgende beeld (requestAnimationFrame plus setTimeout).\n\nDe fasen meet je bij echte bezoekers met een RUM-tool of de attribution-build van de web-vitals-bibliotheek.",
+  "kernpunt": "Kijk bij een slechte INP eerst welke fase de meeste tijd kost, en kies pas daarna de oplossing.",
+  "toepassing": "Vraag vandaag bij één webshopklant of hun RUM-tool INP per fase uitsplitst. Zo niet, zet 'INP-fasen meten' als actiepunt voor de developer in het overleg.",
+  "bron": {
+    "titel": "Optimize Interaction to Next Paint | web.dev",
+    "url": "https://web.dev/articles/optimize-inp"
+  }
+}

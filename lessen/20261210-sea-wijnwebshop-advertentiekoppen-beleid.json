@@ -1,0 +1,41 @@
+{
+  "id": "20261210-sea-wijnwebshop-advertentiekoppen-beleid",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads-beleid voor alcohol toepassen op advertentieteksten",
+  "matrix": ["sea:1.10.1"],
+  "cel": "ecom",
+  "titel": "Vier koppen voor een wijnwebshop: welke komt door de keuring?",
+  "intro": "Een wijnwebshop start in december met Google Ads in Nederland. De eigenaar heeft zelf vier koppen bedacht voor de zoekadvertenties en wil ze vandaag live hebben. Jij leest ze door voordat je ze in het account zet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke kop kun je zonder problemen gebruiken?",
+    "opties": [
+      "Rode wijn, goed voor hart en bloedvaten",
+      "Met onze wijn wordt elk feest een succes",
+      "Wijnpakket van 6 flessen, gratis bezorgd",
+      "Schenk nog een glas, de avond is nog jong"
+    ],
+    "juist": 2
+  },
+  "kern": "Alcohol mag je in Nederland verkopen via Google Ads, maar de tekst mag geen gezondheid, sociaal succes of overmatig drinken beloven. Een kop over aanbod en bezorging is veilig.",
+  "afleiders": [
+    "**Goed voor hart en bloedvaten:** het beleid verbiedt elke suggestie dat alcohol gezond is of iets geneest.",
+    "**Elk feest een succes:** het beleid verbiedt de belofte dat alcohol je sociaal of seksueel succes brengt.",
+    "",
+    "**Nog een glas:** dit spoort aan tot meer drinken. Het beleid verbiedt advertenties die overmatig of onverantwoord drinken aanmoedigen."
+  ],
+  "kort": "Denk aan een slijterij die een etalage mag inrichten, maar onder voorwaarden. Flessen en prijzen tonen mag. Op een bord schrijven dat wijn je gezonder of populairder maakt, mag niet. Google Ads werkt net zo: alcohol staat in de categorie 'beperkt', niet 'verboden'. Je verkoopt het product, niet een belofte over wat het met je doet.",
+  "begrippen": [
+    { "term": "Beperkte inhoud", "uitleg": "een soort product dat je mag adverteren, maar alleen in toegestane landen en volgens extra regels. Alcohol hoort daarbij." },
+    { "term": "Afkeuring", "uitleg": "Google keurt een advertentie af als hij tegen het beleid ingaat. Hij wordt dan niet of beperkt getoond." }
+  ],
+  "uitleg": "Het alcoholbeleid van Google Ads staat advertenties voor de verkoop van alcohol toe in landen op de lijst, waaronder Nederland. Ze moeten wel aan vaste eisen voldoen:\n- niet gericht op minderjarigen en niet vooral aantrekkelijk voor hen;\n- geen aanmoediging van overmatig drinken;\n- geen gezondheidsvoordelen of geneeskrachtige werking;\n- geen belofte van betere prestaties of sociaal of seksueel succes;\n- geen drinken vóór of tijdens iets waarvoor je nuchter moet zijn, zoals autorijden;\n- de landingspagina vermeldt het alcoholpercentage bij dranken vanaf 0,5%.\n\nControleer ook de afbeeldingen, sitelinks en de landingspagina, niet alleen de koppen. Houd daarnaast de Nederlandse regels zelf in de gaten: het beleid zegt dat lokale wetgeving altijd geldt.",
+  "kernpunt": "Lees bij alcohol elke tekst na op drie beloftes die nooit mogen: gezonder, populairder, of 'nog eentje'.",
+  "toepassing": "Loop vandaag bij één klant in een gevoelige branche de koppen van één campagne na op beloftes die het beleid verbiedt, en noteer welke je zou aanpassen.",
+  "bron": {
+    "titel": "Alcohol - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6012382?hl=en"
+  }
+}

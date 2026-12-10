@@ -1,0 +1,42 @@
+{
+  "id": "20261210-deny-regel-script-leest-klantmap",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Waar een deny-regel ophoudt: scripts die zelf bestanden openen",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:6.2.2"],
+  "cel": "ecom",
+  "titel": "De klantmap staat op deny, en toch las een script hem uit",
+  "intro": "Bij een webshop in babyspullen staat een export met klantgegevens in de map data/klanten. In .claude/settings.json staat de deny-regel Read(./data/klanten/**). Toch zie je in de sessie dat Claude een Python-script schreef en draaide dat herhaalaankopen telt. Dat script opende zelf de bestanden in data/klanten. Claude Code hield het niet tegen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke maatregel houdt ook zulke scripts buiten die map?",
+    "opties": [
+      "Een deny-regel Bash(python *) toevoegen, zodat Claude geen enkel Python-script meer kan starten.",
+      "In CLAUDE.md zetten dat scripts die map niet openen, zodat Claude dat in zijn eigen code vermijdt.",
+      "De sandbox aanzetten in strikte stand, zodat het besturingssysteem de map ook voor scripts afsluit.",
+      "De deny-regel verbreden tot Read(**/klanten/**), zodat hij ook geldt voor wat een script opent."
+    ],
+    "juist": 2
+  },
+  "kern": "Een deny-regel geldt voor de eigen leestools van Claude, niet voor een script dat zelf bestanden opent. De sandbox trekt die grens op het niveau van het besturingssysteem.",
+  "afleiders": [
+    "**Python verbieden:** dat voelt grondig. Maar de regel kijkt naar de tekst van het commando. Node, een ander pad naar Python of een omweg via sh -c valt er niet onder, en je blokkeert ook al het nuttige werk.",
+    "**Regel in CLAUDE.md:** Claude volgt die bijna altijd. Maar het blijft een verzoek, geen blokkade. Bij persoonsgegevens wil je een grens die niet van het oordeel van Claude afhangt.",
+    "",
+    "**Bredere deny-regel:** het patroon was het probleem niet. Hoe breed ook, de regel geldt niet voor een script dat zelf bestanden opent."
+  ],
+  "kort": "Vergelijk het met een receptie met een lijst van kamers waar niemand in mag. Vraag je om de sleutel van kamer 12, dan zegt de receptionist nee. Maar een monteur met een eigen loper loopt er gewoon in. Een deny-regel is de receptionist. De sandbox is het slot op de deur zelf.",
+  "begrippen": [
+    { "term": "Deny-regel", "uitleg": "een instelling die Claude Code verbiedt iets te doen, zoals een bestand of map lezen met zijn eigen tools." },
+    { "term": "Sandbox", "uitleg": "een afgeschermde omgeving voor de terminalcommando's van Claude. Het besturingssysteem bepaalt welke mappen en websites ze mogen gebruiken." },
+    { "term": "Strikte stand", "uitleg": "een instelling van de sandbox waarbij Claude een geblokkeerd commando niet alsnog buiten de sandbox mag proberen." }
+  ],
+  "uitleg": "**Wat een Read-deny-regel dekt:** de eigen tools van Claude om bestanden te lezen en te doorzoeken, @-vermeldingen en terminalcommando's die Claude Code herkent, zoals cat, head en tail.\n\n**Wat hij niet dekt,** volgens de documentatie:\n- een commando dat bestanden leest zonder ze te noemen, zoals grep -r vanuit een bovenliggende map;\n- een Python- of Node-script dat zelf bestanden opent.\n\n**De sandbox** zet je aan met /sandbox. Hij beperkt de terminalcommando's van Claude op het niveau van het besturingssysteem, en neemt je Read-deny-regels over. Standaard mag Claude een geblokkeerd commando nog buiten de sandbox proberen, via de gewone toestemmingsroute. De strikte stand, onder Overrides, zet dat uit. De sandbox werkt op macOS, Linux en WSL2.\n\n**Nog veiliger:** haal persoonsgegevens uit de export voordat die in de projectmap komt. Wat er niet staat, kan ook niet uitlekken.",
+  "kernpunt": "Moet een map echt dicht blijven, ook voor scripts die Claude schrijft, combineer de deny-regel dan met de sandbox in strikte stand.",
+  "toepassing": "Open vandaag een project met klantdata en typ /sandbox. Kijk of de sandbox aan staat. Werk je op Windows zonder WSL2, haal de klantbestanden dan uit de projectmap.",
+  "bron": {
+    "titel": "Configure permissions: What Read and Edit rules cover | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permissions"
+  }
+}

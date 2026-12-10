@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-gtin-eigen-merk-artikelnummer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Het GTIN-attribuut juist vullen: A-merken en eigen merk",
+  "matrix": ["sea:1.8.2"],
+  "cel": "ecom",
+  "titel": "Eigen artikelnummer als GTIN, bij A-merk én eigen merk",
+  "intro": "Een webshop in keukenapparatuur verkoopt blenders van bekende merken en een goedkopere lijn onder eigen merk. De developer heeft in de feed bij álle producten het interne artikelnummer van de webshop als GTIN gezet, 'omdat het veld anders leeg is'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe vul je het GTIN-veld hier goed?",
+    "opties": [
+      "Overal het interne artikelnummer laten staan, want elk product heeft zo een vaste, unieke code die Google kan volgen.",
+      "Bij A-merken de code van de fabrikant, bij het eigen merk leeg laten, want daar horen merk en MPN in plaats van een GTIN.",
+      "Bij alle producten een zelfgemaakte EAN-code invullen, want een product zonder GTIN wordt door Google altijd afgekeurd.",
+      "Overal het veld leeg laten, want Google haalt de GTIN zelf van de productpagina, dus dubbel invullen is overbodig."
+    ],
+    "juist": 1
+  },
+  "kern": "Een GTIN komt van de fabrikant. Heeft een product er een, vul hem dan in. Heeft het er geen, zoals vaak bij een eigen merk, laat het veld leeg en geef merk en MPN.",
+  "afleiders": [
+    "**Intern artikelnummer:** een GTIN is een wereldwijde code van de fabrikant. Een eigen nummer koppelt het product aan niets, of aan een verkeerd product.",
+    "",
+    "**Zelfgemaakte EAN:** een verzonnen code is een foute GTIN. Producten zonder GTIN worden niet afgekeurd; producten die er wél een hebben maar hem missen, mogelijk wel.",
+    "**Leeg laten, Google zoekt zelf:** de feed is de bron. Ontbreekt de GTIN bij A-merken, dan krijgen die producten mogelijk minder zichtbaarheid of een afkeuring."
+  ],
+  "kort": "Een GTIN is als een ISBN-nummer van een boek. Elke boekwinkel ter wereld gebruikt hetzelfde nummer, zodat iedereen weet over welk boek het gaat. Plak je er je eigen winkelnummer op, dan vindt niemand het boek terug. Een boek dat je zelf drukt, heeft geen ISBN, en dat is ook goed.",
+  "begrippen": [
+    { "term": "GTIN", "uitleg": "de wereldwijde productcode van de fabrikant, in Europa meestal de EAN onder de streepjescode." },
+    { "term": "MPN", "uitleg": "het artikelnummer van de fabrikant zelf. Samen met het merk een alternatief als er geen GTIN is." },
+    { "term": "Eigen merk", "uitleg": "producten die de winkel onder eigen naam verkoopt. Die hebben vaak geen GTIN van een fabrikant." }
+  ],
+  "uitleg": "Volgens Merchant Center is de GTIN aanbevolen voor elk product waaraan de fabrikant er een gaf. Wat er gebeurt:\n- **GTIN ontbreekt of is fout:** Google kan het product niet zeker koppelen. Het krijgt mogelijk minder zichtbaarheid.\n- **Product heeft een GTIN, maar je stuurt hem niet mee:** het product kan worden afgekeurd.\n- **Product heeft geen GTIN:** stuur geen waarde mee. Dat geldt vaak voor eigen merken en maatwerk. Geef dan merk en MPN.\n\nVraag de GTIN's van A-merken op bij de leverancier of haal ze uit de inkoopgegevens. Vul alleen een GTIN in als je zeker weet dat hij klopt. Een interne code in het GTIN-veld is erger dan een leeg veld, omdat Google dan een verkeerde koppeling kan maken.",
+  "kernpunt": "Vul in het GTIN-veld alleen de echte code van de fabrikant in; geen code is beter dan een verzonnen code.",
+  "toepassing": "Kijk vandaag in de feed van één webshopklant naar vijf producten van een A-merk, en controleer of de GTIN overeenkomt met de streepjescode op de verpakking of bij de leverancier.",
+  "bron": {
+    "titel": "GTIN [gtin] - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/6324461?hl=en"
+  }
+}
