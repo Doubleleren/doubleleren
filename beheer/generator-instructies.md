@@ -66,7 +66,7 @@ Maak maximaal 1 **nieuwsles** per vak per dag, alleen bij écht relevant nieuws 
 
 **Wat je mag aanpassen:** alleen lessen met `"herkomst": "generator"` in `lessen\index.json` (of zonder herkomst). Een les van het team (`"herkomst": "team"`) pas je **nooit** aan, ook niet bij feedback: die is van een head. Je verwijdert of hernoemt nooit een lesbestand, en je verandert nooit `id` of `herkomst`. Het publicatiescript keurt zulke wijzigingen af en publiceert dan niets.
 
-**Al afgehandeld?** Heeft een les een `herzien`-datum die op of na de `datum` van de feedback ligt, dan is die feedback al verwerkt. Doe er niets meer mee.
+**Al afgehandeld?** Heeft een les een `herzien`-datum die op of na de `datum` van de feedback ligt **en** gaat de `wijziging` over wat de feedback aanwijst (dezelfde vraag, optie of bewering), dan is die feedback al verwerkt. Doe er niets meer mee. Gaat de `wijziging` over iets anders (bijvoorbeeld een nieuws-update) en blijft de feedback onbeantwoord, dan is hij nog **niet** afgehandeld: beoordeel hem alsnog. Is de feedback te vaag om iets mee te kunnen ("dit is niet waar"), controleer dan zelf elke bewering van de les tegen de bron (zie 'Feitelijk juist').
 
 Per soort feedback:
 - **`fout`** (iets klopt niet of is onvolledig): open de les en zoek het uit bij een gezaghebbende bron (fetch hem).
@@ -197,6 +197,7 @@ Alleen bij het herzien van een bestaande les (stap 1b) komen er `"herzien": "JJJ
     - **Het juiste antwoord valt niet op.** Alle vier opties zijn ongeveer even lang en even precies. Geef de afleiders net zoveel detail en nuance als het juiste antwoord, bijvoorbeeld een reden ("omdat …") of een voorwaarde. Zet woorden als "altijd" en "nooit" niet alleen in de foute opties.
     - Het juiste antwoord is in de meeste lessen **niet** de langste optie, en nooit meer dan 10% langer dan elke andere optie (zo'n les krijgt `juistLangst` in `lessen\index.json`). Soms mag het wel de langste zijn, anders wordt "nooit de langste" het nieuwe trucje.
     - **Alle vier dezelfde vorm.** Geven de foute opties een reden ("want …", "omdat …", "zodat …", ", dus …"), dan geeft het juiste antwoord er ook een, en andersom. Een kaal juist antwoord tussen drie beredeneerde afleiders (of een beredeneerd juist antwoord tussen drie kale) is net zo te raden als een lang juist antwoord (feedback november 2026). Ook mag het juiste antwoord niet duidelijk de kortste zijn. Zo'n les krijgt `vormAfwijkend` in `lessen\index.json`.
+    - **Eén antwoord is juist, de rest is aantoonbaar fout.** Elke foute optie spreekt de bron tegen of volgt er niet uit; "minder goed" of "ook verdedigbaar" is geen afleider (feedback december 2026: "niet sluitend genoeg"). Kan een deskundige een foute optie in een redelijke situatie verdedigen, herschrijf hem of de vraag.
     - **Raadtoets** vóór het opslaan: kun je het antwoord kiezen zonder de vraag te lezen, alleen op lengte, toon of stelligheid? Herschrijf dan de opties.
   - ongeveer 8% open: minimaal 80–150 tekens. Alleen als het om een afweging of uitleg gaat die je niet in vier opties vangt, vooral op `gevorderd` en `expert`
   - ongeveer 5% zoek-op: minimaal 100–150 tekens, met een hint
@@ -211,6 +212,7 @@ Alleen bij het herzien van een bestaande les (stap 1b) komen er `"herzien": "JJJ
 
 ## Kwaliteitsregels
 - **Feitelijk juist.** Verifieer datums, drempels en cijfers via een gezaghebbende bron (Google Search Central, web.dev, Baymard, NN/g, CXL). Twijfel je, laat het dan weg.
+- **Elke bewering staat in de bron.** Controleer vóór het opslaan elke feitelijke bewering in `uitleg`, `kern`, `afleiders`, de opties en de `intro` tegen de **opgehaalde** bronpagina, niet tegen je geheugen. Staat iets niet in de bron, laat het dan weg, of schrijf het uitdrukkelijk als eigen advies ("in de praktijk", "wat Google niet zegt"). Schrijf nooit "Google zegt" of "volgens de documentatie" zonder dat het er letterlijk staat. Een afleiding of gevolgtrekking (bijv. "een stijgende rij betekent dat de import werkt") is geen feit. Spreken twee bronnen elkaar tegen (bijv. een onderzoek en de officiële documentatie), laat de bewering dan weg. De `bron` moet de pagina zijn waar de kernbewering staat. Bij nieuws is dat de eerste bron, niet een nabijgelegen pagina.
 - **De bron-URL moet bestaan.** Fetch hem om dat te controleren.
 - Nederlands, direct. Vaktermen in het Engels zijn prima. Liever een herkenbare klantsituatie dan theorie.
 
