@@ -1,0 +1,42 @@
+{
+  "id": "20261211-bestsellers-zeven-klikken-diep",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawl depth: bestsellers dichter bij de homepage brengen",
+  "matrix": ["1.2.2", "1.2.6"],
+  "cel": "ecom",
+  "titel": "De bestsellers zitten zeven klikken diep: welk voorstel steun je?",
+  "intro": "Een webshop in tuinmeubelen heeft 8.000 producten. In een crawl met Screaming Frog zitten de 150 best verkopende producten op klikdiepte 6 tot 7, weggestopt in sub-subcategorieën. De homepage linkt naar 40 nieuwe producten en de footer naar 120 merkpagina's. Het team heeft vier voorstellen om de bestsellers 'dichter bij de voordeur' te krijgen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk voorstel maakt de bestsellers voor Google echt minder diep en belangrijker?",
+    "opties": [
+      "De bestsellers in de URL naar een map /bestsellers/ verplaatsen, zodat het pad korter wordt en Google ze hoger in de structuur plaatst.",
+      "Een aparte sitemap met alleen de bestsellers indienen met priority 1.0, zodat Google weet dat die pagina's voorgaan op de rest.",
+      "Op de homepage een blok met gewone links naar de bestsellers en hun categorieën zetten, zodat ze binnen één of twee klikken liggen.",
+      "Op de homepage een tabblad 'Bestsellers' maken dat de producten pas na een klik inlaadt, zodat de homepage zelf licht en snel blijft."
+    ],
+    "juist": 2
+  },
+  "kern": "Google leidt de opbouw van een site af uit de links. Hoe minder links nodig zijn om bij een pagina te komen, en hoe meer links ernaartoe, hoe belangrijker die pagina lijkt.",
+  "afleiders": [
+    "**Map /bestsellers/ in de URL:** een korter pad lijkt een kortere route. Maar Google kijkt meestal niet naar de URL-structuur om de opbouw van een site te bepalen. Het aantal klikken blijft gelijk.",
+    "**Sitemap met priority 1.0:** een sitemap helpt Google pagina's te vinden, dus dit lijkt snelle winst. Maar Google negeert priority, en een sitemap verandert niets aan het aantal klikken.",
+    "",
+    "**Tabblad dat pas na een klik laadt:** de bestsellers staan dan op de homepage, dus het lijkt hetzelfde. Maar de crawlers van Google klikken niet op knoppen. Links die pas na een klik verschijnen, zien ze niet."
+  ],
+  "kort": "Vergelijk het met een supermarkt. Wat bij de ingang staat, ziet iedereen, en de winkel laat zo zien wat hij belangrijk vindt. Google leest een site op dezelfde manier: een product waar de homepage direct naar linkt, staat bij de ingang. Een ander bordje op het schap of een lijstje achter de toonbank verplaatst het product niet. Alleen een echte route vanaf de ingang doet dat.",
+  "begrippen": [
+    { "term": "Klikdiepte (crawl depth)", "uitleg": "het aantal klikken dat nodig is om vanaf de homepage bij een pagina te komen." },
+    { "term": "Priority", "uitleg": "een veld in een XML-sitemap waarmee je per URL een belang van 0,0 tot 1,0 kunt opgeven. Google gebruikt het niet." },
+    { "term": "Googlebot", "uitleg": "het programma van Google dat pagina's ophaalt en links volgt om nieuwe pagina's te vinden." }
+  ],
+  "uitleg": "Volgens de pagina van Google over de structuur van webshops kan Google het aantal links dat het moet volgen om een pagina te bereiken gebruiken als signaal voor het belang van die pagina. Hoe meer interne links naar een pagina, hoe groter het relatieve belang. Google noemt zelf het voorbeeld: link een bestseller vanaf de homepage.\n\nWaar het misgaat:\n- **URL-paden:** Google bepaalt de opbouw van een site meestal niet uit de URL's.\n- **Sitemap:** volgens de sitemaphandleiding negeert Google priority en changefreq. Een sitemap is een hint om URL's te vinden.\n- **JavaScript:** volgens de pagina over paginering klikken de crawlers van Google niet op knoppen. Gebruik gewone links met een a-element en een href.\n\nIn de praktijk: crawl na de wijziging opnieuw en vergelijk Crawl Depth en het aantal Inlinks van de bestsellers. Zet niet alles op de homepage. Kies wat commercieel telt, anders zegt een link vanaf de homepage niets meer over belang.",
+  "kernpunt": "Wil je een pagina belangrijker maken, geef hem dan een kortere route via gewone links. Een korter URL-pad of een sitemap doet dat niet.",
+  "toepassing": "Zoek vandaag in de laatste crawl van een webshopklant de tien best verkopende producten op en noteer per product de Crawl Depth en het aantal Inlinks.",
+  "bron": {
+    "titel": "Ecommerce Website Navigation Structure | Google Search Central",
+    "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure"
+  }
+}

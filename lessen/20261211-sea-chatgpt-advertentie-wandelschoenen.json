@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-chatgpt-advertentie-wandelschoenen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: titel, beschrijving en landingspagina van een advertentie",
+  "matrix": ["sea:3.3.1"],
+  "cel": "ecom",
+  "titel": "'Klaar voor elk avontuur' in ChatGPT: kan de advertentie zo live?",
+  "intro": "Een webshop in wandelschoenen start met ChatGPT Ads. Je collega heeft één advertentie klaar. Titel: 'Klaar voor elk avontuur'. Beschrijving: 'Klaar voor elk avontuur. Bestel nu bij de nummer 1!' De link gaat naar de homepage. De klant vraagt of je er even naar kijkt voordat hij live gaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies past bij wat OpenAI aanraadt voor advertenties?",
+    "opties": [
+      "Laat de titel zo staan, want een brede merkboodschap past in een gesprek beter dan concrete productdetails.",
+      "Houd het bij deze ene advertentie, want met meer varianten raakt het systeem in de war over je boodschap.",
+      "Laat de link op de homepage staan, want daar kiest de bezoeker zelf welke schoen het best bij hem past.",
+      "Zet een concreet voordeel in de titel en link naar de wandelschoenen, want dan zie je meteen wat je krijgt."
+    ],
+    "juist": 3
+  },
+  "kern": "OpenAI vraagt om een titel die de waarde duidelijk maakt, een beschrijving die iets toevoegt en een link naar een passende pagina, niet naar de homepage.",
+  "afleiders": [
+    "**Brede merkboodschap:** OpenAI raadt het omgekeerde aan. Specifieke, nuttige details gaan voor algemene marketingtaal.",
+    "**Eén advertentie:** OpenAI vraagt juist om veel verschillende advertenties, met meerdere titels en teksten per aanbod, elk vanuit een andere invalshoek.",
+    "**Homepage:** OpenAI vraagt om een link naar een relevante pagina, zoals een product of collectie. Een algemene homepage noemt de hulppagina juist als voorbeeld van wat je niet doet.",
+    ""
+  ],
+  "kort": "Stel dat je een verkoper in een winkel vraagt welke schoen goed is voor een natte herfstwandeling. 'Wij zijn de beste!' helpt je niet. 'Deze is waterdicht en heeft veel grip' wel, en dan loopt hij met je naar het juiste rek. Een advertentie onder een ChatGPT-antwoord werkt hetzelfde: de lezer zit midden in een vraag en wil een bruikbaar antwoord.",
+  "begrippen": [
+    { "term": "Titel", "uitleg": "de kop van de advertentie. Bij ChatGPT Ads moet die meteen laten zien wat je aanbod waard is." },
+    { "term": "Landingspagina", "uitleg": "de pagina waar iemand na een klik op de advertentie terechtkomt." },
+    { "term": "Variant", "uitleg": "een andere versie van de advertentie, met een andere titel of tekst, om te zien wat beter werkt." }
+  ],
+  "uitleg": "Wat de OpenAI-hulppagina over advertenties nog meer zegt:\n- **Beschrijving:** vul de titel aan met wat er nog niet staat, zoals voordelen, kenmerken of toepassingen. Gebruik gewone taal.\n- **Varianten:** maak meerdere titels en teksten per aanbod, elk vanuit een andere invalshoek.\n- **Beeld:** kies een eenvoudig beeld dat bij de boodschap past. Bij een advertentie met meerdere beelden gebruik je 4 tot 6 vierkante beelden. Daar is 'Learn more' nu de enige knoptekst.\n- **Link:** één bestemmings-URL per advertentie. UTM-tags mogen. De pagina mag OAI-AdsBot en OAI-SearchBot niet blokkeren.\n- **Eerlijk:** beschrijf het aanbod zoals het is. Misleidende advertenties kunnen worden afgekeurd.\n\nDe precieze tekenlimieten staan niet op de hulppagina.",
+  "kernpunt": "Schrijf een ChatGPT-advertentie als een nuttig antwoord: concreet voordeel in de titel, iets nieuws in de beschrijving, en een link naar de juiste pagina.",
+  "toepassing": "Pak vandaag één advertentie van een webshopklant en herschrijf de titel zo dat er een concreet voordeel in staat in plaats van een slogan.",
+  "bron": {
+    "titel": "Creating ads and creative variations | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001212"
+  }
+}

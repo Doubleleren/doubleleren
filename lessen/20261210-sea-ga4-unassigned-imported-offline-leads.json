@@ -3,7 +3,7 @@
   "type": "nieuws",
   "niveau": "basis",
   "vakgebied": "SEA",
-  "onderwerp": "GA4 zet geïmporteerde offline key events sinds 7 december 2026 in een eigen kanaal: (unassigned imported)",
+  "onderwerp": "GA4 classificeert geïmporteerde offline key events sinds 7 december 2026 als (unassigned imported), binnen het kanaal Unassigned",
   "matrix": ["sea:5.3.2", "sea:9.2.2"],
   "cel": "alle",
   "titel": "Nieuwe rij '(unassigned imported)' in GA4: is de meting kapot?",
@@ -21,7 +21,7 @@
   },
   "kern": "Sinds 7 december 2026 classificeert GA4 geïmporteerde key events die niet aan een online sessie te koppelen zijn als (unassigned imported), binnen het kanaal Unassigned.",
   "afleiders": [
-    "**Tag stuk:** een offerte uit het CRM komt dagen later binnen, zonder lopend bezoek op de site. GA4 kan hem dus niet aan een online kanaal hangen, hoe goed de tag ook staat.",
+    "**Tag stuk:** een offerte uit het CRM komt later binnen via de import, zonder lopend bezoek op de site. GA4 kan hem dus niet aan een online kanaal hangen, hoe goed de tag ook staat.",
     "**Spam uitfilteren:** het zijn echte offertes die je zelf importeert. Wegfilteren gooit je eigen geïmporteerde data weg.",
     "",
     "**Koppeling opnieuw maken:** de koppeling is niet het probleem. GA4 houdt geïmporteerde events bewust apart van de online kanalen."
@@ -32,11 +32,11 @@
     { "term": "Importeren", "uitleg": "gegevens die niet via de site binnenkomen maar die je later aanlevert, bijvoorbeeld uit het CRM met een upload of koppeling." },
     { "term": "Sessie", "uitleg": "één bezoek aan de site. GA4 hangt het kanaal (zoals Paid Search) aan de sessie." }
   ],
-  "uitleg": "Volgens de release notes van GA4 (7 december 2026) krijgen geïmporteerde key events die niet aan een actieve online sessie te koppelen zijn de classificatie **(unassigned imported)** in de acquisitierapporten. Het gaat om data die niet via de Google-tag of een SDK binnenkomt, zoals offline of back-office conversies. Volgens de hulppagina over het standaardkanaal valt dit binnen het kanaal **Unassigned**.\n\nGevolgen voor je rapportage:\n- De online kanalen tellen samen minder dan het totaal. Het verschil staat in de nieuwe rij.\n- Volgens de hulppagina over het verbeteren van de aankoopmeting betekent een stijgend aantal in deze rij dat de import werkt.\n- Ook met een GCLID of gebruikers-ID behandelt GA4 deze data apart van de online sessies. Google Ads kan de conversie dus wel aan de klik koppelen, maar in GA4 telt hij niet mee bij Paid Search. Dat kan een deel van het verschil tussen beide platformen verklaren.\n\nWat Google niet zegt: of oudere imports met terugwerkende kracht verschuiven. Noteer daarom de datum in je rapportage.",
+  "uitleg": "Volgens de release notes van GA4 (7 december 2026) krijgen geïmporteerde key events die niet aan een actieve online sessie te koppelen zijn de classificatie **(unassigned imported)** in de acquisitierapporten. Het gaat om data die niet via de Google-tag of een SDK binnenkomt, zoals offline of back-office conversies. Volgens de hulppagina over het standaardkanaal valt dit binnen het kanaal **Unassigned**.\n\nGevolgen voor je rapportage:\n- De online kanalen tellen samen minder dan het totaal. Het verschil staat in de nieuwe rij.\n- Volgens de hulppagina over het verbeteren van de aankoopmeting betekent een stijgend aantal in deze rij dat de import werkt.\n- Volgens diezelfde pagina behandelt GA4 deze data ook met een GCLID of gebruikers-ID bewust apart van de online sessies. In GA4 telt zo'n import dus niet mee bij Paid Search.\n- In de praktijk: importeer je dezelfde leads ook rechtstreeks in Google Ads, dan kunnen de twee platformen per kanaal verschillende aantallen tonen.\n\nWat Google niet zegt: of oudere imports met terugwerkende kracht verschuiven. Noteer daarom de datum in je rapportage.",
   "kernpunt": "Zoek geïmporteerde offertes in GA4 niet bij Paid Search, maar onder (unassigned imported) binnen het kanaal Unassigned.",
   "toepassing": "Open vandaag bij één klant met een CRM-import in GA4 het rapport Verkeersacquisitie, en zet een notitie in het klantdossier als de nieuwe rij er staat.",
-  "herzien": "2026-12-10",
-  "wijziging": "Gecontroleerd bij Google: (unassigned imported) valt binnen het kanaal Unassigned, geen eigen kanaal. Bewering over een stijgende rij en GCLID staat op de hulppagina over aankoopmeting en is nu met die bron genoemd.",
+  "herzien": "2026-12-11",
+  "wijziging": "Na melding opnieuw gecontroleerd bij Google: de kern klopt. Onderwerp sprak nog van een eigen kanaal; rechtgezet. Niet-onderbouwde conclusie over Google Ads en 'dagen later' weggehaald of als eigen advies gemarkeerd.",
   "bron": {
     "titel": "What's new in Google Analytics - Analytics Help",
     "url": "https://support.google.com/analytics/answer/9164320"

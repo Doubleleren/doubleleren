@@ -1,0 +1,41 @@
+{
+  "id": "20261211-sea-advertentiegroepen-keukenwinkel",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Zoekcampagnes opbouwen met advertentiegroepen per thema",
+  "matrix": ["sea:1.2.2"],
+  "cel": "ecom",
+  "titel": "80 zoekwoorden in één advertentiegroep: van pannen tot koffiebonen",
+  "intro": "Een webshop in keukenspullen start met een zoekcampagne. Je collega zet alle 80 zoekwoorden in één advertentiegroep: van 'pannenset inductie' tot 'messenslijper' en 'koffiebonen bewaren'. Er zijn drie advertenties die alle drie over 'alles voor je keuken' gaan. De site heeft aparte categorieën voor pannen, messen en koffie.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verbeter je als eerste aan de opbouw?",
+    "opties": [
+      "Verplaats alle zoekwoorden naar Performance Max, want een zoekcampagne kan maar één advertentiegroep goed sturen.",
+      "Laat de groep zo en voeg meer advertenties toe, want met genoeg varianten past er altijd wel één bij elk zoekwoord.",
+      "Maak per smal thema een groep, zoals pannen en messen, want dan sluiten zoekwoorden en advertentietekst goed aan.",
+      "Zet de zoekwoorden per matchtype in een eigen groep, want Google Ads wil exact en breed nooit samen in één groep."
+    ],
+    "juist": 2
+  },
+  "kern": "Google raadt aan om per advertentiegroep één smal thema te kiezen. Dan passen de zoekwoorden bij de tekst van de advertenties.",
+  "afleiders": [
+    "**Naar Performance Max:** een zoekcampagne kan prima meerdere advertentiegroepen hebben. Google beschrijft juist hoe je die per thema opbouwt.",
+    "**Meer advertenties:** zolang alles in één groep zit, gaan alle advertenties over alles. Een advertentie over pannen kan dan ook verschijnen bij 'koffiebonen bewaren'.",
+    "",
+    "**Per matchtype:** de hulppagina deelt groepen in op thema, categorie of doel, niet op matchtype. Een regel dat exact en breed niet samen mogen, bestaat daar niet."
+  ],
+  "kort": "Denk aan een winkel met één grote bak waarin pannen, messen en koffie door elkaar liggen. De verkoper heeft één verhaal voor alles: 'alles voor je keuken'. Met aparte schappen per soort kan hij bij elk schap het juiste verhaal vertellen. Een advertentiegroep is zo'n schap.",
+  "begrippen": [
+    { "term": "Advertentiegroep", "uitleg": "een bakje binnen een campagne met zoekwoorden en de advertenties die bij die zoekwoorden horen." },
+    { "term": "Matchtype", "uitleg": "hoe nauw een zoekopdracht op je zoekwoord moet lijken: exact, woordgroep of breed." }
+  ],
+  "uitleg": "Wat Google in de hulppagina over advertentiegroepen aanraadt:\n- Kies per advertentiegroep een smal thema en gebruik zoekwoorden die bij dat thema horen.\n- Kies zoekwoorden die nauw aansluiten bij de tekst van je advertenties.\n- Laat de advertenties ten minste één van de zoekwoorden in de kop noemen.\n- Zet minstens drie advertenties in elke groep, met geoptimaliseerde rotatie.\n- Een goed begin voor veel bedrijven: één advertentiegroep per pagina of categorie van de site.\n\nVoor deze webshop betekent dat (eigen uitwerking): groepen voor pannen, messen en koffie, elk met eigen advertenties. Wordt een groep te breed, splits dan verder, bijvoorbeeld pannensets en losse koekenpannen.",
+  "kernpunt": "Kun je niet in één zin zeggen waar een advertentiegroep over gaat, dan is hij te breed: splits hem op.",
+  "toepassing": "Zoek vandaag bij één webshopklant de advertentiegroep met de meeste zoekwoorden en kijk of die over één thema gaat.",
+  "bron": {
+    "titel": "Organize your account with ad groups - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6372655"
+  }
+}

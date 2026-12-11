@@ -1,0 +1,42 @@
+{
+  "id": "20261211-verlopen-domein-concurrent-kopen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Spambeleid: misbruik van verlopen domeinen (expired domain abuse)",
+  "matrix": ["10.1.1", "11.1.5"],
+  "cel": "leadgen",
+  "titel": "Het domein van de failliete concurrent kopen voor extra links?",
+  "intro": "Een dakdekker uit Zwolle ziet dat het domein van een failliete concurrent vrij is gekomen. Dat domein heeft nog veel links van lokale sites. De klant wil het kopen en er korte blogberichten op zetten, elk met een link naar zijn eigen offertepagina. Hij vraagt of dat kan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen de klant over dit plan?",
+    "opties": [
+      "Het kan, zolang de blogberichten uniek zijn, want Google kijkt bij een verlopen domein alleen of de teksten nergens anders op internet staan.",
+      "Het kan beter niet, want Google ziet elke aankoop van een verlopen domein als spam, wat je er daarna ook voor inhoud op zet.",
+      "Het kan, zolang er geen melding in Search Console komt, want zonder handmatige actie van een medewerker heeft het domein geen gevolgen.",
+      "Het kan beter niet, want een domein kopen om te ranken en vullen met inhoud van weinig waarde, noemt Google misbruik van verlopen domeinen."
+    ],
+    "juist": 3
+  },
+  "kern": "Het gaat Google om het doel en de waarde: een gekocht domein dat vooral dient om te ranken, met inhoud waar bezoekers weinig aan hebben, valt onder het spambeleid.",
+  "afleiders": [
+    "**Unieke teksten:** unieke inhoud klinkt als de oplossing voor spam. Maar het beleid gaat over het doel (vooral ranken) en de waarde voor bezoekers, niet over of een tekst ergens anders staat.",
+    "**Elke aankoop is spam:** streng klinkt veilig. Maar het beleid gaat over domeinen die vooral gekocht worden om te ranken, met weinig waarde voor bezoekers. De aankoop zelf is niet het probleem.",
+    "**Geen melding, geen probleem:** een melding voelt als het enige echte signaal. Maar Google spoort overtredingen ook op met geautomatiseerde systemen. Een site kan dan lager ranken of verdwijnen zonder handmatige actie.",
+    ""
+  ],
+  "kort": "Vergelijk het met het pand van een failliete bakker kopen, het oude uithangbord laten hangen en er alleen folders voor je eigen winkel neerleggen. Klanten komen binnen voor brood en vinden niets. Google kijkt op dezelfde manier: wat bied je bezoekers op dat domein, en waarom heb je het gekocht? Is het antwoord 'om te ranken' en is er weinig te halen, dan is het misbruik.",
+  "begrippen": [
+    { "term": "Verlopen domein", "uitleg": "een domeinnaam die de vorige eigenaar niet heeft verlengd, zodat iemand anders hem kan kopen." },
+    { "term": "Spambeleid", "uitleg": "de regels van Google over technieken die zoekresultaten proberen te manipuleren. Wie ze overtreedt, kan lager ranken of uit de resultaten verdwijnen." },
+    { "term": "Handmatige actie", "uitleg": "een maatregel die een medewerker van Google tegen een site neemt. Je ziet hem in Search Console." }
+  ],
+  "uitleg": "In het spambeleid van Google staat **misbruik van verlopen domeinen**: een verlopen domein dat is gekocht en hergebruikt, vooral om rankings te manipuleren, met inhoud die gebruikers weinig tot geen waarde biedt. Google geeft voorbeelden, maar zegt erbij dat het niet alleen deze zijn:\n- affiliate-inhoud op een site die eerder van een overheidsinstantie was\n- commerciële medische producten op de site van een vroeger medisch goed doel\n- casino-inhoud op de site van een vroegere basisschool\n\nGoogle spoort overtredingen op met geautomatiseerde systemen en, zo nodig, met handmatige controle. Sites die het beleid overtreden, kunnen lager ranken of helemaal niet meer verschijnen.\n\nIn de praktijk: wil de klant iets met het domein, overweeg dan een 301-redirect naar zijn eigen site als hij ook echt de diensten of het klantenbestand overneemt. Is dat niet zo, steek de moeite dan in zijn eigen site en in lokale links die hij zelf verdient.",
+  "kernpunt": "Vraagt een klant om een verlopen domein te kopen, vraag dan eerst wat bezoekers er straks vinden. Is het antwoord 'vooral links naar ons', dan is het spam.",
+  "toepassing": "Lees vandaag het stuk over misbruik van verlopen domeinen in het spambeleid van Google en noteer in één zin hoe je dit aan een klant uitlegt.",
+  "bron": {
+    "titel": "Spam policies for Google web search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  }
+}

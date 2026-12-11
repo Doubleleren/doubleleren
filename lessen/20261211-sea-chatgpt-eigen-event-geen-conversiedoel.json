@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-chatgpt-eigen-event-geen-conversiedoel",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: CPM, CPC of conversiegericht kiezen, en welk event daarvoor nodig is",
+  "matrix": ["sea:3.2.1"],
+  "cel": "leadgen",
+  "titel": "'Zet het maar op aanvragen': maar de pixel meet een eigen event",
+  "intro": "Een administratiekantoor voor zzp'ers start met ChatGPT Ads. De OpenAI-pixel staat al een maand live. Bij elke offerteaanvraag stuurt hij een eigen event met de naam quote_requested, zo'n 60 per maand. De klant wil dat de campagne stuurt op aanvragen, niet op bereik of klikken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat regel je vóór je de campagne aanmaakt?",
+    "opties": [
+      "Je kiest het doel Views (CPM), want dan stuurt het systeem de vertoningen vanzelf naar mensen die aanvragen.",
+      "Je laat de aanvraag ook meten als standaardevent lead_created, want een eigen event kan geen conversiedoel zijn.",
+      "Je kiest het doel Clicks (CPC) met een bid cap, want dan betaal je alleen voor klikken die een aanvraag opleveren.",
+      "Je zet het conversiedoel op quote_requested met betaling per aanvraag, want dan betaalt de klant voor resultaat."
+    ],
+    "juist": 1
+  },
+  "kern": "Het doel Conversions werkt alleen met een ondersteund standaardevent. Een eigen event zoals quote_requested kun je daar nu niet voor kiezen.",
+  "afleiders": [
+    "**Views (CPM):** dat doel is bedoeld voor zichtbaarheid. Je betaalt per 1.000 vertoningen en het systeem stuurt niet op aanvragen.",
+    "",
+    "**Clicks met bid cap:** bij Clicks betaal je per geldige klik, ook zonder aanvraag. Een bid cap is een maximumbod en verandert niet waarvoor je betaalt.",
+    "**Betalen per aanvraag:** ook bij Conversions betaal je per klik of per vertoning, nooit per conversie. En een eigen event kun je als doel niet kiezen."
+  ],
+  "kort": "Denk aan een navigatiesysteem dat alleen officiële adressen kent. Je eigen bijnaam voor een plek, 'bij oma', kan het niet als bestemming gebruiken. Pas als je het echte adres invult, kan het de route plannen. Zo kan ChatGPT Ads ook alleen sturen op events met een vaste, bekende naam.",
+  "begrippen": [
+    { "term": "Standaardevent", "uitleg": "een event met een vaste naam van OpenAI, zoals lead_created voor een ingevuld aanvraagformulier." },
+    { "term": "Eigen event", "uitleg": "een event met een naam die je zelf kiest. Bedoeld voor acties waar geen standaardnaam voor bestaat." },
+    { "term": "Bid cap", "uitleg": "het hoogste bedrag dat je wilt bieden voor een conversie. Het systeem bepaalt daaronder zelf het bod." }
+  ],
+  "uitleg": "**Drie doelen, drie manieren van betalen** (volgens de OpenAI-hulppagina over campagnes):\n- **Views:** je betaalt per 1.000 vertoningen.\n- **Clicks:** je betaalt per geldige klik.\n- **Conversions:** het systeem stuurt op één gekozen event. Je betaalt per klik (oCPC) of per vertoning (oCPM), nooit per conversie.\n\n**Waarom het event telt.** Volgens de pagina over conversiegerichte campagnes worden eigen events nu niet ondersteund voor dit doel. Per campagne kies je één event, en dat kun je achteraf niet wijzigen. Volgens de pixeldocumentatie is lead_created het standaardevent voor een aanvraagformulier. Een eigen event gebruik je alleen als geen standaardnaam past.\n\n**Expertkeuzes daarna:**\n- Kies een event dat vaak genoeg gebeurt. Een zeldzaam event maakt de resultaten volgens OpenAI moeilijker te beoordelen.\n- Bij betalen per vertoning telt het systeem ook conversies na het zien van een advertentie.\n- OpenAI geeft nog geen aanbevolen bedrag voor de bid cap.",
+  "kernpunt": "Kijk eerst welk event de pixel stuurt, dan pas welk doel je kiest. Op een eigen event kun je niet optimaliseren.",
+  "toepassing": "Zoek vandaag bij één klant met de OpenAI-pixel op welke eventnamen hij verstuurt, en noteer welke daarvan standaardevents zijn.",
+  "bron": {
+    "titel": "Conversion-optimized Campaigns | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

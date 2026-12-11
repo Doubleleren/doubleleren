@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-microsoft-editor-niet-gepost",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Advertising Editor: bulkwijzigingen en posten",
+  "matrix": ["sea:2.1.4"],
+  "cel": "leadgen",
+  "titel": "60 advertenties aangepast in Editor, online staat nog de oude tekst",
+  "intro": "Een installatiebedrijf adverteert in Microsoft Ads met 14 campagnes, één per regio. Je collega wil in alle advertenties 'Gratis offerte' vervangen door 'Offerte binnen 48 uur'. Gisteren paste hij 60 advertenties aan in Microsoft Advertising Editor en sloot daarna het programma af. Vanochtend tonen de advertenties online nog steeds de oude tekst.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er waarschijnlijk misgegaan?",
+    "opties": [
+      "De wijzigingen staan alleen nog op zijn computer, want Editor zet ze pas live als je op Post klikt.",
+      "Editor zet wijzigingen pas na 24 uur live, want Microsoft controleert bulkwijzigingen eerst met de hand.",
+      "Hij had elke advertentie apart moeten openen, want Editor past een veld niet bij meerdere items tegelijk aan.",
+      "Hij had de campagnes eerst uit Google Ads moeten importeren, want Editor wijzigt alleen geïmporteerde campagnes."
+    ],
+    "juist": 0
+  },
+  "kern": "Editor werkt met een lokale kopie van het account. Wat je daar aanpast, gaat pas naar Microsoft Ads als je post.",
+  "afleiders": [
+    "",
+    "**24 uur wachten:** Microsoft schrijft juist dat nieuwe campagnes, zoekwoorden en biedingen meteen kunnen gaan lopen zodra je post. Zonder Post gebeurt er niets.",
+    "**Elke advertentie apart:** in Editor selecteer je juist meerdere items en pas je ze in één keer aan in het bewerkvenster. Daar is het programma voor.",
+    "**Eerst importeren:** in Editor kun je ook nieuwe campagnes maken en bestaande campagnes beheren. Importeren uit Google Ads is een optie, geen voorwaarde."
+  ],
+  "kort": "Editor werkt als een kladblok. Je schrijft alles eerst op je eigen computer. Pas als je op Post klikt, gaat de brief echt op de bus. Sluit je het programma zonder te posten, dan ligt de brief nog op je bureau en weet Microsoft van niets.",
+  "begrippen": [
+    { "term": "Microsoft Advertising Editor", "uitleg": "een programma voor je computer waarmee je campagnes offline en in bulk aanpast." },
+    { "term": "Get changes", "uitleg": "de knop die de nieuwste stand van het account uit Microsoft Ads naar Editor haalt." },
+    { "term": "Post", "uitleg": "de knop die je wijzigingen uit Editor naar het echte account stuurt." }
+  ],
+  "uitleg": "Volgens Microsoft Advertising Support doe je bij elke sessie in Editor drie stappen:\n- **Get changes:** haal de actuele gegevens op. Bij meerdere accounts kies je welke campagnes je ophaalt.\n- **Wijzigen:** selecteer meerdere items en pas de velden aan in het bewerkvenster. Met zoeken en filteren vind je snel wat je nodig hebt.\n- **Post:** stuur je wijzigingen naar Microsoft Ads. Doe dat aan het eind van elke sessie.\n\nCampagnes uit Google Ads haal je binnen met een CSV-bestand of door in te loggen op Google Ads vanuit Editor.\n\nNiet alles kan offline. Microsoft raadt aan om deze dingen in de webversie te beheren: automatisch gemaakte remarketinglijsten, feed-based audience campaigns en multimedia-advertenties in het audience-netwerk.",
+  "kernpunt": "Klaar in Editor? Eerst posten, dan pas afsluiten, en daarna online één advertentie controleren.",
+  "toepassing": "Open vandaag Microsoft Advertising Editor bij één klant en kijk of er nog niet-geposte wijzigingen klaarstaan.",
+  "bron": {
+    "titel": "Microsoft Q&A: antwoord van Microsoft Advertising Support over werken met Microsoft Advertising Editor",
+    "url": "https://learn.microsoft.com/en-us/answers/questions/2289593/cannot-download-negative-keyword-lists-in-bing-ads"
+  }
+}

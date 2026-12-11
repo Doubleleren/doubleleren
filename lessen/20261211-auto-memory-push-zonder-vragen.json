@@ -1,0 +1,42 @@
+{
+  "id": "20261211-auto-memory-push-zonder-vragen",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code 2.1.345: Claude handelt weer op een toestemming uit auto memory",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:4.1.2"],
+  "cel": "alle",
+  "titel": "Sinds de update pusht Claude meteen, zonder het nog te vragen",
+  "intro": "Weken geleden zei je in het project met het feedscript van een webshop tegen Claude: 'Onthoud: push altijd na een commit.' Een tijd lang vroeg Claude toch steeds even of het mocht. Sinds de update van gisteren pusht Claude meteen. Vandaag wil je een grote wijziging eerst zelf nakijken voordat er iets op GitHub komt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat Claude weer vraagt voordat hij pusht?",
+    "opties": [
+      "Via /memory de auto memory-map openen en de notitie over pushen weghalen, want daar staat de afspraak.",
+      "/clear typen voordat je begint, want dan verdwijnt ook de onthouden afspraak uit het geheugen van Claude.",
+      "Claude starten in een submap van het project, want daar begint Claude met een eigen, nog leeg geheugen.",
+      "Niets doen, want een afspraak die Claude moest onthouden, geldt alleen in de sessie waarin je hem gaf."
+    ],
+    "juist": 0
+  },
+  "kern": "De afspraak staat als notitie in auto memory, en die blijft tussen sessies bewaard. Haal je de notitie weg, dan handelt Claude er niet meer naar.",
+  "afleiders": [
+    "",
+    "**/clear:** dat maakt het gesprek leeg. Maar de notities van auto memory zijn gewone bestanden op je computer. Die blijven staan tot jij of Claude ze aanpast of weghaalt.",
+    "**Een submap:** een eigen map klinkt als een schone lei. Maar alle submappen van dezelfde repository delen één geheugen. Daar staat de afspraak dus ook.",
+    "**Niets doen:** een nieuwe sessie begint wel met een leeg gesprek. Maar auto memory is er juist om dingen tussen sessies te bewaren. Bij de start leest Claude het weer in."
+  ],
+  "kort": "Vergelijk het met een briefje op de koelkast: 'Boodschappen mogen altijd zonder overleg.' Wie het leest, doet dat ook. Een nieuwe dag maakt het briefje niet weg. Wil je weer overleg, dan haal je het briefje weg. Auto memory is zo'n briefje dat Claude bij elke sessie opnieuw leest.",
+  "begrippen": [
+    { "term": "Auto memory", "uitleg": "notities die Claude zelf bijhoudt over je correcties en voorkeuren, per project. Claude leest ze bij de start van elke sessie." },
+    { "term": "Push", "uitleg": "je commits van je laptop naar GitHub sturen, zodat anderen ze zien." },
+    { "term": "/memory", "uitleg": "het commando dat laat zien waar je CLAUDE.md en je auto memory staan, zodat je ze kunt openen, aanpassen of uitzetten." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.345 (10 december 2026) kan Claude weer handelen op een toestemming die je hem liet onthouden, zoals 'push altijd na een commit', zonder het elke keer te vragen.\n\n**Hoe auto memory werkt** (volgens de pagina over geheugen):\n- Claude schrijft zelf notities, onder meer over correcties en werkwijzen die je bevestigt;\n- per repository is er één map, gedeeld door alle worktrees en submappen;\n- bij de start laadt Claude de eerste 200 regels of 25 KB van MEMORY.md, de inhoudsopgave;\n- de bestanden zijn gewone tekst: je kunt ze lezen, aanpassen of weghalen.\n\n**Moet iets écht altijd stoppen?** Geheugen en CLAUDE.md zijn context, geen afgedwongen instelling. Om een actie te blokkeren, wat Claude ook besluit, noemt de documentatie een PreToolUse-hook.\n\nWil je in een project helemaal geen auto memory, zet dan autoMemoryEnabled op false in de projectinstellingen.",
+  "kernpunt": "Laat je Claude een toestemming onthouden, kijk dan na een update in /memory wat er staat en haal weg wat niet meer mag.",
+  "toepassing": "Open vandaag /memory in een project waar je vaak werkt, open de map van auto memory en lees MEMORY.md. Haal elke toestemming weg die je niet meer wilt geven.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}

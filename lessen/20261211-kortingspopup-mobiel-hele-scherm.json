@@ -1,0 +1,42 @@
+{
+  "id": "20261211-kortingspopup-mobiel-hele-scherm",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Pop-ups en interstitials: wat Google storend vindt",
+  "matrix": ["8.1.2", "7.1.3"],
+  "cel": "ecom",
+  "titel": "De kortingspop-up levert 300 aanmeldingen op: hoe houd je hem?",
+  "intro": "Een schoenenwebshop toont op mobiel binnen een seconde een pop-up over het hele scherm: '10% korting voor je e-mailadres'. Ook bezoekers die vanuit Google op een productpagina landen, zien eerst alleen die pop-up. Hij levert 300 aanmeldingen per week op. Marketing wil hem houden en vraagt jou om advies.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je?",
+    "opties": [
+      "De pop-up houden maar de sluitknop groter maken, want een overlay over het hele scherm is geen probleem zolang hij makkelijk weg te klikken is.",
+      "De pop-up vervangen door een banner over een klein deel van het scherm, want dan komen bezoekers en zoekmachines meteen bij de inhoud.",
+      "De pop-up vervangen door een aparte pagina waar bezoekers eerst hun e-mailadres achterlaten, want dan blijft de productpagina zelf schoon.",
+      "De pop-up houden en hem ook voor de cookiemelding gebruiken, want een verplichte melding maakt elke overlay op die pagina toegestaan."
+    ],
+    "juist": 1
+  },
+  "kern": "Een overlay over de hele pagina zit tussen de bezoeker en de inhoud. Een kleine banner laat de pagina zichtbaar en houdt het aanbod in beeld.",
+  "afleiders": [
+    "**Grotere sluitknop:** wegklikken kost dan minder moeite, dus het voelt minder storend. Maar Google zegt: dek niet de hele pagina af met een interstitial. Over een sluitknop als uitweg zegt het niets.",
+    "",
+    "**Aparte pagina voor het e-mailadres:** de productpagina blijft dan schoon. Maar Google raadt juist af om bezoekers voor hun invoer naar een aparte pagina te sturen.",
+    "**Combineren met de cookiemelding:** verplichte interstitials zijn inderdaad uitgezonderd. Maar die uitzondering geldt alleen voor verplichte overlays, niet voor een kortingsaanbod dat ermee meelift."
+  ],
+  "kort": "Stel je een winkel voor waar een verkoper in de deuropening gaat staan met een folder. Je moet eerst langs hem voordat je de schoenen ziet. Een verkoper naast de deur, met een bordje, zie je ook, maar hij staat niet in de weg. Een banner is die verkoper naast de deur: het aanbod blijft zichtbaar, en de bezoeker ziet meteen waarvoor hij kwam.",
+  "begrippen": [
+    { "term": "Interstitial", "uitleg": "een overlay die de hele pagina bedekt, zoals een pop-up over het volledige scherm." },
+    { "term": "Dialoog (dialog)", "uitleg": "een overlay die maar een deel van de pagina bedekt." },
+    { "term": "Banner", "uitleg": "een balk of blok die een klein deel van het scherm inneemt, terwijl de rest van de pagina zichtbaar blijft." }
+  ],
+  "uitleg": "Google maakt op zijn pagina over storende interstitials en dialogen onderscheid tussen een **interstitial** (over de hele pagina) en een **dialoog** (over een deel). Volgens die pagina maken storende overlays het voor Google en andere zoekmachines lastig om de inhoud te begrijpen, wat kan leiden tot slechtere prestaties in Search.\n\nWat Google aanraadt:\n- Bedek niet de hele pagina met een interstitial.\n- Stuur bezoekers niet naar een aparte pagina voor toestemming of invoer.\n- Gebruik banners die maar een klein deel van het scherm innemen.\n\nVerplichte interstitials, zoals een leeftijdscheck, vallen buiten deze richtlijnen. Ook een pop-up om een app te installeren valt onder de richtlijnen.\n\nIn de praktijk: test de banner tegen de pop-up op aanmeldingen én op omzet uit organisch verkeer. Zo praat je met marketing over cijfers, niet over smaak.",
+  "kernpunt": "Wil je een aanbod tonen aan bezoekers uit Google, kies dan een banner die de pagina zichtbaar laat, geen overlay over het hele scherm.",
+  "toepassing": "Open vandaag op je telefoon een productpagina van een webshopklant vanuit Google en kijk of je de inhoud ziet zonder eerst iets weg te klikken.",
+  "bron": {
+    "titel": "Avoid intrusive interstitials and dialogs | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials"
+  }
+}

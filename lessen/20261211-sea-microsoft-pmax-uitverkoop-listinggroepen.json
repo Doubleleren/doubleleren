@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-microsoft-pmax-uitverkoop-listinggroepen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Performance Max op Microsoft: producten kiezen met listinggroepen",
+  "matrix": ["sea:2.3.2"],
+  "cel": "ecom",
+  "titel": "Alleen de uitverkoop in Microsoft Performance Max: waar stel je dat in?",
+  "intro": "Een webshop in tuinmeubelen draait in Microsoft Ads een Performance Max-campagne op de hele catalogus. In januari wil de klant een tweede campagne met alleen de 120 producten uit de uitverkoop. Je collega zoekt in de campagne-instellingen naar het productfilter dat hij kent van een gewone Shopping-campagne in Microsoft. Hij vindt het niet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe beperk je de nieuwe Performance Max-campagne tot de uitverkoopproducten?",
+    "opties": [
+      "Met een productfilter op campagneniveau, zoals in Shopping, want dat zit verstopt onder de geavanceerde instellingen.",
+      "Met een doelgroepgroep in de assetgroep, want daarmee kies je welke producten uit de catalogus de campagne mag tonen.",
+      "Met listinggroepen in de assetgroep, want daarmee kies je in Performance Max welke producten uit de catalogus meedoen.",
+      "Met een gedeeld budget voor beide campagnes, want dan verdeelt Microsoft het geld vanzelf over de juiste producten."
+    ],
+    "juist": 2
+  },
+  "kern": "In Performance Max op Microsoft kies je de producten per assetgroep. Een productfilter op campagneniveau bestaat daar niet.",
+  "afleiders": [
+    "**Productfilter op campagneniveau:** dat werkt in een gewone Shopping-campagne. Performance Max ondersteunt dit filter niet, dus je vindt het nergens.",
+    "**Doelgroepgroep:** die geeft Microsoft een startpunt voor wie de advertentie ziet. Welke producten meedoen, regel je er niet mee.",
+    "",
+    "**Gedeeld budget:** Performance Max ondersteunt geen gedeeld budget. En een budget bepaalt nooit welke producten meedoen."
+  ],
+  "kort": "Denk aan een etalage met meerdere vakken. Bij een gewone Shopping-campagne zet je één hek om de hele winkel: alleen deze producten. Bij Performance Max bestaat dat hek niet. Daar kies je per vak welke producten erin liggen. Dat vak is de assetgroep, en de keuze maak je met listinggroepen.",
+  "begrippen": [
+    { "term": "Assetgroep", "uitleg": "het onderdeel van Performance Max dat de advertentiegroep en de advertenties vervangt. Er zitten teksten, beelden en een productselectie in." },
+    { "term": "Listinggroep", "uitleg": "een selectie van producten uit je catalogus, bijvoorbeeld op merk of eigen label. Zo bepaal je welke producten een assetgroep toont." },
+    { "term": "Microsoft Merchant Center", "uitleg": "de plek in Microsoft Ads waar je productcatalogus staat. Zonder winkel daar kan Performance Max geen producten tonen." }
+  ],
+  "uitleg": "Wat je volgens de Performance Max-gids van Microsoft nodig hebt voor een webshop:\n- Een eigen winkel in Microsoft Merchant Center met een productcatalogus. Stuur de feed minstens elke 30 dagen opnieuw.\n- Een UET-tag met een conversiedoel, tenzij je offline conversies uploadt. Kies je Maximize conversion value, dan moet de tag ook omzet meesturen.\n- Een eigen dagbudget. Een gedeeld budget kan niet.\n- Als biedstrategie Maximize conversion value (eventueel met doel-ROAS) of Maximize conversions (eventueel met doel-CPA).\n\nPer campagne kun je tot 100 assetgroepen maken. Bij een webshopcampagne zijn teksten en beelden in de assetgroep optioneel: Microsoft maakt productadvertenties uit de catalogus.\n\nIn de praktijk: zet een eigen label 'uitverkoop' in de feed. Dan selecteer je die producten met één listinggroep. Microsoft noemt Performance Max in deze gids nog een open bèta.",
+  "kernpunt": "Wil je in Performance Max maar een deel van de catalogus, zoek dan niet in de campagne-instellingen maar in de assetgroep.",
+  "toepassing": "Open vandaag bij één webshopklant met Performance Max in Microsoft Ads de assetgroepen en kijk welke producten via de listinggroepen meedoen.",
+  "bron": {
+    "titel": "Performance Max Campaigns - Microsoft Advertising API",
+    "url": "https://learn.microsoft.com/en-us/advertising/guides/performance-max?view=bingads-13"
+  }
+}

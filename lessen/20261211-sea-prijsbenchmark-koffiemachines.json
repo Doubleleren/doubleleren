@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-prijsbenchmark-koffiemachines",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Aanbod en prijs toetsen aan de markt met de benchmarkprijs in Merchant Center",
+  "matrix": ["sea:7.1.1"],
+  "cel": "ecom",
+  "titel": "Minder Shopping-klikken op koffiemachines, terwijl de biedingen gelijk bleven",
+  "intro": "Een webshop in koffiemachines ziet de Shopping-klikken op 25 populaire machines dalen. De biedingen en het budget bleven gelijk. In Merchant Center open je onder Analytics het tabblad Prijzen. Daar zie je bij 18 van die 25 machines een prijs die duidelijk boven de benchmark ligt. De klant vraagt wat hij moet doen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Bespreek de prijs van die 18 machines, want de benchmark is de prijs die vaker tot succesvolle veilingen leidt.",
+      "Verhoog alleen de biedingen, want de benchmark gaat over gratis vermeldingen en niet over Shopping-advertenties.",
+      "Negeer het tabblad Prijzen, want de benchmark is het laagste bedrag dat een concurrent ooit voor die machine vroeg.",
+      "Verlaag alle prijzen tot onder de benchmark, want een prijs erboven wordt in Shopping helemaal niet meer getoond."
+    ],
+    "juist": 0
+  },
+  "kern": "Een prijs ver boven de benchmark is een signaal dat het aanbod minder goed bij de markt past. Dat is een gesprek over prijs, niet alleen over biedingen.",
+  "afleiders": [
+    "",
+    "**Alleen biedingen:** de benchmark komt uit prijzen van winkels met hetzelfde product in Shopping-advertenties én gratis vermeldingen. Hij gaat dus ook over je advertenties.",
+    "**Laagste bedrag ooit:** de benchmark is een gemiddelde prijs die meestal tot meer succesvolle veilingen leidt. Het is geen bodemprijs van één concurrent.",
+    "**Alles onder de benchmark:** Google noemt de benchmark een richtlijn. Nergens staat dat een hogere prijs niet meer getoond wordt."
+  ],
+  "kort": "Stel dat je op de markt kaas verkoopt voor €4 meer dan de kramen ernaast. Harder roepen helpt dan weinig: mensen lopen door naar de goedkopere kraam. Shopping werkt net zo. De prijs staat direct naast die van anderen. Is die veel hoger, dan helpt een hoger bod maar beperkt.",
+  "begrippen": [
+    { "term": "Benchmarkprijs", "uitleg": "de gemiddelde prijs waarbij hetzelfde product meestal vaker getoond en aangeklikt wordt. Google berekent hem uit prijzen van andere winkels." },
+    { "term": "Prijsverschil", "uitleg": "hoeveel procent jouw prijs boven of onder de benchmark ligt." },
+    { "term": "GTIN", "uitleg": "de internationale productcode, zoals de EAN op de verpakking. Google gebruikt hem om hetzelfde product bij andere winkels te herkennen." }
+  ],
+  "uitleg": "Volgens de Merchant Center-hulp over prijzen vind je dit onder Analytics, tabblad Prijzen.\n\n**Hoe de benchmark werkt:**\n- Google vergelijkt jouw prijs met die van winkels die hetzelfde product verkopen, herkend aan dezelfde GTIN, in Shopping-advertenties en gratis vermeldingen.\n- Zonder geldige GTIN krijg je geen benchmark.\n- Het prijsverschil helpt je de producten met het grootste verschil eerst te vinden.\n\n**Zo maak je er een advies van** (eigen aanpak):\n- Sorteer op het grootste prijsverschil.\n- Vraag de klant welke producten de prijs waard zijn, bijvoorbeeld door service of levertijd, en welke niet.\n- Stel per groep een keuze voor: prijs aanpassen, het voordeel beter laten zien, of minder budget op dat product.\n\nGoogle noemt de benchmark een richtlijn voor concurrerende prijzen, geen verplichting.",
+  "kernpunt": "Dalen de klikken zonder dat er iets in het account veranderde, kijk dan eerst naar de prijs naast die van de concurrent.",
+  "toepassing": "Open vandaag bij één webshopklant het tabblad Prijzen in Merchant Center en noteer de drie bestsellers met het grootste prijsverschil.",
+  "bron": {
+    "titel": "About Pricing in Merchant Center Analytics - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/9626903"
+  }
+}
