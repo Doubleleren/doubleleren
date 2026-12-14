@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-roas-daling-waarde-per-aankoop",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een ROAS-daling herleiden naar de oorzaak",
+  "matrix": ["sea:1.9.1"],
+  "cel": "ecom",
+  "titel": "ROAS van 600% naar 400%, maar evenveel aankopen: waar zit het?",
+  "intro": "Een webshop in kookgerei legt november naast oktober. Vertoningen, klikken (8.000) en kosten (€4.000) zijn gelijk gebleven. Ook het aantal aankopen is gelijk: 160. Alleen de conversiewaarde daalde, van €24.000 naar €16.000. De ROAS zakte daardoor van 600% naar 400%. De klant vraagt wat er mis is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar zoek je de oorzaak?",
+    "opties": [
+      "Bij de biedingen, want de klikken zijn duurder geworden, dus je verlaagt eerst de biedingen tot de ROAS weer op 600% staat.",
+      "Bij de landingspagina's, want minder klikken leiden tot een aankoop, dus je laat eerst de productpagina's doorlichten.",
+      "Bij de waarde per aankoop, want er wordt even vaak gekocht voor minder geld, dus je kijkt wat er in de bestellingen veranderde.",
+      "Bij het bereik, want de advertenties worden minder vaak vertoond, dus je verhoogt het budget om weer meer mensen te bereiken."
+    ],
+    "juist": 2
+  },
+  "kern": "Klikken, kosten en aankopen zijn gelijk. Alleen de waarde per aankoop daalde, van €150 naar €100, en precies dat verklaart de lagere ROAS.",
+  "afleiders": [
+    "**Duurdere klikken:** de CPC is beide maanden €0,50 (€4.000 gedeeld door 8.000 klikken). Aan de biedingen ligt het dus niet.",
+    "**Landingspagina's:** de conversieratio is beide maanden 2% (160 aankopen uit 8.000 klikken). De pagina's overtuigen even goed.",
+    "",
+    "**Minder bereik:** de vertoningen zijn gelijk gebleven. Meer budget koopt meer klikken, maar lost een lagere waarde per aankoop niet op."
+  ],
+  "kort": "Denk aan een kassa waar evenveel klanten afrekenen als vorige maand, maar met een kleiner mandje. De winkel is niet leger, de klanten kopen alleen goedkoper. Zo werkt een ROAS-daling ook: loop de schakels één voor één langs en zoek de enige die verschoof.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "de opbrengst per euro advertentiekosten: conversiewaarde gedeeld door kosten. In Google Ads de kolom Conv.waarde/kosten." },
+    { "term": "CPC", "uitleg": "kosten per klik: wat je gemiddeld betaalt voor één klik." },
+    { "term": "Conversieratio", "uitleg": "hoe vaak een klik gemiddeld tot een conversie leidt." },
+    { "term": "Waarde per conversie", "uitleg": "de totale conversiewaarde gedeeld door het aantal conversies; bij een webshop de gemiddelde bestelwaarde." }
+  ],
+  "uitleg": "De keten van een ROAS loopt zo:\n- vertoningen x CTR = klikken\n- klikken x CPC = kosten\n- klikken x conversieratio = conversies\n- conversies x waarde per conversie = conversiewaarde\n- conversiewaarde gedeeld door kosten = ROAS\n\nGoogle Ads berekent de waarde per conversie door de totale conversiewaarde te delen door het aantal in de kolom Conversies. Conv.waarde/kosten noemt Google een schatting van je rendement.\n\nLet op bij het vergelijken: Google Ads rapporteert conversies op de datum van de klik, niet van de aankoop, en de rapportage kan 24 tot 48 uur achterlopen. Vergelijk dus alleen afgesloten periodes.\n\nIn de praktijk: daalt de waarde per aankoop, kijk dan in het productrapport welke producten nu verkopen, of er kortingsacties liepen, en of de meting van de waarde zelf veranderde (bijvoorbeeld ineens zonder btw of verzendkosten).",
+  "kernpunt": "Daalt de ROAS, loop dan de keten af van vertoning tot waarde per aankoop en zoek de schakel die als enige verschuift.",
+  "toepassing": "Zet vandaag voor één webshopklant vertoningen, CTR, CPC, conversieratio en waarde per conversie van deze en vorige maand naast elkaar.",
+  "bron": {
+    "titel": "Understand your conversion tracking data - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6270625"
+  }
+}

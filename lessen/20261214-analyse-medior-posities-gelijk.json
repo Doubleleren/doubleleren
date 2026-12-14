@@ -1,0 +1,43 @@
+{
+  "id": "20261214-analyse-medior-posities-gelijk",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Gedelegeerd werk controleren: een verkeersanalyse van een collega toetsen aan de cijfers",
+  "matrix": ["6.3.2", "4.1.2"],
+  "cel": "ecom",
+  "titel": "'Oorzaak: de core update', schrijft je collega. Keur je het goed?",
+  "intro": "Je liet een medior collega uitzoeken waarom de categorie tuinmeubelen van een webshop in november 38% minder organische klikken had dan in oktober. Het verslag: 'Oorzaak: de core update van november. Advies: alle categorieteksten herschrijven.' In de bijlage uit Search Console: vertoningen −40%, gemiddelde positie van 3,8 naar 3,7, CTR gelijk.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke feedback geef je op het verslag?",
+    "opties": [
+      "Terug met een vraag: vergelijk met november vorig jaar en check de zoekvraag in Google Trends, want de posities bleven gelijk.",
+      "Akkoord, want de daling viel in dezelfde weken als de core update, en dat is genoeg bewijs om de teksten te gaan herschrijven.",
+      "Akkoord met het advies, want na een core update pas je de content meteen flink aan, ook als de posities nauwelijks veranderden.",
+      "Terug met een vraag: zoek de oorzaak in titels en snippets, want als klikken dalen bij gelijke posities, ligt het aan de CTR."
+    ],
+    "juist": 0
+  },
+  "kern": "Posities en CTR bleven gelijk; alleen de vertoningen daalden. Dat wijst eerder op minder zoekvraag dan op een rankingverlies, en dat moet je collega eerst toetsen.",
+  "afleiders": [
+    "",
+    "**Zelfde weken als de update:** een samenvallende datum voelt als bewijs. Google raadt bij een update aan te kijken hoe je pagina's vóór en na de daling rankten. Die posities bleven hier gelijk.",
+    "**Meteen flink aanpassen:** na een update wil je iets doen. Google raadt juist af om grote wijzigingen te doen als een pagina al goed presteert, en raadt pas bij een blijvende, flinke daling in positie aan je content zelf te beoordelen.",
+    "**Titels en snippets:** dat klopt als de vertoningen gelijk blijven en alleen de klikken dalen. Hier bleef de CTR gelijk en daalden de vertoningen zelf."
+  ],
+  "kort": "Vergelijk het met een ijssalon die in november minder verkoopt. De salon staat nog op dezelfde plek in de straat. Van de voorbijgangers stapt nog steeds hetzelfde deel binnen. Er lopen alleen minder mensen langs. Dan herschrijf je het menu niet. In Search Console is de positie je plek in de straat, zijn de vertoningen de voorbijgangers en is de CTR wie er binnenstapt.",
+  "begrippen": [
+    { "term": "Vertoningen", "uitleg": "hoe vaak een pagina van de site in de zoekresultaten in beeld kwam." },
+    { "term": "Gemiddelde positie", "uitleg": "de gemiddelde plek van de site in de zoekresultaten, over alle vertoningen samen." },
+    { "term": "Google Trends", "uitleg": "een gratis tool van Google die laat zien hoe de interesse in een zoekterm door de tijd verandert." },
+    { "term": "Core update", "uitleg": "een grote aanpassing van de manier waarop Google pagina's beoordeelt en rangschikt." }
+  ],
+  "uitleg": "**Wat Google zegt over dalingen**\nDe pagina over het debuggen van dalingen in zoekverkeer noemt als mogelijke oorzaken onder meer een algoritme-update, technische problemen en seizoenen of veranderende interesse.\n\n**Zo toets je het**\n- Vergelijk in het prestatierapport met hetzelfde seizoen vorig jaar (vergelijken jaar-op-jaar), of zet de periode op 16 maanden.\n- Filter op één belangrijke zoekopdracht en zoek die op in Google Trends. Zo zie je of de daling alleen jouw site raakt of het hele web.\n- Kijk niet te veel naar de exacte positie. Google noemt vertoningen en klikken de echte maat, en raadt pas bij een blijvende, flinke daling in positie aan je content zelf te beoordelen.\n\n**Feedback geven** (eigen advies)\nGeef de data terug als vraag in plaats van het werk over te nemen. Dan trekt je collega zelf de nieuwe conclusie. Spreek daarna een vaste eerste stap af voor elke analyse: vertoningen, positie en CTR naast elkaar zetten vóór er een oorzaak in het verslag komt.",
+  "kernpunt": "Keur een verklaring voor een daling pas goed als hij past bij alle drie de cijfers: vertoningen, positie en CTR.",
+  "toepassing": "Open vandaag bij één klant het prestatierapport, zet de periode op 16 maanden en kijk of de dip van deze maand vorig jaar ook al te zien was.",
+  "bron": {
+    "titel": "Debugging drops in Google Search traffic | Google Search Central",
+    "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  }
+}

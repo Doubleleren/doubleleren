@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-automatische-updates-prijs-vaker-per-dag",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatische artikelupdates in Merchant Center en een actuele feed",
+  "matrix": ["sea:1.8.7"],
+  "cel": "ecom",
+  "titel": "Prijzen vier keer per dag aangepast, feed één keer per nacht",
+  "intro": "Een webshop in consumentenelektronica past de prijzen tot vier keer per dag aan op die van concurrenten. De feed gaat één keer per nacht naar Merchant Center. De developer zegt: 'Geen probleem, Google haalt de prijs toch uit de structured data op de productpagina.' Toch krijgen steeds meer producten een afkeuring.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is je advies?",
+    "opties": [
+      "Automatische artikelupdates uitzetten, want die veroorzaken de afkeuringen; zonder die functie gebruikt Google alleen de prijs uit de feed.",
+      "Prijswijzigingen vaker doorsturen, bijvoorbeeld via de Merchant API, want automatische updates zijn geen vervanging van een actuele feed.",
+      "De structured data van de productpagina's weghalen, want Google keurt af zodra de prijs op de pagina afwijkt van de prijs in de markup.",
+      "Niets veranderen, want automatische updates passen elke afwijkende prijs vanzelf aan en een afkeuring verdwijnt na de volgende feedrun."
+    ],
+    "juist": 1
+  },
+  "kern": "Automatische artikelupdates zijn bedoeld om af en toe een afwijking te herstellen. Veranderen prijzen meer dan eens per dag, dan raadt Google de Merchant API aan.",
+  "afleiders": [
+    "**Updates uitzetten:** de afwijking tussen feed en pagina blijft dan gewoon bestaan, alleen kan Google hem niet meer zelf rechtzetten.",
+    "",
+    "**Structured data weghalen:** Google gebruikt die markup juist om prijzen bij te werken. Zonder markup leunt Google op andere methodes, die niet elke site goed lezen.",
+    "**Niets veranderen:** de updates zijn bedoeld voor een klein deel van de producten. Bij producten die vaak veranderen kan een afwijking tot een afkeuring leiden in plaats van een update, en bij te veel afwijkingen kan het bijwerken stoppen."
+  ],
+  "kort": "Denk aan een folder met prijzen en de prijskaartjes in de winkel. Een medewerker die de folder naast de kaartjes legt, kan een enkele fout verbeteren. Veranderen de kaartjes vier keer per dag, dan loopt hij altijd achter. Dan moet de folder zelf vaker opnieuw.",
+  "begrippen": [
+    { "term": "Productfeed", "uitleg": "het bestand met alle producten, prijzen en voorraad dat de webshop naar Merchant Center stuurt." },
+    { "term": "Automatische artikelupdates", "uitleg": "een functie van Merchant Center die prijs, beschikbaarheid en staat bijwerkt met gegevens van de productpagina." },
+    { "term": "Structured data", "uitleg": "code op de productpagina die prijs en voorraad in een vaste vorm voor zoekmachines beschrijft." },
+    { "term": "Merchant API", "uitleg": "een koppeling waarmee de webshop productgegevens rechtstreeks en vaker naar Merchant Center stuurt." }
+  ],
+  "uitleg": "Volgens Merchant Center Help:\n- Automatische artikelupdates werken prijs, actieprijs, beschikbaarheid en staat bij met gegevens van de landingspagina. Ze staan standaard aan en zijn per kenmerk uit te zetten.\n- Voorbeeld: staat in de feed €4 en op de pagina €3, dan kan Google in Shopping-advertenties en gratis vermeldingen €3 tonen.\n- Bij producten die vaak veranderen kan een afwijking tot een afkeuring leiden in plaats van een update. Bij te veel afwijkingen kan Google stoppen met bijwerken.\n- Ze zijn geen vervanging van regelmatige updates van je productdata, en werken mogelijk niet goed als prijs of voorraad vaker dan één keer per dag verandert. Daarvoor raadt Google de Merchant API aan.\n- Toont een pagina meerdere doorgestreepte prijzen, zet de prijsautomatisering dan niet aan.\n\nIn de praktijk: spreek met de developer af dat elke prijswijziging binnen een uur in Merchant Center staat, en houd de automatische updates aan als vangnet.",
+  "kernpunt": "Veranderen prijzen vaker dan één keer per dag, stuur ze dan ook zo vaak door; automatische updates zijn een vangnet, geen leiding.",
+  "toepassing": "Vergelijk vandaag bij één webshopklant hoe vaak de prijzen veranderen met hoe vaak de feed naar Merchant Center gaat.",
+  "bron": {
+    "titel": "About automatic item updates - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/3246284"
+  }
+}

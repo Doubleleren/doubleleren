@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-11T05:33:49",
+    "bijgewerkt":  "2026-12-14T05:30:58",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -11198,7 +11198,7 @@
                        "vakgebied":  "Coderen met AI",
                        "onderwerp":  "Claude Code 2.1.340: acceptEdits vraagt nu om akkoord vóór elke mv",
                        "type":  "nieuws",
-                       "niveau":  "gevorderd",
+                       "niveau":  "expert",
                        "matrix":  [
                                       "coderen-met-ai:5.1.2",
                                       "coderen-met-ai:3.2.4"
@@ -11211,7 +11211,8 @@
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-12-14"
                    },
                    {
                        "id":  "20261209-claude-md-900-regels-rules-per-kanaal",
@@ -12524,6 +12525,399 @@
                        "bron":  {
                                     "titel":  "Spam policies for Google web search | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/essentials/spam-policies"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-ab-test-productsjabloon-302-canonical",
+                       "titel":  "Nieuw productsjabloon testen op 400 pagina\u0027s: hoe richt je het in?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "A/B-testen met redirects zonder schade in Google: 302, canonical en geen cloaking",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "7.2.1",
+                                      "1.3.3"
+                                  ],
+                       "kernpunt":  "Bij een redirecttest: tijdelijk doorsturen, canonical naar het origineel, en alles opruimen zodra de test klaar is.",
+                       "bron":  {
+                                    "titel":  "Minimize A/B testing impact in Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/website-testing"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-analyse-medior-posities-gelijk",
+                       "titel":  "\u0027Oorzaak: de core update\u0027, schrijft je collega. Keur je het goed?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Gedelegeerd werk controleren: een verkeersanalyse van een collega toetsen aan de cijfers",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "6.3.2",
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Keur een verklaring voor een daling pas goed als hij past bij alle drie de cijfers: vertoningen, positie en CTR.",
+                       "bron":  {
+                                    "titel":  "Debugging drops in Google Search traffic | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-conflict-verzendkosten-wie-kiest",
+                       "titel":  "4,95 of 5,95? Git meldt een conflict in de verzendkosten",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een mergeconflict na git pull: wie kiest welke versie blijft",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.3"
+                                  ],
+                       "kernpunt":  "Bij een conflict kies jij welke versie klopt. Laat Claude daarna pas opruimen en committen.",
+                       "bron":  {
+                                    "titel":  "Resolving a merge conflict using the command line | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-dynamic-serving-mobiel-controleren",
+                       "titel":  "De crawl ziet de FAQ op elke dienstpagina. Ziet Google hem ook?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Mobiel crawlen: een site met dynamic serving controleren met een mobiele user-agent",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "8.2.1",
+                                      "8.1.2"
+                                  ],
+                       "kernpunt":  "Toont een site per apparaat andere HTML, controleer dan altijd de mobiele versie met een mobiele user-agent.",
+                       "bron":  {
+                                    "titel":  "Mobile-first indexing best practices | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+                                },
+                       "video":  {
+                                     "titel":  "Mobile-First Indexing",
+                                     "kanaal":  "Google Search Central",
+                                     "url":  "https://www.youtube.com/watch?v=TTUzxHdx2jY"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-filterpaden-vaste-volgorde",
+                       "titel":  "Zwarte sneakers dames: twee URL\u0027s, soms drie. Wat moet de developer doen?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Faceted navigation: één URL per filtercombinatie die mag ranken (vaste volgorde, geen dubbele filters)",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.2.4",
+                                      "2.1.3"
+                                  ],
+                       "kernpunt":  "Wil je een filtercombinatie laten ranken, zorg dan eerst dat hij maar één URL heeft.",
+                       "bron":  {
+                                    "titel":  "Managing crawling of faceted navigation URLs | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-ga4-ai-rapport-geen-aanvragen",
+                       "titel":  "AI-cijfers nu ook in GA4: zie je eindelijk de aanvragen uit AI Overviews?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Het rapport Generatieve AI in GA4 (december 2026): wat het wel en niet laat zien",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "4.1.3"
+                                  ],
+                       "kernpunt":  "Beloof geen aanvragen of omzet uit AI-antwoorden op basis van dit rapport. Het meet vertoningen en klikken, niet wat de bezoeker daarna doet.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: Generative AI report",
+                                    "url":  "https://support.google.com/analytics/answer/19061024"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261214-hook-exit-1-tarieven-toch-aangepast",
+                       "titel":  "De hook meldt \u0027Niet aanpassen\u0027, en toch zijn de tarieven gewijzigd",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een hook die iets moet tegenhouden: de juiste exitcode",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.1",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Moet een hook iets tegenhouden, laat hem dan stoppen met exit 2 en test of de actie echt niet doorgaat.",
+                       "bron":  {
+                                    "titel":  "Hooks reference | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/hooks"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-hoststatus-probleem-niet-recent",
+                       "titel":  "Hoststatus: \u0027problemen, maar niet recent\u0027. De klant wil een nieuwe server",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Crawlstatistieken: de hoststatus lezen (wanneer was het probleem, en in welke categorie?)",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.5.4",
+                                      "1.1.5"
+                                  ],
+                       "kernpunt":  "Lees bij de hoststatus eerst wanneer het probleem was en in welke categorie, voordat je iemand laat bellen of iets laat vervangen.",
+                       "bron":  {
+                                    "titel":  "Crawl Stats report - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/9679690"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-kennisbank-richtlijn-met-apenstaartje",
+                       "titel":  "De schrijfrichtlijn staat in de gekoppelde kennisbank. Hoe geef je hem mee?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wat MCP is: een document van een gekoppelde server meegeven",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.4.1"
+                                  ],
+                       "kernpunt":  "Moet Claude een document van een gekoppelde server zeker gebruiken, noem het dan met @ in je vraag.",
+                       "bron":  {
+                                    "titel":  "Connect Claude Code to tools via MCP | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/mcp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-leverancierstekst-eigen-kennis",
+                       "titel":  "1.200 productteksten van de leverancier en 80 uur budget: wat doe je?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Body copy: productteksten van de leverancier aanvullen in plaats van herformuleren",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.1.13",
+                                      "2.1.7"
+                                  ],
+                       "kernpunt":  "Herschrijf een leverancierstekst niet in andere woorden; vul hem aan met wat alleen de webshop zelf weet.",
+                       "bron":  {
+                                    "titel":  "Creating helpful, reliable, people-first content | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-repo-openbaar-actions-logs-namen",
+                       "titel":  "De code is schoon. Kan de aanvragentool nu openbaar?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een privérepository openbaar maken: wat er meer zichtbaar wordt dan de code",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.3.3",
+                                      "coderen-met-ai:6.2.2"
+                                  ],
+                       "kernpunt":  "Maak je een repository openbaar, kijk dan niet alleen naar de code, maar ook naar alles wat workflows ooit in hun logs schreven.",
+                       "bron":  {
+                                    "titel":  "Setting repository visibility | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-sea-automatische-updates-prijs-vaker-per-dag",
+                       "titel":  "Prijzen vier keer per dag aangepast, feed één keer per nacht",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatische artikelupdates in Merchant Center en een actuele feed",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.8.7"
+                                  ],
+                       "kernpunt":  "Veranderen prijzen vaker dan één keer per dag, stuur ze dan ook zo vaak door; automatische updates zijn een vangnet, geen leiding.",
+                       "bron":  {
+                                    "titel":  "About automatic item updates - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/3246284"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-sea-chatgpt-kosten-per-aanvraag-te-vroeg",
+                       "titel":  "€137 per demo-aanvraag op maandag: budget meteen halveren?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads-resultaten lezen: wanneer is een dag compleet?",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:3.5.1"
+                                  ],
+                       "kernpunt":  "Reken de kosten per aanvraag in ChatGPT Ads pas uit over dagen waarvan uitgaven en conversies helemaal binnen zijn.",
+                       "bron":  {
+                                    "titel":  "Measure Results | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001214-measure-results"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-sea-conversion-lift-geo-winkelverkopen",
+                       "titel":  "Leveren YouTube-campagnes ook extra winkelverkopen op?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Conversion Lift op geografie: extra verkopen meten, ook in de winkel",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.3.5"
+                                  ],
+                       "kernpunt":  "Wil je weten wat advertenties extra opleveren, vergelijk dan met een groep die ze niet zag; voor winkelverkopen is dat een groep regio\u0027s.",
+                       "bron":  {
+                                    "titel":  "Set up Conversion Lift based on geography - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14097193"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-sea-demand-gen-lookalike-smal-geen-grens",
+                       "titel":  "Lookalike op \u0027Smal\u0027, toch een breed publiek in Demand Gen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Lookalike-segmenten in Demand Gen: signaal in plaats van grens (2026)",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.1.1"
+                                  ],
+                       "kernpunt":  "Beloof bij Demand Gen geen afgebakend lookalike-publiek: de seedlijst stuurt het bereik, maar begrenst het niet meer.",
+                       "bron":  {
+                                    "titel":  "Use Lookalike segments to grow your audience - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13541369"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-sea-melding-zelfde-weekdag-vergelijken",
+                       "titel":  "Elke zaterdag een alarm, en niemand leest de mails nog",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatische meldingen bij afwijkingen: waarmee vergelijk je?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.3.2"
+                                  ],
+                       "kernpunt":  "Vergelijk een dag met dezelfde weekdag in eerdere weken, nooit met gisteren.",
+                       "bron":  {
+                                    "titel":  "Account Anomaly Detector - Google Ads scripts | Google for Developers",
+                                    "url":  "https://developers.google.com/google-ads/scripts/docs/solutions/account-anomaly-detector"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-sea-roas-daling-waarde-per-aankoop",
+                       "titel":  "ROAS van 600% naar 400%, maar evenveel aankopen: waar zit het?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een ROAS-daling herleiden naar de oorzaak",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.9.1"
+                                  ],
+                       "kernpunt":  "Daalt de ROAS, loop dan de keten af van vertoning tot waarde per aankoop en zoek de schakel die als enige verschuift.",
+                       "bron":  {
+                                    "titel":  "Understand your conversion tracking data - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6270625"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261214-sea-sgtm-standaardadres-geen-servercookies",
+                       "titel":  "sGTM staat live op run.app: heb je nu servercookies?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Serverside tagging (sGTM): een eigen domein voor de taggingserver",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:5.1.8"
+                                  ],
+                       "kernpunt":  "Zet een taggingserver pas echt live op een eigen subdomein of pad van de site; op het standaardadres mis je de servercookies.",
+                       "bron":  {
+                                    "titel":  "Map a custom domain to your tagging server - Server-side Tag Manager | Google for Developers",
+                                    "url":  "https://developers.google.com/tag-platform/tag-manager/server-side/custom-domain"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261214-sea-uet-doel-bedankpagina-offerte",
+                       "titel":  "UET-tag laadt overal, toch nul offerteaanvragen in Microsoft Ads",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "UET-tag via GTM en een conversiedoel voor offerteaanvragen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.4.1"
+                                  ],
+                       "kernpunt":  "Tel een aanvraag op de pagina die je alleen ná het versturen ziet, nooit op de pagina met het formulier.",
+                       "bron":  {
+                                    "titel":  "Microsoft Ads (Bing Ads) Conversion Tracking with Google Tag Manager - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

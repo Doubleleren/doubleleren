@@ -1,0 +1,43 @@
+{
+  "id": "20261214-ga4-ai-rapport-geen-aanvragen",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Het rapport Generatieve AI in GA4 (december 2026): wat het wel en niet laat zien",
+  "matrix": ["12.1.6", "4.1.3"],
+  "cel": "alle",
+  "titel": "AI-cijfers nu ook in GA4: zie je eindelijk de aanvragen uit AI Overviews?",
+  "intro": "Sinds december 2026 staat in GA4 een rapport Generatieve AI, in de collectie Search Console. Een klant heeft het gezien en mailt: 'Mooi, dan kun je me volgende maand vertellen hoeveel aanvragen en bestellingen we uit AI Overviews en AI Mode halen.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Ja, want het rapport koppelt de AI-klikken aan sessies, zodat je per pagina de key events uit AI-antwoorden ziet.",
+      "Ja, maar alleen voor AI Mode, want AI Overviews zitten niet in het rapport en die klikken blijven dus onzichtbaar.",
+      "Nee, want het rapport toont alleen vertoningen, klikken en CTR, los van GA4-cijfers zoals sessies en key events.",
+      "Nee, want het rapport toont alleen cijfers per land en apparaat, dus per pagina kun je er nog niets in zien."
+    ],
+    "juist": 2
+  },
+  "kern": "Het rapport haalt alleen vertoningen, klikken en CTR uit Search Console. GA4 zet die apart van zijn eigen cijfers, dus aanvragen of omzet uit AI-antwoorden lees je er niet uit.",
+  "afleiders": [
+    "**Gekoppeld aan sessies:** het rapport staat in GA4, dus het lijkt logisch dat het met de rest samenwerkt. Maar volgens Google worden de AI-cijfers apart getoond en niet gecombineerd met andere GA4-cijfers.",
+    "**Alleen AI Mode:** het rapport gaat juist over AI-functies in Google Zoeken, met AI Overviews én AI Mode.",
+    "",
+    "**Geen pagina's:** land en apparaat zitten erin, maar pagina ook. Je ziet per URL hoe vaak hij in een AI-functie getoond en aangeklikt werd."
+  ],
+  "kort": "Denk aan een teller bij de ingang van een winkelcentrum. Die telt hoeveel mensen er via elke deur binnenkomen. De kassa's in de winkels weten niet door welke deur een klant kwam. Het nieuwe rapport is zo'n teller: het weet hoe vaak iemand vanuit een AI-antwoord klikte. Wat die bezoeker daarna kocht of aanvroeg, staat er niet in.",
+  "begrippen": [
+    { "term": "AI Overviews", "uitleg": "de samenvatting die Google bij sommige zoekopdrachten bovenaan toont, met links naar bronnen." },
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links krijgt." },
+    { "term": "Key event", "uitleg": "een actie die je in GA4 als belangrijk hebt gemarkeerd, zoals een offerteaanvraag of een aankoop." },
+    { "term": "CTR", "uitleg": "click-through rate: het deel van de vertoningen waarop iemand klikte. 30 klikken op 1.000 vertoningen is 3%." }
+  ],
+  "uitleg": "**Wat er nieuw is (december 2026)**\n- In GA4 staat onder Rapporten > Search Console het rapport Generatieve AI, als de collectie Search Console gepubliceerd is.\n- Voorwaarde: je Search Console-property is gekoppeld aan een webdatastream in GA4.\n- Dimensies: pagina, land en apparaat.\n- Statistieken: vertoningen, klikken en CTR uit AI-functies in Google Zoeken, zoals AI Overviews en AI Mode.\n- De gegevens beginnen op 18 mei 2026.\n\n**De grens**\nVolgens de GA4-hulppagina worden de AI-statistieken apart getoond en niet gecombineerd met Google Analytics-statistieken. Sessies, key events en omzet per AI-klik zie je dus niet.\n\n**In de praktijk** (eigen advies): rapporteer het als zichtbaarheid en klikken per pagina. Wil de klant iets over aanvragen weten, kijk dan naar de pagina's met veel AI-klikken en zeg er eerlijk bij dat je niet kunt zien welke aanvraag uit een AI-antwoord kwam.",
+  "kernpunt": "Beloof geen aanvragen of omzet uit AI-antwoorden op basis van dit rapport. Het meet vertoningen en klikken, niet wat de bezoeker daarna doet.",
+  "toepassing": "Kijk vandaag bij één klant of het rapport Generatieve AI onder Search Console in GA4 staat. Ontbreekt het, controleer dan of Search Console aan de webdatastream gekoppeld is.",
+  "bron": {
+    "titel": "Google Analytics Help: Generative AI report",
+    "url": "https://support.google.com/analytics/answer/19061024"
+  }
+}

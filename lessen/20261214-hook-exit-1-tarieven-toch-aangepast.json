@@ -1,0 +1,43 @@
+{
+  "id": "20261214-hook-exit-1-tarieven-toch-aangepast",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een hook die iets moet tegenhouden: de juiste exitcode",
+  "matrix": ["coderen-met-ai:4.5.1", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "De hook meldt 'Niet aanpassen', en toch zijn de tarieven gewijzigd",
+  "intro": "Je bouwt met Claude Code een offertecalculator voor een schildersbedrijf. De uurtarieven in tarieven.json mag alleen de klant wijzigen. Daarom maakte je een PreToolUse-hook voor Edit|Write. Raakt een bewerking tarieven.json, dan schrijft het script 'Niet aanpassen' en stopt het met exit 1. Vandaag zie je die melding, maar tarieven.json is toch aangepast.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan in de hook?",
+    "opties": [
+      "De hook onder PostToolUse zetten, want dan controleert hij het bestand pas als de bewerking echt gebeurd is.",
+      "Het script laten stoppen met exit 2, want alleen die code laat Claude Code de bewerking echt tegenhouden.",
+      "Het script laten stoppen met exit 0, want een hook die slaagt, geeft zijn melding met meer gewicht door.",
+      "De matcher van Edit|Write naar Bash zetten, want Claude past bestanden aan via commando's in de terminal."
+    ],
+    "juist": 1
+  },
+  "kern": "Alleen exit 2 is een blokkerende fout. Bij elke andere code, zoals 1, meldt Claude Code de fout en gaat de bewerking gewoon door.",
+  "afleiders": [
+    "**PostToolUse:** achteraf controleren klinkt grondig. Maar dan is de bewerking al gebeurd. Een PostToolUse-hook kan niets meer tegenhouden.",
+    "",
+    "**Exit 0:** dat betekent 'gelukt'. Claude Code laat de actie dan doorgaan, tenzij je hook een weigering in JSON meegeeft. Een gewone melding houdt niets tegen.",
+    "**Matcher op Bash:** Claude kan ook via de terminal schrijven. Maar je zag de melding, dus de hook draaide wel. Het probleem zit in de exitcode, niet in de matcher."
+  ],
+  "kort": "Vergelijk het met een portier die 'liever niet' zegt in plaats van de deur dicht te doen. Je hoort de waarschuwing, maar je kunt gewoon doorlopen. Exit 1 is zo'n waarschuwing. Exit 2 is de deur dicht: de bewerking gaat niet door, en Claude hoort waarom.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "een eigen script dat Claude Code vanzelf draait op een vast moment, bijvoorbeeld vlak voor of na een bewerking." },
+    { "term": "PreToolUse", "uitleg": "het moment vlak voordat Claude een tool gebruikt, zoals een bestand bewerken. Een hook op dat moment kan de actie nog tegenhouden." },
+    { "term": "Exitcode", "uitleg": "het getal waarmee een script stopt. 0 betekent gelukt, andere getallen betekenen een fout." },
+    { "term": "Matcher", "uitleg": "het deel van de hook dat zegt bij welke tools hij draait, zoals Edit|Write." }
+  ],
+  "uitleg": "**Exitcodes volgens de documentatie:**\n- **0:** gelukt. De actie gaat door, tenzij JSON-uitvoer van je hook hem tegenhoudt;\n- **2:** blokkerende fout. Bij PreToolUse wordt de tool-aanroep tegengehouden. Wat je script naar stderr schrijft, krijgt Claude als reden;\n- **elke andere code:** een niet-blokkerende fout. De actie gaat door.\n\nDe documentatie zegt het letterlijk: wil je een regel afdwingen, gebruik dan exit 2.\n\n**Twee valkuilen:**\n- een PostToolUse-hook draait pas na de tool. Exit 2 laat Claude dan alleen de melding zien;\n- loopt een PreToolUse-hook in een timeout, dan wordt de aanroep ook niet tegengehouden. Alleen met onFailure op \"block\" blokkeert een mislukte hook wel.\n\n**Test je hook:** vraag Claude bewust om tarieven.json aan te passen, en kijk of het bestand gelijk blijft.",
+  "kernpunt": "Moet een hook iets tegenhouden, laat hem dan stoppen met exit 2 en test of de actie echt niet doorgaat.",
+  "toepassing": "Open vandaag de hooks in .claude/settings.json van een project. Zoek in de scripts naar exit 1 waar je eigenlijk iets wilde blokkeren, en vervang dat door exit 2.",
+  "bron": {
+    "titel": "Hooks reference | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/hooks"
+  }
+}

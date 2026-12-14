@@ -1,0 +1,43 @@
+{
+  "id": "20261214-filterpaden-vaste-volgorde",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Faceted navigation: één URL per filtercombinatie die mag ranken (vaste volgorde, geen dubbele filters)",
+  "matrix": ["1.2.4", "2.1.3"],
+  "cel": "ecom",
+  "titel": "Zwarte sneakers dames: twee URL's, soms drie. Wat moet de developer doen?",
+  "intro": "Een schoenenwebshop zet filters in het pad van de URL. Uit zoekwoordonderzoek blijkt veel vraag naar 'zwarte sneakers dames', dus die combinatie mag in Google. Wie eerst op kleur klikt, komt op /sneakers/zwart/dames/. Wie eerst op doelgroep klikt, komt op /sneakers/dames/zwart/. Na een dubbele klik staat er soms /sneakers/zwart/dames/zwart/.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vraag je de developer als eerste?",
+    "opties": [
+      "Zet de filters achter een # in de URL, want dan ziet Google één adres per combinatie en indexeert hij de filterpagina's beter.",
+      "Geef alle filterpaden een canonical naar /sneakers/, want dan rankt de combinatie 'zwarte sneakers dames' via de hoofdcategorie.",
+      "Zet de filters altijd in dezelfde volgorde en sta geen dubbele filters toe, want dan krijgt elke combinatie precies één URL.",
+      "Stuur lege filtercombinaties door naar /sneakers/, want dan verspilt Google geen crawltijd aan paden zonder producten erin."
+    ],
+    "juist": 2
+  },
+  "kern": "Eén vaste volgorde en geen dubbele filters: zo hoort bij elke combinatie één URL, en kan die ene URL ranken.",
+  "afleiders": [
+    "**Filters achter een #:** dat geeft inderdaad minder URL's. Maar Google ondersteunt fragmenten meestal niet bij crawlen en indexeren. De filterpagina kan dan helemaal niet ranken.",
+    "**Canonical naar /sneakers/:** zo bundel je de signalen, lijkt het. Maar met een canonical naar de ongefilterde pagina zeg je juist dat de filterpagina zelf niet de hoofdversie is.",
+    "",
+    "**Lege combinaties doorsturen:** een redirect voelt vriendelijk. Google vraagt bij een combinatie zonder resultaten om een 404, niet om een doorverwijzing."
+  ],
+  "kort": "Denk aan een magazijn waar dezelfde doos op drie plekken staat, elk met een ander label. Wie hem zoekt, weet niet welke de echte is. Met een vaste regel, zoals eerst doelgroep en dan kleur, heeft elke doos één plek. Zo werkt het ook met filterpaden: één combinatie, één adres.",
+  "begrippen": [
+    { "term": "Faceted navigation", "uitleg": "filters op een overzichtspagina, zoals kleur, maat of doelgroep, die samen nieuwe URL's maken." },
+    { "term": "Canonical", "uitleg": "een tag waarmee je Google vertelt welke van een paar bijna gelijke pagina's de hoofdversie is." },
+    { "term": "URL-fragment (#)", "uitleg": "het deel van een URL na een hekje. Google gebruikt dat deel meestal niet bij crawlen en indexeren." },
+    { "term": "404", "uitleg": "de statuscode die zegt: deze pagina bestaat niet." }
+  ],
+  "uitleg": "**Als filterpagina's gecrawld en geïndexeerd mogen worden**, noemt Google in de documentatie over faceted navigation:\n- Gebruik '&' als scheidingsteken tussen URL-parameters.\n- Zet je filters in het pad, houd dan de logische volgorde altijd gelijk en zorg dat er geen dubbele filters kunnen ontstaan.\n- Geef een 404 als een filtercombinatie geen resultaten heeft. Stuur niet door naar een algemene pagina.\n\n**Als filterpagina's niet gecrawld hoeven te worden:**\n- Blokkeer ze in robots.txt, of zet de filters in een URL-fragment.\n- Een canonical naar de ongefilterde versie of nofollow op filterlinks werkt volgens Google op de lange termijn meestal minder goed.\n\n**In de praktijk** (eigen advies): kies op basis van zoekwoordonderzoek een kleine set combinaties die mogen ranken. Geef die één vaste URL en link er intern naartoe. Houd de rest buiten de crawl.",
+  "kernpunt": "Wil je een filtercombinatie laten ranken, zorg dan eerst dat hij maar één URL heeft.",
+  "toepassing": "Klik vandaag op een klantsite twee filters aan, eerst in de ene en dan in de andere volgorde. Verschillen de URL's, zet het dan op de lijst voor de developer.",
+  "bron": {
+    "titel": "Managing crawling of faceted navigation URLs | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation"
+  }
+}

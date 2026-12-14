@@ -1,0 +1,42 @@
+{
+  "id": "20261214-sea-chatgpt-kosten-per-aanvraag-te-vroeg",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads-resultaten lezen: wanneer is een dag compleet?",
+  "matrix": ["sea:3.5.1"],
+  "cel": "leadgen",
+  "titel": "€137 per demo-aanvraag op maandag: budget meteen halveren?",
+  "intro": "Een B2B-softwarebedrijf test ChatGPT Ads voor demo-aanvragen. Dinsdag om 9:00 opent de accountmanager Ads Manager voor maandag: 640 klikken, €410 uitgegeven, 3 conversies. Dat is €137 per aanvraag, terwijl het weekgemiddelde €55 was. Hij wil het budget vandaag halveren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is je advies?",
+    "opties": [
+      "Halveren is terecht, want klikken, uitgaven en conversies verversen elk kwartier, dus de cijfers van maandag zijn om 9:00 volledig.",
+      "Nog niet beslissen, want uitgaven lopen 7 à 8 uur achter en conversies verschijnen soms pas na 24 tot 48 uur; kijk later opnieuw.",
+      "Nog niet beslissen, want view-through-conversies worden pas na zeven dagen toegerekend; beoordeel maandag dus pas over een week.",
+      "Halveren is terecht, want de uitgaven lopen achter en worden nog hoger, dus de kosten per aanvraag worden alleen maar slechter."
+    ],
+    "juist": 1
+  },
+  "kern": "In ChatGPT Ads lopen de cijfers niet even snel bij. Om 9:00 de volgende ochtend is een dag nog niet af, dus de kosten per aanvraag ook niet.",
+  "afleiders": [
+    "**Alles elk kwartier:** dat geldt alleen voor vertoningen, klikken en CTR. Uitgaven en conversies komen later binnen.",
+    "",
+    "**Zeven dagen view-through:** het venster voor view-through is 0 of 1 dag. De vertraging in de rapportage is 24 tot 48 uur, geen week.",
+    "**Wordt alleen slechter:** ook de conversies kunnen nog binnenkomen. Je weet dus nog niet welke kant het cijfer op gaat."
+  ],
+  "kort": "Denk aan een winkel waar de kassa de bonnen meteen telt, maar de pinbetalingen pas 's avonds verwerkt. Wie om 10 uur de dagomzet uitrekent, ziet een vertekend beeld. Een dag is pas af als alle stromen binnen zijn. In Ads Manager lopen klikken, uitgaven en conversies elk in hun eigen tempo.",
+  "begrippen": [
+    { "term": "Ads Manager", "uitleg": "de omgeving waarin je ChatGPT Ads-campagnes beheert en de resultaten ziet." },
+    { "term": "Kosten per aanvraag", "uitleg": "de uitgaven gedeeld door het aantal conversies. Dit reken je zelf uit." },
+    { "term": "View-through-conversie", "uitleg": "een conversie van iemand die de advertentie zag maar er niet op klikte." }
+  ],
+  "uitleg": "Wat OpenAI zegt over de snelheid van de cijfers:\n- Vertoningen, klikken en CTR verversen meestal ongeveer elk kwartier.\n- Uitgaven lopen ongeveer 7 tot 8 uur achter. Klikken kunnen dus al zichtbaar zijn voordat de kosten ervan er staan.\n- Gemiddelde CPC en CPM hangen af van de verwerkte uitgaven en kunnen later nog veranderen.\n- Toegerekende conversies kunnen 24 tot 48 uur later in de rapportage komen. Totalen veranderen nog terwijl recente events worden verwerkt.\n\nVoor expertgebruik:\n- **Bereik** telt unieke mensen per campagne. Tel je het bereik van campagnes op, dan kan dezelfde persoon dubbel meetellen.\n- **Order Created Sales en ROAS** komen alleen uit order_created-events. Bij leadgen heb je daar dus meestal niets aan.\n- Het rapportagevenster verandert alleen de rapportage, niet het bieden of de facturering.\n\nIn de praktijk: beoordeel een testkanaal op een periode van minstens een week, en laat de laatste twee dagen buiten je berekening.",
+  "kernpunt": "Reken de kosten per aanvraag in ChatGPT Ads pas uit over dagen waarvan uitgaven en conversies helemaal binnen zijn.",
+  "toepassing": "Zet vandaag in het rapportageoverzicht van één ChatGPT Ads-klant de afspraak dat de laatste twee dagen niet meetellen in de kosten per aanvraag.",
+  "bron": {
+    "titel": "Measure Results | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001214-measure-results"
+  }
+}

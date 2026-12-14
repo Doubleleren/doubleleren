@@ -1,7 +1,7 @@
 {
   "id": "20261209-accept-edits-mv-geplande-run",
   "type": "nieuws",
-  "niveau": "gevorderd",
+  "niveau": "expert",
   "vakgebied": "Coderen met AI",
   "onderwerp": "Claude Code 2.1.340: acceptEdits vraagt nu om akkoord vóór elke mv",
   "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:3.2.4"],
@@ -21,7 +21,7 @@
   },
   "kern": "Sinds versie 2.1.340 vraagt acceptEdits om akkoord vóór elke mv. Zonder venster kan niemand dat geven, dus geef je die ene toestemming vooraf mee.",
   "afleiders": [
-    "**bypassPermissions:** dan stopt er niets meer, dat klopt. Maar dan mag Claude ook alles wat je niet bedoelde. Volgens de documentatie hoort die stand alleen in een afgeschermde wegwerpomgeving.",
+    "**bypassPermissions:** dan stopt er niets meer, dat klopt. Maar dan mag Claude ook alles wat je niet bedoelde. Volgens de documentatie hoort die stand alleen in een afgeschermde omgeving, zoals een container of VM.",
     "**Toestemming in de opdracht:** dat voelt als een duidelijke afspraak. Maar wat zonder vragen mag, regelt Claude Code zelf, niet het model. Een zin in de prompt verandert dat niet.",
     "",
     "**Manual:** vragen klinkt beter dan weigeren. Maar in een run met -p is er niemand om te antwoorden, dus wordt de vraag toch geweigerd. In Manual vraagt Claude bovendien ook bij het schrijven van rapport.csv."
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Changelog | Claude Code Docs",
     "url": "https://code.claude.com/docs/en/changelog"
-  }
+  },
+  "herzien": "2026-12-14",
+  "wijziging": "Gecontroleerd tegen changelog en permissiepagina: de les klopt, maar wordt vaak fout beantwoord. Niveau een stap hoger gezet."
 }

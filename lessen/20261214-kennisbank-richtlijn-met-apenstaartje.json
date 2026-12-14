@@ -1,0 +1,43 @@
+{
+  "id": "20261214-kennisbank-richtlijn-met-apenstaartje",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat MCP is: een document van een gekoppelde server meegeven",
+  "matrix": ["coderen-met-ai:4.4.1"],
+  "cel": "ecom",
+  "titel": "De schrijfrichtlijn staat in de gekoppelde kennisbank. Hoe geef je hem mee?",
+  "intro": "Je team koppelde een MCP-server van de eigen kennisbank aan Claude Code. Daarin staat per webshop een schrijfrichtlijn. Je laat Claude twintig productteksten voor een schoenenwebshop herschrijven. Je wilt dat de richtlijn van die webshop meteen bij je opdracht zit, zonder dat Claude er eerst zelf naar zoekt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe geef je de richtlijn mee?",
+    "opties": [
+      "Typ / en kies de richtlijn uit de lijst, want alles wat een gekoppelde server aanbiedt, staat daar als commando.",
+      "Typ /mcp en kies de richtlijn in het menu, want daar voeg je onderdelen van een server aan je vraag toe.",
+      "Typ @ en kies de richtlijn, want bronnen van een server staan daar tussen je bestanden en gaan als bijlage mee.",
+      "Start claude -p en noem de richtlijn in je opdracht, want zonder venster haalt Claude Code bronnen meteen op."
+    ],
+    "juist": 2
+  },
+  "kern": "Een MCP-server kan documenten aanbieden om te lezen. Noem je er een met @, dan haalt Claude Code hem op en voegt hem als bijlage aan je vraag toe.",
+  "afleiders": [
+    "**Typ /:** daar staan wel onderdelen van servers. Maar dat zijn prompts: kant-en-klare opdrachten die je start. Een document voeg je er niet mee toe.",
+    "**Typ /mcp:** dat menu gaat over de koppeling zelf. Je ziet of een server werkt, je logt in of je zet hem uit. Een document aan je vraag hangen doe je er niet.",
+    "",
+    "**claude -p:** zonder venster werkt veel hetzelfde. Maar volgens de documentatie blijft een verwijzing met @ dan gewone tekst. Er gaat niets als bijlage mee."
+  ],
+  "kort": "Vergelijk het met een mail aan een collega. Schrijf je 'zie de richtlijn', dan moet hij hem zelf gaan zoeken. Hang je de richtlijn als bijlage aan de mail, dan heeft hij hem meteen. Met @ hang je een document van de gekoppelde server als bijlage aan je vraag.",
+  "begrippen": [
+    { "term": "MCP-server", "uitleg": "een koppeling die Claude Code toegang geeft tot een ander systeem, zoals een kennisbank, Search Console of Notion." },
+    { "term": "Resource", "uitleg": "iets wat een MCP-server aanbiedt om te lezen, zoals een document of een tabel. Je noemt het met @." },
+    { "term": "MCP-prompt", "uitleg": "een kant-en-klare opdracht van een MCP-server, die je met / start." },
+    { "term": "claude -p", "uitleg": "Claude Code laten werken zonder venster, bijvoorbeeld in een script of geplande taak." }
+  ],
+  "uitleg": "**Wat een MCP-server kan aanbieden:**\n- **tools:** daarmee leest en doet Claude iets in dat systeem zelf;\n- **resources:** inhoud om te lezen, die je met @ noemt;\n- **prompts:** vaste opdrachten, die als commando onder / staan.\n\n**Een resource noemen:** typ @ en kies uit de lijst. Resources staan daar naast je bestanden. Je kunt ook het volledige adres typen, in de vorm @server:protocol://pad, en meerdere resources in één vraag noemen. Volgens de documentatie haalt Claude Code ze automatisch op als bijlage.\n\n**Een MCP-prompt starten:** typ / en kies /servernaam:promptnaam, of typ /mcp__servernaam__promptnaam. Argumenten zet je erachter, gescheiden door spaties.\n\n**In een script:** met claude -p blijft een @-verwijzing gewone tekst. Ondersteunt de server het, dan geeft Claude Code Claude wel tools om resources op te zoeken en te lezen.",
+  "kernpunt": "Moet Claude een document van een gekoppelde server zeker gebruiken, noem het dan met @ in je vraag.",
+  "toepassing": "Typ vandaag in een project met een MCP-koppeling @ in Claude Code. Kijk of er tussen je bestanden ook bronnen van een server staan.",
+  "bron": {
+    "titel": "Connect Claude Code to tools via MCP | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/mcp"
+  }
+}

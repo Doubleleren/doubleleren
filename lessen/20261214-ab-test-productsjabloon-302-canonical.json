@@ -1,0 +1,43 @@
+{
+  "id": "20261214-ab-test-productsjabloon-302-canonical",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "A/B-testen met redirects zonder schade in Google: 302, canonical en geen cloaking",
+  "matrix": ["7.2.1", "1.3.3"],
+  "cel": "ecom",
+  "titel": "Nieuw productsjabloon testen op 400 pagina's: hoe richt je het in?",
+  "intro": "Een webshop in keukenapparatuur wil een nieuw productsjabloon testen. De developer stuurt de helft van de bezoekers van 400 productpagina's door naar een kopie op /v2/. De test loopt zes weken. De marketeer van de klant vraagt jou hoe ze dat inrichten zonder dat de posities in Google eronder lijden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je?",
+    "opties": [
+      "Stuur door met een 301, want dan krijgt de testversie meteen de linkwaarde en rankt hij tijdens de test net zo goed als het origineel.",
+      "Toon Googlebot altijd het origineel op basis van de user-agent, want dan ziet Google de test niet en blijven de posities stabiel.",
+      "Zet noindex op de /v2/-kopieën, want dat is de duidelijkste manier om te voorkomen dat Google de testversie in de index opneemt.",
+      "Stuur door met een 302 en laat /v2/ een canonical naar het origineel geven, want dan blijft het origineel de URL die Google indexeert."
+    ],
+    "juist": 3
+  },
+  "kern": "Een tijdelijke redirect plus een canonical naar het origineel vertelt Google: dit is een test, en de originele URL blijft de echte.",
+  "afleiders": [
+    "**301 voor linkwaarde:** een 301 klinkt als de veilige keuze bij redirects. Maar hij zegt 'voorgoed verhuisd'. Google vraagt bij een test juist om een 302, zodat het origineel in de index blijft.",
+    "**Googlebot het origineel tonen:** dat lijkt de test netjes buiten Google te houden. Maar Googlebot iets anders laten zien dan mensen is cloaking, en dat mag op geen enkele manier.",
+    "**Noindex op de kopieën:** noindex voelt als het sterkste signaal. Google raadt bij tests juist een canonical aan in plaats van een noindex-tag.",
+    ""
+  ],
+  "kort": "Vergelijk het met een winkel die tijdelijk naar de overkant verhuist voor een verbouwing. Op de deur hangt 'tijdelijk verhuisd', niet 'definitief verhuisd'. Daardoor blijft iedereen het oude adres onthouden. Een 302 is dat bordje 'tijdelijk', en de canonical zegt erbij welk adres het echte is.",
+  "begrippen": [
+    { "term": "302-redirect", "uitleg": "een doorverwijzing die zegt: deze pagina staat tijdelijk ergens anders. Een 301 zegt: voorgoed verhuisd." },
+    { "term": "Canonical", "uitleg": "een tag waarmee je Google vertelt welke van een paar bijna gelijke pagina's de hoofdversie is." },
+    { "term": "Cloaking", "uitleg": "zoekmachines andere inhoud of andere URL's tonen dan bezoekers. Dat is tegen de regels van Google." },
+    { "term": "User-agent", "uitleg": "het naamkaartje dat een browser of bot meestuurt, zoals 'Googlebot'. Een server kan daarop reageren." }
+  ],
+  "uitleg": "**De regels van Google voor tests**\n- **Geen cloaking:** toon Googlebot geen andere URL's of inhoud dan mensen. Het maakt niet uit of je dat via de server, robots.txt of een andere methode doet.\n- **Canonical:** zet op alle alternatieve URL's een canonical naar het origineel. Google raadt dat aan in plaats van een noindex-tag.\n- **302, geen 301:** een tijdelijke redirect houdt het origineel in de index.\n- **Niet langer dan nodig:** stop de test zodra je genoeg weet en haal de testonderdelen weg. Loopt een test veel te lang, dan kan Google dat zien als misleiding.\n\n**Goed om te weten**\n- Een variant kiezen met JavaScript mag ook, net als redirects via JavaScript.\n- Googlebot ondersteunt meestal geen cookies. Hij ziet dus de versie die een browser zonder cookies krijgt.\n\n**In de praktijk** (eigen advies): leg vóór de start vast wanneer de test stopt, en zet het opruimen van /v2/ als taak in de planning van de developer.",
+  "kernpunt": "Bij een redirecttest: tijdelijk doorsturen, canonical naar het origineel, en alles opruimen zodra de test klaar is.",
+  "toepassing": "Vraag vandaag bij een klant met een lopende A/B-test welke statuscode de testredirect geeft en waar de canonical van de variant naartoe wijst.",
+  "bron": {
+    "titel": "Minimize A/B testing impact in Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/website-testing"
+  }
+}

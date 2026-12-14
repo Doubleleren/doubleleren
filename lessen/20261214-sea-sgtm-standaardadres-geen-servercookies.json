@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-sgtm-standaardadres-geen-servercookies",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Serverside tagging (sGTM): een eigen domein voor de taggingserver",
+  "matrix": ["sea:5.1.8"],
+  "cel": "leadgen",
+  "titel": "sGTM staat live op run.app: heb je nu servercookies?",
+  "intro": "Een B2B-softwarebedrijf krijgt aanvragen via een demoformulier. De verkoop sluit vaak pas weken later. Het bureau heeft net een servercontainer van Tag Manager live gezet. De tags op de site sturen nu naar het standaardadres van de taggingserver, dat op run.app eindigt. De developer meldt: 'Klaar, we zetten nu first-party cookies vanaf de server.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt de melding van de developer?",
+    "opties": [
+      "Ja, want een servercontainer zet zijn cookies altijd zelf vanaf de server, ongeacht op welk adres de taggingserver bereikbaar is.",
+      "Nee, want op het standaardadres draait de server in een third-party context; pas op een eigen subdomein of pad zet hij servercookies.",
+      "Nee, want de taggingserver moet juist op een ander domein dan de site draaien, omdat browsers cookies van het eigen domein sterker inperken.",
+      "Nee, want alleen een pad op het eigen domein (zoals /metrics) geeft servercookies; een eigen subdomein werkt net als het run.app-adres."
+    ],
+    "juist": 1
+  },
+  "kern": "Op het standaardadres kan de taggingserver alleen JavaScript-cookies zetten. Servercookies krijg je pas als hij op hetzelfde domein als de site draait.",
+  "afleiders": [
+    "**Altijd servercookies:** volgens Google kan de server op het standaardadres alleen JavaScript-cookies zetten. Het adres bepaalt dus wel degelijk wat kan.",
+    "",
+    "**Ander domein:** het is precies andersom. Volgens Google moeten taggingserver en website op hetzelfde domein draaien voor de voordelen, zoals duurzamere cookies.",
+    "**Alleen een pad:** een pad op hetzelfde domein is de best practice, maar Google geeft een eigen subdomein dezelfde volledige toegang tot servercookies."
+  ],
+  "kort": "Vergelijk het met een brief die je verstuurt met het adres van een ander bedrijf als afzender. De ontvanger behandelt hem als post van buiten. Met je eigen adres als afzender hoort de brief gewoon bij jou. Een taggingserver op je eigen domein is die eigen afzender: de browser ziet hem als deel van je site, niet als een buitenstaander.",
+  "begrippen": [
+    { "term": "Taggingserver", "uitleg": "de server waarop je servercontainer van Tag Manager draait. De site stuurt de meetdata eerst daarheen." },
+    { "term": "Third-party context", "uitleg": "de browser ziet de server als een ander domein dan de site die je bezoekt, en geeft hem minder ruimte." },
+    { "term": "Servercookie", "uitleg": "een cookie die de server zelf zet, in plaats van een script in de browser." },
+    { "term": "Subdomein", "uitleg": "een adres onder het eigen domein, zoals metrics.klant.nl." }
+  ],
+  "uitleg": "Google noemt in de documentatie over een eigen domein drie opties:\n- **Hetzelfde domein, met een pad** (zoals www.klant.nl/metrics): de best practice. Je laat een CDN of load balancer de verzoeken doorsturen, en past soms de DNS aan. Volledige toegang tot de veiligheid en duurzaamheid van servercookies.\n- **Een subdomein** (zoals metrics.klant.nl): je past de DNS aan. Ook volledige toegang tot servercookies.\n- **Het standaardadres** (op run.app): staat meteen klaar, maar draait in een third-party context en kan alleen JavaScript-cookies zetten.\n\nWaarom dit bij leadgen telt, in de praktijk: tussen de eerste klik en een getekende deal zitten vaak weken. Hoe langer de cookie blijft staan, hoe beter je een latere aanvraag of deal aan die eerste klik kunt koppelen.\n\nIn de praktijk stuur je na het koppelen van het domein ook de tags op de site naar het nieuwe adres, en controleer je in de ontwikkelaarstools dat de verzoeken daar aankomen. Toestemming blijft gewoon nodig.",
+  "kernpunt": "Zet een taggingserver pas echt live op een eigen subdomein of pad van de site; op het standaardadres mis je de servercookies.",
+  "toepassing": "Open vandaag bij één klant met serverside tagging het tabblad Netwerk in de ontwikkelaarstools en kijk of de meetverzoeken naar een eigen subdomein of naar een run.app-adres gaan.",
+  "bron": {
+    "titel": "Map a custom domain to your tagging server - Server-side Tag Manager | Google for Developers",
+    "url": "https://developers.google.com/tag-platform/tag-manager/server-side/custom-domain"
+  }
+}
