@@ -1,0 +1,43 @@
+{
+  "id": "20261215-rm-check-beschermt-exportmap-niet",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code 2.1.347: nieuwe check tegen rm op je thuismap, schijf en systeemmappen",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:5.1.2"],
+  "cel": "alle",
+  "titel": "'Claude Code blokkeert nu gevaarlijke rm, dus Bash(rm *) mag wel'",
+  "intro": "Een collega leest de changelog van Claude Code 2.1.347 van 14 december. Zijn geplande taak met claude -p ruimt elke nacht oude exports op in de map exports in zijn project. Hij wil een allow-regel Bash(rm *) toevoegen: 'Sinds deze update weigert Claude Code gevaarlijke rm-commando's, dus nu kan dat veilig.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt zijn redenering?",
+    "opties": [
+      "Ja, want sinds deze versie weigert Claude Code in een script elk rm-commando dat niet in de projectmap valt.",
+      "Nee, want de check werkt alleen op Windows, dus op zijn Mac of Linux-server verandert er niets aan rm.",
+      "Nee, want de check gaat over je thuismap, de schijf en systeemmappen, dus een map in je project valt erbuiten.",
+      "Ja, want sinds deze versie vraagt Claude Code bij elke rm in claude -p eerst om akkoord van de gebruiker."
+    ],
+    "juist": 2
+  },
+  "kern": "De nieuwe check vangt alleen de ergste vergissingen af, zoals je thuismap of de hele schijf. Een map in je project kan Bash(rm *) nog steeds leeghalen.",
+  "afleiders": [
+    "**Elk rm-commando buiten de projectmap:** de check gaat over een vast rijtje mappen, zoals je thuismap en systeemmappen. Niet over alles buiten je project, en zeker niet over mappen erbinnen.",
+    "**Alleen op Windows:** de changelog noemt juist macOS, Linux en WSL. Het gaat hier dus wel om zijn computer of server.",
+    "",
+    "**Bij elke rm om akkoord:** in een run met claude -p is niemand om akkoord te geven. Een allow-regel Bash(rm *) keurt rm juist vooraf goed. Alleen de beschermde mappen blijven geweigerd."
+  ],
+  "kort": "Vergelijk het met een kinderslot op het fornuis. Het voorkomt dat het hele huis afbrandt. Maar het houdt niemand tegen die de verkeerde pan weggooit. De nieuwe check is zo'n kinderslot: hij beschermt je thuismap en de schijf. Wat er in je projectmap verdwijnt, regel je nog steeds zelf.",
+  "begrippen": [
+    { "term": "rm", "uitleg": "het terminalcommando om bestanden of mappen te verwijderen. Wat weg is, staat niet in de prullenbak." },
+    { "term": "Allow-regel", "uitleg": "een regel in je instellingen of in het commando die een actie vooraf goedkeurt, zodat Claude Code er niet om vraagt." },
+    { "term": "claude -p", "uitleg": "Claude Code laten werken zonder venster, bijvoorbeeld in een geplande taak waar niemand bij is." },
+    { "term": "Thuismap", "uitleg": "de map met al jouw eigen bestanden op je computer, zoals Documenten en Downloads." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.347 (14 december 2026) weigert Claude Code op macOS, Linux en WSL om je thuismap, de hele schijf of een systeemmap op het hoogste niveau te verwijderen. Ook als dat vanuit een script gebeurt. Niet op self-hosted runners of met een tijdelijke configuratiemap.\n\n**Wat de pagina over permissiestanden beschermt:** de hoofdmap van de schijf, mappen op het hoogste niveau, je thuismap, en je werkmap met de mappen erboven. Geen allow-regel keurt zo'n rm goed. Een map in je project, zoals exports, staat niet in dat rijtje. Volgens dezelfde pagina kan de check commando's missen. Hij vervangt geen sandbox.\n\n**Ook in 2.1.347:** een allow-regel als Bash(rm *) dekt rm niet meer als xargs het uitvoert. In claude -p wordt dat geweigerd. Gebruikt een nachtscript find | xargs rm, test het dan opnieuw.\n\n**Beter:** geef alleen toestemming voor het pad dat weg mag, en commit of kopieer wat je niet kwijt wilt.",
+  "kernpunt": "Een vangnet voor de ergste fout is geen toestemming voor de rest. Geef rm alleen vrij voor de map die echt leeg mag.",
+  "toepassing": "Zoek vandaag in je instellingen en geplande taken naar Bash(rm *). Vervang het door een regel voor alleen de map die opgeruimd moet worden, en draai de taak één keer met de hand.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}

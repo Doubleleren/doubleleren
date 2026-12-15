@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-locatie-interesse-klikken-buitenland",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Budgetlek door de locatieoptie: Presence or interest of Presence",
+  "matrix": ["sea:1.9.2"],
+  "cel": "ecom",
+  "titel": "Webshop levert alleen in Nederland, toch 12% van de kosten uit het buitenland",
+  "intro": "Een webshop in tuinmeubelen levert alleen in Nederland. De zoek- en Shoppingcampagnes richten zich op Nederland, met de standaard locatieoptie. In de locatiegegevens van Google Ads zie je dat 12% van de kosten komt van mensen die in Duitsland en België waren. Bestellingen uit die landen kan de webshop niet leveren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke instelling dicht dit lek?",
+    "opties": [
+      "Duitsland en België uitsluiten met Presence or interest, want dan sluit je ook iedereen uit die interesse in die landen toont.",
+      "De targeting op Search interest zetten, want dan bereik je alleen mensen die in hun zoekopdracht laten zien dat ze in Nederland zoeken.",
+      "De targeting op Presence zetten, want de standaardoptie bereikt ook mensen buiten Nederland die alleen interesse tonen in Nederland.",
+      "Niets wijzigen, want sinds de laatste aanpassing toont Google advertenties alleen aan mensen die fysiek in het doelgebied zijn."
+    ],
+    "juist": 2
+  },
+  "kern": "De standaardoptie telt ook mensen mee die alleen interesse tonen in Nederland. Met Presence beperk je het tot mensen die er waarschijnlijk zijn.",
+  "afleiders": [
+    "**Uitsluiten op interesse:** die waarde is voor uitsluitingen in zoek-, Display-, Shopping- en Performance Max-campagnes niet meer in te stellen. Uitsluiten gaat nu altijd op Presence.",
+    "**Search interest:** deze optie is voor zoek-, Display- en Shoppingcampagnes niet meer in te stellen. Hij zou het lek ook niet dichten.",
+    "",
+    "**Niets wijzigen:** de standaard is juist Presence or interest. Die bereikt ook mensen buiten het gebied die er interesse in tonen."
+  ],
+  "kort": "Vergelijk het met folders van een pizzeria die alleen in de eigen stad bezorgt. De standaard is: iedereen in de stad, plus iedereen die ooit iets over de stad opzocht. Die tweede groep kan nooit bestellen. Wie alleen lokaal levert, wil alleen de eerste groep.",
+  "begrippen": [
+    { "term": "Presence or interest", "uitleg": "de standaardoptie: mensen die waarschijnlijk in het gebied zijn, plus mensen die interesse in het gebied tonen." },
+    { "term": "Presence", "uitleg": "alleen mensen die waarschijnlijk in het gebied zijn of er regelmatig komen." },
+    { "term": "Locatie-uitsluiting", "uitleg": "een gebied waar je advertenties juist niet wilt laten zien." }
+  ],
+  "uitleg": "Volgens de hulppagina over locatieopties:\n- **Presence or interest** is de standaard en wordt aanbevolen. Hij bereikt mensen die waarschijnlijk in het gebied zijn of er regelmatig komen, plus mensen die interesse tonen, bijvoorbeeld via hun zoekopdrachten of de content die ze bekijken.\n- **Presence** kijkt alleen naar de fysieke locatie. De meeste campagnes krijgen dan minder vertoningen.\n- Uitsluitingen gaan standaard op Presence.\n- Google heeft oude waarden uitgefaseerd: Search interest voor targeting in zoek-, Display- en Shoppingcampagnes, en Presence or interest voor uitsluitingen in zoek-, Display-, Performance Max- en Shoppingcampagnes. Je kunt die migratie niet weigeren.\n- Locatietargeting is een inschatting van Google; 100% nauwkeurig is het niet.\n\nIn de praktijk: bij een webshop die maar in één land levert, is Presence bijna altijd de goede keus. Bij een klant die juist mensen van buitenaf wil trekken, zoals een vakantiepark, kan de standaard wel passen.",
+  "kernpunt": "Levert een klant alleen in het eigen land, zet de locatieoptie dan op Presence.",
+  "toepassing": "Open vandaag bij één webshopklant die alleen in Nederland levert de locatieopties van de zoek- en Shoppingcampagnes, en kijk of er Presence staat.",
+  "bron": {
+    "titel": "About advanced location options - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/1722038"
+  }
+}

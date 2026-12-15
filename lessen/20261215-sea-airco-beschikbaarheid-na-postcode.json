@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-airco-beschikbaarheid-na-postcode",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Een afkeuring op beschikbaarheid (page crawl) herleiden en oplossen",
+  "matrix": ["sea:1.8.5"],
+  "cel": "leadgen",
+  "titel": "Airco's pas leverbaar na je postcode: 30 producten afgekeurd",
+  "intro": "Een installateur van airco's werkt vooral met offerteaanvragen, maar verkoopt ook 40 airco's inclusief montage via Shopping. Op de productpagina zie je pas na het invullen van je postcode of een airco leverbaar is. Buiten het werkgebied staat er 'niet leverbaar'. Merchant Center keurt 30 producten af met 'Mismatched value (page crawl) [availability]'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak past bij de eisen van Google?",
+    "opties": [
+      "In de feed alles op out_of_stock zetten, want dan komen feed en pagina overeen voor Google, ook als de postcodecheck blijft.",
+      "De beschikbaarheid tonen zonder postcode en voor elke bezoeker gelijk, want Google wil die meteen zien en niet per locatie anders.",
+      "Op preorder zetten met een availability_date, want de airco wordt pas na een montageafspraak geleverd en is niet direct op voorraad.",
+      "Google via het IP-adres herkennen en altijd 'leverbaar' tonen, want dan ziet Google op de pagina hetzelfde als in de feed."
+    ],
+    "juist": 1
+  },
+  "kern": "Google wil dat elke bezoeker de beschikbaarheid meteen ziet, zonder postcode, en dat die niet per locatie verschilt.",
+  "afleiders": [
+    "**Alles uitverkocht:** de airco's zijn wel te koop, dus out_of_stock is een onjuiste beschikbaarheid. En de pagina verschilt dan nog steeds per locatie.",
+    "",
+    "**Preorder:** die waarde is voor producten die nog niet leverbaar zijn, met een datum die ook op de pagina staat. Een airco op voorraad met een montageafspraak is geen preorder.",
+    "**Google herkennen:** Google zegt juist dat je de beschikbaarheid niet mag laten afhangen van de locatie van de bezoeker. Ook voor Google moet de pagina tonen wat elke bezoeker ziet."
+  ],
+  "kort": "Vergelijk het met een etalage waar het prijskaartje pas verschijnt als je je adres noemt. Een controleur die langsloopt, kan dan niet zien of de folder klopt. Google is die controleur: het vergelijkt de feed met wat de pagina laat zien. Dat lukt alleen als de pagina voor iedereen hetzelfde toont, zonder eerst iets te vragen.",
+  "begrippen": [
+    { "term": "Page crawl", "uitleg": "Google bezoekt de productpagina zelf en vergelijkt wat daar staat met de gegevens in de feed." },
+    { "term": "Availability", "uitleg": "het feedveld voor de beschikbaarheid, zoals in_stock, out_of_stock of preorder." },
+    { "term": "Werkgebied", "uitleg": "de regio waarin de installateur levert en monteert." }
+  ],
+  "uitleg": "Google noemt op de hulppagina over onjuiste beschikbaarheid meerdere oorzaken, waaronder een beschikbaarheid die verandert per IP-adres of locatie, uitverkochte producten, preorders, backorders, onderhoud aan de site en varianten die niet overeenkomen.\n\nDe eisen:\n- Elke bezoeker ziet de beschikbaarheid meteen, zonder een postcode in te vullen.\n- Laat de beschikbaarheid niet afhangen van de locatie van de bezoeker.\n- Is het product te koop, dan staat er een werkende knop om te kopen of in het winkelmandje te leggen.\n- De landingspagina toont bij voorkeur precies de variant uit de feed.\n- Preorder gebruik je met een beschikbaarheidsdatum die ook op de pagina staat.\n\nNa de technische fix is een nieuwe crawl volgens Google meestal binnen 24 tot 48 uur klaar.\n\nIn de praktijk: het werkgebied blijft een echte beperking. Google verwijst bij verkoop in maar een deel van het land naar regionale prijzen en beschikbaarheid; kijk of dat in het land wordt ondersteund, en houd de beschikbaarheid op de pagina voor iedereen gelijk.",
+  "kernpunt": "Toon de beschikbaarheid voor iedereen gelijk en zonder invulveld; regel een werkgebied niet met een postcodecheck op de pagina.",
+  "toepassing": "Open vandaag bij één klant met Shopping een productpagina in een incognitovenster en kijk of je de beschikbaarheid ziet zonder iets in te vullen.",
+  "bron": {
+    "titel": "How to fix: Inaccurate availability status due to inconsistency between feed and landing page - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/9773127"
+  }
+}

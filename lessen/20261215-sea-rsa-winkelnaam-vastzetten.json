@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-rsa-winkelnaam-vastzetten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Koppen vastzetten in een responsive zoekadvertentie",
+  "matrix": ["sea:1.5.1"],
+  "cel": "ecom",
+  "titel": "De winkelnaam moet er altijd in, en Google mag verder testen",
+  "intro": "Een webshop in kookgerei, Pannenpaleis, heeft een responsive zoekadvertentie met 12 koppen. De eigenaar eist dat de winkelnaam altijd in de advertentie staat. Verder mag Google van hem vrij testen welke koppen het best werken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je dit op?",
+    "opties": [
+      "Drie koppen vastzetten, op elke positie één, want dan staat de naam er zeker in en kiest Google de rest uit de beschrijvingen.",
+      "De kop met de naam op positie 3 vastzetten, want dan blijven posities 1 en 2 vrij voor tests en staat de naam er altijd bij.",
+      "Twee of drie verschillende koppen met de naam op positie 1 vastzetten, want dan staat de naam er altijd en kan Google nog testen.",
+      "Dezelfde kop met de naam drie keer toevoegen en op positie 1 vastzetten, want dan kan Google variëren en blijft de tekst gelijk."
+    ],
+    "juist": 2
+  },
+  "kern": "Meerdere varianten op één positie geven je de zekerheid van de naam, en Google houdt keuze om te testen.",
+  "afleiders": [
+    "**Elke positie vast:** zijn alle posities vastgezet, dan worden de losse koppen niet meer getoond. Google heeft dan niets meer te testen.",
+    "**Positie 3:** een kop op positie 3 verschijnt niet in elke advertentie. De naam staat er dan juist niet altijd.",
+    "",
+    "**Drie keer dezelfde kop:** gelijke of bijna gelijke tekst op één positie kan de advertentiesterkte verlagen. En tussen gelijke koppen valt niets te testen."
+  ],
+  "kort": "Vergelijk het met een etalage met één vaste plek voor het naambord. Hang je daar drie verschillende naamborden die om de beurt wisselen, dan staat de naam er altijd en zie je welk bord het meest opvalt. Zet je alle plekken vast, dan valt er niets meer te kiezen.",
+  "begrippen": [
+    { "term": "Responsive zoekadvertentie", "uitleg": "een advertentie waarin je meerdere koppen en beschrijvingen invult; Google combineert ze zelf." },
+    { "term": "Vastzetten (pinnen)", "uitleg": "een kop of beschrijving aan één positie koppelen, zodat hij alleen daar verschijnt." },
+    { "term": "Advertentiesterkte", "uitleg": "de beoordeling van Google van hoe goed je koppen en beschrijvingen zijn opgezet." }
+  ],
+  "uitleg": "Volgens de hulppagina over responsive zoekadvertenties:\n- Je geeft tot 15 koppen (elk tot 30 tekens) en 4 beschrijvingen (elk tot 90 tekens) op.\n- Een vastgezette kop of beschrijving verschijnt alleen op die positie.\n- Vastzetten wordt voor de meeste adverteerders niet aangeraden en kan de advertentiesterkte beïnvloeden.\n- Moet je vastzetten, zet dan 2 of 3 unieke koppen of beschrijvingen op elke vastgezette positie, zodat het systeem kan blijven testen.\n- Wat op kop-positie 3 of beschrijvingspositie 2 staat, verschijnt niet gegarandeerd in elke advertentie.\n- Zijn alle posities vastgezet, dan worden losse koppen niet getoond.\n\nIn de praktijk: maak varianten die elk iets anders zeggen naast de naam, zoals 'Pannenpaleis | Kookgerei online' en 'Pannenpaleis: morgen in huis'. Zo test je ook nog welke boodschap naast de naam het best werkt.",
+  "kernpunt": "Moet iets altijd in beeld, zet dan twee of drie varianten vast op positie 1, nooit één kop op elke positie.",
+  "toepassing": "Open vandaag bij één webshopklant de responsive zoekadvertenties en kijk of er posities zijn met maar één vastgezette kop.",
+  "bron": {
+    "titel": "About responsive search ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7684791"
+  }
+}

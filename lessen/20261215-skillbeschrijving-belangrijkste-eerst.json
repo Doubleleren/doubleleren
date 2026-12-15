@@ -1,0 +1,42 @@
+{
+  "id": "20261215-skillbeschrijving-belangrijkste-eerst",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Skillbeschrijving: het belangrijkste eerst",
+  "matrix": ["coderen-met-ai:4.2.2", "coderen-met-ai:4.2.1"],
+  "cel": "ecom",
+  "titel": "De retourskill start nooit vanzelf, en de trefwoorden staan achteraan",
+  "intro": "Je maakte een skill die retourredenen uit een webshopexport per productgroep telt. De description is ruim 2.000 tekens: eerst de geschiedenis van het retourbeleid van de klant, en tot slot wanneer de skill gebruikt moet worden. Typ je /retouren, dan werkt hij goed. Vraag je 'waarom komen er zoveel jassen terug?', dan pakt Claude hem nooit.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "disable-model-invocation op true zetten, zodat Claude de skill bij elke vraag over de webshop zelf gaat laden.",
+      "De inhoud van SKILL.md korter maken, zodat Claude de hele skill bij het starten van de sessie kan inlezen.",
+      "Het gebruik vooraan in de description zetten, zodat het niet wegvalt als de lange tekst wordt afgekapt.",
+      "De skill naar je persoonlijke map verplaatsen, zodat Claude hem in elke sessie eerder dan andere skills ziet."
+    ],
+    "juist": 2
+  },
+  "kern": "In de lijst met skills wordt een lange beschrijving afgekapt. Staat het gebruik achteraan, dan ziet Claude het niet.",
+  "afleiders": [
+    "**disable-model-invocation op true:** de naam klinkt alsof je iets aanzet. Het doet het omgekeerde: Claude laadt de skill dan nooit zelf. Hij start alleen nog als jij /retouren typt.",
+    "**Inhoud van SKILL.md korter:** de inhoud leest Claude pas als de skill gebruikt wordt. Om te kiezen kijkt hij alleen naar de beschrijving. Daar zit het probleem.",
+    "",
+    "**Persoonlijke map:** die bepaalt waar de skill werkt: in al je projecten op deze computer. Niet hoe goed Claude hem herkent. De beschrijving blijft even lang."
+  ],
+  "kort": "Vergelijk het met een vacaturetekst op een site die na twee regels afkapt. Begint de tekst met de geschiedenis van het bedrijf, dan ziet niemand welke baan het is. Zet je de functie bovenaan, dan klikt de juiste kandidaat erop. Claude leest skillbeschrijvingen net zo: wat vooraan staat, telt.",
+  "begrippen": [
+    { "term": "Skill", "uitleg": "een vaste werkwijze in een bestand SKILL.md, die Claude laadt als hij past bij wat je vraagt, of als jij /naam typt." },
+    { "term": "Description", "uitleg": "de korte beschrijving bovenaan de skill. Claude gebruikt die om te kiezen wanneer hij de skill erbij pakt." },
+    { "term": "disable-model-invocation", "uitleg": "een instelling in de skill. Op true laadt Claude de skill nooit zelf, alleen als jij hem start met /naam." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** de description vertelt wat de skill doet en wanneer je hem gebruikt. Claude gebruikt die om te kiezen wanneer hij de skill toepast. In de lijst met skills worden description en when_to_use samen afgekapt bij 1.536 tekens, om context te sparen. Zet daarom het belangrijkste gebruik vooraan.\n\n**Waarom het zo werkt:** bij het begin van een sessie staan alleen de beschrijvingen in de context. De volledige inhoud laadt pas als de skill gebruikt wordt. Lange achtergrond hoort dus in de inhoud, niet in de description.\n\n**Een goede description voor deze skill:**\n- eerst wat hij doet: retourredenen per productgroep tellen uit een export;\n- dan de woorden waarmee iemand erom vraagt: retouren, retourredenen, terugsturen, waarom komt dit terug;\n- de geschiedenis van het beleid gaat naar SKILL.md zelf.",
+  "kernpunt": "Begin een skillbeschrijving met wat hij doet en wanneer. Achtergrond hoort in de skill zelf.",
+  "toepassing": "Open vandaag de SKILL.md van één eigen skill. Staat het gebruik niet in de eerste zin van de description, zet het daar dan neer.",
+  "bron": {
+    "titel": "Extend Claude with skills | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/skills"
+  }
+}

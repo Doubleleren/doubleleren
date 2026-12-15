@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-14T05:30:58",
+    "bijgewerkt":  "2026-12-15T05:31:52",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -12923,6 +12923,479 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-breadcrumb-markup-twee-routes",
+                       "titel":  "Eén dienstpagina, twee routes in het menu: welk kruimelpad in de markup?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Breadcrumb-markup (BreadcrumbList): het pad van de bezoeker, en meerdere paden voor één pagina",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.2.8",
+                                      "2.2.9"
+                                  ],
+                       "kernpunt":  "Laat breadcrumb-markup de route van de bezoeker volgen, niet de URL. Zijn er twee gangbare routes, geef dan twee paden op.",
+                       "bron":  {
+                                    "titel":  "Breadcrumb (BreadcrumbList) structured data | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-feedscript-merchant-center-manual",
+                       "titel":  "Een onbekend feedscript dat ook naar Merchant Center uploadt",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De juiste toezichtstand kiezen bij onbekende en gevoelige code",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.2.3",
+                                      "coderen-met-ai:3.2.4"
+                                  ],
+                       "kernpunt":  "Ken je de code nog niet, en raakt hij iets buiten je computer, laat Claude dan elke stap vragen.",
+                       "bron":  {
+                                    "titel":  "Permission modes | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permission-modes"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-gsc-koppeling-recente-dagen-datastate",
+                       "titel":  "Het dagrapport stopt steeds een paar dagen voor vandaag",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een API-koppeling testen: recente dagen in de Search Console API",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.2"
+                                  ],
+                       "kernpunt":  "Ontbreken de nieuwste dagen in een koppeling, kijk dan eerst of je om definitieve of om verse gegevens vraagt.",
+                       "bron":  {
+                                    "titel":  "Search Analytics: query | Search Console API | Google for Developers",
+                                    "url":  "https://developers.google.com/webmaster-tools/v1/searchanalytics/query"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-onderwerpregel-mail-geen-subagent",
+                       "titel":  "Eén woord in de onderwerpregel: laat je dat een subagent doen?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Herkennen wanneer een subagent niet helpt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.3",
+                                      "coderen-met-ai:4.3.1"
+                                  ],
+                       "kernpunt":  "Is de klus klein en weet Claude al waar het staat, laat hem het dan zelf doen.",
+                       "bron":  {
+                                    "titel":  "Create custom subagents | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sub-agents"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-python-merkfilter-hoofdletters",
+                       "titel":  "Het merkfilter vindt 38 zoekopdrachten. Het bestand heeft er veel meer",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Python (pandas): tekst filteren met str.contains en het verschil tussen hoofdletters en kleine letters",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.3.5"
+                                  ],
+                       "kernpunt":  "Filter je tekst in pandas, zet dan case=False erbij, tenzij hoofdletters er echt toe doen.",
+                       "bron":  {
+                                    "titel":  "pandas documentation: pandas.Series.str.contains",
+                                    "url":  "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.contains.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-rater-richtlijnen-oude-paginas",
+                       "titel":  "Nieuwe Google-richtlijnen over oude pagina\u0027s: 240 blogs schrappen?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Nieuwe richtlijnen voor kwaliteitsbeoordelaars (10 december 2026): oude pagina\u0027s en nepdatums",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "11.1.4",
+                                      "2.1.7"
+                                  ],
+                       "kernpunt":  "Vraag bij een oude pagina eerst of de inhoud nu nog moet kloppen. Pas de datum alleen aan als de inhoud echt verandert.",
+                       "bron":  {
+                                    "titel":  "Search Engine Journal: Google\u0027s Rater Guidelines Add Guidance On Old Pages \u0026 Fake Dates",
+                                    "url":  "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/"
+                                },
+                       "video":  {
+                                     "titel":  "Content Audit: How to Uncover Hidden Gems \u0026 Boost Visibility",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=1HDX5M2TTUY"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261215-rm-check-beschermt-exportmap-niet",
+                       "titel":  "\u0027Claude Code blokkeert nu gevaarlijke rm, dus Bash(rm *) mag wel\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code 2.1.347: nieuwe check tegen rm op je thuismap, schijf en systeemmappen",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.3",
+                                      "coderen-met-ai:5.1.2"
+                                  ],
+                       "kernpunt":  "Een vangnet voor de ergste fout is geen toestemming voor de rest. Geef rm alleen vrij voor de map die echt leeg mag.",
+                       "bron":  {
+                                    "titel":  "Changelog | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/changelog"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261215-sea-advertentieplanning-werkdagen-maandbudget",
+                       "titel":  "Alleen op werkdagen adverteren: blijft het maandbudget dan €1.320?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Advertentieplanning en budget: wat een campagne per maand uitgeeft",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.1.4"
+                                  ],
+                       "kernpunt":  "Draait een campagne niet elke dag, reken het dagbudget dan terug vanuit het maandbudget gedeeld door 30,4.",
+                       "bron":  {
+                                    "titel":  "About ad scheduling - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2404244"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-sea-airco-beschikbaarheid-na-postcode",
+                       "titel":  "Airco\u0027s pas leverbaar na je postcode: 30 producten afgekeurd",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een afkeuring op beschikbaarheid (page crawl) herleiden en oplossen",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.8.5"
+                                  ],
+                       "kernpunt":  "Toon de beschikbaarheid voor iedereen gelijk en zonder invulveld; regel een werkgebied niet met een postcodecheck op de pagina.",
+                       "bron":  {
+                                    "titel":  "How to fix: Inaccurate availability status due to inconsistency between feed and landing page - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/9773127"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-sea-api-klantenlijst-job-success-leeg",
+                       "titel":  "Elke week \u0027SUCCESS\u0027, en toch blijft de klantenlijst leeg",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads API: afgewezen operaties zien bij uploads naar een klantenlijst",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:4.3.3"
+                                  ],
+                       "kernpunt":  "Lees bij elke upload via de API de fouten per operatie uit; een geslaagde job zegt niets over de gegevens erin.",
+                       "bron":  {
+                                    "titel":  "Partial failures | Google Ads API | Google for Developers",
+                                    "url":  "https://developers.google.com/google-ads/api/docs/best-practices/partial-failures"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-sea-chatgpt-beta-eerlijk-adviseren",
+                       "titel":  "De rijschool wil in januari met ChatGPT Ads starten: wat beloof je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Eerlijk uitleggen wat ChatGPT Ads in beta wel en niet kan",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.1.5"
+                                  ],
+                       "kernpunt":  "Breng ChatGPT Ads als test: zeg vooraf wat beta betekent, dan leest de klant schommelingen niet als falen.",
+                       "bron":  {
+                                    "titel":  "ChatGPT Ads FAQ for advertisers | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-sea-concurrent-merknaam-zoekwoord",
+                       "titel":  "Adverteren op de naam van de grote concurrent: mag dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Concurrentzoekwoorden: wat het merkenbeleid van Google toestaat",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.4.3"
+                                  ],
+                       "kernpunt":  "Bied gerust op de naam van een concurrent, maar zet die naam niet in je advertentietekst.",
+                       "bron":  {
+                                    "titel":  "Trademarks - Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/6118"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-sea-in-market-of-affiniteit-ebikes",
+                       "titel":  "E-bikes verkopen aan nieuwe klanten: welk doelgroepsegment kies je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Doelgroepsegmenten kiezen: in-market, affiniteit, demografie en eigen gegevens",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:6.2.2"
+                                  ],
+                       "kernpunt":  "Zoek je mensen die nu gaan kopen, kies dan in-market; affiniteit is voor wie ergens blijvend van houdt.",
+                       "bron":  {
+                                    "titel":  "About audience segments - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/2497941"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-sea-locatie-interesse-klikken-buitenland",
+                       "titel":  "Webshop levert alleen in Nederland, toch 12% van de kosten uit het buitenland",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Budgetlek door de locatieoptie: Presence or interest of Presence",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.9.2"
+                                  ],
+                       "kernpunt":  "Levert een klant alleen in het eigen land, zet de locatieoptie dan op Presence.",
+                       "bron":  {
+                                    "titel":  "About advanced location options - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/1722038"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-sea-max-conversiewaarde-messen-slijpstenen",
+                       "titel":  "Meer bestellingen, niet meer omzet: het budget gaat naar slijpstenen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Maximaliseer conversies of Maximaliseer conversiewaarde",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.6.1"
+                                  ],
+                       "kernpunt":  "Verschillen je bestellingen sterk in waarde, laat Google dan bieden op waarde, niet op aantal.",
+                       "bron":  {
+                                    "titel":  "About Maximize conversion value bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7684216"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-sea-merchant-center-sticker-op-productfoto",
+                       "titel":  "Een \u0027-20%\u0027-sticker op 300 productfoto\u0027s, en de ontwerper kan pas in januari",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Automatische afbeeldingsverbeteringen in Merchant Center",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.8.11"
+                                  ],
+                       "kernpunt":  "Zet automatische afbeeldingsverbeteringen aan als vangnet, maar lever voor de lange termijn foto\u0027s zonder stickers aan.",
+                       "bron":  {
+                                    "titel":  "About automatic image improvements - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/9242973"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-sea-rsa-winkelnaam-vastzetten",
+                       "titel":  "De winkelnaam moet er altijd in, en Google mag verder testen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Koppen vastzetten in een responsive zoekadvertentie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.5.1"
+                                  ],
+                       "kernpunt":  "Moet iets altijd in beeld, zet dan twee of drie varianten vast op positie 1, nooit één kop op elke positie.",
+                       "bron":  {
+                                    "titel":  "About responsive search ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7684791"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-skillbeschrijving-belangrijkste-eerst",
+                       "titel":  "De retourskill start nooit vanzelf, en de trefwoorden staan achteraan",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Skillbeschrijving: het belangrijkste eerst",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.2.2",
+                                      "coderen-met-ai:4.2.1"
+                                  ],
+                       "kernpunt":  "Begin een skillbeschrijving met wat hij doet en wanneer. Achtergrond hoort in de skill zelf.",
+                       "bron":  {
+                                    "titel":  "Extend Claude with skills | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/skills"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-summarize-from-here-zoekwerk-inpakken",
+                       "titel":  "Een uur zoeken naar dubbele leads, en de afspraken staan bovenaan",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Context vrijmaken met Summarize from here",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:3.2.3"
+                                  ],
+                       "kernpunt":  "Wil je een deel van het gesprek inpakken en de rest precies houden, kies het startpunt dan zelf in /rewind.",
+                       "bron":  {
+                                    "titel":  "Checkpointing | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/checkpointing"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-telefoonnummer-vestiging-zelf-zoeken",
+                       "titel":  "Waar staat het oude nummer van vestiging Utrecht? Je plakt niets",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Verschil tussen een chatassistent en een agent die zelf in je bestanden zoekt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.1"
+                                  ],
+                       "kernpunt":  "Plak geen bestanden in de chat met een agent. Start hem in de juiste map en vraag wat je wilt weten.",
+                       "bron":  {
+                                    "titel":  "How Claude Code works | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261215-terugspoelen-wist-eigen-aanpassing",
+                       "titel":  "Terugspoelen, maar je eigen merknamen staan ook in dat bestand",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Terugspoelen: wat er gebeurt met je eigen wijzigingen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.3",
+                                      "coderen-met-ai:3.3.1"
+                                  ],
+                       "kernpunt":  "Heb je zelf iets veranderd in een bestand van Claude, commit dan eerst. Pas daarna spoel je terug.",
+                       "bron":  {
+                                    "titel":  "Checkpointing | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/checkpointing"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-voor-en-nadelen-markup-welke-pagina",
+                       "titel":  "Voor- en nadelen onder je resultaat: op welke pagina zet je de markup?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Voor- en nadelen in Google (positiveNotes en negativeNotes): welke pagina\u0027s komen in aanmerking?",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.2.1",
+                                      "2.2.3"
+                                  ],
+                       "kernpunt":  "Voor- en nadelen in markup horen in een echte test of vergelijking, niet op de productpagina.",
+                       "bron":  {
+                                    "titel":  "Product snippet (Product, Review, Offer) structured data | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261215-vraag-over-feedscript-alleen-lezen",
+                       "titel":  "Claude las vier bestanden, maar testte en veranderde niets",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De agentische lus past zich aan wat je vraagt",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.2"
+                                  ],
+                       "kernpunt":  "Wil je alleen uitleg, vraag dan om uitleg. Wil je een wijziging, zeg dan wat er moet veranderen en hoe Claude het kan controleren.",
+                       "bron":  {
+                                    "titel":  "How Claude Code works | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

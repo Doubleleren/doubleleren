@@ -1,0 +1,41 @@
+{
+  "id": "20261215-telefoonnummer-vestiging-zelf-zoeken",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Verschil tussen een chatassistent en een agent die zelf in je bestanden zoekt",
+  "matrix": ["coderen-met-ai:1.1.1"],
+  "cel": "leadgen",
+  "titel": "Waar staat het oude nummer van vestiging Utrecht? Je plakt niets",
+  "intro": "Een installatiebedrijf met twaalf vestigingen heeft een nieuw telefoonnummer voor Utrecht. De website is een map met honderden bestanden. Je start Claude Code in die map en typt alleen: 'Waar op de site staat nog het oude nummer van Utrecht?' Je plakt geen code en noemt geen bestand. Na een halve minuut krijg je een lijst met vijf bestanden en regelnummers.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe kwam Claude aan die lijst?",
+    "opties": [
+      "Hij zocht op de live website van de klant, want Claude Code kijkt standaard eerst online naar de pagina's.",
+      "Hij doorzocht zelf de bestanden in de map, want een agent heeft gereedschap om je project te lezen.",
+      "Hij gebruikte wat hij in een eerdere sessie zag, want Claude Code onthoudt de inhoud van elk project.",
+      "Hij haalde het uit zijn training, want websites van bekende bedrijven kent het model vaak al uit zijn hoofd."
+    ],
+    "juist": 1
+  },
+  "kern": "Een agent zoekt zelf in je projectmap. Je hoeft niets te plakken of aan te wijzen: hij vindt de bestanden met zijn eigen gereedschap.",
+  "afleiders": [
+    "**Live website:** Claude Code kan op het web zoeken als dat nodig is. Maar de bestanden van de site staan hier gewoon in de map waarin je hem startte. Daar begint hij.",
+    "",
+    "**Eerdere sessie:** elke nieuwe sessie begint zonder het gesprek van de vorige. Wat Claude weet van je project, haalt hij nu opnieuw uit de bestanden.",
+    "**Uit zijn training:** een model kent niet de bestanden van één klant, met regelnummers. En een nummer uit zijn training kan al lang verouderd zijn."
+  ],
+  "kort": "Een chatassistent is als een adviseur aan de telefoon. Hij weet alleen wat jij voorleest. Een agent is als een collega die naast je zit en zelf de kasten opentrekt. Hij zoekt, leest en wijst aan waar het staat. Daarom hoef je niets te kopiëren en te plakken.",
+  "begrippen": [
+    { "term": "Agent", "uitleg": "een AI-hulp die zelf bestanden leest, doorzoekt en aanpast, en commando's uitvoert. Niet alleen tekst terug geeft." },
+    { "term": "Projectmap", "uitleg": "de map op je computer waarin je Claude Code start. Daarin, en in de mappen eronder, kan hij werken." }
+  ],
+  "uitleg": "**Wat Claude Code kan zien:** volgens de documentatie krijgt Claude Code toegang tot je project als je claude in een map start. Dat zijn de bestanden in die map en de mappen eronder. Ook je terminal, je Git-status en je CLAUDE.md horen erbij.\n\n**Met welk gereedschap:** Claude Code heeft ingebouwde tools om bestanden op naam te vinden, inhoud te doorzoeken en bestanden te lezen. Hij kiest zelf welke tool hij gebruikt.\n\n**Het verschil met een chat:** omdat Claude het hele project ziet, kan hij over alle bestanden heen werken. Volgens de documentatie is dat anders dan hulpjes die alleen het huidige bestand zien.\n\n**Daarom:** start Claude Code in de juiste map. Zit je een map te hoog of te laag, dan ziet hij de verkeerde bestanden.\n\n**Elke sessie begint opnieuw.** Wil je dat Claude iets onthoudt over het project, zet het dan in CLAUDE.md.",
+  "kernpunt": "Plak geen bestanden in de chat met een agent. Start hem in de juiste map en vraag wat je wilt weten.",
+  "toepassing": "Start vandaag Claude Code in de map van een klantsite en vraag waar een bepaald telefoonnummer of adres staat. Controleer de gevonden regels zelf in één bestand.",
+  "bron": {
+    "titel": "How Claude Code works | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/how-claude-code-works"
+  }
+}

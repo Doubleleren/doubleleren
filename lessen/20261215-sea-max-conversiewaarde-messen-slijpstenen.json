@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-max-conversiewaarde-messen-slijpstenen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Maximaliseer conversies of Maximaliseer conversiewaarde",
+  "matrix": ["sea:1.6.1"],
+  "cel": "ecom",
+  "titel": "Meer bestellingen, niet meer omzet: het budget gaat naar slijpstenen",
+  "intro": "Een webshop verkoopt keukenmessen van €600 en slijpstenen van €12. De campagne draait op Maximaliseer conversies. Het aantal bestellingen stijgt, maar de omzet niet: het budget gaat vooral naar de goedkope slijpstenen. De aankooptag stuurt per bestelling de echte orderwaarde mee.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke biedstrategie past beter bij deze webshop?",
+    "opties": [
+      "Maximaliseer conversies houden, want als het aantal bestellingen stijgt, groeit de omzet vanzelf mee met dezelfde instelling.",
+      "Maximaliseer conversiewaarde, want die weegt de waarde van elke bestelling mee en kan hoger bieden waar meer omzet te halen is.",
+      "Maximaliseer conversiewaarde met een vaste waarde van €1 per bestelling, want dan krijgt het systeem sneller genoeg gegevens.",
+      "Maximaliseer conversiewaarde met een veel hoger dagbudget, want die strategie blijft anders altijd ver onder het dagbudget."
+    ],
+    "juist": 1
+  },
+  "kern": "Maximaliseer conversies telt elke bestelling even zwaar. Maximaliseer conversiewaarde kijkt naar wat een bestelling oplevert.",
+  "afleiders": [
+    "**Conversies houden:** volgens Google zoekt die strategie zo veel mogelijk conversies, ongeacht hun waarde. Precies daardoor gaat het geld naar de slijpstenen.",
+    "",
+    "**Vaste €1:** de strategie heeft waarden per transactie nodig. Met overal €1 is een mes even veel waard als een slijpsteen, en verandert er niets.",
+    "**Hoger dagbudget:** zonder doel-ROAS probeert deze strategie het dagbudget juist helemaal op te maken. Google waarschuwt zelfs dat de uitgaven kunnen stijgen."
+  ],
+  "kort": "Vergelijk het met een verkoper die per bon een bonus krijgt. Hij helpt dan liever tien klanten met een slijpsteen dan één klant met een messenset. Betaal je hem per euro omzet, dan verandert zijn gedrag meteen. De biedstrategie is die bonusregeling voor Google.",
+  "begrippen": [
+    { "term": "Biedstrategie", "uitleg": "de regel waarmee Google per veiling bepaalt hoeveel je biedt." },
+    { "term": "Conversiewaarde", "uitleg": "het bedrag dat een conversie oplevert, bij een webshop meestal de orderwaarde." },
+    { "term": "Doel-ROAS", "uitleg": "de omzet die je per uitgegeven euro wilt terugzien, als doel voor het bieden." }
+  ],
+  "uitleg": "Volgens de hulppagina over Maximaliseer conversiewaarde:\n- Maximaliseer conversies probeert zo veel mogelijk conversies te halen binnen het budget, ongeacht hun waarde.\n- Maximaliseer conversiewaarde probeert zo veel mogelijk conversiewaarde te halen. Het kan hoger bieden op veilingen die waarschijnlijk meer waarde opleveren. Het gebruikt eerdere resultaten en signalen per veiling.\n- Je hebt conversiemeting nodig met waarden per transactie. Met conversiewaarderegels kun je waarden aanpassen.\n- Zonder doel-ROAS probeert de strategie het gemiddelde dagbudget helemaal op te maken. Blijf je nu ver onder het budget, dan kunnen de uitgaven flink stijgen.\n- Een doel-ROAS instellen is optioneel. Heb je een vast rendementsdoel, dan kun je er een instellen; de strategie werkt dan als Doel-ROAS.\n\nIn de praktijk: controleer vóór de overstap of de orderwaarde ook echt bij elke aankoop binnenkomt.",
+  "kernpunt": "Verschillen je bestellingen sterk in waarde, laat Google dan bieden op waarde, niet op aantal.",
+  "toepassing": "Kijk vandaag bij één webshopklant welke biedstrategie de campagnes gebruiken en of de aankoopconversie de echte orderwaarde meestuurt.",
+  "bron": {
+    "titel": "About Maximize conversion value bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7684216"
+  }
+}

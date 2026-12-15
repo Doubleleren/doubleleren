@@ -1,0 +1,41 @@
+{
+  "id": "20261215-sea-advertentieplanning-werkdagen-maandbudget",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Advertentieplanning en budget: wat een campagne per maand uitgeeft",
+  "matrix": ["sea:1.1.4"],
+  "cel": "ecom",
+  "titel": "Alleen op werkdagen adverteren: blijft het maandbudget dan €1.320?",
+  "intro": "Een webshop in kantoorartikelen voor bedrijven laat zijn zoekcampagne via de advertentieplanning alleen op werkdagen draaien. Het gemiddelde dagbudget is €60. De klant rekent: 22 werkdagen keer €60 is €1.320 per maand, precies zijn maandbudget. Hij vraagt of die som klopt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Het klopt, want Google telt alleen de dagen waarop de planning advertenties toont, dus de maand blijft rond 22 keer €60.",
+      "Het klopt niet, want Google kan op elke actieve dag het dubbele uitgeven, dus de maand kan oplopen tot 22 keer €120.",
+      "Het klopt niet, want Google mikt op 30,4 keer het dagbudget per maand, ook bij alleen werkdagen; voor €1.320 past zo'n €43.",
+      "Het klopt niet, want met een planning vervalt de maandgrens, dus Google kan zonder plafond uitgeven zolang er gezocht wordt."
+    ],
+    "juist": 2
+  },
+  "kern": "Google rekent per maand met 30,4 keer het gemiddelde dagbudget, hoeveel dagen de campagne ook draait. Minder actieve dagen betekent dus meer per dag.",
+  "afleiders": [
+    "**Alleen actieve dagen:** volgens Google geldt de 30,4 keer het dagbudget per maand, ongeacht hoeveel dagen de campagne actief is.",
+    "**22 keer het dubbele:** Google mikt per maand op 30,4 keer het gemiddelde dagbudget, ongeacht het aantal actieve dagen. Dat is €1.824, geen €2.640.",
+    "",
+    "**Geen plafond:** ook met een planning mikt Google per maand op 30,4 keer het gemiddelde dagbudget."
+  ],
+  "kort": "Vergelijk het met een boodschappenbudget per maand dat je voortaan in vijf dagen per week uitgeeft in plaats van zeven. Het bedrag per maand blijft gelijk. Je geeft dus per winkeldag meer uit. Google kijkt net zo naar de maand, niet naar het aantal dagen dat de campagne aanstaat.",
+  "begrippen": [
+    { "term": "Advertentieplanning", "uitleg": "een instelling waarmee je kiest op welke dagen en uren je advertenties mogen verschijnen." },
+    { "term": "Gemiddeld dagbudget", "uitleg": "het bedrag dat je per dag gemiddeld wilt uitgeven. Google rekent daar per maand mee." }
+  ],
+  "uitleg": "**Wat Google zegt over planning:** een campagne toont standaard de hele dag advertenties. Met de advertentieplanning beperk je dat tot bepaalde uren of dagen, en kun je per dag en tijd het bod verhogen of verlagen. Zoekt er op een gepland moment niemand op je zoekwoorden, dan verschijnt er ook niets. Campagnes mikken op 30,4 keer het gemiddelde dagbudget per maand, ongeacht hoeveel dagen ze actief zijn.\n\n**Rekenen voor deze klant:** €1.320 gedeeld door 30,4 is ongeveer €43,40 per dag. Met €60 mikt Google op zo'n €1.824 per maand.",
+  "kernpunt": "Draait een campagne niet elke dag, reken het dagbudget dan terug vanuit het maandbudget gedeeld door 30,4.",
+  "toepassing": "Zoek vandaag bij één klant een campagne met een advertentieplanning, en reken na of 30,4 keer het dagbudget binnen het maandbudget past.",
+  "bron": {
+    "titel": "About ad scheduling - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2404244"
+  }
+}

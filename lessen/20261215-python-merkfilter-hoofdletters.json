@@ -1,0 +1,42 @@
+{
+  "id": "20261215-python-merkfilter-hoofdletters",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Python (pandas): tekst filteren met str.contains en het verschil tussen hoofdletters en kleine letters",
+  "matrix": ["5.3.5"],
+  "cel": "leadgen",
+  "titel": "Het merkfilter vindt 38 zoekopdrachten. Het bestand heeft er veel meer",
+  "intro": "Een installatiebedrijf met twaalf vestigingen wil weten welk deel van de klikken uit Google via de merknaam Warmvast komt. Je hebt een export van 9.000 zoekopdrachten uit Search Console en filtert in Python met pandas: df[df['query'].str.contains('Warmvast')]. Dat geeft 38 rijen. Bij het doorbladeren van het bestand zie je er veel meer, zoals 'warmvast storing' en 'cv ketel warmvast'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom vindt het filter zo weinig rijen, en wat pas je aan?",
+    "opties": [
+      "Search Console laat zeldzame zoekopdrachten weg, dus die rijen ontbreken in de export; tel het verschil met het totaal erbij.",
+      "str.contains leest de zoekterm als patroon, dus zet er sterretjes omheen: str.contains('*Warmvast*') vindt elke variant.",
+      "pandas heeft de kolom query als getal ingelezen, dus zet hem eerst om met astype(str) en filter daarna opnieuw.",
+      "str.contains let standaard op hoofdletters, dus 'warmvast storing' telt niet mee; zet case=False in het filter erbij."
+    ],
+    "juist": 3
+  },
+  "kern": "Het filter vergelijkt letter voor letter, hoofdletters inbegrepen. Met case=False telt 'warmvast' net zo goed mee als 'Warmvast'.",
+  "afleiders": [
+    "**Weggelaten zoekopdrachten:** het klinkt als een bekende oorzaak. Maar de rijen die je mist, staan gewoon in je bestand. Het filter slaat ze over.",
+    "**Sterretjes eromheen:** zo zoek je in sommige programma's naar 'bevat'. Maar str.contains zoekt al naar een stukje tekst ergens in de cel. Een sterretje heeft in een patroon een andere betekenis.",
+    "**Als getal ingelezen:** dat klinkt als een typische importfout. Maar het filter vond al 38 rijen met de merknaam erin, dus de kolom bevat gewoon tekst.",
+    ""
+  ],
+  "kort": "Vergelijk het met de zoekfunctie in een tekstverwerker met het vinkje 'Hoofdlettergevoelig' aan. Zoek je dan op 'Utrecht', dan sla je 'utrecht' over. Voor de computer zijn een hoofdletter en een kleine letter twee verschillende tekens. str.contains staat standaard zo ingesteld. Met case=False zet je dat vinkje uit.",
+  "begrippen": [
+    { "term": "pandas", "uitleg": "een veelgebruikte Python-bibliotheek om tabellen, zoals CSV-exports, in te lezen, te filteren en te koppelen." },
+    { "term": "str.contains", "uitleg": "een functie in pandas die per cel kijkt of een stukje tekst erin voorkomt. Het resultaat is per rij waar of niet waar." },
+    { "term": "Merkzoekopdracht", "uitleg": "een zoekopdracht met de naam van het bedrijf erin, zoals 'warmvast storing'." }
+  ],
+  "uitleg": "**Wat de documentatie zegt**\nstr.contains heeft de instelling case, standaard True: hoofdlettergevoelig. Met case=False negeert het filter het verschil. Hetzelfde kan met flags=re.IGNORECASE.\n\n**Nog twee valkuilen**\n- De zoekterm is standaard een reguliere expressie (regex=True). Tekens als een punt, haakjes of een plusteken hebben dan een speciale betekenis. Zoek je letterlijk, zet dan regex=False.\n- Lege cellen: met de instelling na bepaal je wat een lege cel oplevert, bijvoorbeeld na=False.\n\n**In de praktijk**\nFilter merkvarianten in één keer, ook met spelfouten: str.contains('warmvast|warm vast', case=False). Bekijk daarna tien rijen die níet matchen: zit er toch een merknaam tussen? Dan mist je filter nog een variant.",
+  "kernpunt": "Filter je tekst in pandas, zet dan case=False erbij, tenzij hoofdletters er echt toe doen.",
+  "toepassing": "Open vandaag een script of notebook waarin je zoekopdrachten of URL's filtert. Zoek elke str.contains zonder case=False en kijk of er rijen ontbreken.",
+  "bron": {
+    "titel": "pandas documentation: pandas.Series.str.contains",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.str.contains.html"
+  }
+}

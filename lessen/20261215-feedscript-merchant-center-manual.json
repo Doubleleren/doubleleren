@@ -1,0 +1,41 @@
+{
+  "id": "20261215-feedscript-merchant-center-manual",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De juiste toezichtstand kiezen bij onbekende en gevoelige code",
+  "matrix": ["coderen-met-ai:1.2.3", "coderen-met-ai:3.2.4"],
+  "cel": "ecom",
+  "titel": "Een onbekend feedscript dat ook naar Merchant Center uploadt",
+  "intro": "Je neemt een webshop in fietsonderdelen over van een collega. Er is een script dat de productfeed maakt en daarna zelf uploadt naar Merchant Center. Je kent het script nog niet. Claude moet één veld in de feed aanpassen. Je wilt elke bestandswijziging en elk commando zien voordat het gebeurt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "In welke stand start je Claude Code?",
+    "opties": [
+      "Plan mode, zodat Claude eerst een plan maakt en de wijziging daarna zelf doorvoert zonder iets te vragen.",
+      "Manual, zodat Claude bij elke bestandswijziging en elk commando eerst wacht tot jij het hebt goedgekeurd.",
+      "Accept edits, zodat Claude het bestand meteen aanpast en jij de upload daarna nog kunt tegenhouden.",
+      "Auto, zodat een controle op de achtergrond de riskante stappen tegenhoudt en jij niets hoeft te doen."
+    ],
+    "juist": 1
+  },
+  "kern": "Manual vraagt vóór elke bestandswijziging en elk commando om jouw akkoord. De documentatie noemt die stand voor gevoelig werk en onbekende code.",
+  "afleiders": [
+    "**Plan mode:** eerst een plan is slim bij onbekende code. Maar plan mode is om te verkennen en voor te stellen. Claude voert het plan ook niet zonder vragen door: hij vraagt eerst hoe je verder wilt.",
+    "",
+    "**Accept edits:** dan wijzigt Claude bestanden zonder te vragen. Dat past als je de wijzigingen toch zelf naleest. Jij wilde elke wijziging juist vooraf zien.",
+    "**Auto:** een controle op de achtergrond houdt riskante stappen tegen, maar vraagt jou niets. Jij wilde elke stap zelf zien."
+  ],
+  "kort": "Vergelijk het met de eerste dag in een onbekende auto. Je laat de cruise control uit en houdt zelf het stuur vast. Pas als je de auto kent, laat je hem meer zelf doen. Manual is zelf sturen: Claude doet niets zonder dat jij het ziet.",
+  "begrippen": [
+    { "term": "Toezichtstand", "uitleg": "de instelling die bepaalt wat Claude Code zonder te vragen mag doen. Je wisselt met Shift+Tab." },
+    { "term": "Merchant Center", "uitleg": "het Google-account waar een webshop zijn productfeed aanlevert voor Shopping." }
+  ],
+  "uitleg": "**De standen volgens de documentatie:**\n- **Manual (default):** alleen lezen gaat zonder vragen. Voor gevoelig werk en onbekende code.\n- **Accept edits:** bestanden aanpassen en simpele bestandscommando's, zoals mkdir of mv, gaan zonder vragen. Voor code die je toch naleest.\n- **Plan:** Claude verkent en stelt een plan voor, voordat hij aan het werk gaat.\n- **Auto:** alles, met veiligheidscontroles op de achtergrond. Voor lange klussen.\n- **bypassPermissions:** alleen in afgeschermde containers of VM's.\n\n**Wisselen:** met Shift+Tab tijdens de sessie, of bij het starten met claude --permission-mode default.\n\n**In de praktijk:** combineer gerust. Begin in plan mode om het script te leren kennen, en voer het plan uit in Manual. Kies een ruimere stand pas als je weet wat het script doet.",
+  "kernpunt": "Ken je de code nog niet, en raakt hij iets buiten je computer, laat Claude dan elke stap vragen.",
+  "toepassing": "Kijk vandaag bij je volgende sessie welke stand onderin het scherm staat. Druk op Shift+Tab tot je op de stand staat die bij de klus past.",
+  "bron": {
+    "titel": "Permission modes | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  }
+}

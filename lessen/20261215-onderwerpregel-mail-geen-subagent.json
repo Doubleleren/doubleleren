@@ -1,0 +1,41 @@
+{
+  "id": "20261215-onderwerpregel-mail-geen-subagent",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Herkennen wanneer een subagent niet helpt",
+  "matrix": ["coderen-met-ai:4.3.3", "coderen-met-ai:4.3.1"],
+  "cel": "leadgen",
+  "titel": "Eén woord in de onderwerpregel: laat je dat een subagent doen?",
+  "intro": "Je werkt al twintig minuten met Claude aan het script dat offerteaanvragen van een schoonmaakbedrijf doorstuurt naar de juiste vestiging. Claude heeft de bestanden net gelezen. Nu wil je alleen de onderwerpregel van de mail veranderen: van 'Nieuwe lead' naar 'Nieuwe offerteaanvraag'. Een collega zegt: 'Laat dat een subagent doen, dan blijft je sessie schoon.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Een subagent, want die heeft een eigen context en weet daardoor al welke bestanden Claude net heeft gelezen.",
+      "In de hoofdsessie, want een subagent kan geen bestanden aanpassen en geeft alleen een samenvatting terug.",
+      "Een subagent, want elke wijziging in de hoofdsessie maakt het gesprek even vol als een uur lang zoeken.",
+      "In de hoofdsessie, want het is een kleine, gerichte wijziging en Claude heeft de bestanden al gelezen."
+    ],
+    "juist": 3
+  },
+  "kern": "Voor een snelle, gerichte wijziging blijf je in de hoofdsessie. Een gewone subagent begint met een lege context en moet alles opnieuw zoeken.",
+  "afleiders": [
+    "**Weet al wat Claude las:** het is net andersom. Een gewone subagent begint met een lege context. Hij ziet je gesprek niet, en ook niet welke bestanden Claude al heeft gelezen.",
+    "**Kan niets aanpassen:** een subagent kan wel bestanden aanpassen, met dezelfde tools. Het probleem is niet wat hij kan, maar dat hij eerst opnieuw moet zoeken.",
+    "**Even vol als een uur zoeken:** een kleine wijziging voegt weinig toe aan je gesprek. Een subagent helpt juist bij werk met veel uitvoer die je niet nodig hebt.",
+    ""
+  ],
+  "kort": "Vergelijk het met een collega die net met jou het hele dossier heeft doorgenomen. Je vraagt hem één woord te veranderen. Je gaat dat niet aan een uitzendkracht geven die het dossier nog moet lezen. Die is langer bezig en weet minder. Een subagent is die uitzendkracht.",
+  "begrippen": [
+    { "term": "Subagent", "uitleg": "een hulpje dat Claude een losse taak geeft. Het werkt in een eigen context, die meestal leeg begint, en geeft aan het eind een samenvatting terug." },
+    { "term": "Context", "uitleg": "alles wat Claude in deze sessie weet: je berichten, de bestanden die hij las en de uitvoer van commando's." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** blijf in de hoofdsessie als:\n- de taak veel heen-en-weer of bijschaven vraagt;\n- meerdere fases veel context delen, zoals plannen, bouwen en testen;\n- het een snelle, gerichte wijziging is;\n- snelheid telt. Een subagent die geen fork is, begint met een lege context en heeft tijd nodig om die op te bouwen.\n\n**Een subagent past wel** als de taak veel uitvoer geeft die je niet in je gesprek wilt, als je de tools wilt beperken, of als het werk op zichzelf staat en een samenvatting genoeg is.\n\n**Ook goed om te weten:** een subagent doet zijn eigen verzoeken. Die tellen mee voor dezelfde gebruikslimieten als je hoofdsessie.",
+  "kernpunt": "Is de klus klein en weet Claude al waar het staat, laat hem het dan zelf doen.",
+  "toepassing": "Kijk vandaag bij je volgende Claude Code-sessie of Claude een subagent start. Vraag je af of de taak veel uitvoer gaf, of juist klein was.",
+  "bron": {
+    "titel": "Create custom subagents | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  }
+}

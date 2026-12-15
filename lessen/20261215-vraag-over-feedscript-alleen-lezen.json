@@ -1,0 +1,41 @@
+{
+  "id": "20261215-vraag-over-feedscript-alleen-lezen",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De agentische lus past zich aan wat je vraagt",
+  "matrix": ["coderen-met-ai:1.1.2"],
+  "cel": "ecom",
+  "titel": "Claude las vier bestanden, maar testte en veranderde niets",
+  "intro": "Een webshop in tuinmeubelen heeft een script dat de Google Shopping-feed maakt. Je vraagt in Claude Code: 'Hoe bepaalt dit script welke producten in de feed komen?' Claude doorzoekt de map, opent vier bestanden en geeft een duidelijk antwoord. Een collega kijkt mee: 'Hij heeft niets aangepast en niets gecontroleerd. Dan is hij toch halverwege gestopt?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je je collega?",
+    "opties": [
+      "Hij is gestopt omdat zijn geheugen vol raakte, dus je moet hem in een nieuwe sessie de rest laten doen.",
+      "Hij stond in een stand zonder schrijfrechten, dus in een andere stand had hij het script ook verbeterd.",
+      "Hij werkt alleen in drie vaste stappen, dus je moet nu zelf nog vragen om te testen en aan te passen.",
+      "Hij deed wat de vraag nodig had, want voor uitleg is informatie verzamelen genoeg en is aanpassen niet nodig."
+    ],
+    "juist": 3
+  },
+  "kern": "De lus van een agent past zich aan je opdracht aan. Een vraag over de code vraagt vaak alleen om informatie verzamelen.",
+  "afleiders": [
+    "**Geheugen vol:** raakt de context vol, dan vat Claude Code het gesprek automatisch samen en werkt hij door. Hier was de vraag gewoon beantwoord.",
+    "**Stand zonder schrijfrechten:** de stand bepaalt of Claude om toestemming vraagt. Maar je vroeg om uitleg, niet om een verbetering. Er viel niets aan te passen.",
+    "**Drie vaste stappen:** de drie fases zijn geen verplicht lijstje. Claude kiest per stap wat nodig is. Een bugfix doorloopt ze vaak meerdere keren, een vraag soms maar één.",
+    ""
+  ],
+  "kort": "Denk aan een monteur die je belt met de vraag hoe je cv-ketel werkt. Hij pakt de handleiding en legt het uit. Hij komt niet langs om iets te vervangen, want daar vroeg je niet om. Een agent werkt net zo. Hij kijkt wat je vraag nodig heeft en doet alleen die stappen.",
+  "begrippen": [
+    { "term": "Agentische lus", "uitleg": "de kringloop van een agent: informatie verzamelen, iets doen, controleren of het werkte. Hij doet alleen de stappen die je opdracht nodig heeft." },
+    { "term": "Productfeed", "uitleg": "een bestand met al je producten en hun gegevens, dat je aan Google Shopping geeft." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** Claude Code werkt in drie fases: context verzamelen, actie ondernemen en resultaten controleren. De lus past zich aan wat je vraagt. Een vraag over je code heeft soms alleen context verzamelen nodig. Een bugfix gaat meerdere keren door alle drie fases. Claude beslist per stap wat nodig is, op basis van wat hij in de vorige stap leerde.\n\n**Wat dat voor jou betekent:**\n- Wil je alleen begrijpen hoe iets werkt, vraag het dan gewoon. Dan is context verzamelen vaak genoeg.\n- Wil je dat er iets verandert, zeg dat dan. Zeg er ook bij hoe Claude kan controleren of het klopt.\n\n**Jij hoort ook bij de lus.** Is het antwoord niet wat je zocht, stuur dan bij met een vervolgvraag. Je hoeft niet opnieuw te beginnen.",
+  "kernpunt": "Wil je alleen uitleg, vraag dan om uitleg. Wil je een wijziging, zeg dan wat er moet veranderen en hoe Claude het kan controleren.",
+  "toepassing": "Open vandaag een script van een klant in Claude Code en stel eerst alleen een vraag over hoe het werkt. Kijk welke bestanden Claude opent om je te antwoorden.",
+  "bron": {
+    "titel": "How Claude Code works | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/how-claude-code-works"
+  }
+}
