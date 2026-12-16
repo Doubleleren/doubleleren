@@ -1,0 +1,42 @@
+{
+  "id": "20261216-kleine-dienstensite-xml-sitemap-nodig",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Sitemaps: wanneer heeft een kleine dienstensite er een nodig?",
+  "matrix": ["1.4.2"],
+  "cel": "leadgen",
+  "titel": "'Zonder XML-sitemap komen jullie niet in Google': klopt dat?",
+  "intro": "Een notariskantoor bestaat al twintig jaar en heeft een site van 35 pagina's: diensten, tarieven, team en contact. Elke pagina is te bereiken via het menu. Lokale sites linken al jaren naar het kantoor. Er staan geen video's of nieuwsberichten op. Een ander bureau belt de notaris op: \"Jullie hebben geen XML-sitemap, dus Google ziet jullie pagina's niet.\" De notaris vraagt wat jij ervan vindt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de notaris?",
+    "opties": [
+      "Nodig is hij hier niet per se, want bij een kleine site met goede interne links vindt Google de meeste pagina's ook zonder.",
+      "Het klopt, want zonder XML-sitemap neemt Google pagina's niet op in de zoekresultaten, ook niet als ze vanuit het menu gelinkt zijn.",
+      "Een sitemap is handig, want als je hem indient in Search Console weet je zeker dat Google elke pagina erin crawlt en opneemt.",
+      "Het klopt niet, want een XML-sitemap is alleen bedoeld voor sites met video's of nieuws, en gewone pagina's leest Google er niet uit."
+    ],
+    "juist": 0
+  },
+  "kern": "Bij een kleine, goed gelinkte site zonder veel video of nieuws vindt Google meestal het grootste deel van de pagina's via de links. Een sitemap is daar geen voorwaarde.",
+  "afleiders": [
+    "",
+    "**Zonder sitemap geen Google:** het klinkt technisch en officieel, dus het voelt verplicht. Maar Google zegt zelf: zijn de pagina's goed gelinkt, dan vindt hij meestal het grootste deel van de site.",
+    "**Indienen is een garantie:** indienen voelt als een officiële aanmelding. Maar Google zegt dat een sitemap niet garandeert dat alles erin gecrawld en opgenomen wordt.",
+    "**Alleen voor video en nieuws:** dat zijn wel gevallen waarin een sitemap extra helpt. Maar Google noemt ook grote sites en nieuwe sites met weinig links als reden voor een sitemap, ook met gewone pagina's."
+  ],
+  "kort": "Een sitemap is als een plattegrond bij de ingang van een gebouw. In een groot ziekenhuis met honderden gangen heb je hem hard nodig. Maar in een klein kantoor met vier kamers aan één gang vind je elke deur ook zonder kaart. Google loopt door een site via de links, net als een bezoeker door de gangen. Hoe kleiner en overzichtelijker het gebouw, hoe minder de kaart toevoegt.",
+  "begrippen": [
+    { "term": "XML-sitemap", "uitleg": "een bestand met een lijst van de pagina's van een site, speciaal voor zoekmachines." },
+    { "term": "Interne links", "uitleg": "links van de ene pagina van een site naar een andere pagina op dezelfde site, bijvoorbeeld in het menu." },
+    { "term": "Crawlen", "uitleg": "het ophalen en lezen van pagina's door een zoekmachine, door links te volgen." }
+  ],
+  "uitleg": "Google noemt drie situaties waarin je een sitemap nodig kunt hebben:\n- de site is groot;\n- de site is nieuw en heeft weinig links van buiten;\n- de site heeft veel video's of afbeeldingen, of staat in Google News.\n\nEn drie kenmerken van sites die er misschien geen nodig hebben: ongeveer 500 pagina's of minder (alleen de pagina's die in Google moeten), goed intern gelinkt vanaf de homepage, en weinig video-, afbeeldings- of nieuwspagina's die in de zoekresultaten moeten.\n\nOok met een sitemap is er geen garantie: Google zegt dat hij 'doesn't guarantee that all the items in your sitemap will be crawled and indexed'.\n\n**In de praktijk** maken veel CMS'en vanzelf een sitemap aan, en daar is niets mis mee. Het punt is alleen dat de sitemap hier niet de oorzaak of de oplossing van een indexeringsprobleem is. Komt er later een kennisbank met honderden artikelen bij, kijk dan opnieuw.",
+  "kernpunt": "Roept iemand dat een sitemap ontbreekt, kijk dan eerst naar grootte, interne links en leeftijd van de site, voordat je het een probleem noemt.",
+  "toepassing": "Kies vandaag een kleine leadgen-klant en tel hoeveel pagina's er in Google moeten. Kijk of je ze allemaal binnen een paar klikken vanaf de homepage bereikt.",
+  "bron": {
+    "titel": "What Is a Sitemap | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+  }
+}

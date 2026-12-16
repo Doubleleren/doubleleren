@@ -1,0 +1,42 @@
+{
+  "id": "20261216-vestigingspaginas-canonical-naar-overzicht",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "rel=canonical: niet gebruiken om vestigingspagina's 'tegen duplicate content' samen te voegen",
+  "matrix": ["1.3.3"],
+  "cel": "leadgen",
+  "titel": "Twaalf vestigingspagina's met bijna dezelfde tekst: canonical erop?",
+  "intro": "Een schoonmaakbedrijf voor kantoren heeft twaalf vestigingen. Elke vestiging heeft een eigen pagina, zoals /vestigingen/utrecht. De teksten zijn bijna gelijk: alleen de plaatsnaam verschilt. Via die pagina's komen de meeste offerteaanvragen binnen. De developer wil 'duplicate content' voorkomen en vraagt wat hij moet doen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Een canonical van alle vestigingspagina's naar /vestigingen/, want zo bundel je de signalen en blijven de pagina's zelf zichtbaar per plaats.",
+      "Elke vestiging eigen inhoud geven en een canonical naar zichzelf, want met een canonical kies je welke URL Google in de resultaten toont.",
+      "De vestigingspagina's blokkeren in robots.txt, want dan ziet Google de dubbele teksten niet en kiest hij vanzelf het overzicht als canonical.",
+      "De vestigingspagina's op noindex zetten met een canonical naar /vestigingen/, want zo weet Google zeker welke pagina de canonical is."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een canonical vraag je Google een andere URL te tonen. Dan verdwijnen juist de pagina's waar de aanvragen vandaan komen. Maak ze liever echt verschillend.",
+  "afleiders": [
+    "**Canonical naar het overzicht:** 'signalen bundelen' klinkt als winst. Maar met een canonical vraag je Google om de overzichtspagina te tonen in plaats van de vestigingspagina. Juist die pagina's wil je zichtbaar houden.",
+    "",
+    "**Blokkeren in robots.txt:** dan leest Google de dubbele tekst inderdaad niet. Maar Google zegt uitdrukkelijk: gebruik robots.txt niet om een canonical te kiezen.",
+    "**Noindex plus canonical:** dubbel lijkt zekerder. Maar Google raadt noindex af om binnen één site de keuze van de canonical te sturen. En met noindex verdwijnen de pagina's sowieso uit de resultaten."
+  ],
+  "kort": "Een canonical is als een bordje 'deze winkel is verhuisd, ga naar de hoofdwinkel'. Dat is handig als twee winkels precies hetzelfde verkopen. Maar hier heeft elke vestiging eigen klanten in een eigen stad. Hang je dat bordje overal op, dan stuur je iedereen weg van de winkel om de hoek. Het echte probleem is dat de etalages er allemaal hetzelfde uitzien.",
+  "begrippen": [
+    { "term": "Canonical", "uitleg": "een regel in de code waarmee je Google vertelt welke van een paar gelijke pagina's de hoofdversie is, die in de zoekresultaten mag staan." },
+    { "term": "Duplicate content", "uitleg": "dezelfde of bijna dezelfde tekst op meerdere URL's." },
+    { "term": "Noindex", "uitleg": "een instructie die Google vraagt een pagina niet in de zoekresultaten op te nemen." }
+  ],
+  "uitleg": "Volgens Google zet je een canonical 'in the code for all duplicate pages, pointing to the canonical page'. Een van de redenen om dat te doen: kiezen welke URL mensen in de zoekresultaten zien. Op de canonieke pagina zelf zet je een canonical naar zichzelf.\n\nGoogle beslist zelf welke pagina's dubbel zijn, 'based on similarity of content'. Twaalf pagina's die alleen in de plaatsnaam verschillen, lopen dus kans om als dubbel gezien te worden, ook zonder canonical.\n\n**Wat Google afraadt bij canonicalisatie:**\n- robots.txt gebruiken;\n- de tool Verwijderingen gebruiken;\n- noindex gebruiken om binnen één site de canonical te sturen.\n\n**In de praktijk** maak je elke vestigingspagina echt anders: adres en openingstijden, het team, het werkgebied, klanten of projecten uit die regio. Dat helpt ook de bezoeker die wil weten of je in zijn buurt werkt.",
+  "kernpunt": "Wil iemand een canonical gebruiken tegen dubbele tekst, vraag dan eerst: moet deze pagina zelf in Google staan? Zo ja, los je het op met eigen inhoud.",
+  "toepassing": "Open vandaag bij een leadgen-klant met vestigingen twee vestigingspagina's naast elkaar. Tel hoeveel zinnen er echt verschillen, en bekijk waar de canonical naartoe wijst.",
+  "bron": {
+    "titel": "How to Specify a Canonical with rel=\"canonical\" and Other Methods | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+  }
+}

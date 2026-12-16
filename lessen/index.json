@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-15T05:31:52",
+    "bijgewerkt":  "2026-12-16T00:39:42",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -12358,7 +12358,7 @@
                        "matrix":  [
                                       "sea:3.2.1"
                                   ],
-                       "kernpunt":  "Kijk eerst welk event de pixel stuurt, dan pas welk doel je kiest. Op een eigen event kun je niet optimaliseren.",
+                       "kernpunt":  "Kijk eerst welk event de pixel stuurt, dan pas welk doel je kiest. Een eigen event meet je wel, maar sturen doe je op een standaardevent.",
                        "bron":  {
                                     "titel":  "Conversion-optimized Campaigns | OpenAI Help Center",
                                     "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
@@ -12366,7 +12366,8 @@
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "leadgen"
+                       "cel":  "leadgen",
+                       "herzien":  "2026-12-16"
                    },
                    {
                        "id":  "20261211-sea-merchant-center-belgie-zelfde-bron",
@@ -13391,6 +13392,310 @@
                        "bron":  {
                                     "titel":  "How Claude Code works | Claude Code Docs",
                                     "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-actieprijs-strikethrough-markup",
+                       "titel":  "Winteractie van € 129 naar € 99: hoe zet je dat in de markup?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Product-markup: een actieprijs met doorgestreepte prijs in merchant listings",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.2.1",
+                                      "2.2.9"
+                                  ],
+                       "kernpunt":  "Zet je een actie in de markup, geef dan de oude prijs het label StrikethroughPrice en laat de actieprijs zonder label.",
+                       "bron":  {
+                                    "titel":  "How To Add Merchant Listing Structured Data | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261216-clone-repository-not-found",
+                       "titel":  "\u0027Repository not found\u0027, terwijl je collega er elke dag in werkt",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een repository clonen: \u0027Repository not found\u0027 bij een privérepo",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.3.1"
+                                  ],
+                       "kernpunt":  "Zie je \u0027Repository not found\u0027 bij een repo die echt bestaat, regel dan eerst toegang. Aan je laptop sleutelen helpt niet.",
+                       "bron":  {
+                                    "titel":  "Troubleshooting cloning errors | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/repositories/creating-and-managing-repositories/troubleshooting-cloning-errors"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-cloudflare-pagina-inzichten-ai-blokkade",
+                       "titel":  "Cloudflare deelt je pagina\u0027s met AI-diensten: is de blokkade nu lek?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Cloudflare deelt vanaf 15 januari 2027 standaard pagina-inzichten met AI-diensten: wat betekent dat voor een AI-blokkade?",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.6"
+                                  ],
+                       "kernpunt":  "Vraagt een klant of een nieuwe Cloudflare-instelling zijn AI-blokkade omzeilt, kijk dan wat er gedeeld wordt: gegevens óver pagina\u0027s of de pagina\u0027s zelf.",
+                       "bron":  {
+                                    "titel":  "Cloudflare Blog: AI discovery (8 december 2026)",
+                                    "url":  "https://blog.cloudflare.com/ai-discovery/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261216-kleine-dienstensite-xml-sitemap-nodig",
+                       "titel":  "\u0027Zonder XML-sitemap komen jullie niet in Google\u0027: klopt dat?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Sitemaps: wanneer heeft een kleine dienstensite er een nodig?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.4.2"
+                                  ],
+                       "kernpunt":  "Roept iemand dat een sitemap ontbreekt, kijk dan eerst naar grootte, interne links en leeftijd van de site, voordat je het een probleem noemt.",
+                       "bron":  {
+                                    "titel":  "What Is a Sitemap | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-memory-md-vaste-regel-claude-md",
+                       "titel":  "Je liet Claude een vaste afspraak onthouden. Na 2.1.348: wat nu?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code 2.1.348: MEMORY.md is geen instructie meer die Claude precies moet volgen",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.1.2",
+                                      "coderen-met-ai:4.1.1"
+                                  ],
+                       "kernpunt":  "Een regel die altijd moet gelden, schrijf je zelf in CLAUDE.md. Auto memory is voor wat Claude onderweg leert.",
+                       "bron":  {
+                                    "titel":  "Changelog | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/changelog"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261216-prerender-immediate-server-en-telling",
+                       "titel":  "Productpagina\u0027s laden direct, maar de server zucht en de teller ontspoort",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "LCP verbeteren met speculation rules: prerenderen zonder verspilling",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "5.2.3"
+                                  ],
+                       "kernpunt":  "Zet je speculation rules in, begin dan met moderate of conservative en controleer daarna of elke teller wacht tot de pagina echt geopend wordt.",
+                       "bron":  {
+                                    "titel":  "Chrome for Developers: Prerender pages in Chrome for instant page navigations",
+                                    "url":  "https://developer.chrome.com/docs/web-platform/prerender-pages"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-sea-advertenties-ai-overviews-aparte-campagne",
+                       "titel":  "\u0027Bouw een aparte campagne voor AI Overviews\u0027: kan dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Advertenties in AI Overviews en AI Mode: wie meedoet, wat je kunt instellen en waar het al draait",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.1.3"
+                                  ],
+                       "kernpunt":  "Advertenties in AI Overviews koop je niet los: je gewone campagnes doen mee zodra het in jouw land en taal draait.",
+                       "bron":  {
+                                    "titel":  "About ads in AI Overviews and AI Mode - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/16297775?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-sea-breed-zoeken-handmatige-cpc-fietsonderdelen",
+                       "titel":  "Alles op breed zoeken, maar de campagne biedt nog met handmatige CPC",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Matchtypes kiezen en combineren met Smart Bidding: breed zoeken bij handmatige CPC",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.4.2"
+                                  ],
+                       "kernpunt":  "Wil je breed zoeken, regel dan eerst Smart Bidding. Breed zoeken met een vast bod per zoekwoord is sturen zonder stuur.",
+                       "bron":  {
+                                    "titel":  "About keyword matching options - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7478529?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-sea-chatgpt-facturering-klik-naar-vertoning",
+                       "titel":  "\u0027Ze zagen ons in ChatGPT, maar klikten niet\u0027: overstappen op vertoningen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: conversiegericht met klik- of vertoningsfacturering, en hoe je wisselt",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:3.1.3"
+                                  ],
+                       "kernpunt":  "Wil je ook sturen op conversies na het zien, kies dan vertoningsfacturering. Wisselen doe je met een kopie, niet in de lopende campagne.",
+                       "bron":  {
+                                    "titel":  "Conversion-optimized Campaigns | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-sea-chatgpt-testplan-hr-software",
+                       "titel":  "Zes weken ChatGPT Ads voor HR-software: welk testplan houdt stand?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een nieuw kanaal testen met hypothese, budget en succescriteria: ChatGPT Ads voor B2B-leads",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:7.4.2"
+                                  ],
+                       "kernpunt":  "Schrijf vóór de start op waarop de campagne stuurt, waarop je oordeelt en wanneer. Verander dat niet halverwege.",
+                       "bron":  {
+                                    "titel":  "Conversion-optimized Campaigns | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-sea-microsoft-winkel-domein-uet-50-events",
+                       "titel":  "Tuinhout in Microsoft Shopping, maar het domein staat niet in de lijst",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Microsoft Merchant Center: een winkel aanmaken en het domein valideren vóór de feed",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.3.1"
+                                  ],
+                       "kernpunt":  "Microsoft Shopping start in deze volgorde: domein valideren, winkel laten goedkeuren, dan pas de feed.",
+                       "bron":  {
+                                    "titel":  "Microsoft Merchant Centre - Help understanding setup process and feeds - Microsoft Q\u0026A",
+                                    "url":  "https://learn.microsoft.com/en-us/answers/questions/2288935/microsoft-merchant-centre-help-understanding-setup"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-sea-promotietitel-tot-50-procent",
+                       "titel":  "\u0027Tot 50% korting op loungesets\u0027: mag die promotie nog?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Promoties in Merchant Center: titels met alleen een maximale korting (\u0027Tot 50%\u0027) niet meer toegestaan (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.9",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Wisselt de korting per product, zet dan de laagste korting in de promotietitel, niet de hoogste.",
+                       "bron":  {
+                                    "titel":  "Promotions policies - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/2877565?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-sea-seizoensaanpassing-hele-december",
+                       "titel":  "Kerstversiering: een seizoensaanpassing van +40% voor heel december?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Seizoenen voorbereiden: wanneer een seizoensaanpassing past en wanneer niet",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:7.3.4"
+                                  ],
+                       "kernpunt":  "Terugkerend seizoen: laat Smart Bidding het doen. Korte, bijzondere piek van een paar dagen: seizoensaanpassing.",
+                       "bron":  {
+                                    "titel":  "About seasonality adjustments - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10369906?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261216-vestigingspaginas-canonical-naar-overzicht",
+                       "titel":  "Twaalf vestigingspagina\u0027s met bijna dezelfde tekst: canonical erop?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "rel=canonical: niet gebruiken om vestigingspagina\u0027s \u0027tegen duplicate content\u0027 samen te voegen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.3.3"
+                                  ],
+                       "kernpunt":  "Wil iemand een canonical gebruiken tegen dubbele tekst, vraag dan eerst: moet deze pagina zelf in Google staan? Zo ja, los je het op met eigen inhoud.",
+                       "bron":  {
+                                    "titel":  "How to Specify a Canonical with rel=\"canonical\" and Other Methods | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261216-webshop-gratis-op-github-pages",
+                       "titel":  "\u0027Kan de webshop niet gratis op GitHub Pages?\u0027 vraagt de klant",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Iets live zetten met GitHub Pages: niet als gratis hosting voor een webshop",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.3"
+                                  ],
+                       "kernpunt":  "Pages is om iets te laten zien, niet om te verkopen. Een site waar bestellingen of gevoelige gegevens doorheen gaan, hoort bij een echte host.",
+                       "bron":  {
+                                    "titel":  "GitHub Pages limits | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

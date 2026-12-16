@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-chatgpt-facturering-klik-naar-vertoning",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: conversiegericht met klik- of vertoningsfacturering, en hoe je wisselt",
+  "matrix": ["sea:3.1.3"],
+  "cel": "leadgen",
+  "titel": "'Ze zagen ons in ChatGPT, maar klikten niet': overstappen op vertoningen?",
+  "intro": "Een schoonmaakbedrijf voor kantoren draait sinds vijf weken een ChatGPT Ads-campagne met het doel Conversions op lead_created, met klikfacturering. Bij offerteaanvragen zeggen steeds meer klanten dat ze het bedrijf in ChatGPT zagen, maar via Google naar de site kwamen. De klant wil dat de campagne ook stuurt op aanvragen na het zien van een advertentie.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe pak je dit aan?",
+    "opties": [
+      "Je zet in de lopende campagne de facturering om naar Impressions, want dan blijft wat hij in vijf weken leerde bewaard.",
+      "Je maakt een nieuwe campagne met het doel Views, want alleen bij dat doel tellen aanvragen na het zien van een advertentie mee.",
+      "Je kiest in de lopende campagne het event registration_completed, want dat event telt ook aanvragen na het zien van een advertentie.",
+      "Je dupliceert de campagne en kiest bij de kopie Impressions, want van klik- naar vertoningsfacturering wissel je via een kopie."
+    ],
+    "juist": 3
+  },
+  "kern": "Met vertoningsfacturering stuurt een conversiegerichte campagne ook op conversies na het zien van een advertentie. Overstappen gaat via een kopie van de campagne.",
+  "afleiders": [
+    "**Lopende campagne omzetten:** volgens OpenAI wissel je van klikken naar vertoningen door de campagne te dupliceren en bij de kopie Impressions te kiezen.",
+    "**Doel Views:** je hoeft niet van doel te wisselen. Volgens OpenAI kan juist het doel Conversions met vertoningsfacturering sturen op aanvragen na het zien én na een klik.",
+    "**Ander event kiezen:** het conversie-event ligt vast na het aanmaken. Bovendien bepaalt de facturering of conversies na het zien meetellen, niet het event.",
+    ""
+  ],
+  "kort": "Vergelijk het met een reclamebord langs de weg tegenover een folder die je meeneemt. Bij de folder weet je zeker dat iemand hem pakte. Maar veel mensen zien het bord, onthouden de naam en zoeken later zelf. Wil je ook voor dat zien betalen en erop sturen, dan heb je een ander soort contract nodig. Dat sluit je af als nieuw contract, niet door het oude door te strepen.",
+  "begrippen": [
+    { "term": "Klikfacturering", "uitleg": "je betaalt per geldige klik op de advertentie." },
+    { "term": "Vertoningsfacturering", "uitleg": "je betaalt per vertoning van de advertentie (gerapporteerd als gemiddelde CPM, de prijs per 1.000 vertoningen)." },
+    { "term": "Dupliceren", "uitleg": "een kopie van een campagne maken, met dezelfde instellingen, waarin je daarna iets anders kiest." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over conversiegerichte campagnes:\n- Je kiest tussen **vertoningsfacturering** en **klikfacturering**.\n- Bij klikfacturering betaal je per geldige klik, en stuurt de levering op conversies **na een klik**.\n- Bij vertoningsfacturering betaal je per vertoning, en kan de levering sturen op conversies **na het zien en na een klik**.\n- Wisselen van klikken naar vertoningen: **dupliceer de campagne** en kies bij de kopie Impressions.\n- Het conversie-event kun je na het aanmaken niet wijzigen.\n- De bid cap is het maximum dat je per conversie wilt betalen. De werkelijke kosten per conversie bepaalt de veiling.\n\nIn de praktijk (eigen advies):\n- Zet de oude campagne pas uit als de kopie draait, zodat er geen gat in de levering valt.\n- Vertel de klant vooraf dat conversies na het zien meer aanvragen toeschrijven aan ChatGPT. Vergelijk de kosten per aanvraag dus niet zomaar met de klikperiode.",
+  "kernpunt": "Wil je ook sturen op conversies na het zien, kies dan vertoningsfacturering. Wisselen doe je met een kopie, niet in de lopende campagne.",
+  "toepassing": "Kijk vandaag bij één klant met ChatGPT Ads welke facturering de conversiecampagne heeft, en noteer of dat past bij hoe klanten bij hem binnenkomen.",
+  "bron": {
+    "titel": "Conversion-optimized Campaigns | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

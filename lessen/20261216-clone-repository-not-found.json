@@ -1,0 +1,43 @@
+{
+  "id": "20261216-clone-repository-not-found",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een repository clonen: 'Repository not found' bij een privérepo",
+  "matrix": ["coderen-met-ai:2.3.1"],
+  "cel": "leadgen",
+  "titel": "'Repository not found', terwijl je collega er elke dag in werkt",
+  "intro": "Een collega heeft voor een klant met tien vestigingen een script gebouwd dat offerteaanvragen per vestiging telt. De repository is privé en staat in de GitHub-organisatie van jullie bureau. Hij stuurt je de link. Je kopieert hem precies en typt in de terminal git clone met die link. Git antwoordt: 'Repository not found'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "Je collega vragen de repository opnieuw aan te maken, want deze melding betekent dat hij niet meer bestaat.",
+      "Git opnieuw installeren, want deze melding betekent dat Git de link niet kan lezen en dus stuk is.",
+      "Via de Code-knop de ZIP downloaden, want daarvoor heb je geen toegang tot de repository nodig.",
+      "Vragen of je toegang krijgt tot de repository, want zonder rechten op een privérepo komt deze melding."
+    ],
+    "juist": 3
+  },
+  "kern": "'Repository not found' betekent: de repo bestaat niet, of je hebt geen toegang. Je collega werkt er dagelijks in, dus het gaat om toegang.",
+  "afleiders": [
+    "**Opnieuw aanmaken:** 'not found' klinkt alsof de repo weg is. Maar je collega werkt er elke dag in. Volgens GitHub komt deze melding ook als je geen toegang hebt.",
+    "**Git opnieuw installeren:** een foutmelding voelt als iets kapots op je laptop. Maar volgens GitHub gaat deze melding over de repository: die bestaat niet, of je mag hem niet bekijken.",
+    "**ZIP downloaden:** dat lijkt een omweg zonder Git. Maar de ZIP komt uit dezelfde privérepository. Wie die niet mag bekijken, kan hem ook niet downloaden.",
+    ""
+  ],
+  "kort": "Vergelijk het met een kantoor met een pasjeslezer. Je collega loopt er elke dag naar binnen. Jij houdt je pasje ervoor en het lampje blijft rood. Het gebouw is er wel, maar jouw pasje staat niet op de lijst. Wie het gebouw beheert, moet je eerst toevoegen.",
+  "begrippen": [
+    { "term": "Privérepository", "uitleg": "een repository die alleen mensen zien die er toegang toe hebben gekregen." },
+    { "term": "Clonen", "uitleg": "een volledige kopie van een repository naar je computer halen, met de geschiedenis en de koppeling met GitHub." },
+    { "term": "Organisatie", "uitleg": "een gedeeld GitHub-account voor een bedrijf, met teams en eigen rechten per repository." },
+    { "term": "Collaborator", "uitleg": "iemand die van de eigenaar toegang heeft gekregen om mee te werken aan een repository." }
+  ],
+  "uitleg": "**Wat GitHub zegt** (pagina over fouten bij het clonen): 'Repository not found' betekent dat de repository niet bestaat, of dat je geen toestemming hebt om hem te bekijken.\n\n**Toegang tot een privérepo** heb je als je:\n- de eigenaar bent;\n- collaborator bent;\n- in een team zit dat toegang heeft, als de repo van een organisatie is.\n\n**Andere oorzaken om na te lopen:**\n- een typfout in de naam. Kopieer de link daarom van de Code-knop op de pagina van de repository;\n- werk je met SSH, dan moet je sleutel bij je eigen GitHub-account horen. Met ssh -T git@github.com zie je met welk account je verbonden bent.\n\n**In de praktijk:** stuur wie de organisatie beheert je GitHub-gebruikersnaam en de naam van de repo. Krijg je toegang, clone dan opnieuw.",
+  "kernpunt": "Zie je 'Repository not found' bij een repo die echt bestaat, regel dan eerst toegang. Aan je laptop sleutelen helpt niet.",
+  "toepassing": "Zoek vandaag één repository van je team die je nog niet op je laptop hebt en clone hem. Krijg je 'Repository not found', vraag dan meteen toegang aan wie hem beheert.",
+  "bron": {
+    "titel": "Troubleshooting cloning errors | GitHub Docs",
+    "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/troubleshooting-cloning-errors"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261216-memory-md-vaste-regel-claude-md",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code 2.1.348: MEMORY.md is geen instructie meer die Claude precies moet volgen",
+  "matrix": ["coderen-met-ai:4.1.2", "coderen-met-ai:4.1.1"],
+  "cel": "alle",
+  "titel": "Je liet Claude een vaste afspraak onthouden. Na 2.1.348: wat nu?",
+  "intro": "Weken geleden zei je in het project met het weekrapport van een klant: 'Onthoud: schrijf bedragen altijd met een komma, zoals 19,95.' Claude zette dat in auto memory. Vandaag lees je dat Claude Code 2.1.348 van 15 december iets verandert aan hoe Claude MEMORY.md behandelt. De komma-afspraak moet in elke sessie stevig blijven staan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "De notitie bovenaan MEMORY.md zetten, zodat hij binnen de eerste 200 regels valt die bij de start laden.",
+      "Een deny-regel in de instellingen zetten, zodat Claude Code bedragen met een punt zelf altijd tegenhoudt.",
+      "Claude vragen de afspraak in de CLAUDE.md van het project te zetten, zodat hij als instructie meegaat.",
+      "Nog een keer 'Onthoud: altijd een komma' typen, zodat de notitie in auto memory weer als regel geldt."
+    ],
+    "juist": 2
+  },
+  "kern": "Sinds 2.1.348 krijgt Claude MEMORY.md niet meer als instructies die hij precies moet volgen. Vaste regels zet je in CLAUDE.md, het bestand dat je zelf schrijft.",
+  "afleiders": [
+    "**Bovenaan MEMORY.md:** dan wordt de notitie wel bij de start ingelezen. Maar sinds deze versie krijgt Claude MEMORY.md niet meer als instructies die hij precies moet volgen. Ingelezen is nog geen vaste regel.",
+    "**Een deny-regel:** dat klinkt als de strengste keuze. Maar een deny-regel blokkeert een tool of commando, zoals het lezen van een bestand. Hoe Claude een bedrag opschrijft, houd je er niet mee tegen.",
+    "",
+    "**Opnieuw 'Onthoud' typen:** dan zet Claude de afspraak weer in auto memory. Daar stond hij al. Volgens de documentatie gaat een vraag om iets te onthouden naar auto memory, niet naar CLAUDE.md."
+  ],
+  "kort": "Vergelijk het met een nieuwe collega. Wat hij zelf in zijn notitieboekje schrijft, zijn geheugensteuntjes: handig, maar hij weegt ze zelf af. De huisregels die jij op het prikbord hangt, gelden voor iedereen. Auto memory is dat notitieboekje. CLAUDE.md is het prikbord.",
+  "begrippen": [
+    { "term": "Auto memory", "uitleg": "notities die Claude zelf bijhoudt over je correcties en voorkeuren, per project. MEMORY.md is daar de inhoudsopgave van." },
+    { "term": "CLAUDE.md", "uitleg": "een bestand dat jij zelf schrijft met instructies en regels voor je project. Claude Code laadt het in elke sessie." },
+    { "term": "Deny-regel", "uitleg": "een regel in de instellingen die Claude Code verbiedt een bepaalde tool of een commando te gebruiken, bijvoorbeeld een bestand lezen." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.348 (15 december 2026) krijgt Claude MEMORY.md niet langer aangeboden als instructies die hij precies moet volgen. De changelog zegt erbij: zet strikte regels in CLAUDE.md.\n\n**Het verschil** (volgens de pagina over geheugen):\n- CLAUDE.md schrijf jij, met instructies en regels. Hij laadt in elke sessie. De CLAUDE.md in de hoofdmap van je project komt na /compact ook terug.\n- Auto memory schrijft Claude, met wat hij leerde van je correcties. Bij de start laden de eerste 200 regels of 25 KB van MEMORY.md.\n\n**Zo zet je het om:** zeg 'zet dit in CLAUDE.md', of open het bestand via /memory. In de praktijk haal je daarna de oude notitie weg uit auto memory, zodat er niet twee versies zijn.\n\n**Let op:** ook CLAUDE.md is context, geen afgedwongen instelling. Wat echt nooit mag gebeuren, blokkeer je met een hook of een regel in de instellingen.",
+  "kernpunt": "Een regel die altijd moet gelden, schrijf je zelf in CLAUDE.md. Auto memory is voor wat Claude onderweg leert.",
+  "toepassing": "Open vandaag /memory in een project waar je vaak werkt en lees MEMORY.md. Staat er een afspraak die altijd moet gelden, laat Claude hem dan naar CLAUDE.md verplaatsen.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}
