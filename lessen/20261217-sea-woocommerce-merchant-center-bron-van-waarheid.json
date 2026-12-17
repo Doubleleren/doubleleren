@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-woocommerce-merchant-center-bron-van-waarheid",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Merchant Center en WooCommerce: de winkel is de bron, wijzigingen in Merchant Center kunnen worden overschreven (hulppagina herschreven, december 2026)",
+  "matrix": ["sea:1.8.7", "sea:9.2.2"],
+  "cel": "ecom",
+  "titel": "Titels verbeterd in Merchant Center, een week later staan de oude er weer",
+  "intro": "Een webshop in tuingereedschap draait op WooCommerce. De producten gaan met de plugin Google for WooCommerce naar Merchant Center. Een collega heeft vorige week in Merchant Center 40 producttitels verbeterd. Vandaag staan bij een deel van die producten de oude titels weer in Merchant Center.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je om de betere titels blijvend in Merchant Center te krijgen?",
+    "opties": [
+      "Je past de titels opnieuw aan in Merchant Center, want een tweede handmatige wijziging zet de plugin voor die producten vast.",
+      "Je wacht nog 48 uur af, want Merchant Center heeft een paar dagen nodig om de handmatige wijzigingen van vorige week te verwerken.",
+      "Je past de titels aan in WooCommerce zelf, want de plugin stuurt gegevens maar één kant op: van de winkel naar Merchant Center.",
+      "Je vraagt Google om Merchant Center leidend te maken, want dan zet de plugin de titels uit Merchant Center terug in de winkel."
+    ],
+    "juist": 2
+  },
+  "kern": "Google noemt WooCommerce de enige bron van waarheid voor je catalogus. Wat je in Merchant Center aanpast, kan bij de volgende synchronisatie weer worden overschreven.",
+  "afleiders": [
+    "**Opnieuw in Merchant Center:** een tweede wijziging zet niets vast. Volgens Google kunnen handmatige wijzigingen bij elke volgende synchronisatie van de plugin weer worden overschreven.",
+    "**48 uur wachten:** die 24 tot 48 uur gaat over wijzigingen die je in WooCommerce doet. Een wijziging in Merchant Center wordt niet definitief door te wachten.",
+    "",
+    "**Merchant Center leidend maken:** de plugin werkt volgens Google maar één kant op, van WooCommerce naar Merchant Center. Er gaat niets terug naar de winkel."
+  ],
+  "kort": "Denk aan een kopie van de agenda van je baas, die elke nacht opnieuw wordt gemaakt. Schrijf je zelf iets in de kopie, dan is het de volgende ochtend weg. Wil je een afspraak blijvend, dan moet hij in de agenda van je baas. Zo werkt het hier ook: de winkel is het origineel, Merchant Center is de kopie.",
+  "begrippen": [
+    { "term": "Synchronisatie", "uitleg": "het automatisch overzetten van gegevens van het ene systeem naar het andere, hier van de webshop naar Merchant Center." },
+    { "term": "Plugin", "uitleg": "een uitbreiding voor de webshop. Google for WooCommerce zet de producten van de winkel in Merchant Center." },
+    { "term": "Merchant Center", "uitleg": "de omgeving van Google waar je productgegevens beheert voor Shopping-advertenties en gratis productvermeldingen." }
+  ],
+  "uitleg": "Google herschreef de hulppagina 'Connect Merchant Center to a third-party app' en voegde een deel over WooCommerce toe. Vakmedia meldden dat vanaf 15 december 2026. De pagina zelf heeft geen datum.\n\nWat er staat:\n- WooCommerce is de **single source of truth** voor je catalogus.\n- De plugin Google for WooCommerce synchroniseert **één kant op**: van WooCommerce naar Merchant Center.\n- Wijzigingen in WooCommerce komen meestal binnen **24 tot 48 uur** in Merchant Center.\n- Handmatige wijzigingen in Merchant Center kunnen bij de volgende geplande of tussentijdse synchronisatie worden **overschreven**.\n- Google raadt aan alle gesynchroniseerde productgegevens in WooCommerce te beheren.\n\nWat Google op deze pagina niet zegt: of aanvullende feeds of regels in Merchant Center wel blijven staan. In de praktijk: test dat eerst met een paar producten voor je er een hele catalogus op bouwt.",
+  "kernpunt": "Werkt een webshop met de WooCommerce-plugin, pas productgegevens dan aan in WooCommerce, niet in Merchant Center.",
+  "toepassing": "Vraag vandaag bij één WooCommerce-klant na of iemand productgegevens rechtstreeks in Merchant Center aanpast, en spreek af dat dat voortaan in de winkel gebeurt.",
+  "bron": {
+    "titel": "Connect Merchant Center to a third-party app - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/12160276?hl=en"
+  }
+}

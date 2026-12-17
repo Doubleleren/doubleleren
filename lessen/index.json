@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-16T00:39:42",
+    "bijgewerkt":  "2026-12-17T05:34:36",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -13418,7 +13418,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-17"
                    },
                    {
                        "id":  "20261216-clone-repository-not-found",
@@ -13627,7 +13627,7 @@
                        "vakgebied":  "SEA",
                        "onderwerp":  "Promoties in Merchant Center: titels met alleen een maximale korting (\u0027Tot 50%\u0027) niet meer toegestaan (december 2026)",
                        "type":  "nieuws",
-                       "niveau":  "basis",
+                       "niveau":  "gevorderd",
                        "matrix":  [
                                       "sea:1.8.9",
                                       "sea:9.2.2"
@@ -13640,7 +13640,8 @@
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "ecom"
+                       "cel":  "ecom",
+                       "herzien":  "2026-12-17"
                    },
                    {
                        "id":  "20261216-sea-seizoensaanpassing-hele-december",
@@ -13701,6 +13702,376 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-automode-allow-in-projectinstellingen",
+                       "titel":  "De allow-regel voor staging staat erin, en auto mode blokkeert toch",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Auto mode bijstellen: autoMode-regels werken niet vanuit de projectinstellingen",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.4",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Werkt een autoMode-regel niet, kijk dan eerst in welk bestand hij staat. In het project telt hij niet.",
+                       "bron":  {
+                                    "titel":  "Configure auto mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/auto-mode-config"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261217-effort-kolomnaam-feed-wijzigen",
+                       "titel":  "Tien scripts lezen de kolom \u0027prijs\u0027. Die heet voortaan anders",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Effort kiezen: hoger als het aankomt op wat je snel over het hoofd ziet",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.4",
+                                      "coderen-met-ai:3.1.2"
+                                  ],
+                       "kernpunt":  "Hangt een klus af van plekken die je snel over het hoofd ziet, zet de effort dan hoger. Laat gewoon werk op medium.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-geplande-taak-main-beschermen",
+                       "titel":  "Elke maandag nieuwe openingstijden, maar nooit zonder jouw blik",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een geplande taak in de cloud: main beschermen met een branchregel in GitHub",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.1",
+                                      "coderen-met-ai:2.2.2"
+                                  ],
+                       "kernpunt":  "Laat je een taak zonder jou pushen, zet dan een slot op main in GitHub. Een zin in de prompt is geen slot.",
+                       "bron":  {
+                                    "titel":  "Automate work with scheduled tasks | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/routines"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261217-offerteantwoorden-wie-verstuurt",
+                       "titel":  "Claude kan de offerteantwoorden ook meteen versturen. Laat je dat toe?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Delegeren: Claude bereidt voor, jij keurt goed wat je niet kunt terugdraaien",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.1.1",
+                                      "coderen-met-ai:5.1.2"
+                                  ],
+                       "kernpunt":  "Laat Claude het werk voorbereiden, maar keur zelf goed wat je niet kunt terugdraaien.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261217-partnerpaginas-nieuwssite-reputatiebeleid",
+                       "titel":  "€ 1.500 per maand voor \u0027beste installateur\u0027-pagina\u0027s op een nieuwssite",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Spambeleid: site reputation abuse bij betaalde partnerpagina\u0027s op een nieuwssite",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "2.1.7",
+                                      "10.1.1"
+                                  ],
+                       "kernpunt":  "Krijgt een klant een aanbod voor pagina\u0027s op een sterke site van een ander, vraag dan eerst: kijkt die site er zelf naar, of wordt er alleen geleend?",
+                       "bron":  {
+                                    "titel":  "Spam policies for Google web search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/essentials/spam-policies"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261217-push-afspraak-weg-na-samenvatten",
+                       "titel":  "\u0027Push niet voordat ik het heb nagekeken.\u0027 \u0027s Middags pusht Claude toch",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een grens uit de chat raakt zoek bij het samenvatten: leg hem vast in een ask-regel",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Moet een grens de hele dag blijven gelden, zet hem dan in een regel in je instellingen, niet alleen in de chat.",
+                       "bron":  {
+                                    "titel":  "Configure auto mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/auto-mode-config"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-ranktracker-inlogmuur-na-positie-30",
+                       "titel":  "Google wil een inlog na positie 30: wat betekent dat voor je rankingrapport?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Rank trackers na de inlogmuur van Google (december 2026): verse posities tot 30, oude daaronder",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "4.1.4",
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Staat een zoekwoord onder positie 30, behandel het getal in de tracker dan als een oude meting en kijk in Search Console voor de actuele stand.",
+                       "bron":  {
+                                    "titel":  "Keyword.com: Google adds a sign-in wall after 30 search results",
+                                    "url":  "https://keyword.com/blog/google-sign-in-wall-search-results/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261217-redirectketen-na-drie-migraties",
+                       "titel":  "Vier redirects achter elkaar na drie migraties: zijn de oude links nog iets waard?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Redirectketens na meerdere migraties: hoeveel stappen volgt Google, en wat telt?",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.1.4",
+                                      "5.1.2"
+                                  ],
+                       "kernpunt":  "Werkt een redirectketen nog, maak hem dan toch kort: één permanente stap van oude URL naar eindbestemming.",
+                       "bron":  {
+                                    "titel":  "How HTTP status codes, and network and DNS errors affect Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/http-network-errors"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-landingspagina-belofte-bovenaan",
+                       "titel":  "\u0027Gratis gravure en morgen in huis\u0027, maar dat staat helemaal onderaan",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een landingspagina beoordelen op knelpunten: belofte, overzicht en vertrouwen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.2.1"
+                                  ],
+                       "kernpunt":  "Wat de advertentie belooft, moet de bezoeker in het eerste scherm van de landingspagina terugzien.",
+                       "bron":  {
+                                    "titel":  "Optimize your ads and landing pages - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6238826?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-microsoft-msn-outlook-audienceplaatsingen",
+                       "titel":  "Kookgerei op MSN en in Outlook.com: welke campagne zet je op?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Microsoft Advertising: zoekplaatsingen en audienceplaatsingen (MSN, Outlook.com, Edge) inzetten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:6.2.3"
+                                  ],
+                       "kernpunt":  "Wil een klant op MSN of Outlook.com staan, kies dan een campagnetype voor audienceplaatsingen, niet een zoekcampagne met andere instellingen.",
+                       "bron":  {
+                                    "titel":  "What is the Microsoft Advertising Network? - Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutadvertisingnetwork"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-performance-planner-campagne-ontbreekt",
+                       "titel":  "Prognose voor januari: waarom ontbreekt Performance Max?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een mediaplan en forecast maken met Performance Planner: welke campagnes doen mee",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:7.3.2"
+                                  ],
+                       "kernpunt":  "Maak je een prognose, controleer dan eerst of een campagne de afgelopen week van biedstrategie wisselde.",
+                       "bron":  {
+                                    "titel":  "About Performance Planner - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9230124?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-shorts-versie-bedrijfsvideo-abcd",
+                       "titel":  "Bedrijfsfilm bijsnijden tot Short: goed idee voor meer aanvragen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Videocreatives beoordelen: de ABCD\u0027s van YouTube Shorts tegenover gewone video-advertenties",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:6.1.3"
+                                  ],
+                       "kernpunt":  "Brief een Short als een gesprek met een echt mens, niet als een ingekorte reclamefilm.",
+                       "bron":  {
+                                    "titel":  "About the ABCDs of effective video ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14783551?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261217-sea-target-frequency-weekcijfer",
+                       "titel":  "\u0027Ze zien onze advertentie 6,8 keer, veel te vaak!\u0027 Klopt dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "KPI\u0027s voor brandingcampagnes: bereik en frequentie goed aflezen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.3.1"
+                                  ],
+                       "kernpunt":  "Meet een frequentiedoel per week met het 7-dagencijfer, niet met het gemiddelde over de hele periode.",
+                       "bron":  {
+                                    "titel":  "About avg. impr. freq. per user (seven or 30 days) - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9507337?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-videocampagne-lichter-event-eettafels",
+                       "titel":  "Zes eettafels per maand via YouTube: waarom komt de campagne niet op gang?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Mid-funnel doelen en micro-conversies kiezen als er te weinig aankopen zijn",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.3.3"
+                                  ],
+                       "kernpunt":  "Komen er te weinig aankopen binnen om van te leren, laat een videocampagne dan sturen op een lichter event dat samenhangt met kopen.",
+                       "bron":  {
+                                    "titel":  "Optimise your video campaign for more conversions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9424882?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-woocommerce-merchant-center-bron-van-waarheid",
+                       "titel":  "Titels verbeterd in Merchant Center, een week later staan de oude er weer",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Merchant Center en WooCommerce: de winkel is de bron, wijzigingen in Merchant Center kunnen worden overschreven (hulppagina herschreven, december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.8.7",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Werkt een webshop met de WooCommerce-plugin, pas productgegevens dan aan in WooCommerce, niet in Merchant Center.",
+                       "bron":  {
+                                    "titel":  "Connect Merchant Center to a third-party app - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/12160276?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-youtube-assists-attributierapport",
+                       "titel":  "YouTube levert \u0027bijna niets\u0027 op: weg met dat budget?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het effect van upperfunnel op bottom-funnel laten zien met ondersteunde conversies",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.4.3"
+                                  ],
+                       "kernpunt":  "Beoordeel een upperfunnelcampagne niet alleen op laatste klikken. Kijk ook hoe vaak hij eerder in het pad zat.",
+                       "bron":  {
+                                    "titel":  "About attribution reports - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/1722023?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-sea-youtube-conversies-budget-te-krap",
+                       "titel":  "YouTube voor verkopen: €60 per dag, twee bestellingen in vier dagen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "YouTube-campagnes voor conversies: passende biedstrategie en budget",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.1.2"
+                                  ],
+                       "kernpunt":  "Deel bij een videocampagne voor conversies eerst het dagbudget door de verwachte CPA. Komt dat onder de 10, dan krijgt het systeem te weinig om van te leren.",
+                       "bron":  {
+                                    "titel":  "Optimise your video campaign for more conversions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/9424882?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261217-vestigingstitels-google-pakt-de-kop",
+                       "titel":  "Google toont \u0027Kantoorschoonmaak in Utrecht\u0027 in plaats van je titel",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Title links: waarom Google je titel vervangt door de kop van de pagina",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.1.8",
+                                      "2.1.10"
+                                  ],
+                       "kernpunt":  "Vervangt Google je titel, zoek dan eerst naar herhaling of een mismatch met de pagina voordat je de titel langer maakt.",
+                       "bron":  {
+                                    "titel":  "Google Search Central: title links in Google Search",
+                                    "url":  "https://developers.google.com/search/docs/appearance/title-link"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "20261217-ranktracker-inlogmuur-na-positie-30",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Rank trackers na de inlogmuur van Google (december 2026): verse posities tot 30, oude daaronder",
+  "matrix": ["4.1.4", "4.1.2"],
+  "cel": "alle",
+  "titel": "Google wil een inlog na positie 30: wat betekent dat voor je rankingrapport?",
+  "intro": "Sinds 16 december 2026 vraagt Google wie niet is ingelogd om in te loggen bij pagina 4 van de zoekresultaten. Rank trackers zoals Keyword.com en AccuRanker melden dat ze daardoor alleen nog posities 1 tot en met 30 kunnen ophalen. Een klant heeft veel zoekwoorden op pagina 4 tot 10 en vraagt wat dit betekent voor zijn wekelijkse rapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen de klant over de zoekwoorden onder positie 30?",
+    "opties": [
+      "Meld bij de zoekwoorden onder positie 30 een daling, want de tracker zet ze sinds 16 december op 'niet gevonden'.",
+      "Laat de tracker voortaan ingelogd zoeken, want met een Google-account krijg je dezelfde posities als een gemiddelde zoeker.",
+      "Lees posities onder 30 als oude metingen, want de tracker toont daar de laatst geziene plek; check ze in Search Console.",
+      "Vergelijk de posities onder 30 gewoon met vorige week, want de tracker haalt de hele top 100 nog elke dag vers op."
+    ],
+    "juist": 2
+  },
+  "kern": "Posities 1 tot en met 30 komen nog vers binnen. Daaronder blijft de laatst geziene positie staan, en dat getal wordt elke dag ouder.",
+  "afleiders": [
+    "**Daling melden:** het lijkt logisch dat een tracker die niet verder kan kijken een zoekwoord op 'niet gevonden' zet. Maar Keyword.com en AccuRanker laten juist de laatst geziene positie staan.",
+    "**Ingelogd zoeken:** inloggen lijkt de muur op te lossen. Maar volgens Keyword.com zoeken trackers juist niet ingelogd, omdat je zoekgeschiedenis en voorkeuren de resultaten kunnen beïnvloeden.",
+    "",
+    "**Gewoon vergelijken:** dat kon tot 15 december. Sinds 16 december komen posities 31 tot en met 100 niet meer vers binnen, dus een vergelijking daar toont geen echte beweging."
+  ],
+  "kort": "Denk aan een vertrekbord op het station waarvan de onderste regels geen verbinding meer hebben. De bovenste regels worden nog bijgewerkt. De onderste blijven de laatste tijd tonen die binnenkwam. Een trein die daar staat, kan allang vertrokken zijn. Zo werkt de tracker nu ook: onder positie 30 zie je een oude meting, geen nieuwe.",
+  "begrippen": [
+    { "term": "Rank tracker", "uitleg": "een tool die elke dag of week voor jouw zoekwoorden opzoekt op welke plek je site in Google staat." },
+    { "term": "Gemiddelde positie", "uitleg": "het cijfer in Search Console voor de gemiddelde plek van het hoogste resultaat van je site in Google." },
+    { "term": "Inlogmuur", "uitleg": "een pagina die vraagt om eerst in te loggen voordat je verder kunt kijken." }
+  ],
+  "uitleg": "**Wat er gebeurde**\nVanaf ongeveer 00:25 UTC op 16 december toont Google bij niet-ingelogde zoekopdrachten na resultaat 30 een pagina 'Sign in to continue'. In de tests van Keyword.com laadde pagina 3 nog wel. Alle 16 pogingen om pagina 4 te openen gaven de inlogpagina. Volgens Search Engine Journal meldt DataForSEO dat Google niets heeft gezegd over de omvang of de duur.\n\n**Wat trackers doen**\n- Keyword.com meet 1 tot en met 30 zoals altijd en laat daaronder de laatst geziene positie staan.\n- AccuRanker haalt de top 30 dagelijks op. Posities 31 tot en met 100 komen uit de laatste volledige ophaalronde en worden dus elke dag ouder.\n- Een pagina die van 80 naar 40 klimt, zie je pas als hij de top 30 haalt.\n\n**Wat je doet**\nKeyword.com raadt aan klanten nu te informeren en een daling na 16 december niet aan deze wijziging toe te schrijven. Check zoekwoorden op pagina 4 tot 10 in Search Console: gemiddelde positie, vertoningen en klikken, voor en na 16 december. Let op: volgens Search Engine Journal liep de core update van december (gestart op 2 december, tot drie weken) nog toen de muur verscheen.",
+  "kernpunt": "Staat een zoekwoord onder positie 30, behandel het getal in de tracker dan als een oude meting en kijk in Search Console voor de actuele stand.",
+  "toepassing": "Zet vandaag bij één klant in het rankingrapport een notitie bij de zoekwoorden onder positie 30: 'laatst gemeten vóór 16 december'. Check de drie belangrijkste daarvan in Search Console.",
+  "bron": {
+    "titel": "Keyword.com: Google adds a sign-in wall after 30 search results",
+    "url": "https://keyword.com/blog/google-sign-in-wall-search-results/"
+  }
+}

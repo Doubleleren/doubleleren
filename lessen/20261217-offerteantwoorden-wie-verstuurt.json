@@ -1,0 +1,42 @@
+{
+  "id": "20261217-offerteantwoorden-wie-verstuurt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Delegeren: Claude bereidt voor, jij keurt goed wat je niet kunt terugdraaien",
+  "matrix": ["coderen-met-ai:6.1.1", "coderen-met-ai:5.1.2"],
+  "cel": "leadgen",
+  "titel": "Claude kan de offerteantwoorden ook meteen versturen. Laat je dat toe?",
+  "intro": "Een installatiebedrijf krijgt elke week zo'n 40 offerteaanvragen via de site. Je collega laat Claude een script bouwen dat elke ochtend met claude -p voor elke nieuwe aanvraag een antwoord met een prijsindicatie schrijft. Het script kan de mails ook meteen naar de klant versturen. De eerste tests zien er goed uit.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe verdeel je het werk tussen Claude en jezelf?",
+    "opties": [
+      "Claude maakt alle antwoorden klaar als concept en jij keurt ze goed, zodat er niets zonder jou de deur uitgaat.",
+      "Claude verstuurt alleen antwoorden waar hij zeker van is, zodat jij alleen de twijfelgevallen hoeft te lezen.",
+      "Claude verstuurt de antwoorden zelf en jij leest elke week een steekproef, zodat er geen aanvraag blijft liggen.",
+      "Claude schrijft en verstuurt alles met een grens via --max-turns, zodat de run nooit uit de hand kan lopen."
+    ],
+    "juist": 0
+  },
+  "kern": "Een verstuurde mail haal je niet terug. Het schrijfwerk mag Claude doen, maar zo'n stap keurt een mens goed.",
+  "afleiders": [
+    "",
+    "**Alleen als hij zeker is:** dat klinkt slim verdeeld. Maar dan beslist Claude zelf wanneer een antwoord goed genoeg is. Juist dat oordeel, wanneer iets klaar is, houd je zelf.",
+    "**Steekproef achteraf:** dat voelt als toezicht. Maar dan zit een foute prijs al bij de klant. Wat verstuurd is, draai je niet meer terug.",
+    "**Een grens met --max-turns:** zo'n grens stopt een run die blijft hangen. Maar hij zegt niets over wat er in de mails staat. Wie het resultaat goedkeurt, is een aparte vraag."
+  ],
+  "kort": "Vergelijk het met een stagiair die offertes voorbereidt. Hij mag ze helemaal uitschrijven, en dat scheelt jou uren. Maar hij doet ze niet zelf op de post. Jij zet je handtekening, want een brief haal je niet meer uit de brievenbus. Zo verdeel je het werk ook met Claude.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code laten werken zonder venster, bijvoorbeeld in een script dat elke ochtend vanzelf draait." },
+    { "term": "--max-turns", "uitleg": "een grens voor een run zonder venster: na zoveel stappen stopt Claude, ook als hij nog niet klaar is." },
+    { "term": "Concept", "uitleg": "een mail die klaarstaat maar nog niet verstuurd is. Jij leest hem en beslist of hij weg mag." }
+  ],
+  "uitleg": "**Vijf vragen vóór een run zonder jou** (volgens de best practices van Claude Code):\n- Weet Claude wanneer het klaar is?\n- Kan Claude zijn eigen werk controleren?\n- Wat mag hij aanraken?\n- Wat houdt hem tegen, zoals --max-turns of een budgetgrens?\n- Waar komt het resultaat, en wie keurt het goed?\n\nBij die laatste vraag noemt de pagina een mens die goedkeurt wat je niet kunt terugdraaien. Wat bij jou blijft: de run starten, bepalen wat 'klaar' deze keer betekent, en het resultaat goedkeuren.\n\n**In de praktijk:** laat het script de concepten in één overzicht zetten, met de aanvraag ernaast. Dan keur je ze in een paar minuten goed of pas je er een aan. Kijk de eerste runs van iets nieuws extra goed na voordat je erop vertrouwt.",
+  "kernpunt": "Laat Claude het werk voorbereiden, maar keur zelf goed wat je niet kunt terugdraaien.",
+  "toepassing": "Kies vandaag één taak die je met Claude automatiseert of wilt automatiseren. Schrijf op welke stap niet terug te draaien is, en zorg dat daar jouw akkoord voor nodig is.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

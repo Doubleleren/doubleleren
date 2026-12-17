@@ -1,0 +1,42 @@
+{
+  "id": "20261217-redirectketen-na-drie-migraties",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Redirectketens na meerdere migraties: hoeveel stappen volgt Google, en wat telt?",
+  "matrix": ["1.1.4", "5.1.2"],
+  "cel": "ecom",
+  "titel": "Vier redirects achter elkaar na drie migraties: zijn de oude links nog iets waard?",
+  "intro": "Een webshop is in acht jaar drie keer gemigreerd. Een oude productlink gaat nu zo: http://shop.nl/p/123 → https://shop.nl/p/123 → https://www.shop.nl/p/123 (302) → https://www.shop.nl/product/wandelschoen → .../wandelschoen/. Er wijzen nog honderden externe links naar de oude URL's. Een collega zegt: 'Na drie redirects haakt Google af.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitspraak over deze keten klopt?",
+    "opties": [
+      "Google volgt maar drie stappen, dus de oude URL's vallen nu uit de index; zet ze daarom allemaal op een 404 of 410.",
+      "Google leest de inhoud van elke tussenstap mee, dus zet op elke tussen-URL een korte tekst met een link naar de eindpagina.",
+      "Een 302 geeft net zo'n sterk signaal als een 301, dus het soort redirect in de keten maakt voor Google niets uit.",
+      "Google volgt tot 10 stappen, dus de keten werkt nog; laat elke oude URL wel direct naar de eindbestemming wijzen."
+    ],
+    "juist": 3
+  },
+  "kern": "Vier stappen zit ruim onder de grens van Google. De keten werkt, maar elke stap is een omweg en de 302 geeft een zwakker signaal dan een 301.",
+  "afleiders": [
+    "**Drie stappen:** dat getal gaat vaak rond. Maar Google zegt dat zijn crawlers standaard tot 10 redirects volgen. De keten werkt dus nog; een 404 of 410 is daarom geen reden.",
+    "**Tekst op tussenstappen:** dat lijkt Google extra houvast te geven. Maar Google negeert de inhoud van een URL die doorstuurt en verwerkt alleen de eindbestemming.",
+    "**302 is gelijk aan 301:** voor de bezoeker voelen ze hetzelfde. Voor Google is een 301 een sterk signaal om de bestemming te verwerken, een 302 een zwak signaal.",
+    ""
+  ],
+  "kort": "Denk aan een pakketje dat drie keer is doorgestuurd omdat iemand vaak verhuisde. Het komt nog steeds aan, want de bezorger volgt tot tien adreswijzigingen. Maar elke tussenstop kost tijd. En één verhuisbericht zegt 'tijdelijk weg', waardoor de bezorger twijfelt of het nieuwe adres echt het vaste adres is. Daarom zet je liever het eindadres direct op het pakket.",
+  "begrippen": [
+    { "term": "Redirectketen", "uitleg": "een reeks doorverwijzingen achter elkaar, waarbij een URL naar een URL stuurt die zelf weer doorstuurt." },
+    { "term": "301 en 302", "uitleg": "statuscodes voor een doorverwijzing: 301 betekent permanent verhuisd, 302 tijdelijk." },
+    { "term": "Eindbestemming", "uitleg": "de laatste URL in de keten, die de pagina zelf toont met status 200." }
+  ],
+  "uitleg": "**Wat Google zegt**\n- Google-crawlers volgen standaard tot 10 redirects.\n- De inhoud van een URL die doorstuurt wordt genegeerd; Google verwerkt de inhoud van de eindbestemming.\n- 301 en 308 zijn een sterk signaal dat de bestemming verwerkt moet worden, 302 en 307 een zwak signaal.\n- De inspectietools van Google volgen geen redirects. Test in de URL-inspectie dus de eind-URL zelf.\n\n**Aanpak in de praktijk**\n- Crawl de lijst met oude URL's (uit backlinkdata en oude sitemaps) en exporteer de ketens.\n- Laat elke oude URL met één 301 direct naar de eindbestemming gaan, inclusief https, www en de slash.\n- Vervang de 302 door een 301 als de verhuizing blijvend is.\n- Pas interne links aan, zodat ze direct naar de eind-URL wijzen.\n\nKetens korter maken is eigen advies: het scheelt laadtijd voor bezoekers en voorkomt dat een volgende migratie de keten nog langer maakt.",
+  "kernpunt": "Werkt een redirectketen nog, maak hem dan toch kort: één permanente stap van oude URL naar eindbestemming.",
+  "toepassing": "Neem vandaag bij een webshopklant tien oude URL's uit de backlinkrapportage. Controleer met een redirectchecker hoeveel stappen elk heeft en of er een 302 tussen zit.",
+  "bron": {
+    "titel": "How HTTP status codes, and network and DNS errors affect Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors"
+  }
+}

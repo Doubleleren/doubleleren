@@ -1,0 +1,41 @@
+{
+  "id": "20261217-sea-landingspagina-belofte-bovenaan",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een landingspagina beoordelen op knelpunten: belofte, overzicht en vertrouwen",
+  "matrix": ["sea:7.2.1"],
+  "cel": "ecom",
+  "titel": "'Gratis gravure en morgen in huis', maar dat staat helemaal onderaan",
+  "intro": "Een webshop in trouwringen adverteert met 'Gratis gravure en morgen in huis'. De advertentie leidt naar een categoriepagina. Op mobiel zie je eerst een grote sfeerfoto en een pop-up voor de nieuwsbrief. Gravure en levertijd staan pas onderaan, onder de klantreviews. Er zijn veel klikken, maar weinig bestellingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies past bij Googles richtlijnen voor landingspagina's?",
+    "opties": [
+      "Laat de nieuwsbriefpop-up direct bij binnenkomst staan, want zo houd je bezoekers vast die nog niet willen bestellen.",
+      "Haal de klantreviews van de pagina weg, want dan schuiven gravure en levertijd omhoog en wordt de pagina rustiger.",
+      "Zet gravure, levertijd en de knop naar de ringen bovenaan, want dan ziet de bezoeker meteen de belofte uit de advertentie.",
+      "Stuur de advertentie naar de homepage, want daar ziet de bezoeker het hele assortiment en kiest hij zelf de juiste ring."
+    ],
+    "juist": 2
+  },
+  "kern": "Google adviseert belangrijke informatie bovenaan te zetten en de oproep uit de advertentie duidelijk terug te laten komen op de landingspagina.",
+  "afleiders": [
+    "**Pop-up bij binnenkomst:** Google raadt juist af je site vol te zetten met te veel advertenties of pop-ups. Op een klein scherm duwt hij de belofte nog verder weg.",
+    "**Reviews weghalen:** Google raadt echte klantreviews juist aan, omdat ze geloofwaardigheid geven. Verplaats liever de belofte dan het bewijs.",
+    "",
+    "**Naar de homepage:** daar moet de bezoeker opnieuw zoeken. Google vraagt juist dat de gewenste actie snel en makkelijk is, en dat de pagina de oproep uit de advertentie herhaalt."
+  ],
+  "kort": "Denk aan een restaurant met een bord buiten: 'Vandaag verse mosselen'. Binnen krijg je eerst een folder over het kookcafé, en de mosselen staan op de laatste pagina van de kaart. Dan voelt het alsof het bord loog. Een landingspagina werkt hetzelfde: wat de advertentie belooft, moet je binnen als eerste zien.",
+  "begrippen": [
+    { "term": "Landingspagina", "uitleg": "de pagina waar iemand terechtkomt na een klik op je advertentie." },
+    { "term": "Pop-up", "uitleg": "een venster dat over de pagina heen verschijnt, bijvoorbeeld om je aan te melden voor een nieuwsbrief." }
+  ],
+  "uitleg": "Volgens de hulppagina 'Optimize your ads and landing pages':\n- **Nuttige, eigen inhoud:** geef bruikbare, originele informatie over wat je adverteert. Echte klantreviews geven geloofwaardigheid.\n- **Makkelijk te gebruiken:** maak de actie die je wilt snel en makkelijk, en zet belangrijke informatie bovenaan.\n- **Spiegel de oproep:** belooft de advertentie iets, laat dat dan duidelijk terugkomen op de pagina.\n- **Mobielvriendelijk:** veel bezoekers komen op een telefoon. Houd de site snel, contact makkelijk en de navigatie eenvoudig.\n\nVolgens de pagina over de kwaliteitsscore gaat de ervaring op de landingspagina over hoe relevant en nuttig de pagina is voor wie op je advertentie klikt.\n\nIn de praktijk: bekijk de landingspagina altijd zelf op je telefoon, met de advertentietekst ernaast. Noteer wat je in het eerste scherm ziet en of de belofte daar staat.",
+  "kernpunt": "Wat de advertentie belooft, moet de bezoeker in het eerste scherm van de landingspagina terugzien.",
+  "toepassing": "Open vandaag van één webshopklant de best lopende advertentie op je telefoon. Klik door en kijk of de belofte uit de advertentie in het eerste scherm staat.",
+  "bron": {
+    "titel": "Optimize your ads and landing pages - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6238826?hl=en"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261217-sea-youtube-conversies-budget-te-krap",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "YouTube-campagnes voor conversies: passende biedstrategie en budget",
+  "matrix": ["sea:6.1.2"],
+  "cel": "ecom",
+  "titel": "YouTube voor verkopen: €60 per dag, twee bestellingen in vier dagen",
+  "intro": "Een webshop in sportvoeding start een YouTube-campagne met het doel Sales. De biedstrategie is Maximize conversions. De klant verwacht ongeveer €30 per bestelling via YouTube en zet een dagbudget van €60. Na vier dagen zijn er twee bestellingen. Een collega wil al ingrijpen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is volgens Google de beste eerste stap?",
+    "opties": [
+      "Overstappen op Target CPM, want dan koop je goedkope vertoningen en komen er vanzelf meer bestellingen binnen.",
+      "Overstappen op Maximum CPV, want dan betaal je alleen voor bekeken video's en niet voor kijkers die meteen wegklikken.",
+      "Zoekwoorden en plaatsingen toevoegen, want dan draait de video alleen naast content over sport, fitness en voeding.",
+      "Het dagbudget naar minstens €300 brengen en de campagne een week geven, want dit budget is te krap om van te leren."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij Maximize conversions adviseert Google een dagbudget van minstens 10 keer de verwachte kosten per conversie. €60 bij €30 per bestelling is maar 2 keer.",
+  "afleiders": [
+    "**Target CPM:** die biedstrategie hoort bij videocampagnes voor bereik. Je stuurt dan op vertoningen, niet op bestellingen.",
+    "**Maximum CPV:** dat hoort bij het doel Get views. Je betaalt per weergave, maar het systeem zoekt dan geen kopers.",
+    "**Zoekwoorden en plaatsingen:** Google raadt dat bij videocampagnes voor conversies juist af. Deze targeting wordt daar zelfs uitgefaseerd.",
+    ""
+  ],
+  "kort": "Denk aan een nieuwe verkoper die maar twee klanten per dag mag spreken. Na vier dagen weet hij nog niet wat werkt. Met tien gesprekken per dag ziet hij veel sneller een patroon. Een biedstrategie leert ook van voorbeelden. Met een krap budget krijgt hij er te weinig.",
+  "begrippen": [
+    { "term": "Maximize conversions", "uitleg": "een biedstrategie waarbij Google zelf biedt om zoveel mogelijk conversies uit je budget te halen." },
+    { "term": "CPA", "uitleg": "kosten per actie: wat je gemiddeld betaalt voor één conversie, zoals een bestelling." },
+    { "term": "Target CPM", "uitleg": "bieden op een gewenst bedrag per 1.000 vertoningen. Hoort bij campagnes voor bereik." },
+    { "term": "Maximum CPV", "uitleg": "het hoogste bedrag dat je wilt betalen per weergave van je video." }
+  ],
+  "uitleg": "Volgens de hulppagina 'Optimise your video campaign for more conversions':\n- **Maximize conversions:** dagbudget minstens 10 keer de verwachte video-CPA. Wacht ongeveer 3 tot 7 dagen voor je iets wijzigt. Automatisch bieden kan 7 tot 14 dagen nodig hebben om efficiënt te worden.\n- **Target CPA:** budget minstens 15 keer de doel-CPA. Hoe krapper het budget, hoe langer de optimalisatie duurt: bij 5 tot 10 keer zo'n 3 weken.\n- Heb je een CPA in gedachten, begin dan met Target CPA. Wil je in een actieperiode zoveel mogelijk conversies, begin dan met Maximize conversions.\n- Komen er geen conversies of is de CPA hoog, dan noemt Google een lichter event als optie, zoals 'Add to cart'.\n- Gebruik geen zoekwoorden, onderwerpen of plaatsingen.\n\nVolgens de pagina over doelen van videocampagnes hoort Target CPM bij campagnes voor bereik en Maximum CPV bij Get views. Voor conversies kies je Target CPA of Maximize conversions.",
+  "kernpunt": "Deel bij een videocampagne voor conversies eerst het dagbudget door de verwachte CPA. Komt dat onder de 10, dan krijgt het systeem te weinig om van te leren.",
+  "toepassing": "Deel vandaag bij één YouTube-campagne voor conversies het dagbudget door de verwachte CPA. Komt het onder de 10 uit, bespreek dan met de klant: meer budget of een lichter event.",
+  "bron": {
+    "titel": "Optimise your video campaign for more conversions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9424882?hl=en"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261217-push-afspraak-weg-na-samenvatten",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een grens uit de chat raakt zoek bij het samenvatten: leg hem vast in een ask-regel",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:6.2.3"],
+  "cel": "ecom",
+  "titel": "'Push niet voordat ik het heb nagekeken.' 's Middags pusht Claude toch",
+  "intro": "Je werkt de hele dag in Claude Code aan het feedscript van een webshop, in auto mode. Een push naar main zet de feed meteen live. 's Ochtends typte je: 'Push niet voordat ik het heb nagekeken.' Dat ging uren goed. Na een lange middag, en een melding dat het gesprek is samengevat, pusht Claude ineens zelf.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat Claude voortaan altijd eerst vraagt voordat hij pusht?",
+    "opties": [
+      "De zin in de chat herhalen met IMPORTANT in hoofdletters, zodat de controle hem zwaarder laat wegen.",
+      "/compact met de focus 'bewaar de afspraak over pushen' gebruiken, zodat hij in de samenvatting blijft.",
+      "Een ask-regel voor Bash(git push *) in je instellingen zetten, zodat Claude Code vóór elke push vraagt.",
+      "In autoMode.allow 'pushen alleen na mijn review' zetten, zodat de controle van auto mode dat afdwingt."
+    ],
+    "juist": 2
+  },
+  "kern": "Een grens uit de chat leest auto mode steeds opnieuw uit het gesprek. Valt dat bericht weg bij het samenvatten, dan geldt hij niet meer. Een ask-regel staat in je instellingen.",
+  "afleiders": [
+    "**IMPORTANT in hoofdletters:** nadruk voelt als zekerheid. Maar het blijft een zin in het gesprek. Ook die kan bij het volgende samenvatten verdwijnen.",
+    "**/compact met een focus:** dan staat de afspraak wel in deze samenvatting. Maar hij blijft tekst in het gesprek. Bij een volgende samenvatting of in een nieuwe sessie kan hij weer weg zijn.",
+    "",
+    "**autoMode.allow:** dat lijkt een plek voor eigen regels. Maar allow-regels maken uitzonderingen op blokkades van auto mode. Ze laten dus juist méér door, niet minder."
+  ],
+  "kort": "Vergelijk het met een mondelinge afspraak met de bewaker bij de slagboom. Zolang hij dienst heeft, gaat het goed. Bij de wissel krijgt de nieuwe bewaker een korte overdracht, en daarin ontbreekt jouw afspraak. Een bordje op de slagboom zelf blijft hangen, wie er ook dienst heeft. De ask-regel is dat bordje.",
+  "begrippen": [
+    { "term": "Auto mode", "uitleg": "een stand waarin Claude zonder vragen doorwerkt. Een tweede model beoordeelt veel acties vooraf en houdt riskante acties tegen." },
+    { "term": "Samenvatten", "uitleg": "Claude Code vat een lang gesprek samen om ruimte te maken. Losse berichten van eerder kunnen daarbij wegvallen." },
+    { "term": "Ask-regel", "uitleg": "een regel in je instellingen waardoor Claude Code bij een bepaald commando altijd eerst om jouw akkoord vraagt." },
+    { "term": "Push", "uitleg": "je commits van je laptop naar GitHub sturen." }
+  ],
+  "uitleg": "**Waarom het misging:** volgens de documentatie mag Claude in auto mode standaard zonder vragen pushen naar de repository waarin je werkt, ook naar de hoofdbranch. Zeg je 'push niet', dan blokkeert de controle zulke acties wel. Maar zo'n grens wordt niet als regel opgeslagen. De controle leest hem bij elke actie opnieuw uit het gesprek. Haalt het samenvatten dat bericht weg, dan is de grens weg.\n\n**Drie manieren, van licht naar streng** (volgens de pagina over auto mode instellen):\n- in het gesprek: voor één sessie, maar hij kan wegvallen;\n- een ask-regel: Claude Code vraagt eerst, en de controle kan het niet zelf goedkeuren;\n- een deny-regel: het commando wordt altijd geblokkeerd, wat jij of de controle ook wil.\n\n**Zo zet je hem:** in .claude/settings.json, onder permissions en dan ask: Bash(git push *).\n\n**Let op:** de regel vangt alleen commando's die met git push beginnen. Een push die anders geschreven is, zoals git -C map push, valt erbuiten. Voor een controle op de hele opdrachtregel noemt de documentatie een PreToolUse-hook.",
+  "kernpunt": "Moet een grens de hele dag blijven gelden, zet hem dan in een regel in je instellingen, niet alleen in de chat.",
+  "toepassing": "Open vandaag de instellingen van een project waarin Claude naar GitHub pusht en zet Bash(git push *) onder ask. Vraag Claude daarna iets te pushen en kijk of hij eerst om akkoord vraagt.",
+  "bron": {
+    "titel": "Configure auto mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/auto-mode-config"
+  }
+}

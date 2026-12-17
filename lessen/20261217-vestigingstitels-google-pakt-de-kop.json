@@ -1,0 +1,42 @@
+{
+  "id": "20261217-vestigingstitels-google-pakt-de-kop",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Title links: waarom Google je titel vervangt door de kop van de pagina",
+  "matrix": ["2.1.8", "2.1.10"],
+  "cel": "leadgen",
+  "titel": "Google toont 'Kantoorschoonmaak in Utrecht' in plaats van je titel",
+  "intro": "Een schoonmaakbedrijf heeft 14 vestigingspagina's. Ze komen uit één sjabloon. De titel is op elke pagina 'Schoonmaakbedrijf | Bedrijfsnaam'. De grote kop bovenaan verschilt per pagina, bijvoorbeeld 'Kantoorschoonmaak in Utrecht'. In de zoekresultaten toont Google bij de Utrechtse pagina 'Kantoorschoonmaak in Utrecht - Bedrijfsnaam'. De klant vraagt waarom Google zijn titel negeert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de waarschijnlijkste verklaring, en wat adviseer je?",
+    "opties": [
+      "Google ziet de titel als herhaalde standaardtekst, dus pakt het de kop; geef elke pagina een eigen titel met de stad.",
+      "Google kiest de titel die het meest geklikt wordt, dus test eerst een maand welke kop beter scoort voor je iets wijzigt.",
+      "De titel is te kort voor Google, dus vul hem aan met alle diensten en plaatsen, zodat er genoeg tekst is om te tonen.",
+      "Google gebruikt de title alleen bij pagina's met structured data, dus voeg WebSite-markup toe aan elke vestigingspagina."
+    ],
+    "juist": 0
+  },
+  "kern": "Een titel die op veel pagina's gelijk is, zegt niets over die ene pagina. Google zoekt dan een betere tekst op de pagina zelf, zoals de hoofdkop.",
+  "afleiders": [
+    "",
+    "**De meest geklikte titel:** dat klinkt als slimme automatisering. Maar Google noemt klikken niet als bron. Het kijkt naar tekst op en naar de pagina, zoals de titel, koppen en ankerteksten.",
+    "**Te kort:** meer woorden lijkt meer houvast te geven. Maar Google raadt keyword stuffing in titels juist af. Het probleem is niet de lengte, maar dat de titel overal hetzelfde is.",
+    "**Structured data nodig:** WebSite-markup is één van de vele bronnen die Google noemt. Het is geen voorwaarde om je title te tonen."
+  ],
+  "kort": "Denk aan veertien mappen in een kast die allemaal het etiket 'Administratie' hebben. Wie iets zoekt, slaat de map open en leest het eerste kopje binnenin. Google doet hetzelfde. Is het etiket overal gelijk, dan pakt het de tekst die wél vertelt wat er in deze map zit.",
+  "begrippen": [
+    { "term": "Title link", "uitleg": "de klikbare blauwe kop van een resultaat in Google. Die komt meestal uit de titel van de pagina, maar niet altijd." },
+    { "term": "Title-element", "uitleg": "de titel in de code van de pagina, tussen <title> en </title>. Bezoekers zien hem in het browsertabblad." },
+    { "term": "Sjabloon", "uitleg": "een vaste opmaak waaruit het CMS veel pagina's tegelijk maakt." }
+  ],
+  "uitleg": "**Waar Google de title link vandaan haalt**\nHet proces is volgens Google volledig automatisch. Bronnen zijn onder meer het title-element, de grote titel op de pagina, koppen zoals de h1, og:title, andere opvallende tekst, ankerteksten op en naar de pagina en WebSite-markup.\n\n**Wanneer Google vaak afwijkt**\n- Halflege titels, zoals '| Bedrijfsnaam'.\n- Verouderde titels, bijvoorbeeld met een oud jaartal.\n- Titels die niet kloppen met de inhoud.\n- Herhaalde standaardtekst op veel pagina's.\n- Geen duidelijke hoofdtitel, bijvoorbeeld twee koppen met dezelfde opmaak.\n\n**Aanpak**\nGeef elke vestigingspagina een eigen, beschrijvende titel, zoals 'Kantoorschoonmaak in Utrecht | Bedrijfsnaam'. Noem het merk kort, aan het begin of eind. Zorg dat er één duidelijke hoofdkop is. In de praktijk is er geen garantie dat Google je titel overneemt, maar een unieke, kloppende titel geeft de beste kans.",
+  "kernpunt": "Vervangt Google je titel, zoek dan eerst naar herhaling of een mismatch met de pagina voordat je de titel langer maakt.",
+  "toepassing": "Exporteer vandaag bij één klant de titels uit een crawl en sorteer op titel. Zoek groepen pagina's met precies dezelfde titel en noteer welke het eerst een eigen titel moeten krijgen.",
+  "bron": {
+    "titel": "Google Search Central: title links in Google Search",
+    "url": "https://developers.google.com/search/docs/appearance/title-link"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261217-automode-allow-in-projectinstellingen",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Auto mode bijstellen: autoMode-regels werken niet vanuit de projectinstellingen",
+  "matrix": ["coderen-met-ai:3.2.4", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "De allow-regel voor staging staat erin, en auto mode blokkeert toch",
+  "intro": "Je bouwt met Claude Code aan de site van een advocatenkantoor, in auto mode. Claude zet nieuwe dienstpagina's steeds op de stagingomgeving, maar auto mode blokkeert dat elke keer. Een collega zet daarom in .claude/settings.json van het project een autoMode.allow-regel: 'Uploaden naar staging is prima, die wordt elke nacht gereset.' Het blokkeren gaat gewoon door.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom werkt de regel niet?",
+    "opties": [
+      "Omdat autoMode-regels alleen met patronen werken, zoals Bash(scp *), dus een gewone zin wordt niet herkend.",
+      "Omdat auto mode autoMode niet uit de projectinstellingen leest, dus hij hoort in ~/.claude/settings.json.",
+      "Omdat een allow-regel nooit een deploy goedkeurt, dus daarvoor moet de sessie in bypassPermissions draaien.",
+      "Omdat de ingebouwde regels altijd voorgaan, dus de collega moet eerst $defaults uit de lijst weglaten."
+    ],
+    "juist": 1
+  },
+  "kern": "De controle van auto mode negeert het autoMode-blok in de projectinstellingen. Het telt in je eigen ~/.claude/settings.json, in beheerde instellingen of via --settings.",
+  "afleiders": [
+    "**Alleen patronen:** dat klopt voor permissieregels zoals Bash(scp *). Maar autoMode-regels zijn juist gewone zinnen, geschreven zoals je het aan een nieuwe collega uitlegt.",
+    "",
+    "**Nooit bij een deploy:** een deploy naar productie houdt auto mode standaard tegen. Maar een allow-regel kan een uitzondering maken. De documentatie gebruikt staging zelfs als voorbeeld.",
+    "**$defaults weglaten:** daarmee raak je ingebouwde regels kwijt. De documentatie zegt juist: zet $defaults in elke lijst die je instelt."
+  ],
+  "kort": "Vergelijk het met een gastenlijst bij de receptie van een kantoor. De receptie neemt alleen lijsten aan van de directie of van een vaste medewerker. Een briefje dat een bezoeker zelf meeneemt, telt niet, hoe netjes het ook is. De projectmap is zo'n meegebracht briefje: wie de repo binnenhaalt, krijgt hem erbij.",
+  "begrippen": [
+    { "term": "Auto mode", "uitleg": "een stand waarin Claude zonder vragen doorwerkt. Een tweede model beoordeelt veel acties vooraf en houdt riskante acties tegen." },
+    { "term": "autoMode.allow", "uitleg": "een lijst in de instellingen met uitzonderingen in gewone taal: acties die auto mode anders zou blokkeren, maar die bij jou prima zijn." },
+    { "term": "~/.claude/settings.json", "uitleg": "je eigen instellingenbestand op je computer. Het geldt voor al je projecten en zit in geen enkele repository." },
+    { "term": "Staging", "uitleg": "een testversie van de site, waar je wijzigingen bekijkt voordat ze live gaan." }
+  ],
+  "uitleg": "**Waar de controle autoMode leest** (volgens de pagina over auto mode instellen):\n- ~/.claude/settings.json: voor één persoon;\n- beheerde instellingen: voor de hele organisatie;\n- de --settings-optie: per run, bijvoorbeeld in automatisering.\n\nNiet uit .claude/settings.json of .claude/settings.local.json van het project. De reden: die bestanden staan in de map van de repository. Een repo of een bouwstap zou anders zelf regels kunnen toevoegen die meer goedkeuren.\n\n**Zo doe je het goed:**\n- zet het blok in ~/.claude/settings.json, met \"$defaults\" in de lijst;\n- of gebruik het tabblad Auto mode in /permissions, dat daar ook opslaat;\n- controleer met claude auto-mode config of je regel erin staat.\n\n**Voor het team:** wil je dat iedereen dezelfde regel heeft, dan gaat dat via beheerde instellingen, niet via de repo.",
+  "kernpunt": "Werkt een autoMode-regel niet, kijk dan eerst in welk bestand hij staat. In het project telt hij niet.",
+  "toepassing": "Draai vandaag claude auto-mode config in de terminal. Zie je je eigen regels niet terug, zoek dan of ze in een projectbestand staan en verplaats ze naar ~/.claude/settings.json.",
+  "bron": {
+    "titel": "Configure auto mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/auto-mode-config"
+  }
+}

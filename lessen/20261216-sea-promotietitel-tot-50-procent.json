@@ -1,7 +1,7 @@
 {
   "id": "20261216-sea-promotietitel-tot-50-procent",
   "type": "nieuws",
-  "niveau": "basis",
+  "niveau": "gevorderd",
   "vakgebied": "SEA",
   "onderwerp": "Promoties in Merchant Center: titels met alleen een maximale korting ('Tot 50%') niet meer toegestaan (december 2026)",
   "matrix": ["sea:1.8.9", "sea:9.2.2"],
@@ -19,7 +19,7 @@
     ],
     "juist": 1
   },
-  "kern": "Verschilt de korting per product, dan noemt de titel de laagste korting, bijvoorbeeld '10%-50%' of '10%+'. Alleen een maximum noemen mag bij een gewone promotie meestal niet meer.",
+  "kern": "Verschilt de korting per product, dan noemt de titel de laagste korting, bijvoorbeeld '10%-50%' of '10%+'. Alleen een maximum noemen mag bij een gewone promotie meestal niet.",
   "afleiders": [
     "**'Tot' mag als één set klopt:** het gaat niet om de vraag of de 50% ergens klopt. Een titel die alleen het plafond noemt, is bij een gewone promotie meestal niet toegestaan.",
     "",
@@ -31,9 +31,11 @@
     { "term": "Promotie", "uitleg": "een actie die je in Merchant Center aanmeldt, zodat er bij je producten in Google een aanbiedingslabel verschijnt." },
     { "term": "Sitebrede actie", "uitleg": "een actie voor de hele winkel, zoals een grote uitverkoop. Daarvoor gelden bij 'Tot'-titels andere regels." }
   ],
-  "uitleg": "Volgens het promotiebeleid van Merchant Center:\n- Verschilt de korting per product, dan moet de titel de **laagste korting** noemen, zoals '10%-50% off' of '10%+ off'.\n- Een titel die alleen een **plafond** noemt ('Up to 50% off') is bij een gewone promotie meestal niet toegestaan. De uitzondering is een geschikte **sitebrede Event Promotion**.\n- Een korting moet minstens **5%** zijn (of het equivalent van $5, als dat lager is).\n- Titels van meer dan **60 tekens** worden afgekeurd.\n- Een losse verzendpromotie heeft een **kortingscode** nodig, tenzij je hem combineert met een geldkorting.\n\nVakmedia (PPC Land, 15 december 2026) meldden deze aanscherping deze week. Google zelf noemt op de beleidspagina geen datum.\n\nIn de praktijk: loop vóór de januari-uitverkoop alle klaargezette promoties na op titels met 'tot'.",
+  "uitleg": "Volgens het promotiebeleid van Merchant Center:\n- Verschilt de korting per product, dan moet de titel de **laagste korting** noemen, zoals '10%-50% off' of '10%+ off'.\n- Een titel die alleen een **plafond** noemt ('Up to 50% off') is bij een gewone promotie meestal niet toegestaan. De uitzondering is een geschikte **sitebrede Event Promotion**.\n- Een korting moet minstens **5%** zijn (of het equivalent van $5, als dat lager is).\n- Titels van meer dan **60 tekens** worden afgekeurd.\n- Een losse verzendpromotie heeft een **kortingscode** nodig, tenzij je hem combineert met een geldkorting.\n\nGoogle noemt op de beleidspagina geen datum voor deze regel.\n\nIn de praktijk: loop vóór de januari-uitverkoop alle klaargezette promoties na op titels met 'tot'.",
   "kernpunt": "Wisselt de korting per product, zet dan de laagste korting in de promotietitel, niet de hoogste.",
   "toepassing": "Open vandaag bij één webshopklant de promoties in Merchant Center en pas elke titel aan die alleen een maximale korting noemt.",
+  "herzien": "2026-12-17",
+  "wijziging": "Na een lage score opnieuw gecontroleerd tegen het promotiebeleid van Merchant Center: vraag, antwoord en uitleg kloppen. De regel is nieuw en vraagt om nuance, daarom is het niveau naar gevorderd gezet.",
   "bron": {
     "titel": "Promotions policies - Google Merchant Center Help",
     "url": "https://support.google.com/merchants/answer/2877565?hl=en"
