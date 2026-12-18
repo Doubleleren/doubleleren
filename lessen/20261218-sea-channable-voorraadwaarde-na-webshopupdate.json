@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-channable-voorraadwaarde-na-webshopupdate",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een feedfout in Merchant Center terugleiden naar de bron of een regel in Channable",
+  "matrix": ["sea:4.1.3"],
+  "cel": "ecom",
+  "titel": "Na de webshopupdate: 900 producten met een fout in 'availability'",
+  "intro": "Een webshop in kampeerartikelen stuurt zijn producten via Channable naar Merchant Center. Na een update van de webshop meldt Merchant Center bij 900 producten een fout in het veld availability (beschikbaarheid). In Channable zie je dat de webshop sinds de update de waarden 'op voorraad' en 'uitverkocht' meestuurt. Daarvoor stond er iets anders.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe los je dit op?",
+    "opties": [
+      "Je bouwt in Channable een regel die alle uitverkochte producten uitsluit, want dan blijven alleen producten met een geldige waarde over.",
+      "Je haalt availability uit de mapping in Channable, want een leeg veld keurt Google minder streng af dan een veld met een foute waarde.",
+      "Je zet in Channable de AI-productcategorisatie opnieuw aan, want die zet de waarden uit de webshop om naar de namen die Google kent.",
+      "Je zet met een regel in Channable 'op voorraad' om naar in_stock en 'uitverkocht' naar out_of_stock, want Google kent vaste waarden."
+    ],
+    "juist": 3
+  },
+  "kern": "Google accepteert in availability alleen vaste waarden, zoals in_stock en out_of_stock. Een regel in Channable vertaalt de waarden van de webshop daarnaar.",
+  "afleiders": [
+    "**Uitverkochte producten uitsluiten:** Channable raadt dat juist af, omdat Google Shopping met de beschikbaarheid werkt. En 'op voorraad' blijft een ongeldige waarde.",
+    "**Uit de mapping halen:** availability is volgens Channable een verplicht veld voor Google Shopping. Een verplicht veld dat niet gekoppeld is, kan leiden tot afgekeurde of onzichtbare producten.",
+    "**AI-categorisatie:** die functie kent categorieën toe aan producten. Waarden in andere velden vertaalt ze niet.",
+    ""
+  ],
+  "kort": "Denk aan een vertaler tussen twee collega's die elk een eigen taal spreken. De webshop zegt 'uitverkocht', Google verstaat alleen 'out_of_stock'. Na de update sprak de webshop ineens anders, en niemand vertaalde. Een regel in Channable is die vertaler: hij zet de woorden van de winkel om in de woorden van Google.",
+  "begrippen": [
+    { "term": "availability", "uitleg": "het verplichte veld in de productfeed dat zegt of een product leverbaar is, met vaste waarden zoals in_stock en out_of_stock." },
+    { "term": "Mapping", "uitleg": "het koppelen van een veld uit je eigen productdata aan het veld dat Google verwacht." },
+    { "term": "Regel (Channable)", "uitleg": "een instructie in Channable die productdata aanpast, aanvult of producten uitsluit voordat de feed naar een kanaal gaat." }
+  ],
+  "uitleg": "**Wat Channable schrijft over regels voor Google Shopping:**\n- Google Shopping vereist het veld availability. Maak een regel die de beschikbaarheid bijwerkt, zodat uitverkochte producten niet als beschikbaar in de feed staan.\n- Sluit uitverkochte producten **niet** uit, want Google Shopping werkt met de beschikbaarheidsstatus.\n- Waarden omzetten naar het formaat van Google is een standaardtoepassing van regels, bijvoorbeeld 'available' naar 'in_stock'.\n- Andere vaste regels: producten met een ongeldige GTIN of zonder afbeeldingslink uitsluiten, HTML uit beschrijvingen halen en titels inkorten tot de maximale lengte.\n\n**Terugleiden in stappen (eigen advies):**\n- Welk veld noemt Merchant Center, en sinds wanneer?\n- Wat komt er nu uit de import in Channable? Wijkt het af van vroeger, dan zit de oorzaak in de bron.\n- Wat maken de regels ervan, en wat staat er in de preview van de feed?\n- Los het op op de plek waar het misgaat, en vraag de webshop om wijzigingen in de export voortaan vooraf te melden.",
+  "kernpunt": "Leid een feedfout terug langs bron, regel en feed, en los hem op waar hij ontstaat.",
+  "toepassing": "Open vandaag bij één Channable-project de regels voor Google Shopping en kijk of er een regel is die waarden voor availability vertaalt naar de waarden van Google.",
+  "bron": {
+    "titel": "Rules to meet Google Shopping's requirements - Channable Helpcenter",
+    "url": "https://helpcenter.channable.com/hc/en-us/articles/22476172666898-Rules-to-meet-Google-Shopping-s-requirements"
+  }
+}

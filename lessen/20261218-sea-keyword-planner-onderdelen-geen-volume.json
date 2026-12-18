@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-keyword-planner-onderdelen-geen-volume",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Zoekwoordonderzoek met Keyword Planner en het zoektermenrapport: wat de tools weglaten",
+  "matrix": ["sea:1.4.1"],
+  "cel": "ecom",
+  "titel": "Onderdelen voor oude naaimachines: Keyword Planner vindt niets",
+  "intro": "Een webshop verkoopt onderdelen voor oude naaimachines, met typenummers als 'spoelhuis 15-91'. Je zoekt deze zoekwoorden op in Keyword Planner. Voor de meeste typenummers geeft het geen zoekvolume en geen voorspelling. De klant zegt: 'Dan zoekt er dus niemand op en kunnen we ze schrappen.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Je schrapt ze, want Keyword Planner toont elk zoekwoord dat minstens één keer per maand op Google wordt gezocht, en deze dus niet.",
+      "Je schrapt ze niet, want Keyword Planner laat zoekwoorden met heel weinig zoekvolume weg. Geen getal betekent niet dat niemand zoekt.",
+      "Je schrapt ze niet en baseert je op het zoektermenrapport, want dat toont elke zoekterm, ook als die maar één keer is gezocht.",
+      "Je schrapt ze voorlopig, want de voorspelling kijkt naar de afgelopen twaalf maanden en oude modellen worden steeds minder gezocht."
+    ],
+    "juist": 1
+  },
+  "kern": "Zoekwoorden met heel weinig volume kun je in Keyword Planner niet vinden of voorspellen. Een lege uitkomst zegt dus niet dat niemand zoekt.",
+  "afleiders": [
+    "**Elk zoekwoord met één zoekopdracht:** volgens Google zijn zoekwoorden met heel weinig zoekvolume juist niet te vinden of te voorspellen in Keyword Planner.",
+    "",
+    "**Het zoektermenrapport toont alles:** ook dat rapport laat zoektermen met te weinig zoekactiviteit weg. Het toont alleen termen die genoeg mensen gebruikten.",
+    "**Twaalf maanden:** volgens Google gaan de voorspellingen uit van de laatste 7 tot 10 dagen, met een correctie voor het seizoen. Bovendien kreeg je hier helemaal geen voorspelling."
+  ],
+  "kort": "Denk aan een verkeersteller die alleen drukke wegen meet. Een landweggetje staat niet in zijn lijst. Dat betekent niet dat er nooit een auto rijdt. Het is alleen te stil om mee te tellen. Voor een webshop met veel van die weggetjes kunnen ze samen toch veel bezoekers opleveren.",
+  "begrippen": [
+    { "term": "Keyword Planner", "uitleg": "een gratis tool in Google Ads die ideeën voor zoekwoorden geeft, met een schatting van hoe vaak ze worden gezocht." },
+    { "term": "Zoektermenrapport", "uitleg": "een rapport in Google Ads met de zoekopdrachten waarop je advertenties echt verschenen." },
+    { "term": "Long tail", "uitleg": "heel specifieke zoekwoorden die elk weinig worden gezocht, maar samen een groot deel van de zoekopdrachten zijn." }
+  ],
+  "uitleg": "**Wat Keyword Planner laat zien** (volgens de hulppagina):\n- Een **schatting** van het aantal zoekopdrachten per maand en de gemiddelde kosten.\n- Voorspellingen worden dagelijks vernieuwd en gaan uit van de **laatste 7 tot 10 dagen**, gecorrigeerd voor het seizoen.\n- Zoekwoorden met **heel weinig volume** of in een **gevoelige categorie** zijn niet te vinden en niet te voorspellen. Bij gezondheid of financiën kun je zelfs helemaal geen resultaten krijgen.\n\n**Wat het zoektermenrapport laat zien** (volgens de Google-hulppagina over het zoektermenrapport): de zoekopdrachten die je advertenties echt lieten verschijnen. Zoektermen met te weinig zoekactiviteit worden weggelaten.\n\n**Aanpak voor long tail (eigen advies):**\n- Kijk in Search Console naar de zoekopdrachten waarop de site al organisch verschijnt.\n- Neem de typenummers op in een zoekcampagne of laat Shopping ze oppakken via de producttitels.\n- Beoordeel na een paar weken klikken en verkopen, niet het volume uit de tool.",
+  "kernpunt": "Geen zoekvolume in Keyword Planner betekent 'te weinig om te tonen', niet 'niemand zoekt'.",
+  "toepassing": "Zoek vandaag bij één webshopklant vijf heel specifieke productzoekwoorden op in Keyword Planner, en kijk in Search Console of ze daar wel vertoningen hebben.",
+  "bron": {
+    "titel": "Use Keyword Planner - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7337243?hl=en"
+  }
+}

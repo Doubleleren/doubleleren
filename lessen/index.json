@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-17T05:34:36",
+    "bijgewerkt":  "2026-12-18T05:32:07",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -14067,6 +14067,396 @@
                        "bron":  {
                                     "titel":  "Google Search Central: title links in Google Search",
                                     "url":  "https://developers.google.com/search/docs/appearance/title-link"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-clear-met-naam-spoedklus-tussendoor",
+                       "titel":  "Spoedklus tussendoor: hoe vind je je leadrapport straks terug?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Contextbeheer: met /clear een sessie wegzetten en later precies terughalen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2"
+                                  ],
+                       "kernpunt":  "Zet je een klus even weg, typ dan /clear met de naam van die klus. Je haalt hem later op naam terug.",
+                       "bron":  {
+                                    "titel":  "Manage sessions | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sessions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-cls-bannerslider-animeert-met-left",
+                       "titel":  "CLS 0,28 door een bannerslider met een vaste hoogte",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "CLS verbeteren: animaties met top en left tegenover transform",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.2.7",
+                                      "5.2.6"
+                                  ],
+                       "kernpunt":  "Beweegt er iets vanzelf op een pagina, laat het dan met transform animeren en niet met top of left.",
+                       "bron":  {
+                                    "titel":  "web.dev: Optimize Cumulative Layout Shift",
+                                    "url":  "https://web.dev/articles/optimize-cls"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-code-review-claude-md-regel-verborgen",
+                       "titel":  "De review vond niets, maar je kolom breekt een regel uit CLAUDE.md",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "/code-review verbergt sinds deze week kleine bevindingen, ook overtredingen van CLAUDE.md",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.3.2",
+                                      "coderen-met-ai:4.1.2"
+                                  ],
+                       "kernpunt":  "Wil je dat een review een teamregel altijd meldt, zet hem dan in REVIEW.md en niet alleen in CLAUDE.md.",
+                       "bron":  {
+                                    "titel":  "Review locally with /code-review | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/code-review-local"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261218-core-update-januari-versheid",
+                       "titel":  "Januari-update over versheid: welke pagina van je klant hangt ervan af?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core update januari 2027 aangekondigd (16 december 2026): beoordeling van content, inclusief versheid",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "10.1.1",
+                                      "2.1.5"
+                                  ],
+                       "kernpunt":  "Kijk bij een update over versheid eerst naar pagina\u0027s voor zoekvragen waar mensen iets nieuws verwachten, niet naar de oudste pagina\u0027s.",
+                       "bron":  {
+                                    "titel":  "Google Search Status Dashboard: January 2027 core update",
+                                    "url":  "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+                                },
+                       "video":  {
+                                     "titel":  "The Google Update That\u0027s Changing SEO (and No One Noticed)",
+                                     "kanaal":  "Ahrefs",
+                                     "url":  "https://www.youtube.com/watch?v=6NFei1FbytM"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261218-gsc-annotaties-klant-leest-mee",
+                       "titel":  "Annotaties in Search Console: welke teamafspraak klopt?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Annotaties in het prestatierapport van Search Console: wie ze ziet en hoe lang ze blijven",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Schrijf in een annotatie alleen wat de klant mag lezen, en houd voor de lange termijn een eigen logboek bij.",
+                       "bron":  {
+                                    "titel":  "Search Console Help: annotaties in het prestatierapport",
+                                    "url":  "https://support.google.com/webmasters/answer/16530728"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-niet-meer-vragen-alleen-voor-jou",
+                       "titel":  "Jij krijgt de vraag nooit meer, je collega bij elke feedcheck",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Permissies: een toestemming voor jezelf of voor iedereen in de repo",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.3",
+                                      "coderen-met-ai:3.2.4"
+                                  ],
+                       "kernpunt":  "Moet een toestemming voor het hele team gelden, zet hem dan in .claude/settings.json van de repo en niet in je eigen instellingen.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code: Choose who a rule applies to | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-review-fix-buiten-terugspoelen",
+                       "titel":  "De review loste alles op, en nu klopt de feed niet meer",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Terugspoelen na /code-review --fix: wat komt terug en wat niet",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.3",
+                                      "coderen-met-ai:3.3.2"
+                                  ],
+                       "kernpunt":  "Laat je een review zelf repareren, commit dan eerst. Terugspoelen dekt alleen wat Claude in je eigen gesprek veranderde.",
+                       "bron":  {
+                                    "titel":  "Review locally with /code-review | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/code-review-local"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-ask-advisor-bezwaar-zelf-controleren",
+                       "titel":  "Ask Advisor zegt: \u0027Je bezwaar is goedgekeurd.\u0027 Bel je de klant?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "AI-hulp in Google Ads (Ask Advisor) inzetten met menselijke controle",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.3.4"
+                                  ],
+                       "kernpunt":  "Laat AI het voorwerk doen, maar controleer zelf alles wat je aan de klant meldt of live zet.",
+                       "bron":  {
+                                    "titel":  "Ask Advisor in Google Ads (beta) - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/16574983?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-sea-channable-import-kleur-in-xml-attribuut",
+                       "titel":  "Nieuw Channable-project: bij 2.000 sportshirts is de kleur leeg",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een Channable-project opzetten: de importfile en wat Channable ervan inleest",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.1.1"
+                                  ],
+                       "kernpunt":  "Controleer bij een nieuwe importfile eerst of alle gegevens als eigen element in een platte structuur staan.",
+                       "bron":  {
+                                    "titel":  "Requirements for import files - Channable Helpcenter",
+                                    "url":  "https://helpcenter.channable.com/import-data/import-how-to/import-your-product-data/import-via-a-data-file/requirements-for-import-files"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-channable-voorraadwaarde-na-webshopupdate",
+                       "titel":  "Na de webshopupdate: 900 producten met een fout in \u0027availability\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een feedfout in Merchant Center terugleiden naar de bron of een regel in Channable",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:4.1.3"
+                                  ],
+                       "kernpunt":  "Leid een feedfout terug langs bron, regel en feed, en los hem op waar hij ontstaat.",
+                       "bron":  {
+                                    "titel":  "Rules to meet Google Shopping\u0027s requirements - Channable Helpcenter",
+                                    "url":  "https://helpcenter.channable.com/hc/en-us/articles/22476172666898-Rules-to-meet-Google-Shopping-s-requirements"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-editor-formulewoord-plaats-in-kop",
+                       "titel":  "Dertig vestigingen, één kop: de plaatsnaam erin met Editor",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads Editor: Replace text met formulewoorden voor bulkwijzigingen",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:4.3.1"
+                                  ],
+                       "kernpunt":  "Gebruik formulewoorden zonder spaties en kies altijd het veld dat je wilt wijzigen, niet de hele advertentie.",
+                       "bron":  {
+                                    "titel":  "Use formula words in the Replace Text tool - Google Ads Editor Help",
+                                    "url":  "https://support.google.com/google-ads/editor/answer/94246?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-sea-experiment-wijziging-origineel-halverwege",
+                       "titel":  "Week drie van de test: je collega paste de originele campagne aan",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Experimenten zuiver houden: wijzigingen in de originele campagne tijdens een test",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:7.4.4"
+                                  ],
+                       "kernpunt":  "Wijzig je tijdens een experiment het origineel, doe het dan ook in de proefversie en schrijf de datum op.",
+                       "bron":  {
+                                    "titel":  "Set up a custom experiment - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6261395?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261218-sea-gegenereerde-afbeelding-verkeerd-product",
+                       "titel":  "Zes AI-beelden voor de buitenkeukens, op één staat een barbecue die je niet verkoopt",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Gegenereerde afbeeldingen in Google Ads beoordelen vóór gebruik",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.1.2"
+                                  ],
+                       "kernpunt":  "Een AI-beeld gaat pas live als alles wat erop staat ook echt te koop is.",
+                       "bron":  {
+                                    "titel":  "About generated images in Google Ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/14150986?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-keyword-planner-onderdelen-geen-volume",
+                       "titel":  "Onderdelen voor oude naaimachines: Keyword Planner vindt niets",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Zoekwoordonderzoek met Keyword Planner en het zoektermenrapport: wat de tools weglaten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.4.1"
+                                  ],
+                       "kernpunt":  "Geen zoekvolume in Keyword Planner betekent \u0027te weinig om te tonen\u0027, niet \u0027niemand zoekt\u0027.",
+                       "bron":  {
+                                    "titel":  "Use Keyword Planner - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7337243?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-messy-middle-matrassen-levertijd",
+                       "titel":  "Alleen adverteren \u0027waar gekocht wordt\u0027: klopt dat voor matrassen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Het Messy Middle-model toepassen op campagnes en de klantreis",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:6.4.1"
+                                  ],
+                       "kernpunt":  "Adverteer niet alleen bij de kassa: wees zichtbaar in het vergelijken en maak het aanbod sterk waar kopers op letten.",
+                       "bron":  {
+                                    "titel":  "How people decide what to buy lies in the \u0027messy middle\u0027 of the purchase journey - Think with Google",
+                                    "url":  "https://business.google.com/us/think/consumer-insights/navigating-purchase-behavior-and-decision-making/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-sea-rapport-alle-conversies-of-conversies",
+                       "titel":  "2.850 conversies in het rapport, maar de webshop telde 380 bestellingen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Rapporteren voor een webshop: de kolom Conversies of Alle conversies",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.4.1"
+                                  ],
+                       "kernpunt":  "Rapporteer een webshop op de kolom Conversies met alleen aankopen. Winkelwagens en afrekenstappen zet je er los naast.",
+                       "bron":  {
+                                    "titel":  "About primary and secondary conversion actions - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/11461796?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-uitlegvideos-key-moments-seektoaction",
+                       "titel":  "140 uitlegvideo\u0027s, geen tijd voor hoofdstukken: hoe toch key moments?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Video structured data: key moments met SeekToAction als niemand tijd heeft om hoofdstukken te schrijven",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.2.2"
+                                  ],
+                       "kernpunt":  "Geen tijd voor hoofdstukken per video? Kies SeekToAction, maar test eerst of de player via de link echt naar dat moment springt.",
+                       "bron":  {
+                                    "titel":  "Video (VideoObject, Clip, BroadcastEvent) structured data | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/structured-data/video"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-verify-filterknop-voorraadpagina",
+                       "titel":  "\u0027Alle tests slagen.\u0027 Maar werkt de nieuwe filterknop ook echt?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een kleine tool laten controleren door hem echt te starten met /verify",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.1",
+                                      "coderen-met-ai:3.3.3"
+                                  ],
+                       "kernpunt":  "Meldt Claude dat tests slagen, laat de tool dan ook echt draaien voordat je zegt dat hij werkt.",
+                       "bron":  {
+                                    "titel":  "Extend Claude with skills: Run and verify your app | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/skills"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261218-webinarpaginas-unavailable-after",
+                       "titel":  "Oude webinars uit Google, maar de opname moet bereikbaar blijven",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Indexatieregels: unavailable_after voor pagina\u0027s met een vaste einddatum",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.3.1"
+                                  ],
+                       "kernpunt":  "Weet je vooraf wanneer een pagina uit Google moet, zet de datum dan meteen in unavailable_after en laat de pagina crawlbaar.",
+                       "bron":  {
+                                    "titel":  "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

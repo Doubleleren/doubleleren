@@ -1,0 +1,43 @@
+{
+  "id": "20261218-sea-experiment-wijziging-origineel-halverwege",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Experimenten zuiver houden: wijzigingen in de originele campagne tijdens een test",
+  "matrix": ["sea:7.4.4"],
+  "cel": "leadgen",
+  "titel": "Week drie van de test: je collega paste de originele campagne aan",
+  "intro": "Een uitzendbureau voor technisch personeel test met een custom experiment in Google Ads een nieuwe landingspagina voor werkgevers. Het experiment loopt zes weken, met de helft van het verkeer per kant. In week drie voegt een collega in de originele campagne 15 uitsluitingszoekwoorden en een nieuwe advertentie toe. In de proefversie verandert hij niets.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je, zodat je na zes weken nog een bruikbare conclusie trekt?",
+    "opties": [
+      "Je doet niets, want Google neemt wijzigingen in de originele campagne vanzelf over in de proefversie, zodat beide kanten gelijk blijven.",
+      "Je zet dezelfde wijzigingen ook in de proefversie en noteert de datum in het leerbestand, want het experiment neemt ze niet vanzelf over.",
+      "Je start een tweede experiment op dezelfde campagne voor de uitsluitingen, want zo meet je hun effect los van de nieuwe landingspagina.",
+      "Je zet automatisch toepassen op 'directional results', want dan past Google de winnaar pas toe als het verschil statistisch significant is."
+    ],
+    "juist": 1
+  },
+  "kern": "Wijzigingen in de originele campagne komen niet in het experiment. Trek beide kanten weer gelijk en leg vast vanaf wanneer, zodat je de uitkomst eerlijk leest.",
+  "afleiders": [
+    "**Google neemt het over:** volgens Google worden wijzigingen in de originele campagne juist niet doorgezet naar het experiment. De twee kanten lopen dus uit elkaar.",
+    "",
+    "**Tweede experiment ernaast:** volgens Google kan een campagne die al in een experiment zit, niet ook in een ander experiment. Het effect van de uitsluitingen meet je zo dus niet.",
+    "**Directional results:** Google zet 'directional results' en 'statistische significantie' juist als twee aparte keuzes neer. Directional wacht niet op significantie."
+  ],
+  "kort": "Een experiment is als twee identieke planten op de vensterbank, waarvan er één nieuwe voeding krijgt. Geeft iemand halverwege alleen de andere plant extra water, dan weet je niet meer wat het verschil maakte. Geef ze allebei hetzelfde water en schrijf op wanneer. Dan kun je de voeding nog steeds beoordelen.",
+  "begrippen": [
+    { "term": "Custom experiment", "uitleg": "een test in Google Ads waarbij een deel van het verkeer naar een aangepaste kopie (proefversie) van een campagne gaat en de rest naar het origineel." },
+    { "term": "Uitsluitingszoekwoord", "uitleg": "een zoekwoord waarop je advertentie juist niet mag verschijnen, ook wel negatief zoekwoord." },
+    { "term": "Statistisch significant", "uitleg": "het verschil is zo groot dat toeval als verklaring onwaarschijnlijk is." },
+    { "term": "Leerbestand", "uitleg": "een vast document per klant waarin je elke test, de opzet, de uitkomst en wat je ervan leerde bijhoudt." }
+  ],
+  "uitleg": "**Wat de hulppagina over custom experiments zegt:**\n- Wijzigingen in de originele campagne worden niet doorgezet naar het experiment.\n- Wijzigen aan een van beide kanten tijdens de test kan de resultaten lastiger te duiden maken.\n- Een campagne kan niet in twee experimenten tegelijk zitten.\n- Een campagne doet alleen mee als hij actief is, Smart Bidding gebruikt en zoekwoorden op exact of woordgroep heeft.\n- Bij automatisch toepassen kies je tussen 'directional results' en 'statistische significantie' als maatstaf voor de winnaar.\n- Je past een winnaar toe op het origineel of zet hem om naar een nieuwe campagne; de prestatiegegevens van het experiment blijven bewaard.\n\n**Zo leg je het vast (eigen advies):**\n- Noteer in het leerbestand: wat getest werd, de start- en einddatum, en elke wijziging tijdens de test met datum.\n- Lees de resultaten vanaf de dag dat beide kanten weer gelijk zijn apart uit.\n- Spreek met het team af dat niemand de originele campagne aanpast zonder het in het leerbestand te zetten.",
+  "kernpunt": "Wijzig je tijdens een experiment het origineel, doe het dan ook in de proefversie en schrijf de datum op.",
+  "toepassing": "Kijk vandaag bij één klant met een lopend experiment in de wijzigingsgeschiedenis of de originele campagne sinds de start is aangepast.",
+  "bron": {
+    "titel": "Set up a custom experiment - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6261395?hl=en"
+  }
+}

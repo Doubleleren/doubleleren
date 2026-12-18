@@ -1,0 +1,42 @@
+{
+  "id": "20261218-code-review-claude-md-regel-verborgen",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "/code-review verbergt sinds deze week kleine bevindingen, ook overtredingen van CLAUDE.md",
+  "matrix": ["coderen-met-ai:3.3.2", "coderen-met-ai:4.1.2"],
+  "cel": "alle",
+  "titel": "De review vond niets, maar je kolom breekt een regel uit CLAUDE.md",
+  "intro": "In de CLAUDE.md van het rapportagescript van een klant staat: 'Kolomnamen in de export altijd in het Nederlands.' Na de updates van Claude Code van deze week draai je /code-review op je branch. Uitkomst: geen bevindingen. Toch voegde je wijziging een kolom conversion_rate toe. Het team wil dat zo'n regelbreuk voortaan altijd gemeld wordt, maar zonder alle andere kleine punten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Bij elke review --include-pre-existing meegeven, want de regel stond al in CLAUDE.md voordat jij aan de branch begon.",
+      "In REVIEW.md op main zetten dat elke overtreding van CLAUDE.md belangrijk is, zodat de review hem altijd meldt.",
+      "Achter /code-review 'controleer ook CLAUDE.md' typen, zodat de review die regels deze keer zwaarder laat wegen.",
+      "/code-review low draaien, want dan toont de review alleen wat echt telt en valt de regelbreuk sneller op."
+    ],
+    "juist": 1
+  },
+  "kern": "Een overtreding van CLAUDE.md telt voor /code-review als nit, en nits zijn nu standaard verborgen. Met REVIEW.md maak je zo'n overtreding zwaarder, zodat hij toch gemeld wordt.",
+  "afleiders": [
+    "**--include-pre-existing:** de regel is inderdaad oud. Maar pre-existing gaat over een fout die al in de code zat en die jouw wijziging laat staan. Deze kolom komt juist uit jouw wijziging.",
+    "",
+    "**Tekst achter het commando:** dat voelt als een extra aanwijzing. Maar /code-review leest wat je erachter typt als het doel van de review, zoals een branch of een map. Het is geen instructie.",
+    "**/code-review low:** minder ruis klinkt goed. Maar op low meldt de review alleen wat hij het zekerst weet. Kleine bevindingen blijven ook dan verborgen."
+  ],
+  "kort": "Vergelijk het met een drukke eindredacteur. Hij meldt alleen nog fouten die de lezer misleiden. Dat een kop niet in de huisstijl staat, ziet hij wel, maar hij laat het liggen. Wil je dat hij huisstijl altijd meldt, dan zet je dat op zijn eigen controlelijst. Voor /code-review is REVIEW.md die controlelijst.",
+  "begrippen": [
+    { "term": "/code-review", "uitleg": "een opdracht in Claude Code die de wijzigingen op je branch laat nakijken op fouten, door een hulp-Claude die jullie gesprek niet heeft gezien." },
+    { "term": "Nit", "uitleg": "een klein punt dat het oplossen waard is, maar niemand schaadt. Volgens de documentatie hoort code die een regel uit CLAUDE.md breekt daarbij." },
+    { "term": "REVIEW.md", "uitleg": "een bestand in de hoofdmap van je repo met instructies die alleen voor reviews gelden: wat gemeld moet worden, hoe zwaar, en wat niet." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.348 (15 december) en 2.1.352 (17 december) zoekt /code-review op Opus 5.5 en Fable, onder max effort, naar gemiste bugs en verbergt het kleine bevindingen.\n\n**Volgens de pagina over /code-review:**\n- nits en pre-existing bugs (fouten die al in de code zaten) zijn standaard verborgen;\n- met --include-nits en --include-pre-existing zie je ze weer, maar dan allemaal;\n- een nit verschijnt toch als Claude hem markeert als beveiligingsprobleem of als overtreding van REVIEW.md.\n\n**REVIEW.md** zet je in de hoofdmap van de repo. De lokale review leest de versie van de standaardbranch van origin, zoals bij je laatste fetch. Zet hem dus eerst via een pull request op main. Volgens de pagina over het aanpassen van reviews kun je er bijvoorbeeld elke overtreding van CLAUDE.md mee ophogen tot Important.",
+  "kernpunt": "Wil je dat een review een teamregel altijd meldt, zet hem dan in REVIEW.md en niet alleen in CLAUDE.md.",
+  "toepassing": "Draai vandaag /code-review --include-nits op een branch van een eigen project. Kijk welke regels uit CLAUDE.md als nit terugkomen. Moet er één altijd gemeld worden, noteer hem dan voor REVIEW.md.",
+  "bron": {
+    "titel": "Review locally with /code-review | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/code-review-local"
+  }
+}

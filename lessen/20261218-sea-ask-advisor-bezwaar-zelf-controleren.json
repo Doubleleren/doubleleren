@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-ask-advisor-bezwaar-zelf-controleren",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "AI-hulp in Google Ads (Ask Advisor) inzetten met menselijke controle",
+  "matrix": ["sea:4.3.4"],
+  "cel": "leadgen",
+  "titel": "Ask Advisor zegt: 'Je bezwaar is goedgekeurd.' Bel je de klant?",
+  "intro": "Bij een installateur van warmtepompen is een advertentie afgekeurd. Je opent in het Google Ads-account Ask Advisor, de AI-assistent van Google in Google Ads. Je vraagt hem om hulp. Hij stelt een nieuwe kop voor en meldt even later dat het bezwaar is goedgekeurd. De klant wacht op nieuws, want de aanvragen lopen terug.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat je de klant laat weten dat de advertentie weer draait?",
+    "opties": [
+      "Je belt de klant meteen, want Ask Advisor leest de status rechtstreeks uit het account en dus is zijn melding definitief.",
+      "Je stelt de vraag nog eens in het managersaccount (MCC), want daar ziet Ask Advisor alle klanten en controleert hij zichzelf.",
+      "Je controleert de uitkomst van het bezwaar zelf in het account, want Google vraagt om zulke uitkomsten altijd zelf na te gaan.",
+      "Je laat Ask Advisor de nieuwe kop zonder lezen live zetten, want teksten die Google zelf maakt voldoen altijd aan het beleid."
+    ],
+    "juist": 2
+  },
+  "kern": "Ask Advisor helpt en kan wijzigingen doorvoeren, maar jij houdt de controle. Google vraagt je de uitkomst van een bezwaar zelf na te kijken in het account.",
+  "afleiders": [
+    "**Meteen bellen:** Google schrijft op de hulppagina dat je de uitkomst van een bezwaar altijd zelf moet nagaan in het account. De melding van de assistent is dus niet het laatste woord.",
+    "**Via het MCC:** Ask Advisor is volgens Google niet beschikbaar in managersaccounts. Je kunt hem daar dus niet gebruiken als extra controle.",
+    "",
+    "**Zonder lezen live:** volgens Google houd jij de volledige redactionele controle over teksten en beelden van de AI, en moet je voorgestelde inhoud altijd zelf nalezen."
+  ],
+  "kort": "Een AI-assistent is als een nieuwe stagiair die heel snel werkt. Hij zoekt dingen op, doet voorstellen en zet ze zelfs voor je klaar. Maar een stagiair kan iets verkeerd lezen of te vroeg 'klaar' roepen. Wat je naar de klant stuurt, check je daarom zelf. Jij staat ervoor, niet de stagiair.",
+  "begrippen": [
+    { "term": "Ask Advisor", "uitleg": "een AI-assistent in Google Ads (nog in bèta) die vragen beantwoordt, problemen zoekt en wijzigingen kan doorvoeren als jij akkoord geeft." },
+    { "term": "Bezwaar", "uitleg": "een verzoek aan Google om een afgekeurde advertentie opnieuw te beoordelen." },
+    { "term": "MCC", "uitleg": "een managersaccount: één account waarmee je de Google Ads-accounts van meerdere klanten beheert." }
+  ],
+  "uitleg": "**Wat Ask Advisor kan** (volgens de hulppagina 'Ask Advisor in Google Ads (beta)'):\n- vragen over prestaties beantwoorden, rapporten en grafieken maken en verklaren waarom prestaties veranderen;\n- helpen bij beleid, identiteitsverificatie en facturering;\n- zoekwoorden, campagne-ideeën en tekst- en afbeeldingsassets voorstellen;\n- losse campagne-instellingen wijzigen, zoals een campagne pauzeren. Voorstellen voer je door **met jouw akkoord**.\n\n**Wat Google je zelf laat doen:**\n- AI-teksten en -beelden altijd nalezen; jij houdt de redactionele controle.\n- De status van facturering, documenten voor identiteitsverificatie en uitkomsten van bezwaren altijd zelf controleren in het account.\n\n**Beperkingen:** het is een bèta, niet elk account heeft er toegang toe, en hij werkt niet in een MCC.\n\nIn de praktijk: gebruik de assistent om sneller te zoeken en voor te bereiden, en kijk zelf na voordat iets naar de klant gaat.",
+  "kernpunt": "Laat AI het voorwerk doen, maar controleer zelf alles wat je aan de klant meldt of live zet.",
+  "toepassing": "Kies vandaag één klant met een afgekeurde advertentie of een lopend bezwaar, en kijk in het account zelf wat de actuele status is.",
+  "bron": {
+    "titel": "Ask Advisor in Google Ads (beta) - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/16574983?hl=en"
+  }
+}

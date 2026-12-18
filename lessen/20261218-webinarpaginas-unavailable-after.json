@@ -1,0 +1,43 @@
+{
+  "id": "20261218-webinarpaginas-unavailable-after",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Indexatieregels: unavailable_after voor pagina's met een vaste einddatum",
+  "matrix": ["1.3.1"],
+  "cel": "leadgen",
+  "titel": "Oude webinars uit Google, maar de opname moet bereikbaar blijven",
+  "intro": "Een B2B-adviesbureau geeft elke maand een gratis webinar met een eigen aanmeldpagina. Vóór de datum moet die pagina goed vindbaar zijn in Google. Na de datum blijft hij online met de opname, voor deelnemers via de link in hun mail. In Google wil het bureau oude webinars niet meer zien. De developer kan alleen bij het aanmaken van de pagina iets instellen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je de developer bij het aanmaken van elke webinarpagina instellen?",
+    "opties": [
+      "Een Disallow voor /webinars/ in robots.txt, want wat Google niet mag crawlen, laat het ook niet in de resultaten zien.",
+      "Meteen een noindex op de pagina, want dan kan Google hem na de webinardatum in elk geval niet meer tonen.",
+      "Een robots-metatag unavailable_after met de webinardatum, want dan toont Google de pagina daarna niet meer.",
+      "Een automatische 301 naar het overzicht vanaf de datum, want dan valt de oude pagina vanzelf uit Google."
+    ],
+    "juist": 2
+  },
+  "kern": "Met unavailable_after zet je vooraf een datum in de pagina. Daarna toont Google hem niet meer, terwijl de pagina zelf gewoon blijft werken.",
+  "afleiders": [
+    "**Disallow in robots.txt:** blokkeren lijkt de snelste weg uit Google. Maar dan mag Google de aanmeldpagina vanaf dag één niet crawlen, ook vóór het webinar. En regels op een geblokkeerde pagina kan Google niet lezen.",
+    "**Meteen noindex:** dat haalt de pagina wel uit Google, maar vanaf de start. Dan is de aanmeldpagina juist in de weken vóór het webinar onvindbaar.",
+    "",
+    "**Automatische 301:** een redirect haalt de oude URL wel uit beeld. Maar deelnemers die op de link in hun mail klikken, komen dan op het overzicht en niet bij de opname."
+  ],
+  "kort": "Denk aan de houdbaarheidsdatum op een pak melk. Die zet de fabriek er bij het vullen op, en na die dag haalt de winkel het pak uit het schap. Thuis kun je het nog gewoon openen. Zo werkt unavailable_after ook: de datum staat er vanaf dag één, en na die dag verdwijnt de pagina uit de zoekresultaten. Wie de link heeft, komt er nog steeds.",
+  "begrippen": [
+    { "term": "Robots-metatag", "uitleg": "een regel in de code van een pagina die zoekmachines vertelt of en hoe ze de pagina mogen tonen." },
+    { "term": "unavailable_after", "uitleg": "een regel in de robots-metatag: na deze datum en tijd toont Google de pagina niet meer in de zoekresultaten." },
+    { "term": "noindex", "uitleg": "een regel die zegt: toon deze pagina niet in de zoekresultaten. Hij werkt vanaf het moment dat Google hem leest." },
+    { "term": "Disallow", "uitleg": "een regel in robots.txt die zoekmachines verbiedt een adres te crawlen (op te halen)." }
+  ],
+  "uitleg": "**Hoe je hem schrijft**\nunavailable_after staat in de robots-metatag, bijvoorbeeld `<meta name=\"robots\" content=\"unavailable_after: 2027-01-28\">`. Google accepteert gangbare formaten zoals ISO 8601, RFC 822 en RFC 850. Zonder geldige datum negeert Google de regel. Standaard heeft content geen einddatum.\n\n**Wat er na de datum gebeurt**\nGoogle toont de pagina niet meer in de resultaten en crawlt de URL daarna veel minder vaak.\n\n**Waar het misgaat**\n- Google kan de regel alleen lezen als het de pagina mag crawlen. Zet de webinarpagina's dus niet ook in robots.txt op Disallow.\n- Voor bestanden zonder HTML, zoals een pdf met de slides, kan dezelfde regel in de HTTP-header X-Robots-Tag.\n\n**In de praktijk**\nLaat het CMS de datum automatisch vullen vanuit het webinarveld. Dan kan niemand hem vergeten.",
+  "kernpunt": "Weet je vooraf wanneer een pagina uit Google moet, zet de datum dan meteen in unavailable_after en laat de pagina crawlbaar.",
+  "toepassing": "Zoek vandaag bij één klant een pagina met een vaste einddatum (actie, webinar, evenement) en kijk in de broncode of daar al een unavailable_after op staat.",
+  "bron": {
+    "titel": "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+  }
+}

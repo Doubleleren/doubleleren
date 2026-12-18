@@ -1,0 +1,42 @@
+{
+  "id": "20261218-verify-filterknop-voorraadpagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een kleine tool laten controleren door hem echt te starten met /verify",
+  "matrix": ["coderen-met-ai:7.2.1", "coderen-met-ai:3.3.3"],
+  "cel": "ecom",
+  "titel": "'Alle tests slagen.' Maar werkt de nieuwe filterknop ook echt?",
+  "intro": "Je hebt met Claude Code een kleine voorraadpagina gebouwd voor een webshop in fietsonderdelen. Je opent hem lokaal in je browser. Vandaag vroeg je om een knop 'Alleen uitverkocht'. Claude meldt: 'Knop toegevoegd, alle tests slagen.' Je wilt weten of de knop op de pagina ook echt alleen uitverkochte producten laat zien.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vraag je Claude nu?",
+    "opties": [
+      "Claude vragen of hij het zeker weet, want dan kijkt hij zijn eigen werk nog een keer grondig na.",
+      "Claude vragen de tests nog een keer te draaien, want slagen ze twee keer, dan werkt de knop ook.",
+      "/simplify typen, zodat Claude de code van de knop opschoont en daarbij nagaat of hij goed werkt.",
+      "/verify typen, zodat Claude de pagina zelf start en nagaat of de knop doet wat hij moet doen."
+    ],
+    "juist": 3
+  },
+  "kern": "/verify start je tool echt en kijkt of de wijziging werkt zoals bedoeld. Zo vang je fouten die tests missen.",
+  "afleiders": [
+    "**Vragen of hij het zeker weet:** dat voelt als een extra controle. Maar Claude krijgt er geen nieuw bewijs bij. Vraag liever om wat hij uitvoerde en wat eruit kwam.",
+    "**Tests opnieuw draaien:** twee keer groen lijkt dubbel zeker. Maar dezelfde tests controleren twee keer hetzelfde. Wat ze niet testen, zie je nog steeds niet.",
+    "**/simplify:** die naam klinkt als nakijken. Maar /simplify is alleen bedoeld om code op te schonen en voert dat meteen door. Of de knop werkt, is niet waar hij naar kijkt.",
+    ""
+  ],
+  "kort": "Vergelijk het met een monteur die je fiets heeft gerepareerd. Hij kan zeggen dat alle onderdelen goed vastzitten. Maar pas als hij een rondje fietst en remt, weet je of de remmen echt werken. Tests zijn het nalopen van de onderdelen. /verify is het proefrondje.",
+  "begrippen": [
+    { "term": "Test", "uitleg": "een klein stukje code dat controleert of een ander stuk code de verwachte uitkomst geeft. Het controleert alleen wat iemand vooraf bedacht." },
+    { "term": "/verify", "uitleg": "een ingebouwde opdracht in Claude Code die je app bouwt en start, om na te gaan of een wijziging echt werkt." },
+    { "term": "/simplify", "uitleg": "een ingebouwde opdracht die je code nakijkt op wat netter of eenvoudiger kan, en dat ook doorvoert." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** /verify bouwt en start je app om te bevestigen dat een wijziging doet wat hij moet doen, zonder terug te vallen op tests of typecontroles. Het werkt zonder instellen: Claude leidt uit je project af hoe het moet starten, bijvoorbeeld uit je README of package.json. Volgens de best practices vangt het fouten die tests en typecontroles missen.\n\n**Lastig te starten project?** Heeft je tool een database of een .env-bestand nodig, dan wordt dat raden minder betrouwbaar. Laat Claude dan /run-skill-generator draaien. Die legt het startrecept vast als skill in je project.\n\n**Elke keer vóór een commit:** /verify kan zelf vastleggen wat werkte, in .claude/skills/verify/SKILL.md. Staat zo'n vastgelegde verify-skill in je project als een sessie begint, dan vraagt Claude Code aan Claude om hem vlak voor elke commit te draaien, behalve bij wijzigingen in documentatie of tests.\n\n**En jij?** Vraag om bewijs: wat is er gestart en wat was te zien?",
+  "kernpunt": "Meldt Claude dat tests slagen, laat de tool dan ook echt draaien voordat je zegt dat hij werkt.",
+  "toepassing": "Open vandaag een kleine tool die je met Claude Code bouwde en typ /verify na de laatste wijziging. Lees wat Claude startte en wat hij zag.",
+  "bron": {
+    "titel": "Extend Claude with skills: Run and verify your app | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/skills"
+  }
+}

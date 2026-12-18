@@ -1,0 +1,43 @@
+{
+  "id": "20261218-cls-bannerslider-animeert-met-left",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "CLS verbeteren: animaties met top en left tegenover transform",
+  "matrix": ["5.2.7", "5.2.6"],
+  "cel": "ecom",
+  "titel": "CLS 0,28 door een bannerslider met een vaste hoogte",
+  "intro": "De homepage van een sportwinkel heeft bovenaan een bannerslider met een vaste hoogte. De afbeeldingen hebben width en height. Elke vijf seconden schuift de volgende actiebanner in beeld, ook als de bezoeker niets doet. De developer animeert dat met de CSS-eigenschap left. In de velddata scoort de homepage een CLS van 0,28.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je de developer als eerste aanpassen?",
+    "opties": [
+      "Laat de slider schuiven met transform: translate, want zo'n animatie raakt de rest niet en telt niet mee voor CLS.",
+      "Zet een min-height op de slider, want de CLS ontstaat doordat de banner tijdens het laden nog geen ruimte heeft.",
+      "Laad de banners met lazy loading, want dan komen ze later binnen en duwen ze de rest van de pagina niet omlaag.",
+      "Zet de slider op een eigen laag in de browser, want bewegingen op een eigen laag tellen niet mee voor CLS."
+    ],
+    "juist": 0
+  },
+  "kern": "Schuift iets met left of top, dan telt elke beweging als layout shift. Met transform blijft de opmaak van de pagina staan.",
+  "afleiders": [
+    "",
+    "**Min-height:** ruimte reserveren is de bekendste CLS-oplossing. Maar de slider heeft al een vaste hoogte en de afbeeldingen hebben afmetingen. De verschuivingen komen elke vijf seconden, niet alleen tijdens het laden.",
+    "**Lazy loading:** later laden lijkt rust te geven. Maar de banners zijn er al; het probleem is hoe ze bewegen. Lazy loading verandert niets aan de animatie met left.",
+    "**Eigen laag:** dat klinkt als de technische oplossing. Maar volgens web.dev veroorzaakt het veranderen van top en left ook layout shifts als het element op een eigen laag staat."
+  ],
+  "kort": "Vergelijk het met een kast die je echt verschuift of een foto van die kast die je over een scherm schuift. Verplaats je de kast, dan telt elke centimeter als verhuizing. Schuif je alleen de foto, dan staat de kast nog op zijn plek. Met left verandert de browser de echte plek van de banner, en dat telt als verschuiving. Met transform beweegt alleen het beeld.",
+  "begrippen": [
+    { "term": "CLS (Cumulative Layout Shift)", "uitleg": "een Core Web Vital die meet hoeveel onderdelen van een pagina onverwacht verspringen. 0,1 of lager is goed." },
+    { "term": "Layout shift", "uitleg": "een onderdeel van de pagina dat van plek verandert zonder dat de bezoeker dat zelf veroorzaakt." },
+    { "term": "transform", "uitleg": "een CSS-eigenschap waarmee je een element verschuift, vergroot of draait zonder de opmaak van de pagina opnieuw te laten berekenen." },
+    { "term": "Velddata", "uitleg": "metingen bij echte bezoekers in Chrome, in tegenstelling tot een test op één computer (labdata)." }
+  ],
+  "uitleg": "**Welke animaties tellen**\nVolgens web.dev veroorzaakt het veranderen van top en left layout shifts, ook als het element op een eigen laag staat. Eigenschappen als box-shadow en box-sizing laten de browser de opmaak opnieuw berekenen. Animaties met transform (translate, scale, rotate, skew) doen dat niet. Een animatie met translate kan andere elementen niet raken en telt daarom niet mee voor CLS.\n\n**De 500-millisecondenregel**\nVerschuivingen binnen 500 ms na een klik of toetsaanslag tellen niet mee: die verwacht de bezoeker. Een slider die vanzelf beweegt, valt daar niet onder. Verschuivingen tijdens scrollen of terwijl de muis boven iets hangt, tellen altijd mee.\n\n**Drempels**\nGoed is 0,1 of lager, bij minstens 75% van de bezoeken. Boven 0,25 is slecht.\n\n**In de praktijk**\nControleer ook andere bewegende onderdelen, zoals een tekstbalk die rolt of een melding die inschuift.",
+  "kernpunt": "Beweegt er iets vanzelf op een pagina, laat het dan met transform animeren en niet met top of left.",
+  "toepassing": "Open vandaag de homepage van één klant met een slider of rollende balk in Chrome DevTools, neem tien seconden op in het tabblad Performance zonder iets te doen, en kijk of er layout shifts verschijnen.",
+  "bron": {
+    "titel": "web.dev: Optimize Cumulative Layout Shift",
+    "url": "https://web.dev/articles/optimize-cls"
+  }
+}

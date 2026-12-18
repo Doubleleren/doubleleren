@@ -1,0 +1,48 @@
+{
+  "id": "20261218-core-update-januari-versheid",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Core update januari 2027 aangekondigd (16 december 2026): beoordeling van content, inclusief versheid",
+  "matrix": ["10.1.1", "2.1.5"],
+  "cel": "alle",
+  "titel": "Januari-update over versheid: welke pagina van je klant hangt ervan af?",
+  "intro": "Google kondigde op 16 december 2026 een core update aan voor januari 2027. Volgens het Search Status Dashboard gaat die over hoe Google content beoordeelt, 'including freshness'. Een klant met een site over smartphones heeft onder meer een uitleg over back-ups maken, een 'over ons'-pagina uit 2018, een uitleg wat 5G is en een review van een toestel dat vorige week uitkwam.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke pagina hangt volgens Googles uitleg over versheid het meest af van hoe recent de inhoud is?",
+    "opties": [
+      "De uitleg 'zo maak je een back-up', want die trekt de meeste bezoekers en weegt daardoor het zwaarst.",
+      "De review van het toestel van vorige week, want wie daarop zoekt, verwacht ervaringen van nu.",
+      "De pagina 'over ons' uit 2018, want Google kijkt bij versheid vooral naar de oudste datum op de site.",
+      "Alle vier evenveel, want versheid weegt volgens Google bij elke zoekopdracht even zwaar mee."
+    ],
+    "juist": 1,
+    "hint": "Denk vanuit de zoeker: bij welke vraag is een antwoord van vorig jaar ineens minder waard?"
+  },
+  "kern": "Versheid telt vooral bij zoekopdrachten waarbij mensen recente informatie verwachten, zoals over een product dat net uit is.",
+  "afleiders": [
+    "**Meeste bezoekers:** veel verkeer lijkt veel risico. Maar versheid gaat volgens Google over wat de zoeker verwacht, niet over hoe druk een pagina is. Een uitleg over back-ups blijft lang bruikbaar.",
+    "",
+    "**Oudste datum:** een oude pagina lijkt het minst 'vers'. Maar Google beschrijft versheid per zoekopdracht. Wie 'over ons' van een bedrijf zoekt, heeft geen nieuwe versie nodig.",
+    "**Alle evenveel:** het lijkt eerlijk om alles gelijk te behandelen. Maar Google schrijft dat zijn versheidssystemen werken voor zoekopdrachten waar verse content verwacht wordt, dus niet overal even zwaar."
+  ],
+  "kort": "Vraag je in de bibliotheek om een recept voor appeltaart, dan maakt het weinig uit of het boek uit 1995 komt. Vraag je naar de uitslag van gisteren, dan wil je de krant van vandaag. Google maakt per zoekopdracht dezelfde inschatting. Daarom raakt een nadruk op versheid niet elke pagina even hard.",
+  "begrippen": [
+    { "term": "Core update", "uitleg": "een brede aanpassing van de manier waarop Google alle zoekresultaten rangschikt, een paar keer per jaar." },
+    { "term": "Versheid (freshness)", "uitleg": "hoe recent de informatie op een pagina is. Google weegt dat zwaarder als zoekers iets nieuws verwachten." },
+    { "term": "Search Status Dashboard", "uitleg": "de pagina van Google waar updates en storingen van Google Search worden gemeld, met start- en einddatum." }
+  ],
+  "uitleg": "**Wat Google meldde**\nOp 16 december 2026 zette Google de January 2027 core update op het Search Status Dashboard. Doel: beter beoordelen van content, inclusief versheid, vooral bij langere en complexere zoekvragen. Hij geldt voor alle landen en talen. Een exacte datum in januari noemt Google niet.\n\n**Samenloop met december**\nDe core update van december liep op 16 december nog (gestart op 2 december, tot drie weken). Die ging volgens het dashboard ook over langere, complexere zoekvragen; versheid werd daarbij niet genoemd.\n\n**Wat Google al over versheid schrijft**\nIn de gids over rankingsystemen beschrijft Google 'query deserves freshness'-systemen. Voorbeeld: wie zoekt naar een film die net uit is, wil recente recensies, geen artikelen van tijdens de opnames.\n\n**Wat je doet**\nDe pagina over core updates raadt aan om pas te meten na een volle week ná de uitrol, en geen snelle 'quick fixes' te doen.",
+  "kernpunt": "Kijk bij een update over versheid eerst naar pagina's voor zoekvragen waar mensen iets nieuws verwachten, niet naar de oudste pagina's.",
+  "toepassing": "Zet vandaag bij één klant de vijf belangrijkste pagina's over iets dat snel verandert (nieuw model, prijs, regels) op een lijst, met de datum van hun laatste inhoudelijke wijziging.",
+  "bron": {
+    "titel": "Google Search Status Dashboard: January 2027 core update",
+    "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+  },
+  "video": {
+    "titel": "The Google Update That's Changing SEO (and No One Noticed)",
+    "kanaal": "Ahrefs",
+    "url": "https://www.youtube.com/watch?v=6NFei1FbytM"
+  }
+}

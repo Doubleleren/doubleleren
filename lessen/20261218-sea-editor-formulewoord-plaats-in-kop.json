@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-editor-formulewoord-plaats-in-kop",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads Editor: Replace text met formulewoorden voor bulkwijzigingen",
+  "matrix": ["sea:4.3.1"],
+  "cel": "leadgen",
+  "titel": "Dertig vestigingen, één kop: de plaatsnaam erin met Editor",
+  "intro": "Een loodgietersbedrijf heeft een campagne met 30 advertentiegroepen, één per plaats. Elke groep heet precies zoals de plaats: 'Amersfoort', 'Zeist', enzovoort. In alle advertenties staat de kop 'Loodgieter bij jou in de buurt'. Dezelfde woorden staan ook in een beschrijving. Je wilt alleen de kop veranderen in 'Loodgieter in' plus de plaats, in één keer in Google Ads Editor.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe doe je dat met Replace text?",
+    "opties": [
+      "Je vervangt 'bij jou in de buurt' door 'in [Ad group]', want Editor herkent de kolomnaam zoals die boven de dataweergave staat.",
+      "Je vervangt 'bij jou in de buurt' door 'in [adgroup]' met Match case aan, want die optie beperkt de wijziging tot het kopveld.",
+      "Je zet eerst '[adgroup]' in alle koppen en vervangt dat daarna door de plaats, want Editor vindt formulewoorden als gewone tekst.",
+      "Je vervangt 'bij jou in de buurt' door 'in [adgroup]' en kiest alleen de kop in de keuzelijst, want anders wijzigt de beschrijving mee."
+    ],
+    "juist": 3
+  },
+  "kern": "Het formulewoord [adgroup] zet de naam van de advertentiegroep in de tekst. Kies daarbij alleen de kolom van de kop, anders verandert dezelfde tekst ook in de beschrijving.",
+  "afleiders": [
+    "**[Ad group] met spatie:** hoofdletters maken bij formulewoorden niet uit, spaties wel. Volgens Google werkt [adgroup] of [ADGROUP], maar [Ad group] niet.",
+    "**Match case:** volgens Google beperk je de wijziging tot één kolom door die kolom in de keuzelijst van Replace text te kiezen. Anders kan ook de beschrijving meeveranderen.",
+    "**Eerst [adgroup] erin zetten:** volgens Google vindt Replace text een formulewoord dat letterlijk in een veld staat juist niet. De tweede stap verandert dus niets.",
+    ""
+  ],
+  "kort": "Denk aan een mailmerge voor een kerstkaart: in de tekst zet je een vakje 'voornaam', en elke kaart krijgt vanzelf de juiste naam. [adgroup] is zo'n vakje: elke advertentie krijgt de naam van zijn eigen groep. Maar je moet wel zeggen op welke regel van de kaart het vakje hoort. Anders komt de naam ook op plekken waar je hem niet wilde.",
+  "begrippen": [
+    { "term": "Google Ads Editor", "uitleg": "een gratis programma van Google waarmee je een account downloadt, offline veel wijzigingen tegelijk maakt en die daarna in één keer online zet." },
+    { "term": "Replace text", "uitleg": "een functie in Editor die tekst zoekt en vervangt in de items die je hebt geselecteerd." },
+    { "term": "Formulewoord", "uitleg": "een woord tussen vierkante haken, zoals [adgroup] of [campaign], dat Editor vervangt door de naam van de advertentiegroep of campagne." }
+  ],
+  "uitleg": "**Formulewoorden** (volgens de Editor-hulppagina): [account], [campaign], [adgroup], [keyword], [headline], [description1], [description2], [displayUrl], [finalURL] en [field] (de oorspronkelijke tekst van het veld dat je wijzigt). Ze staan tussen vierkante haken. Hoofdletters maken niet uit, spaties wel.\n\n**Valkuilen:**\n- Replace text zoekt in alle velden van je selectie. Wil je één veld wijzigen, kies dat veld dan in de keuzelijst.\n- Een formulewoord dat letterlijk in een veld staat, vindt Replace text niet. Zoek zulke resten met het gewone zoekvak boven de dataweergave.\n- Met 'Make changes in duplicate items' kun je de wijziging in kopieën laten maken, zodat de originelen blijven staan.\n\n**Expertgebruik:** [field] maakt toevoegen aan bestaande tekst mogelijk, bijvoorbeeld 'Spoed: [field]'. Wil je alleen iets voor of achter de tekst zetten, dan is er ook de functie Append text.\n\nIn de praktijk: een lange plaatsnaam kan een kop te lang maken. Loop na het vervangen de meldingen in Editor na voordat je post.",
+  "kernpunt": "Gebruik formulewoorden zonder spaties en kies altijd het veld dat je wilt wijzigen, niet de hele advertentie.",
+  "toepassing": "Open vandaag in Editor één leadgencampagne met advertentiegroepen per plaats of dienst, en kijk of de namen van de groepen netjes genoeg zijn om via [adgroup] in een kop te zetten.",
+  "bron": {
+    "titel": "Use formula words in the Replace Text tool - Google Ads Editor Help",
+    "url": "https://support.google.com/google-ads/editor/answer/94246?hl=en"
+  }
+}

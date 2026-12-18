@@ -1,0 +1,42 @@
+{
+  "id": "20261218-niet-meer-vragen-alleen-voor-jou",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Permissies: een toestemming voor jezelf of voor iedereen in de repo",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:3.2.4"],
+  "cel": "ecom",
+  "titel": "Jij krijgt de vraag nooit meer, je collega bij elke feedcheck",
+  "intro": "In de repo met de feedcheck van een webshop draait Claude Code vaak python check_feed.py. Weken geleden koos jij bij die vraag 'Yes, and don't ask again'. Een collega werkt sinds deze week in dezelfde repo, in Manual mode. Hij krijgt bij elke run de vraag of het mag. Jullie willen dat dit ene commando voor iedereen in de repo zonder vragen draait.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je collega ook 'Yes, and don't ask again' laten kiezen, want dan geldt de toestemming voor de hele repo.",
+      "De regel in je eigen ~/.claude/settings.json zetten, zodat hij geldt voor iedereen die in de repo werkt.",
+      "In CLAUDE.md zetten dat dit commando altijd zonder vragen mag, zodat Claude er niet meer om vraagt.",
+      "De regel in .claude/settings.json van de repo zetten en committen, zodat iedereen in de repo hem krijgt."
+    ],
+    "juist": 3
+  },
+  "kern": "'Don't ask again' bewaart Claude Code in een bestand dat alleen voor jou geldt. Een regel voor het hele team zet je in .claude/settings.json van de repo, en die commit je.",
+  "afleiders": [
+    "**Collega ook laten kiezen:** dan stopt de vraag bij hem, dat klopt. Maar ook zijn keuze komt in een bestand dat alleen voor hem geldt. Elke nieuwe collega krijgt de vraag dan weer.",
+    "**Je eigen ~/.claude/settings.json:** een vaste regel voelt sterker dan een klik. Maar dit bestand is alleen van jou, op jouw laptop. Je collega merkt er niets van.",
+    "**In CLAUDE.md:** dat leest Claude wel. Maar of iets zonder vragen mag, beslist Claude Code met zijn instellingen. Een zin in CLAUDE.md verandert dat niet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een sleutel van kantoor. Krijg jij er een, dan kun jij voortaan zonder aanbellen naar binnen. Je nieuwe collega moet nog steeds aanbellen. Wil je dat iedereen van het team binnenkomt, dan regel je dat bij de deur zelf. Je eigen instellingen zijn jouw sleutel, de instellingen in de repo zijn de deur.",
+  "begrippen": [
+    { "term": "Allow-regel", "uitleg": "een regel in de instellingen die een actie vooraf goedkeurt, zodat Claude Code er niet om vraagt." },
+    { "term": ".claude/settings.json", "uitleg": "het instellingenbestand van de repo. Commit je het, dan geldt het voor iedereen die in die repo werkt." },
+    { "term": "Manual mode", "uitleg": "een stand waarin Claude Code bij elke aanpassing en elk commando dat niet alleen leest, eerst om akkoord vraagt." }
+  ],
+  "uitleg": "**Wie een regel krijgt, hangt af van waar hij staat** (volgens de best practices):\n- .claude/settings.local.json en ~/.claude/settings.json zijn alleen van jou. Kies je 'Yes, and don't ask again' bij een commando, dan bewaart Claude Code die regel in het lokale bestand.\n- .claude/settings.json hoort bij de repo. Commit je hem, dan geldt hij voor iedereen die erin werkt. Deny-regels gelden meteen. Allow-regels pas als iemand de vertrouwensvraag voor die map heeft geaccepteerd.\n- Beheerde instellingen komen van de organisatie. Die kun je met je eigen bestanden niet overschrijven.\n\n**Zo ziet het eruit:** onder permissions en dan allow zet je bijvoorbeeld \"Bash(python check_feed.py)\".\n\n**Houd het klein:** keur in de praktijk alleen dit ene commando goed, niet alle Python-commando's. De pagina raadt aan de afgedwongen regels beperkt te houden: iemand moet ze allemaal bijhouden.",
+  "kernpunt": "Moet een toestemming voor het hele team gelden, zet hem dan in .claude/settings.json van de repo en niet in je eigen instellingen.",
+  "toepassing": "Open vandaag .claude/settings.local.json in een repo waar je vaak werkt. Kijk welke toestemmingen daar staan en kies er één die je collega's ook nodig hebben.",
+  "bron": {
+    "titel": "Best practices for Claude Code: Choose who a rule applies to | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

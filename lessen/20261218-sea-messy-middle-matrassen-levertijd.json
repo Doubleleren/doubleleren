@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-messy-middle-matrassen-levertijd",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Het Messy Middle-model toepassen op campagnes en de klantreis",
+  "matrix": ["sea:6.4.1"],
+  "cel": "ecom",
+  "titel": "Alleen adverteren 'waar gekocht wordt': klopt dat voor matrassen?",
+  "intro": "Een webshop in matrassen wil het budget alleen nog op merkzoekwoorden en Shopping op productnamen zetten, 'want daar wordt gekocht'. Uit klantonderzoek blijkt dat kopers wekenlang reviews lezen, vergelijkingssites bezoeken en tussen een paar matrassen heen en weer gaan. De webshop levert in drie weken, de grootste concurrent de volgende dag.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies past bij het Messy Middle-model van Google?",
+    "opties": [
+      "Alleen adverteren op het moment van aankoop, want volgens het model gaan kopers in één rechte lijn van de eerste aanleiding naar de aankoop.",
+      "Eerst een maand alleen op bekendheid inzetten en daarna op verkoop, want kopers verkennen en vergelijken volgens het model één keer na elkaar.",
+      "Zichtbaar blijven terwijl kopers vergelijken en de levertijd korter maken, want volgens het model verzwakt het aanbod naarmate je langer wacht.",
+      "Branding en performance strikt in aparte teams houden, want volgens het model werken die twee het best als ze elkaar niet beïnvloeden."
+    ],
+    "juist": 2
+  },
+  "kern": "Kopers draaien rondjes tussen verkennen en vergelijken. Wie daar zichtbaar is en snel levert, wint ze; drie weken wachten maakt het aanbod zwakker.",
+  "afleiders": [
+    "**Eén rechte lijn:** het model zegt juist dat er tussen aanleiding en aankoop een rommelig middenstuk zit. Daar worden kopers gewonnen en verloren.",
+    "**Eerst bekendheid, dan verkoop:** volgens het model lopen kopers steeds opnieuw door verkennen en vergelijken, in een lus. Het zijn geen twee vaste fases na elkaar.",
+    "",
+    "**Aparte teams:** Google raadt juist het omgekeerde aan: teams die samenwerken, zodat er geen gaten vallen tussen branding en performance."
+  ],
+  "kort": "Denk aan iemand die een nieuwe bank zoekt. Hij kijkt in drie winkels, leest reviews, twijfelt, en gaat weer terug. Wie in die weken steeds even in beeld is, blijft in zijn hoofd. En als de ene winkel morgen bezorgt en de andere over drie weken, weet je wel wat hij kiest. Wie pas aan de kassa verschijnt, is te laat.",
+  "begrippen": [
+    { "term": "Messy Middle", "uitleg": "een model van Google over het rommelige stuk tussen de eerste aanleiding om iets te kopen en de aankoop zelf." },
+    { "term": "Verkennen en evalueren", "uitleg": "de twee denkstanden uit het model: opties verzamelen (de keuze wordt breder) en opties wegstrepen (de keuze wordt smaller)." },
+    { "term": "Power of now", "uitleg": "een van de zes denkpatronen uit het model: hoe langer je op een product moet wachten, hoe minder aantrekkelijk het wordt." }
+  ],
+  "uitleg": "**Het model** (Google, juli 2020): tussen de aanleiding en de aankoop zit een rommelig middenstuk. Mensen lopen daar steeds rond tussen **verkennen** (opties verzamelen) en **evalueren** (opties wegstrepen), tot ze kopen.\n\n**Zes denkpatronen** die de keuze beïnvloeden: korte productspecificaties (category heuristics), nu kunnen krijgen (power of now), reviews en aanbevelingen (social proof), schaarste, een deskundige of betrouwbare bron (authority), en iets gratis erbij (power of free).\n\n**Wat Google aanraadt:**\n- Zorg dat je merk aanwezig is terwijl mensen verkennen.\n- Gebruik de denkpatronen zorgvuldig en verantwoord om je aanbod sterker te maken.\n- Maak de tijd tussen aanleiding en aankoop korter.\n- Laat teams samenwerken, zodat er geen gaten vallen tussen branding en performance.\n\n**Vertaling naar campagnes (eigen advies):** zichtbaar blijven met generieke zoekwoorden en Demand Gen tijdens het vergelijken, reviews en levertijd in advertenties, en de klant adviseren over een snellere leveroptie.",
+  "kernpunt": "Adverteer niet alleen bij de kassa: wees zichtbaar in het vergelijken en maak het aanbod sterk waar kopers op letten.",
+  "toepassing": "Kijk vandaag bij één webshopklant welk deel van het budget naar merk- en productnaamzoekwoorden gaat, en noteer of er iets loopt voor mensen die nog vergelijken.",
+  "bron": {
+    "titel": "How people decide what to buy lies in the 'messy middle' of the purchase journey - Think with Google",
+    "url": "https://business.google.com/us/think/consumer-insights/navigating-purchase-behavior-and-decision-making/"
+  }
+}

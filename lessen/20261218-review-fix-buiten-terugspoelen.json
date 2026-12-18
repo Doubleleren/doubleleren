@@ -1,0 +1,42 @@
+{
+  "id": "20261218-review-fix-buiten-terugspoelen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Terugspoelen na /code-review --fix: wat komt terug en wat niet",
+  "matrix": ["coderen-met-ai:3.2.3", "coderen-met-ai:3.3.2"],
+  "cel": "ecom",
+  "titel": "De review loste alles op, en nu klopt de feed niet meer",
+  "intro": "Sinds je commit van vanochtend paste Claude Code alleen feed.py van een webshop aan. Dan typ je in de terminal /code-review --fix. Daarna zijn ook prijzen.py en export.py gewijzigd, en staan er prijzen zonder btw in de feed. Je spoelt met /rewind terug naar vóór de review. feed.py is terug, de andere twee bestanden niet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe krijg je prijzen.py en export.py terug zoals ze vóór de review waren?",
+    "opties": [
+      "Nog een keer /rewind kiezen met 'Restore code', want de eerste keer zette hij alleen het gesprek terug.",
+      "Met git de wijzigingen in die twee bestanden terugdraaien, want de review werkte buiten je checkpoints.",
+      "/code-review opnieuw draaien zonder --fix, zodat de review zijn eigen wijzigingen weer ongedaan maakt.",
+      "/clear typen, want een leeg gesprek haalt ook de aanpassingen weg die tijdens dat gesprek zijn gedaan."
+    ],
+    "juist": 1
+  },
+  "kern": "Een review die op de achtergrond draait, past bestanden aan buiten de checkpoints van je sessie. Terugspoelen herstelt die niet. Git wel, omdat je laatste commit van vóór de review is.",
+  "afleiders": [
+    "**Nog een keer terugspoelen:** feed.py kwam wel terug, dus het lijkt een kwestie van opnieuw proberen. Maar terugspoelen herstelt alleen bestanden die Claude in jullie gesprek aanpaste. De review deed dat apart.",
+    "",
+    "**Opnieuw reviewen:** een review die zijn werk terugdraait klinkt logisch. Maar zonder --fix maakt de review alleen een verslag. Hij verandert niets, dus ook niets terug.",
+    "**/clear:** dat maakt het gesprek leeg. Je bestanden blijven precies zoals ze zijn, met de wijzigingen van de review erin."
+  ],
+  "kort": "Vergelijk het met de 'ongedaan maken'-knop in je tekstverwerker. Die onthoudt alleen wat jij in dat venster typte. Paste een collega tegelijk een ander bestand aan, dan maakt jouw knop dat niet ongedaan. Daarvoor pak je de opgeslagen versie van vanochtend. Terugspoelen is die knop, git is de opgeslagen versie.",
+  "begrippen": [
+    { "term": "Checkpoint", "uitleg": "een herstelpunt dat Claude Code bij elke opdracht maakt van de bestanden die Claude in je gesprek aanpast. /rewind gebruikt die punten." },
+    { "term": "--fix", "uitleg": "een toevoeging aan /code-review: Claude past de gevonden punten daarna ook meteen toe in je bestanden." },
+    { "term": "Commit", "uitleg": "een vastgelegd moment in git waar je later altijd naar terug kunt." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** in de terminal draait /code-review als subagent op de achtergrond, met een eigen contextvenster. Met --fix past die de bevindingen daarna toe, buiten de checkpoints van je sessie. Na zo'n review herstelt /rewind alleen de bestanden die Claude al in je gesprek had aangepast. De andere wijzigingen van de review blijven staan: die draai je terug met git.\n\n**Uitzondering:** draait de review op de voorgrond, dan past hij je bestanden aan tijdens je eigen beurt. Dan zet /rewind ze wel gewoon terug.\n\n**In de praktijk:**\n- commit wat goed is vlak vóór je /code-review --fix draait;\n- bekijk na de review de diff per bestand voordat je verdergaat;\n- of draai eerst /code-review zonder --fix en kies zelf welke punten Claude oplost.",
+  "kernpunt": "Laat je een review zelf repareren, commit dan eerst. Terugspoelen dekt alleen wat Claude in je eigen gesprek veranderde.",
+  "toepassing": "Kijk vandaag in een project waar je met Claude Code werkt of er wijzigingen zijn die nog niet gecommit zijn. Commit wat goed is, zodat je vóór een volgende review een veilig punt hebt.",
+  "bron": {
+    "titel": "Review locally with /code-review | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/code-review-local"
+  }
+}
