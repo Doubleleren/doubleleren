@@ -1,0 +1,43 @@
+{
+  "id": "20261217-sea-target-frequency-weekcijfer",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "KPI's voor brandingcampagnes: bereik en frequentie goed aflezen",
+  "matrix": ["sea:6.3.1"],
+  "cel": "ecom",
+  "titel": "'Ze zien onze advertentie 6,8 keer, veel te vaak!' Klopt dat?",
+  "intro": "Een sieradenwebshop draait in december een YouTube-campagne voor bereik, met het subtype Target frequency. Het doel: dezelfde mensen ongeveer twee keer per week bereiken. De klant opent het overzicht van de hele maand en ziet bij 'Avg. impr. freq. / user' het getal 6,8. 'Dat is veel te vaak!', mailt hij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Met welk cijfer beoordeel je of het frequentiedoel gehaald is?",
+    "opties": [
+      "Met Avg. impr. freq. per user (7 days), want dat laat per dag zien hoe vaak iemand de advertentie in de week ervoor zag.",
+      "Met Unique users over de hele maand, want hoe meer verschillende mensen, hoe beter de campagne het frequentiedoel haalt.",
+      "Met de CTR van de campagne, want een lage CTR betekent dat mensen de advertentie te vaak zien en erop uitgekeken raken.",
+      "Met Avg. impr. freq. / user over de hele maand, want dat is het gemiddelde dat Google voor het frequentiedoel gebruikt."
+    ],
+    "juist": 0
+  },
+  "kern": "Volgens Google is Avg. impr. freq. per user (7 days) de nauwkeurigste maatstaf voor een Target frequency-campagne. Het maandcijfer telt ruim vier weken bij elkaar op.",
+  "afleiders": [
+    "",
+    "**Unique users:** dat is bereik, het aantal verschillende mensen. Het zegt niets over hoe vaak elk van hen de advertentie zag.",
+    "**CTR:** die meet hoe vaak mensen klikken, niet hoe vaak ze de advertentie zagen. Een frequentiedoel lees je er niet uit af.",
+    "**Maandgemiddelde:** dat laat zien hoe vaak dezelfde persoon de advertentie zag over de hele gekozen periode. Volgens Google meet je Target frequency het best met de 7-dagenversie."
+  ],
+  "kort": "Stel dat je twee keer per week gaat sporten. Na een maand heb je acht keer gesport. Dat is niet te veel, want je doel geldt per week. Frequentie werkt net zo: een doel per week meet je met een weekcijfer, niet met een totaal over de hele maand.",
+  "begrippen": [
+    { "term": "Frequentie", "uitleg": "hoe vaak dezelfde persoon je advertentie gemiddeld te zien krijgt." },
+    { "term": "Target frequency", "uitleg": "een subtype van YouTube-campagnes voor bereik, waarbij je kiest hoe vaak je dezelfde mensen wilt bereiken." },
+    { "term": "Unique users", "uitleg": "het aantal verschillende mensen dat je advertentie zag." },
+    { "term": "CTR", "uitleg": "click-through rate: het percentage vertoningen waarop iemand klikt." }
+  ],
+  "uitleg": "Volgens de hulppagina over Avg. impr. freq. per user (7 of 30 dagen):\n- Het cijfer is het aantal vertoningen in de 7 (of 30) dagen ervoor, gedeeld door het aantal unieke gebruikers in diezelfde periode.\n- Voorbeeld van Google: 1.000 vertoningen bij 200 unieke gebruikers is een frequentie van 5.\n- Je krijgt een waarde per dag. Zo zie je hoe de frequentie per week of maand verandert.\n- **Avg. impr. freq. / user** zonder venster laat zien hoe vaak dezelfde gebruiker de advertentie zag over de periode die je kiest.\n- Voor Target frequency is de 7-dagenversie volgens Google de nauwkeurigste maatstaf.\n\nVolgens de pagina over doelen van videocampagnes draait Target frequency met Target CPM, met bumpers en in-stream-advertenties.\n\nVoor deze klant: ruim vier weken met 6,8 vertoningen per persoon is niet vreemd bij een doel van twee per week. Laat hem de 7-dagenwaarde per dag zien.",
+  "kernpunt": "Meet een frequentiedoel per week met het 7-dagencijfer, niet met het gemiddelde over de hele periode.",
+  "toepassing": "Zet vandaag in één YouTube-campagne voor bereik de kolom Avg. impr. freq. per user (7 days) aan, en vergelijk die met het frequentiedoel van de klant.",
+  "bron": {
+    "titel": "About avg. impr. freq. per user (seven or 30 days) - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9507337?hl=en"
+  }
+}

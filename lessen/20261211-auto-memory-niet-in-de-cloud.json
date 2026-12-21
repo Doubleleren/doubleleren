@@ -1,0 +1,42 @@
+{
+  "id": "20261211-auto-memory-niet-in-de-cloud",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat in CLAUDE.md hoort: auto memory blijft op je eigen computer",
+  "matrix": ["coderen-met-ai:4.1.2"],
+  "cel": "ecom",
+  "titel": "Op je laptop klopt de btw in de feed, in de websessie niet",
+  "intro": "Op je laptop werk je al weken met Claude Code aan het feedscript van een webshop. Ooit corrigeerde je Claude: 'Prijzen in de feed altijd inclusief btw.' Sindsdien gaat dat goed. Vandaag start je een sessie op claude.ai/code, op dezelfde repository. Daar zet Claude de prijzen ineens zonder btw in de feed.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat deze afspraak overal geldt, ook voor je collega's?",
+    "opties": [
+      "In de websessie zeggen dat Claude het moet onthouden, want dat geheugen deelt Claude daarna ook met je laptop.",
+      "De afspraak in CLAUDE.local.md zetten, want dat bestand leest Claude Code in elke omgeving en bij elke collega.",
+      "Op je laptop en op het web hetzelfde model kiezen, want het geheugen hoort bij het model dat je gebruikt.",
+      "De afspraak in de CLAUDE.md van de repository zetten en committen, want dat bestand gaat met de repo mee."
+    ],
+    "juist": 3
+  },
+  "kern": "Auto memory staat alleen op de computer waar het geschreven is. CLAUDE.md zit in de repository, dus elke sessie en elke collega leest hem.",
+  "afleiders": [
+    "**Opnieuw laten onthouden:** dan staat het hooguit in die ene omgeving. Want auto memory wordt niet gedeeld tussen computers of cloudomgevingen, en je collega's zien het ook niet.",
+    "**CLAUDE.local.md:** dat bestand is juist voor jezelf. Het hoort in .gitignore, dus het komt niet in de repository, niet bij collega's en niet in de cloud.",
+    "**Hetzelfde model:** het geheugen hoort niet bij een model, maar bij de projectmap op je eigen computer. Welk model je kiest, maakt daarvoor niet uit.",
+    ""
+  ],
+  "kort": "Vergelijk het met een geeltje op je eigen beeldscherm. Aan je eigen bureau werkt het prima. Maar op een flexplek of bij een collega hangt het er niet. Wat iedereen moet weten, zet je in het gedeelde teamdocument. Auto memory is het geeltje, CLAUDE.md is het teamdocument.",
+  "begrippen": [
+    { "term": "Auto memory", "uitleg": "notities die Claude zelf bijhoudt over je correcties en voorkeuren. Ze staan op je eigen computer." },
+    { "term": "CLAUDE.md", "uitleg": "een bestand in je project met afspraken die je zelf schrijft. Claude Code leest het aan het begin van elke sessie." },
+    { "term": "CLAUDE.local.md", "uitleg": "een bestand voor je eigen voorkeuren in één project. Het gaat niet mee naar de repository." }
+  ],
+  "uitleg": "**Twee soorten geheugen** (volgens de pagina over geheugen van Claude Code):\n- **CLAUDE.md** schrijf je zelf. Een CLAUDE.md in de projectmap deel je met je team via de repository.\n- **Auto memory** schrijft Claude zelf, op basis van je correcties en voorkeuren. Het staat in een map onder ~/.claude/projects op je eigen computer.\n\n**Machinegebonden:** auto memory wordt niet gedeeld tussen computers of cloudomgevingen. Een websessie of een collega ziet het dus niet.\n\n**Wat waar hoort:**\n- afspraken die voor het hele project gelden: CLAUDE.md, gecommit;\n- je eigen voorkeuren in één project: CLAUDE.local.md, in .gitignore;\n- wat Claude onderweg leert: auto memory. Lees het af en toe na met /memory.\n\n**Tip:** staat een belangrijke afspraak alleen in auto memory, vraag Claude dan: 'Zet dit in CLAUDE.md.'",
+  "kernpunt": "Moet een afspraak gelden in elke omgeving en voor elke collega, zet hem dan in CLAUDE.md, niet alleen in het geheugen.",
+  "toepassing": "Vraag vandaag in een gedeeld project aan Claude: 'Welke afspraken staan alleen in je auto memory en niet in CLAUDE.md?' Zet wat voor iedereen geldt in CLAUDE.md.",
+  "bron": {
+    "titel": "How Claude remembers your project | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/memory"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261210-review-23-punten-alleen-wat-telt",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een review richting geven: tegen de eisen, zonder stijlpunten",
+  "matrix": ["coderen-met-ai:3.3.2", "coderen-met-ai:6.1.3"],
+  "cel": "leadgen",
+  "titel": "De review gaf 23 punten. Welke laat je oplossen?",
+  "intro": "Claude Code bouwde een script dat de aanvragen uit het contactformulier van een advocatenkantoor per rechtsgebied telt. De eisen staan in SPEC.md. Je laat een frisse sessie het werk reviewen met de opdracht 'Zoek alle problemen.' Je krijgt 23 punten terug. De meeste gaan over namen van variabelen en de opbouw van functies. Je weet niet welke ertoe doen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je nu?",
+    "opties": [
+      "Alle 23 punten laten verwerken, want een reviewer met frisse blik ziet wat de bouwer over het hoofd zag.",
+      "Opnieuw laten reviewen tegen SPEC.md op fouten in de uitkomst, want een reviewer vindt altijd wel iets.",
+      "De review laten doen door de sessie die het bouwde, want die kent de keuzes en schrapt overbodige punten.",
+      "Alleen de eerste tien punten laten verwerken, want een review zet de belangrijkste bevindingen bovenaan."
+    ],
+    "juist": 1
+  },
+  "kern": "Een reviewer die moet zoeken, vindt altijd iets. Geef hem een maatstaf: de eisen uit SPEC.md, en alleen fouten die de uitkomst raken.",
+  "afleiders": [
+    "**Alles verwerken:** frisse ogen zijn waardevol. Maar wie elk stijlpunt oplost, krijgt extra lagen en tests voor gevallen die nooit voorkomen. Het script wordt er niet beter van.",
+    "",
+    "**De bouwende sessie laten reviewen:** die kent de keuzes wel. Maar hij zag ook zijn eigen redenering ontstaan en mist daardoor juist de fouten erin.",
+    "**De eerste tien:** een review sorteert niet vanzelf op belang. Een echte telfout kan net zo goed op plek 17 staan."
+  ],
+  "kort": "Vergelijk het met een APK-keuring. Vraag je de monteur om alles wat beter kan, dan krijg je een lijst met krasjes en vieze matten. Vraag je of de auto veilig is en aan de eisen voldoet, dan hoor je wat echt moet. Dezelfde monteur, een andere vraag.",
+  "begrippen": [
+    { "term": "SPEC.md", "uitleg": "een tekstbestand met de eisen: wat het script moet doen, en welke lastige gevallen het goed moet afhandelen." },
+    { "term": "Review", "uitleg": "een controle van het werk, hier door een Claude-sessie die het niet zelf heeft gebouwd." },
+    { "term": "Frisse sessie", "uitleg": "een nieuw gesprek dat de eerdere redenering niet heeft gezien en het werk dus onbevangen bekijkt." }
+  ],
+  "uitleg": "De documentatie van Claude Code waarschuwt: een reviewer die problemen moet vinden, vindt altijd iets. Los je elke bevinding op, dan krijg je extra abstractielagen en tests voor gevallen die niet kunnen voorkomen.\n\n**Zo geef je de review richting:**\n- laat het werk vergelijken met SPEC.md: is elke eis gebouwd, en hebben de genoemde randgevallen een test?\n- vraag alleen om fouten die de juistheid raken;\n- zet er letterlijk 'skip style' of 'sla stijl over' bij.\n\nEen voorbeeld: 'Laat een subagent de teller vergelijken met SPEC.md. Controleer elke eis en de randgevallen. Meld alleen wat de telling fout maakt, sla stijl over.'\n\n**Frisse context blijft belangrijk.** In de terminal doet /code-review dat voor je: die bekijkt de wijzigingen in een subagent die jullie gesprek niet heeft gezien. Daarna beslis jij welke punten je laat oplossen.",
+  "kernpunt": "Vraag een reviewer niet om alle problemen, maar om wat afwijkt van de eisen. Stijl laat je erbuiten.",
+  "toepassing": "Pak vandaag een script dat je met Claude Code bouwde. Laat een subagent het vergelijken met je opdracht of SPEC.md, met de zin 'meld alleen fouten in de uitkomst, sla stijl over'. Tel hoeveel punten er overblijven.",
+  "bron": {
+    "titel": "Best practices for Claude Code: Review against your spec | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

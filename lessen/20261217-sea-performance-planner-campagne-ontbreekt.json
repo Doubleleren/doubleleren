@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-performance-planner-campagne-ontbreekt",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Een mediaplan en forecast maken met Performance Planner: welke campagnes doen mee",
+  "matrix": ["sea:7.3.2"],
+  "cel": "ecom",
+  "titel": "Prognose voor januari: waarom ontbreekt Performance Max?",
+  "intro": "Een webshop in kinderkleding wil vóór januari een mediaplan met een prognose per campagne. Je opent Performance Planner. De Shopping-campagne en twee zoekcampagnes staan erin, maar de Performance Max-campagne ontbreekt. Die draait al acht maanden, haalt elke week aankopen en kreeg vorige maand drie nieuwe assetgroepen. Vier dagen geleden ging hij van Maximize conversion value naar doel-ROAS.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke verklaring klopt?",
+    "opties": [
+      "Performance Planner werkt alleen met zoek- en Shopping-campagnes, dus voor Performance Max maak je zelf een prognose.",
+      "De biedstrategie is in de afgelopen 7 dagen gewijzigd, dus de campagne doet pas weer mee als die wijziging een week oud is.",
+      "De campagne kreeg vorige maand nieuwe assetgroepen, dus Performance Planner wacht tot de structuur een maand ongewijzigd is.",
+      "Performance Planner rekent met een jaar historie per biedstrategie, dus met doel-ROAS duurt het nog maanden voor hij meedoet."
+    ],
+    "juist": 1
+  },
+  "kern": "Search-, Shopping- en Performance Max-campagnes doen pas mee in Performance Planner als hun biedstrategie de afgelopen 7 dagen niet is gewijzigd.",
+  "afleiders": [
+    "**Alleen zoeken en Shopping:** Performance Max wordt wel ondersteund, net als Demand Gen en app-campagnes.",
+    "",
+    "**Nieuwe assetgroepen:** dat staat niet in de voorwaarden van Google. Die gaan over de biedstrategie, klikken, vertoningen, conversies en uitgaven.",
+    "**Een jaar historie:** de prognoses zijn gebaseerd op de laatste 7 tot 10 dagen, aangepast voor het seizoen. Een jaar per biedstrategie is niet nodig."
+  ],
+  "kort": "Denk aan een weerman die vooral naar de afgelopen week kijkt. Ben je net verhuisd, dan zegt het weer van je oude woonplaats weinig over je nieuwe. Hij wacht dus tot er een week gegevens van de nieuwe plek is. Performance Planner wil op dezelfde manier eerst een week met de nieuwe biedstrategie zien.",
+  "begrippen": [
+    { "term": "Performance Planner", "uitleg": "een tool in Google Ads die voorspelt wat een ander budget of doel per campagne oplevert." },
+    { "term": "Prognose", "uitleg": "een voorspelling van resultaten, zoals klikken, conversies en kosten, bij een bepaald budget." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij je opgeeft hoeveel omzet je per euro advertentiekosten wilt terugzien." }
+  ],
+  "uitleg": "Volgens de hulppagina 'About Performance Planner':\n- Prognoses worden **dagelijks** ververst en zijn gebaseerd op de **laatste 7 tot 10 dagen**, aangepast voor het seizoen.\n- In een onrustige markt raadt Google aan **per week** te plannen in plaats van per maand of kwartaal.\n\nVoorwaarden voor Search, Shopping en Performance Max:\n- geen wijziging van biedstrategie in de afgelopen 7 dagen;\n- minstens 3 klikken en 10 vertoningen;\n- minstens 1 conversie of conversiewaarde;\n- uitgaven in de afgelopen 17 dagen.\n\nVerder doen campagnes in een experiment niet mee. Conversieacties onder een doel moeten op primair staan. Performance Planner kan voor een campagne ook een budget van 0 voorstellen. Dat komt neer op pauzeren, dus bespreek dat altijd met de klant.\n\nIn de praktijk: plan een wissel van biedstrategie niet vlak voordat je de prognose voor een mediaplan maakt.",
+  "kernpunt": "Maak je een prognose, controleer dan eerst of een campagne de afgelopen week van biedstrategie wisselde.",
+  "toepassing": "Open vandaag bij één webshopklant Performance Planner en kijk welke campagnes ontbreken. Zoek per ontbrekende campagne op aan welke voorwaarde hij niet voldoet.",
+  "bron": {
+    "titel": "About Performance Planner - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9230124?hl=en"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261214-hoststatus-probleem-niet-recent",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawlstatistieken: de hoststatus lezen (wanneer was het probleem, en in welke categorie?)",
+  "matrix": ["1.5.4", "1.1.5"],
+  "cel": "leadgen",
+  "titel": "Hoststatus: 'problemen, maar niet recent'. De klant wil een nieuwe server",
+  "intro": "Bij een installatiebedrijf lag de hostingpartij drie weken geleden een middag plat. In de Crawlstatistieken van Search Console staat bij de hoststatus nu dat er in de afgelopen 90 dagen problemen waren, maar niet recent. In de grafiek Serververbinding staat één piek boven de rode stippellijn. De klant mailt geschrokken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat betekent deze status, en wat doe je?",
+    "opties": [
+      "Het probleem was meer dan een week geleden, dus kijk je in de tabel met crawlreacties wat er misging, want daarop beslis je of actie nodig is.",
+      "Het probleem speelt nog, want deze status betekent dat Google in de afgelopen week nog fouten zag bij het verbinden met de server.",
+      "Er is een probleem met de domeinnaam, dus bel je de registrar, want de grafiek Serververbinding toont fouten bij het opzoeken van het domein.",
+      "De melding blijft staan tot de oorzaak weg is, dus laat je de hostingpartij de server vervangen, want anders blijft de hoststatus rood."
+    ],
+    "juist": 0
+  },
+  "kern": "'Problemen, maar niet recent' betekent: minstens één ernstig probleem in de afgelopen 90 dagen, maar langer dan een week geleden. Of er actie nodig is, lees je af aan de tabel met reacties.",
+  "afleiders": [
+    "",
+    "**Speelt nog:** een rode piek voelt als een actueel probleem. Maar voor een probleem in de afgelopen week heeft Google een aparte status: een recent probleem.",
+    "**Domeinnaam:** DNS en server klinken als hetzelfde. Google houdt ze apart: DNS-fouten staan in een eigen grafiek. Serververbinding gaat over een server die niet of half reageerde.",
+    "**Blijft staan tot de oorzaak weg is:** het lijkt een openstaande melding. Maar de status kijkt terug over de afgelopen 90 dagen. Dat er toen iets misging, zegt nog niet dat de oorzaak nu nog speelt."
+  ],
+  "kort": "Denk aan het logboek van een lift. Er staat in dat hij drie weken geleden een uur stil stond. Dat betekent niet dat hij nu kapot is. De monteur kijkt eerst of het sindsdien nog is gebeurd. Zo lees je ook de hoststatus: een oude storing blijft een tijd zichtbaar, maar zegt niets over vandaag.",
+  "begrippen": [
+    { "term": "Hoststatus", "uitleg": "het deel van de Crawlstatistieken dat laat zien of Google problemen had om je site te bereiken." },
+    { "term": "Serververbinding", "uitleg": "de grafiek die laat zien wanneer de server niet reageerde of een onvolledig antwoord gaf." },
+    { "term": "DNS", "uitleg": "het systeem dat een domeinnaam vertaalt naar het adres van de server, een soort telefoonboek." },
+    { "term": "Crawlreactie", "uitleg": "het antwoord dat de server Googlebot gaf, zoals 200 (goed), 404 (niet gevonden) of 5xx (serverfout)." }
+  ],
+  "uitleg": "**Drie statussen**\n- Geen grote problemen in de afgelopen 90 dagen: niets te doen.\n- Problemen, maar niet recent: minstens één ernstig probleem in de afgelopen 90 dagen, langer dan een week geleden. Kijk in de tabel met reacties of actie nodig is.\n- Recent probleem: in de afgelopen week. Kijk of het terugkomt.\n\n**Drie categorieën**\n- robots.txt ophalen: lukt dat niet (bijvoorbeeld bij 429 of 5xx), dan stopt Google 12 uur met crawlen en gebruikt daarna tot 30 dagen de laatste goede versie.\n- DNS-omzetting: de DNS-server herkende de hostnaam niet of reageerde niet. Google raadt aan dan contact op te nemen met je registrar.\n- Serververbinding: de server reageerde niet of gaf een onvolledig antwoord.\n\nElke grafiek heeft een rode stippellijn. Alles erboven telt als probleem, bijvoorbeeld meer dan 5% mislukte DNS-aanvragen op een dag.\n\n**In de praktijk** (eigen advies): leg de datum van de piek naast de storingsmelding van de hostingpartij. Valt die samen en is het daarna rustig, dan is één storing geen reden om de hosting te vervangen.",
+  "kernpunt": "Lees bij de hoststatus eerst wanneer het probleem was en in welke categorie, voordat je iemand laat bellen of iets laat vervangen.",
+  "toepassing": "Open vandaag bij één klant de Crawlstatistieken. Noteer de hoststatus en welke van de drie grafieken boven de rode lijn kwam, en wanneer.",
+  "bron": {
+    "titel": "Crawl Stats report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/9679690"
+  }
+}

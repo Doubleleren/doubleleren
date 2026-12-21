@@ -1,0 +1,43 @@
+{
+  "id": "20261216-prerender-immediate-server-en-telling",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "LCP verbeteren met speculation rules: prerenderen zonder verspilling",
+  "matrix": ["5.2.3"],
+  "cel": "ecom",
+  "titel": "Productpagina's laden direct, maar de server zucht en de teller ontspoort",
+  "intro": "Een webshop in tuinmeubelen heeft op elke categoriepagina speculation rules gezet: alle productlinks staan erin, met prerender en eagerness \"immediate\". Productpagina's openen nu vrijwel meteen. Maar de hoster meldt veel meer verzoeken op productpagina's. Het eigen analysepakket van de shop (geen Google Analytics) telt drie keer zoveel productweergaven. In GA4 is dat aantal gelijk gebleven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de shop?",
+    "opties": [
+      "Ga over op prefetch met \"immediate\" voor alle links, want dan haalt de browser alleen bestanden op en krijgt de server geen extra verzoeken meer.",
+      "Haal de rules weg, want Chrome meet de LCP van een geprerenderde pagina niet mee in de Core Web Vitals, dus de snelheidswinst is alleen schijn.",
+      "Kies \"moderate\" zodat er pas geprerenderd wordt na even wijzen op een link, en laat het eigen pakket pas tellen als de pagina echt wordt geopend.",
+      "Houd \"immediate\" en stel ook GA4 opnieuw in, want Google Analytics telt geprerenderde pagina's die niemand opent ook als weergave mee."
+    ],
+    "juist": 2
+  },
+  "kern": "Prerender alleen wat iemand waarschijnlijk opent, bijvoorbeeld pas na even wijzen. En laat een eigen teller wachten tot de pagina echt in beeld komt.",
+  "afleiders": [
+    "**Prefetch voor alles:** prefetch is lichter dan prerender, dus het voelt als een oplossing. Maar ook bij prefetch vraagt de browser de pagina op bij de server, met een kopregel die zegt dat het om prefetch gaat.",
+    "**Rules weghalen:** het klinkt verdacht dat een pagina in nul seconden laadt. Maar Chrome meet de Core Web Vitals van een geprerenderde pagina vanaf het moment van openen. De winst is dus echt.",
+    "",
+    "**GA4 opnieuw instellen:** als het eigen pakket te veel telt, lijkt GA4 ook verdacht. Maar Google Analytics wacht standaard tot de pagina echt geopend wordt. Daarom bleef dat cijfer ook gelijk."
+  ],
+  "kort": "Prerenderen is als een kok die alvast gerechten klaarmaakt voordat de gasten bestellen. Bestelt de gast iets wat al klaarstaat, dan staat het meteen op tafel. Maar maakt de kok alles van de kaart alvast, dan gaat het meeste de prullenbak in. En wie telt hoeveel borden de keuken verlaten, telt dan ook de weggegooide mee. Laat de kok dus pas beginnen als de gast al naar een gerecht wijst.",
+  "begrippen": [
+    { "term": "Speculation rules", "uitleg": "regels in de pagina waarmee je de browser vraagt een volgende pagina alvast op te halen of klaar te zetten, voordat iemand klikt." },
+    { "term": "Prerender", "uitleg": "de browser laadt een pagina alvast helemaal, alsof hij in een onzichtbaar tabblad openstaat." },
+    { "term": "Eagerness", "uitleg": "hoe snel de browser begint met vooruitladen: meteen, bij even wijzen op een link of pas bij het klikken." },
+    { "term": "LCP", "uitleg": "Largest Contentful Paint: hoe lang het duurt voordat het grootste stuk inhoud van een pagina in beeld is." }
+  ],
+  "uitleg": "De Chrome-documentatie zegt: 'Only prerender when there is a high likelihood of the page being navigated to'. Te veel vooruitladen kost bandbreedte, geheugen en CPU, voor de bezoeker en voor de site zelf.\n\n**Eagerness in het kort:**\n- *immediate*: zodra de regels gezien worden;\n- *eager*: op desktop na 10 ms wijzen, op mobiel kort nadat de link in beeld komt;\n- *moderate*: op desktop na 200 ms wijzen op een link;\n- *conservative*: bij het indrukken van muis of vinger.\n\n**Meten:** een geprerenderde pagina heeft `document.prerendering` op true. Bij openen volgt het event `prerenderingchange`. Google Analytics, GPT en AdSense wachten standaard tot dat moment; voor andere pakketten moet je dat volgens Chrome soms zelf regelen.\n\n**Server:** prerender-verzoeken komen binnen met de kopregel `Sec-Purpose`. Zo kun je ze in de logs herkennen, apart behandelen of weigeren.",
+  "kernpunt": "Zet je speculation rules in, begin dan met moderate of conservative en controleer daarna of elke teller wacht tot de pagina echt geopend wordt.",
+  "toepassing": "Open vandaag bij een webshopklant de broncode van een categoriepagina en zoek naar speculationrules. Noteer welke eagerness er staat en hoeveel links erin zitten.",
+  "bron": {
+    "titel": "Chrome for Developers: Prerender pages in Chrome for instant page navigations",
+    "url": "https://developer.chrome.com/docs/web-platform/prerender-pages"
+  }
+}

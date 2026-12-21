@@ -1,0 +1,48 @@
+{
+  "id": "20261209-spam-update-december-dag-een",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "De December 2026 spam update: wat doe je tijdens de uitrol?",
+  "matrix": ["10.1.1"],
+  "cel": "alle",
+  "titel": "Spam update gestart, dag één 20% minder klikken: wat doe je vandaag?",
+  "intro": "Google startte op 8 december 2026 de December 2026 spam update, wereldwijd en in alle talen. De uitrol kan tot een week duren. Een klant ziet op 9 december 20% minder klikken uit Google dan op dezelfde dag vorige week. Onder Handmatige acties in Search Console staat niets. De eigenaar wil vandaag 'iets doen'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je vandaag?",
+    "opties": [
+      "Vandaag een verzoek tot heroverweging indienen, want na een spam update moet je Google laten weten dat de site schoon is.",
+      "Vandaag alle twijfelachtige backlinks disavowen, want dan telt Google ze niet meer en komen de posities snel terug.",
+      "De teksten van de grootste dalers nu herschrijven, want zo herwaardeert Google ze nog tijdens de lopende uitrol.",
+      "De uitrol afwachten en intussen per paginagroep kijken wat er daalt, want één dag in december zegt nog heel weinig."
+    ],
+    "juist": 3
+  },
+  "kern": "Een daling op dag één kan van alles zijn: de update, een feestdag of toeval. Pas na de uitrol zie je welke pagina's echt geraakt zijn, en die toets je dan aan het spambeleid.",
+  "afleiders": [
+    "**Verzoek tot heroverweging:** dat klinkt als de weg terug na een straf. Maar dat verzoek hoort bij een handmatige actie, en die is er hier niet. Een spam update is automatisch.",
+    "**Backlinks disavowen:** het voelt als snel ingrijpen. Maar Google zegt dat de waarde van spamlinks die wegvalt, niet terugkomt. Een disavow brengt die dus ook niet terug.",
+    "**Nu herschrijven:** snel reageren lijkt slim. Maar volgens Google leren de systemen over een periode van maanden. Een aanpassing in de uitrolweek levert vaak nog niets op, en je weet nog niet wat het probleem is.",
+    ""
+  ],
+  "kort": "Vergelijk het met een weegschaal op de ochtend na een verjaardag. Eén kilo meer zegt dan weinig: is het vet, vocht of taart? Wie meteen op dieet gaat, weet niet waar hij tegen vecht. Kijk na een week opnieuw, en let op wat er in die week gebeurde. Zo werkt het ook met een update: eerst zien wat er blijvend verschuift, dan pas ingrijpen.",
+  "begrippen": [
+    { "term": "Spam update", "uitleg": "een verbetering van de systemen waarmee Google automatisch spam herkent. Sites die het spambeleid overtreden, kunnen dalen." },
+    { "term": "Handmatige actie", "uitleg": "een maatregel die een medewerker van Google oplegt. Je ziet hem in Search Console en je kunt daarna om heroverweging vragen." },
+    { "term": "Disavow", "uitleg": "een lijst met links die je bij Google indient met het verzoek ze te negeren." },
+    { "term": "Uitrol", "uitleg": "de periode waarin Google een update stap voor stap invoert." }
+  ],
+  "uitleg": "**Wat er speelt**\n- De December 2026 spam update begon op 8 december en kan tot een week duren.\n- Google kondigde eind november ook een December 2026 core update aan. Kijk op het Search Status Dashboard welke updates in jouw meetperiode liepen.\n\n**Wat Google zegt over herstel**\n- Daalt een site na een spam update, controleer dan of de site zich aan het spambeleid houdt.\n- Aanpassingen kunnen helpen als de systemen dat over een periode van maanden leren.\n- Bij linkspam kan een aanpassing niets opleveren: voordeel van die links komt niet terug.\n\n**Aanpak na de uitrol**\n- Vergelijk een week na de uitrol met een week ervoor. Haal seizoenseffecten eruit, zoals de feestdagen.\n- Zoek een patroon: welke paginagroepen of zoekwoorden dalen?\n- Toets die pagina's aan het spambeleid, zoals massaal gemaakte content, gekochte links of teksten van derden.",
+  "kernpunt": "Daalt het verkeer tijdens een spam update, wacht dan de uitrol af en zoek daarna welke pagina's geraakt zijn voordat je iets verandert.",
+  "toepassing": "Zet vandaag een annotatie op 8 december 2026 in de rapportage van je belangrijkste klant, met 'start December 2026 spam update'.",
+  "bron": {
+    "titel": "Google Search spam updates and your site | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/spam-updates"
+  },
+  "video": {
+    "titel": "Recover From ANY Google Algorithm Update",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=Qcd_2W5na60"
+  }
+}

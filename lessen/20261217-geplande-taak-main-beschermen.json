@@ -1,0 +1,42 @@
+{
+  "id": "20261217-geplande-taak-main-beschermen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een geplande taak in de cloud: main beschermen met een branchregel in GitHub",
+  "matrix": ["coderen-met-ai:5.1.1", "coderen-met-ai:2.2.2"],
+  "cel": "leadgen",
+  "titel": "Elke maandag nieuwe openingstijden, maar nooit zonder jouw blik",
+  "intro": "Een schoonmaakbedrijf heeft 14 vestigingspagina's in een GitHub-repository. Wat op main staat, staat meteen live. Je maakt een geplande taak in de cloud die elke maandag de openingstijden bijwerkt uit een gedeeld bestand. Je wilt elke wijziging eerst zelf nakijken in een pull request, ook als de prompt van de taak later eens verandert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zorgt ervoor dat de taak nooit zelf op main kan pushen?",
+    "opties": [
+      "Niets extra's, want een geplande taak pusht altijd naar een claude/-branch, wat er ook in de prompt staat.",
+      "Een zin in de prompt dat de taak nooit op main mag pushen, want de taak volgt zijn eigen prompt altijd op.",
+      "Na het instellen de GitHub-koppeling verbreken, want dan kan de taak de repo nog lezen maar niets pushen.",
+      "Een branchregel op main in GitHub die jouw gekoppelde account niet kan omzeilen, want GitHub dwingt die af."
+    ],
+    "juist": 3
+  },
+  "kern": "Een geplande taak pusht standaard naar een claude/-branch, maar de prompt kan dat veranderen. Een branchregel in GitHub houdt main dicht, wat de prompt ook zegt.",
+  "afleiders": [
+    "**Altijd een claude/-branch:** dat is de standaard. Maar volgens de documentatie geldt die alleen als de prompt geen andere branch noemt.",
+    "**Een zin in de prompt:** dat gaat meestal goed. Maar een prompt is een verzoek, en hij kan later veranderen. Voor deze controle noemt de documentatie branchregels in GitHub.",
+    "**Koppeling verbreken:** dan pusht de taak inderdaad niet, maar hij draait ook niet meer. Zonder koppeling slaat hij runs over, en na 72 uur gaat hij uit.",
+    ""
+  ],
+  "kort": "Vergelijk het met een schoonmaker die een sleutel van je kantoor krijgt. Je kunt zeggen: 'Kom niet in de serverruimte.' Meestal gaat dat goed. Maar een slot op die deur, waar zijn sleutel niet op past, werkt altijd. De branchregel in GitHub is dat slot op main.",
+  "begrippen": [
+    { "term": "Geplande taak", "uitleg": "een opdracht voor Claude Code die op vaste tijden vanzelf draait in de cloud van Anthropic, ook als je laptop dicht is." },
+    { "term": "Branchregel", "uitleg": "een instelling in GitHub (branch protection rule of ruleset) die bepaalt wie op een branch mag pushen en onder welke voorwaarden." },
+    { "term": "Pull request", "uitleg": "een voorstel om wijzigingen van een andere branch op main te zetten. Iemand kijkt het na en keurt het goed." }
+  ],
+  "uitleg": "**Wat de pagina over geplande taken zegt:**\n- een geplande taak draait in de cloud, dus ook als je laptop dicht is;\n- bij elke run haalt hij de repository opnieuw op en begint hij vanaf de standaardbranch;\n- hij pusht naar een branch die met claude/ begint, tenzij de prompt een andere branch noemt;\n- welke branches een run mag pushen, regel je met branch protection rules of rulesets in GitHub.\n\n**Let op de koppeling:** GitHub past de regel toe op de GitHub-toegang die je koppelde. Een regel die die toegang mag omzeilen, houdt de push niet tegen. In de praktijk: ben jij beheerder van de repo, kijk dan of de regel ook voor beheerders geldt.\n\n**Ook de best practices zeggen:** bescherm main met zo'n regel voordat je een geplande taak laat draaien, en kijk de eerste runs zelf na voordat je erop vertrouwt.",
+  "kernpunt": "Laat je een taak zonder jou pushen, zet dan een slot op main in GitHub. Een zin in de prompt is geen slot.",
+  "toepassing": "Open vandaag op GitHub de instellingen van een repo waarin een geautomatiseerde taak werkt. Kijk bij de regels voor branches of main beschermd is, en of jouw account die regel kan omzeilen.",
+  "bron": {
+    "titel": "Automate work with scheduled tasks | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/routines"
+  }
+}

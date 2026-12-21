@@ -1,0 +1,43 @@
+{
+  "id": "20261207-vertrouwensvraag-repo-freelancer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De vertrouwensvraag bij een repository van iemand anders",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:1.2.2"],
+  "cel": "leadgen",
+  "titel": "'Vertrouw je deze map?' vraagt Claude Code bij de repo van de freelancer",
+  "intro": "Een installatiebedrijf liet zijn offertecalculator bouwen door een freelancer. Jij mag het aanvraagformulier aanpassen. Je clonet de repository en typt claude. Claude Code vraagt of je de bestanden in deze map vertrouwt. Eronder staat dat de map een regel meebrengt die terminalcommando's zonder vragen toestaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Nee kiezen en eerst .claude/settings.json lezen, want met ja gaan de regels van iemand anders gelden op jouw computer.",
+      "Ja kiezen, want Claude Code vraagt daarna toch bij elk commando nog om jouw akkoord, wat er ook in die regel staat.",
+      "Ja kiezen, want het is een privérepository van de klant, dus GitHub heeft de bestanden erin al op gevaar gecontroleerd.",
+      "Nee kiezen en de repository meteen verwijderen, want eigen instellingen voor Claude Code in een repo zijn altijd kwaadaardig."
+    ],
+    "juist": 0
+  },
+  "kern": "Met ja op de vertrouwensvraag gaan de regels uit de map gelden. Lees dus eerst wat ze toestaan, zeker als iemand anders ze schreef.",
+  "afleiders": [
+    "",
+    "**Claude vraagt toch nog:** zonder extra regels vraagt Claude Code inderdaad vaak eerst. Maar een allow-regel is juist een vooraf gegeven ja. Commando's die eronder vallen, gaan daarna zonder vraag door.",
+    "**Privé is gecontroleerd:** privé betekent alleen dat niet iedereen het kan zien. GitHub keurt niet wat erin staat. De instellingen komen van wie de repository vulde.",
+    "**Altijd kwaadaardig:** veel teams delen instellingen en hooks bewust via de repository, en dat is handig. Meteen verwijderen is te snel. Lezen en dan beslissen is genoeg."
+  ],
+  "kort": "Vergelijk het met een volmacht. Iemand legt een formulier neer: 'deze persoon mag namens jou betalen zonder het te vragen'. Zo'n formulier teken je niet zonder te lezen wie het opstelde en wat erin staat. Ja zeggen op de vertrouwensvraag is die handtekening.",
+  "begrippen": [
+    { "term": "Repository", "uitleg": "een projectmap met alle bestanden en hun geschiedenis, bijvoorbeeld op GitHub." },
+    { "term": "Allow-regel", "uitleg": "een instelling die vooraf toestemming geeft, zodat Claude Code bepaalde acties uitvoert zonder het jou te vragen." },
+    { "term": "Hook", "uitleg": "een opdracht die automatisch draait op een vast moment, bijvoorbeeld na elke bewerking van Claude." },
+    { "term": ".claude/settings.json", "uitleg": "het instellingenbestand van een project voor Claude Code. Het reist mee met de repository." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Allow-regels en extra mappen uit de .claude/settings.json van een project gelden pas als je de vertrouwensvraag voor die map accepteert. Het venster toont welke regels en mappen de map zou toestaan, zodat je ze eerst kunt bekijken. Je akkoord geldt daarna voor de hele repository.\n\n**Waar kijk je naar?**\n- .claude/settings.json: allow-regels, hooks en env-waarden;\n- .mcp.json: koppelingen met andere diensten. Daar vraagt Claude Code apart om akkoord;\n- regels die heel breed zijn, zoals alle terminalcommando's toestaan.\n\nLees het bestand in je editor of op GitHub, en vraag de freelancer waarom een brede regel erin staat.\n\n**Let op bij claude -p.** Zonder venster verschijnt er geen vertrouwensvraag. Hooks uit de repository draaien dan gewoon. Draai claude -p dus nooit in een repository die je niet kent.",
+  "kernpunt": "Zegt Claude Code dat een map regels meebrengt, lees ze dan voordat je ja zegt. Ja betekent: deze regels gelden nu ook voor jou.",
+  "toepassing": "Open vandaag in een repository waarin je werkt het bestand .claude/settings.json, als het er is. Kijk welke allow-regels en hooks erin staan. Weet je van één niet waarom hij er staat, vraag het dan na.",
+  "bron": {
+    "titel": "Configure permissions | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permissions"
+  }
+}

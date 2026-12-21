@@ -1,0 +1,43 @@
+{
+  "id": "20261208-twee-sessies-zelfde-map-worktree",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Twee Claude-sessies tegelijk laten werken zonder dat ze botsen",
+  "matrix": ["coderen-met-ai:2.2.2", "coderen-met-ai:3.1.1"],
+  "cel": "ecom",
+  "titel": "Twee sessies, één feedscript: na een uur draait niets meer",
+  "intro": "In de repository van een feedscript voor een webshop laat je Claude Code in terminal 1 de levertijden toevoegen. Om tijd te winnen start je in terminal 2, in dezelfde map, een tweede sessie die de categorie-indeling herschrijft. Na een uur draait het script niet meer. In feed.py staan halve wijzigingen van allebei door elkaar.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je dit de volgende keer op?",
+    "opties": [
+      "Elke sessie starten met claude --worktree en een eigen naam, want dan heeft elke sessie zijn eigen bestanden en een eigen branch.",
+      "In de tweede terminal eerst een nieuwe branch maken met git switch -c, want dan werken de twee sessies niet meer in dezelfde bestanden.",
+      "Eén sessie laten werken en de andere klus als subagent starten, want een subagent past bestanden aan in een eigen afgeschermde map.",
+      "Beide sessies in plan mode zetten en hun plannen om de beurt goedkeuren, want dan passen ze nooit tegelijk hetzelfde bestand aan."
+    ],
+    "juist": 0
+  },
+  "kern": "Een worktree geeft elke sessie een eigen kopie van de bestanden op een eigen branch. Zo kunnen twee sessies tegelijk werken zonder in elkaars bestanden te schrijven.",
+  "afleiders": [
+    "",
+    "**Nieuwe branch:** een branch scheidt wel de geschiedenis. Maar in één map staat maar één set bestanden. Wissel je daar van branch, dan wisselt de andere sessie gewoon mee.",
+    "**Subagent:** een subagent heeft een eigen gesprek, maar werkt standaard in dezelfde bestanden. Een eigen kopie krijgt hij alleen als je dat apart instelt.",
+    "**Plan mode om de beurt:** dan wacht de ene sessie steeds op de andere, en dat is niet meer tegelijk. Bovendien komen beide klussen nog steeds door elkaar op één branch."
+  ],
+  "kort": "Vergelijk het met twee koks die in één pan tegelijk een ander gerecht maken. De een doet er zout in, de ander suiker, en geen van beide gerechten lukt. Geef je elke kok een eigen pan, dan kunnen ze naast elkaar koken. Aan het eind kies je wat er op het bord komt. Een worktree is die eigen pan.",
+  "begrippen": [
+    { "term": "Worktree", "uitleg": "een extra werkmap van dezelfde repository, met eigen bestanden en een eigen branch. De geschiedenis is gedeeld." },
+    { "term": "Branch", "uitleg": "een aparte lijn in de geschiedenis van een repository, waarop je werkt zonder de hoofdversie te raken." },
+    { "term": "Subagent", "uitleg": "een hulpje dat Claude binnen je sessie start voor een deeltaak, met een eigen gesprek." },
+    { "term": "Plan mode", "uitleg": "een stand waarin Claude eerst een plan voorstelt en niets aanpast tot jij akkoord geeft." }
+  ],
+  "uitleg": "**Hoe het werkt:** claude --worktree levertijden maakt een map onder .claude/worktrees/levertijden met een nieuwe branch worktree-levertijden. Start de tweede sessie met een andere naam. De repository heeft wel minstens één commit nodig.\n\n**Let op:**\n- een worktree is een verse kopie. Bestanden die Git negeert, zoals .env, staan er niet in. Zet ze in een bestand .worktreeinclude in de hoofdmap, dan kopieert Claude Code ze mee;\n- zet .claude/worktrees/ in je .gitignore;\n- stop je de sessie terwijl er nog werk in staat, dan vraagt Claude Code of je de worktree wilt bewaren of verwijderen.\n\n**Samenvoegen:** elke klus staat op zijn eigen branch. Laat per branch een pull request maken en voeg ze één voor één samen.\n\nIn de desktop-app kun je sessies ook elk in een eigen worktree laten draaien.",
+  "kernpunt": "Wil je twee klussen tegelijk laten doen, geef dan elke sessie een eigen worktree. Eén map is voor één sessie.",
+  "toepassing": "Start vandaag in een repository met minstens één commit claude --worktree test. Kijk in .claude/worktrees welke map er bijkwam, en stop de sessie weer.",
+  "bron": {
+    "titel": "Run parallel sessions with worktrees | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/worktrees"
+  }
+}

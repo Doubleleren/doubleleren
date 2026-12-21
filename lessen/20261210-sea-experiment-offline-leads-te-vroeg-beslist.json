@@ -1,0 +1,43 @@
+{
+  "id": "20261210-sea-experiment-offline-leads-te-vroeg-beslist",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Een nieuwe functie testen bij trage offline conversies: wanneer lees je het experiment uit?",
+  "matrix": ["sea:9.2.1"],
+  "cel": "leadgen",
+  "titel": "Experiment na drie weken 'significant slechter': stoppen?",
+  "intro": "Een leverancier van zakelijke software test een nieuwe biedfunctie in een 50/50-experiment. Google Ads stuurt op gekwalificeerde leads, die uit het CRM worden geïmporteerd. Volgens 'Dagen tot conversie' komt zo'n lead gemiddeld 18 dagen na de klik binnen. Na drie weken meldt de experimentpagina: testarm significant duurder per lead. De klant wil stoppen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Nu stoppen en de controlearm houden, want een significant resultaat is betrouwbaar, hoe lang de test ook liep.",
+      "De testarm nu op formulierinzendingen laten sturen, zodat hij sneller data krijgt en je eerder kunt beslissen.",
+      "Het budget van de testarm nu naar 80% zetten, zodat die arm sneller genoeg leads verzamelt voor een oordeel.",
+      "Laten lopen en de opstart en onvolledige laatste dagen niet meetellen, want de leads komen pas weken later binnen."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij leads die weken na de klik binnenkomen, zijn de recente dagen nog niet compleet. Google raadt aan die dagen en de opstartperiode niet mee te tellen.",
+  "afleiders": [
+    "**Significant is betrouwbaar:** de significantie rekent met de leads die er nú zijn. Bij 18 dagen vertraging mist een groot deel nog. Google waarschuwt dat de interface te vroeg significantie kan melden.",
+    "**Op formulieren sturen:** dan verander je midden in de test wat je meet, en stuurt de testarm op een ander doel dan de controle. De vergelijking klopt niet meer.",
+    "**Budget naar 80%:** wijzigen tijdens een experiment maakt de uitkomst lastig te lezen. De vertraging van de leads los je er ook niet mee op.",
+    ""
+  ],
+  "kort": "Denk aan een verkiezingsavond. Om negen uur zijn de stemmen van de kleine dorpen al geteld, die van de grote steden nog niet. Wie dan al de winnaar roept, kan er flink naast zitten. Een experiment met trage leads werkt net zo: de laatste weken zijn nog niet 'uitgeteld'. Wacht tot de telling compleet is.",
+  "begrippen": [
+    { "term": "Conversievertraging", "uitleg": "de tijd tussen de klik op de advertentie en het moment dat de conversie in Google Ads staat." },
+    { "term": "Dagen tot conversie", "uitleg": "een segment in Google Ads dat laat zien hoeveel dagen na de klik je conversies binnenkomen." },
+    { "term": "Testarm", "uitleg": "het deel van een experiment met de nieuwe instelling. De controlearm draait zonder." },
+    { "term": "Significant", "uitleg": "het verschil is waarschijnlijk geen toeval, volgens de data die er op dat moment is." }
+  ],
+  "uitleg": "Google geeft voor het testen van een biedstrategie een vast schema:\n- **Opstart:** de eerste 2 weken of 3 conversiecycli, wat langer is. Die periode tel je nooit mee.\n- **Looptijd:** daarna minstens 30 dagen zonder wijzigingen.\n- **Conversievertraging:** laat recente dagen weg waarin nog geen 90% van de conversies binnen is.\n\nBij 18 dagen gemiddelde vertraging zit je na drie weken dus nog in de opstart. Bepaal met het segment 'Dagen tot conversie' hoe lang het duurt tot 90% binnen is, en zet de beoordelingsdatum vooraf in het testplan.\n\nDit geldt voor elke bèta of nieuwe functie die op conversies stuurt. Spreek met de klant vooraf af wanneer je beslist, en op welk doel. Dan komt een vroege tussenstand niet als verrassing.",
+  "kernpunt": "Lees een experiment pas uit als de opstart voorbij is en de leads van de laatste dagen voor minstens 90% binnen zijn.",
+  "toepassing": "Zet vandaag bij één leadgenklant met offline import het segment 'Dagen tot conversie' aan, en noteer na hoeveel dagen 90% van de leads binnen is.",
+  "bron": {
+    "titel": "Test your bid strategy - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6167141?hl=en"
+  }
+}

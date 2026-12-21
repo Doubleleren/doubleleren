@@ -12,16 +12,16 @@
     "soort": "meerkeuze",
     "vraag": "Wat is de beste reactie op de conclusie van de klant?",
     "opties": [
-      "Klopt, want een AI-vertoning telt pas als iemand op de bron in het AI-antwoord heeft geklikt en dus de pagina bezocht.",
+      "Klopt, want een AI-vertoning telt pas als iemand op de bron in het AI-antwoord heeft geklikt, dus elke vertoning is een bezoek.",
       "Klopt niet, want het rapport telt ook vermeldingen in ChatGPT mee, dus een deel van de stijging komt niet van Google.",
-      "Klopt niet, want vaker getoond worden is nog geen extra bezoek, dus beoordeel de uitrol op klikken en aanvragen.",
+      "Klopt niet, want vaker getoond worden is nog geen extra bezoek, dus beoordeel de uitrol op klikken, aanvragen en het gewone verkeer.",
       "Klopt, want vertoningen in AI-antwoorden leveren na een paar maanden altijd extra klikken op, dus het verkeer volgt vanzelf."
     ],
     "juist": 2
   },
   "kern": "AI-vertoningen meten zichtbaarheid in AI-antwoorden. In een groot onderzoek van SearchPilot bewoog het Google-verkeer bij de meeste AI-winst niet mee.",
   "afleiders": [
-    "**Vertoning is een klik:** in Search Console zijn vertoningen en klikken altijd twee aparte cijfers. Een AI-vertoning telt al als de link in beeld komt, ook zonder klik.",
+    "**Vertoning is een klik:** in Search Console zijn vertoningen en klikken twee aparte cijfers. Een AI-vertoning telt een keer dat je link getoond werd, ook zonder klik.",
     "**ChatGPT telt mee:** het rapport gaat alleen over AI Overviews en AI Mode van Google. Andere assistenten, zoals ChatGPT, zitten er niet in.",
     "",
     "**Het verkeer volgt vanzelf:** het klinkt logisch dat meer zichtbaarheid later klikken geeft. Maar in de tests van SearchPilot bewogen AI-vertoningen vaak zonder dat het verkeer meeging."
@@ -32,11 +32,11 @@
     { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." },
     { "term": "Controlegroep", "uitleg": "vergelijkbare pagina's die je niet aanpast, zodat je ziet wat er zonder je wijziging was gebeurd." }
   ],
-  "uitleg": "**Het onderzoek (november 2026)**\nSearchPilot analyseerde 115 gecontroleerde SEO-tests, vooral op product- en categoriepagina's:\n- 12 wijzigingen verhoogden de AI-vertoningen (mediaan +18%), 5 verlaagden ze en 98 lieten geen duidelijk effect zien.\n- Van de 17 wijzigingen met een meetbaar effect op AI-vertoningen veranderden er 10 niets aantoonbaars aan het organische verkeer uit Google.\n- In één test leverde een blok met kernpunten meer bezoek uit AI-assistenten op, maar waarschijnlijk 6,5% minder organische sessies uit Google. Die wijziging is niet uitgerold.\n\n**Wat het rapport telt**\nAI Overviews en AI Mode samen, per pagina. In een AI Overview telt een link pas als hij in beeld scrolt. Sinds 1 december 2026 toont het rapport ook klikken en CTR uit die AI-functies. Zoekopdrachten en ChatGPT zitten er niet in.\n\n**Advies**\nRapporteer AI-vertoningen als apart zichtbaarheidscijfer. Beslis over een uitrol op verkeer en conversies, en controleer altijd of het gewone verkeer niet daalt.",
+  "uitleg": "**Het onderzoek (november 2026)**\nSearchPilot analyseerde 115 gecontroleerde SEO-tests, vooral op product- en categoriepagina's:\n- 12 wijzigingen verhoogden de AI-vertoningen (mediaan +18%), 5 verlaagden ze en 98 lieten geen duidelijk effect zien.\n- Van de 17 wijzigingen met een meetbaar effect op AI-vertoningen veranderden er 10 niets aantoonbaars aan het organische verkeer uit Google.\n- In één test leverde een blok met kernpunten meer bezoek uit AI-assistenten op, maar waarschijnlijk 6,5% minder organische sessies uit Google. Die wijziging is niet uitgerold.\n\n**Wat het rapport telt**\nAI Overviews en AI Mode samen, per pagina. Sinds 1 december 2026 toont het rapport ook klikken en CTR uit die AI-functies. Antwoorden van andere AI-assistenten, zoals ChatGPT, zitten er niet in.\n\n**Advies**\nRapporteer AI-vertoningen als apart zichtbaarheidscijfer. Beslis over een uitrol op klikken en conversies, en controleer of het gewone verkeer niet daalt. Een test met controlegroep, zoals hier, is daarvoor de betrouwbaarste manier.",
   "kernpunt": "Stijgen de AI-vertoningen, meld het dan als zichtbaarheid en beslis pas over uitrollen op klikken en aanvragen.",
   "toepassing": "Open vandaag bij één klant het rapport over generatieve AI in Search Console. Zoek de vijf pagina's met de meeste AI-vertoningen en kijk in het gewone prestatierapport of hun klikken uit Google zijn meegestegen.",
-  "herzien": "2026-12-02",
-  "wijziging": "Uitleg bijgewerkt: het AI-rapport in Search Console toont sinds 1 december 2026 ook klikken en CTR.",
+  "herzien": "2026-12-10",
+  "wijziging": "Claim over scrollen in een AI Overview verwijderd (bronnen spreken elkaar tegen); foute opties scherper fout gemaakt en beslismaatstaf in het juiste antwoord toegevoegd.",
   "bron": {
     "titel": "SearchPilot: Controlled Experiments on Google AI Search Visibility",
     "url": "https://www.searchpilot.com/ai-visibility-study"

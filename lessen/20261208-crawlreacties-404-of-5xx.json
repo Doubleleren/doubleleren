@@ -1,0 +1,43 @@
+{
+  "id": "20261208-crawlreacties-404-of-5xx",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Crawlstatistieken in Search Console: crawlreacties lezen (404 of 5xx)",
+  "matrix": ["1.5.4", "1.1.1"],
+  "cel": "leadgen",
+  "titel": "Een kwart 404 in de Crawlstatistieken: daar eerst mee aan de slag?",
+  "intro": "Een B2B-dienstverlener haalde vorige maand 1.200 oude actiepagina's offline. Die geven nu een 404. In Search Console, onder Instellingen → Crawlstatistieken, staan bij de crawlreacties: 200 OK 61%, 404 24%, 301 9% en 5xx 6%. De 5xx-reacties komen vooral rond 9 uur 's ochtends. Je collega wil eerst de 404's aanpakken: 'Een kwart is fout!'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar begin je mee?",
+    "opties": [
+      "Met de 404's, want een kwart van de reacties is een fout, dus Google ziet de site als onbetrouwbaar en crawlt hem minder vaak.",
+      "Met de 5xx-reacties, want dan kon de server niet antwoorden, terwijl een 404 voor echt verwijderde pagina's een normaal antwoord is.",
+      "Met de 301's, want elke doorverwijzing kost crawlbudget, dus die moeten weg voordat Google de nieuwe pagina's goed oppakt.",
+      "Met de 200's, want 61% is te laag voor een gezonde site, dus er staan te weinig goede pagina's in de index van Google."
+    ],
+    "juist": 1
+  },
+  "kern": "Een 404 op een pagina die echt weg is, is een eerlijk antwoord. Een 5xx betekent dat de server het liet afweten, en daar remt Google op.",
+  "afleiders": [
+    "**De 404's:** een kwart klinkt veel, maar die pagina's zijn bewust weggehaald. Google noemt een 404 dan 'mogelijk goed'. Het aandeel zakt vanzelf als Google ze minder vaak opvraagt.",
+    "",
+    "**De 301's:** Google rekent doorverwijzingen tot de goede reacties. Na een opruimactie zijn ze normaal. Alleen lange ketens zijn een probleem, en daar is hier geen teken van.",
+    "**De 200's:** het rapport telt verzoeken, niet pagina's in de index. Als Google veel weggehaalde pagina's opvraagt, daalt het aandeel 200 vanzelf. Dat zegt niets over de index."
+  ],
+  "kort": "Vergelijk het met een bezorger die langs een rij huizen gaat. Staat er op een deur 'Verhuisd', dan weet hij genoeg en komt hij minder vaak terug. Doet niemand open terwijl er wel iemand woont, dan klopt er iets niet. Hij gaat dan voorzichtiger rijden. Een 404 is dat bordje 'Verhuisd'. Een 5xx is de deur die niet opengaat.",
+  "begrippen": [
+    { "term": "Crawlstatistieken", "uitleg": "het rapport in Search Console dat laat zien hoe vaak Google je site opvroeg en welke antwoorden de server gaf." },
+    { "term": "404", "uitleg": "het antwoord van de server dat een pagina niet (meer) bestaat." },
+    { "term": "5xx", "uitleg": "een groep foutcodes, zoals 500 en 503, die betekenen dat de server zelf een probleem had." },
+    { "term": "Hoststatus", "uitleg": "het deel van de Crawlstatistieken dat laat zien of Google problemen had om je site te bereiken." }
+  ],
+  "uitleg": "**Hoe Google de crawlreacties indeelt**\n- Goed: 200, 301/308, 302/307, 304 en andere doorverwijzingen.\n- Mogelijk goed: 404, als de pagina echt weg is.\n- Slecht: onder meer 5xx, time-outs, DNS-fouten en een onbereikbare robots.txt.\n\nLet op: het rapport telt **verzoeken**, geen unieke URL's. Na een opruimactie vraagt Google de oude URL's een tijd vaker op, waardoor het aandeel 404 tijdelijk hoog is.\n\n**Waarom 5xx voorgaat**\nGeeft een server vaak fouten, dan crawlt Google voorzichtiger. Dat raakt ook de dienstpagina's die wel bestaan. Kijk daarom ook naar de hoststatus en de gemiddelde reactietijd.\n\n**Aanpak**\nKlik in de tabel op de regel met 5xx voor voorbeeld-URL's en tijdstippen. Leg die naast de serverlogs en vraag de host wat er rond 9 uur gebeurt, zoals een back-up of een import. Controleer daarna of de 404's echt alleen weggehaalde pagina's zijn.",
+  "kernpunt": "Lees in de Crawlstatistieken eerst de slechte reacties, zoals 5xx. Een 404 op een bewust verwijderde pagina mag.",
+  "toepassing": "Open vandaag bij één klant de Crawlstatistieken. Klik op de regel met 5xx of time-outs en noteer drie voorbeeld-URL's met hun tijdstip.",
+  "bron": {
+    "titel": "Search Console Help: Crawl Stats report",
+    "url": "https://support.google.com/webmasters/answer/9679690?hl=en"
+  }
+}

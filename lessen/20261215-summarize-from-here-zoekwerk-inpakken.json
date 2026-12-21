@@ -1,0 +1,41 @@
+{
+  "id": "20261215-summarize-from-here-zoekwerk-inpakken",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Context vrijmaken met Summarize from here",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:3.2.3"],
+  "cel": "leadgen",
+  "titel": "Een uur zoeken naar dubbele leads, en de afspraken staan bovenaan",
+  "intro": "Je bouwt met Claude een rapport van offerteaanvragen per vestiging voor een glaszetter. In je eerste berichten gaf je precieze afspraken: welke velden, welke weken, welke vestigingen samen. Daarna volgde een uur zoeken naar dubbele leads, met lange uitvoer. Dat probleem is opgelost en het gesprek is erg vol. Je wilt verder met het rapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je om ruimte te maken en je eerste afspraken precies te houden?",
+    "opties": [
+      "In /rewind het eerste bericht van het zoekwerk kiezen en 'Summarize from here', zodat alleen dat deel wordt samengevat.",
+      "Typen /compact zonder extra tekst, zodat Claude zelf kiest welke delen hij inkort en wat hij woordelijk laat staan.",
+      "In /rewind het eerste bericht van het zoekwerk kiezen en 'Restore code', zodat de lange uitvoer uit het gesprek gaat.",
+      "Typen /clear en de afspraken uit je hoofd opnieuw geven, zodat het gesprek leeg is en alleen het nieuwe deel telt."
+    ],
+    "juist": 0
+  },
+  "kern": "Summarize from here vat alleen het gesprek vanaf het gekozen bericht samen. Wat ervoor staat, zoals je eerste afspraken, blijft woordelijk staan.",
+  "afleiders": [
+    "",
+    "**/compact zonder tekst:** dat maakt wel ruimte. Maar dan wordt het hele gesprek samengevat, ook je eerste afspraken. Details daaruit kunnen wegvallen.",
+    "**Restore code:** dat zet bestanden terug en laat het gesprek juist staan. Je raakt dan de oplossing voor de dubbele leads kwijt, en het gesprek is nog even vol.",
+    "**/clear:** dan is het gesprek leeg, maar ook alles wat Claude over het rapport wist. En afspraken uit je hoofd herhalen gaat makkelijk mis."
+  ],
+  "kort": "Vergelijk het met een dik dossier. De eerste pagina's bevatten het contract met de klant. Daarna volgt een stapel mails over een probleem dat nu is opgelost. Je vervangt die stapel door één notitie met de uitkomst. Het contract laat je gewoon liggen.",
+  "begrippen": [
+    { "term": "Contextvenster", "uitleg": "alles wat Claude in één sessie tegelijk kan meenemen: je berichten, bestanden en uitvoer. Is het vol, dan moet er iets worden samengevat." },
+    { "term": "Summarize from here", "uitleg": "een keuze in het menu van /rewind die het gesprek vanaf een gekozen bericht samenvat, en alles daarvóór laat staan." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** in het menu van /rewind (of twee keer Esc bij een leeg invoerveld) kies je een bericht en dan een actie. Summarize from here vat het gesprek vanaf dat punt samen. Summarize up to here doet het omgekeerde: het deel ervóór, en de latere berichten blijven staan. Als voorbeeld noemt de documentatie een lange zoektocht naar een fout, die je vanaf het midden samenvat terwijl je eerste instructies blijven staan.\n\n**Wat er niet verandert:** samenvatten raakt geen bestanden. De oorspronkelijke berichten blijven in het verslag van de sessie staan.\n\n**Zelf sturen:** ga met de pijltjestoetsen naar Summarize en typ bij *add context (optional)* wat erin moet, zoals 'houd de oorzaak van de dubbele leads'. Kies je met het cijfer, dan wordt er meteen samengevat, zonder jouw aanwijzing.\n\n**Vergelijk:** /compact met een focus werkt op het hele gesprek. Summarize from here kiest een deel.",
+  "kernpunt": "Wil je een deel van het gesprek inpakken en de rest precies houden, kies het startpunt dan zelf in /rewind.",
+  "toepassing": "Open vandaag in een lange sessie het menu van /rewind en kijk welke berichten je zou kiezen voor Summarize from here. Kies Never mind als je het nog niet nodig hebt.",
+  "bron": {
+    "titel": "Checkpointing | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/checkpointing"
+  }
+}

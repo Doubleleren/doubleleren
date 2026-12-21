@@ -1,0 +1,48 @@
+{
+  "id": "20261214-dynamic-serving-mobiel-controleren",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Mobiel crawlen: een site met dynamic serving controleren met een mobiele user-agent",
+  "matrix": ["8.2.1", "8.1.2"],
+  "cel": "leadgen",
+  "titel": "De crawl ziet de FAQ op elke dienstpagina. Ziet Google hem ook?",
+  "intro": "De site van een advocatenkantoor stuurt mobiele bezoekers andere HTML dan desktopbezoekers, op dezelfde URL. Je collega crawlt de site met zijn crawler ingesteld als desktopbrowser en meldt: 'Alle dienstpagina's hebben de FAQ, de tarieven en de structured data. Klaar.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen je collega?",
+    "opties": [
+      "Klopt, want bij één URL voor alle apparaten indexeert Google de desktopversie, omdat de desktop-URL altijd de canonieke is.",
+      "Maak het browservenster smal en kijk opnieuw, want de server kiest de mobiele HTML op basis van de breedte van het scherm.",
+      "Klopt, want de inhoud verschilt pas per apparaat als er een aparte mobiele site is, zoals een m-dot-adres met eigen URL's.",
+      "Controleer het met de smartphone-crawler, bijvoorbeeld via URL-inspectie, want Google crawlt de mobiele versie met die user-agent."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij deze opzet krijgt elk apparaat eigen HTML. Wat Google indexeert, zie je pas als je de pagina ophaalt zoals de smartphone-crawler dat doet.",
+  "afleiders": [
+    "**Desktop is canoniek:** die regel bestaat, maar alleen bij een aparte mobiele site met eigen URL's. Hier is er één URL, en Google kijkt naar de mobiele versie.",
+    "**Smal venster:** op een smal scherm zie je een responsive ontwerp. Maar deze server kiest de HTML op de user-agent, niet op de breedte. Een smal desktopvenster krijgt dus nog steeds de desktop-HTML.",
+    "**Alleen bij een m-dot-site:** juist bij deze opzet verschilt de HTML per apparaat, op dezelfde URL. Dat heet dynamic serving.",
+    ""
+  ],
+  "kort": "Denk aan een restaurant waar de ober het kindermenu alleen aan kinderen geeft. Vraag je als volwassene de kaart, dan zie je het kindermenu nooit. Wil je weten wat erop staat, dan moet je het vragen zoals een kind het vraagt. Bij deze site werkt het net zo: de server kijkt wie er vraagt, en Google vraagt als smartphone.",
+  "begrippen": [
+    { "term": "Dynamic serving", "uitleg": "één URL voor alle apparaten, waarbij de server per apparaat andere HTML terugstuurt." },
+    { "term": "User-agent", "uitleg": "het naamkaartje dat een browser of bot meestuurt, zoals een smartphone-browser of Googlebot." },
+    { "term": "URL-inspectie", "uitleg": "de tool in Search Console die laat zien hoe Google een pagina ophaalt en wat er op de gerenderde pagina staat." },
+    { "term": "Structured data", "uitleg": "extra code die Google in vaste vorm vertelt wat er op de pagina staat, zoals vragen en antwoorden." }
+  ],
+  "uitleg": "**Wat Google vraagt bij mobile-first indexing**\n- Dezelfde inhoud op mobiel als op desktop, met dezelfde duidelijke koppen.\n- Dezelfde structured data en een gelijkwaardige title en meta description.\n- Dezelfde robots-metatags en dezelfde alt-teksten bij afbeeldingen.\n- Geen hoofdinhoud die pas laadt als iemand ergens op tikt.\n\n**Drie opzetten**\n- Responsive: dezelfde HTML voor elk apparaat.\n- Dynamic serving: dezelfde URL, andere HTML per apparaat, gekozen op de user-agent, met de header Vary: user-agent.\n- Aparte URL's (m-dot): de desktop-URL is canoniek, de mobiele URL is de alternatieve.\n\n**Controleren**\nGoogle crawlt de mobiele versie met de smartphone-crawler. Met URL-inspectie zie je of de inhoud op de gerenderde pagina staat.\n\n**In de praktijk** (eigen advies): crawl een site met dynamic serving twee keer, met een desktop- en met een smartphone-user-agent, en vergelijk koppen, tekst en structured data per URL.",
+  "kernpunt": "Toont een site per apparaat andere HTML, controleer dan altijd de mobiele versie met een mobiele user-agent.",
+  "toepassing": "Open vandaag URL-inspectie bij één dienstpagina van een klant, bekijk de gecrawlde pagina en zoek of de FAQ en de structured data erin staan.",
+  "bron": {
+    "titel": "Mobile-first indexing best practices | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+  },
+  "video": {
+    "titel": "Mobile-First Indexing",
+    "kanaal": "Google Search Central",
+    "url": "https://www.youtube.com/watch?v=TTUzxHdx2jY"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261208-sea-veilinginzichten-concurrent-prijs",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Veilinginzichten gebruiken in je advies over het aanbod",
+  "matrix": ["sea:7.1.2"],
+  "cel": "ecom",
+  "titel": "Nieuwe concurrent in de veiling: 'Moeten wij nu omlaag met de prijs?'",
+  "intro": "Een webshop in barbecues ziet sinds maart een nieuwe concurrent in de veilinginzichten van de zoekcampagne. Die heeft een overlappingspercentage van 62% en een percentage hogere positie van 71%. De eigenaar vraagt: 'Moeten wij nu ook omlaag met onze prijzen?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat kun je op basis van deze twee cijfers eerlijk zeggen?",
+    "opties": [
+      "Dat hij hoger biedt per klik: wie vaker boven jullie staat, betaalt in de veiling ook meer per klik dan jullie doen.",
+      "Dat hij vaak samen met jullie verschijnt en dan meestal hoger staat: over zijn prijzen of verkopen zeggen deze cijfers niets.",
+      "Dat hij 62% van alle vertoningen in de markt pakt: het overlappingspercentage is zijn aandeel in alle zoekopdrachten.",
+      "Dat hij goedkoper is dan jullie: Google zet de advertentie met de laagste productprijs in de veiling vaker bovenaan."
+    ],
+    "juist": 1
+  },
+  "kern": "Veilinginzichten laten zien hoe vaak een concurrent in dezelfde veilingen verschijnt en hoe vaak hij boven je staat. Over zijn bod, prijs of verkoop vertellen ze niets.",
+  "afleiders": [
+    "**Hoger bod:** de positie hangt af van de advertentierang: bod, kwaliteit en context samen. Een hogere positie kan ook komen door een betere advertentie.",
+    "",
+    "**62% van de markt:** het overlappingspercentage gaat alleen over veilingen waarin jullie ook verschenen. Het is niet zijn aandeel in de hele markt.",
+    "**Laagste prijs bovenaan:** de productprijs is geen onderdeel van de advertentierang in een zoekcampagne. Deze cijfers zeggen dus niets over zijn prijzen."
+  ],
+  "kort": "Vergelijk het met een marktkoopman die ziet dat er een nieuwe kraam naast hem staat, die vaak meer volk trekt. Dat weet hij zeker. Of de buurman goedkoper is, ziet hij pas als hij gaat kijken wat er op de bordjes staat. Zo werken veilinginzichten: ze tonen wie naast je staat en hoe vaak hij voor je staat, niet waarom.",
+  "begrippen": [
+    { "term": "Veilinginzichten", "uitleg": "een rapport in Google Ads dat je vergelijkt met andere adverteerders in dezelfde veilingen." },
+    { "term": "Overlappingspercentage", "uitleg": "hoe vaak de advertentie van een concurrent ook verscheen als die van jou verscheen." },
+    { "term": "Percentage hogere positie", "uitleg": "hoe vaak de advertentie van de concurrent boven die van jou stond als jullie allebei verschenen." },
+    { "term": "Advertentierang", "uitleg": "de score die bepaalt of en waar je advertentie verschijnt, op basis van bod, kwaliteit en context." }
+  ],
+  "uitleg": "**Wat het rapport wel en niet zegt** (volgens Google):\n- Het vergelijkt je alleen met adverteerders in dezelfde veilingen als jij.\n- Het vertoningsaandeel van een concurrent kan in zijn eigen account anders zijn, omdat zijn veilingen maar deels met de jouwe overlappen.\n- Onder 10% vertoningsaandeel toont het rapport geen gegevens.\n- Zoekpartners tellen niet mee in de cijfers over 'boven aan de pagina'.\n\n**Zo gebruik je het in je advies:**\n- Zie de concurrent als signaal, niet als conclusie. Bekijk daarna zelf zijn site, prijzen, levertijd en aanbod.\n- Kijk of je CPC en kosten per aankoop stegen sinds hij verscheen.\n- Vergelijk met zoektrends: groeit de vraag, of verdeel je dezelfde vraag met meer partijen?\n- Adviseer pas over prijs na die vergelijking. Een prijsverlaging kost marge op álle verkopen, ook buiten Google Ads.",
+  "kernpunt": "Gebruik veilinginzichten om te zien wie er in je veilingen meedoet; de reden waarom hij wint zoek je daarna op zijn site.",
+  "toepassing": "Open vandaag bij één webshop de veilinginzichten van de grootste zoekcampagne en noteer welke concurrent het vaakst boven je staat. Bekijk daarna zijn productpagina.",
+  "bron": {
+    "titel": "About the auction insights report - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2579754"
+  }
+}

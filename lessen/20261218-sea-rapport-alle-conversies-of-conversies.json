@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-rapport-alle-conversies-of-conversies",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Rapporteren voor een webshop: de kolom Conversies of Alle conversies",
+  "matrix": ["sea:5.4.1"],
+  "cel": "ecom",
+  "titel": "2.850 conversies in het rapport, maar de webshop telde 380 bestellingen",
+  "intro": "Je neemt de maandrapportage over van een webshop in koffiebonen. In het rapport staat '2.850 conversies'. De klant telde in de winkel 380 bestellingen en vraagt waar de rest vandaan komt. In Google Ads is 'aankoop' de primaire conversieactie. 'Toevoegen aan winkelwagen' en 'start afrekenen' zijn uit GA4 geïmporteerd en staan op secundair.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk getal zet je voortaan in de rapportage als resultaat van de campagnes?",
+    "opties": [
+      "De kolom Alle conversies, want dat is het getal waarop Google Ads biedt en dus het eerlijkste beeld van wat de campagnes opleveren.",
+      "De kolom Conversies, want daarin staan alleen de primaire acties, hier de aankopen. De secundaire acties zie je alleen bij Alle conversies.",
+      "Het aantal keer toevoegen aan winkelwagen, want dat getal is groter en Google Ads gebruikt die secundaire actie ook om op te bieden.",
+      "Het aantal keer start afrekenen, want acties uit GA4 staan standaard op primair en tellen daarom al mee in de kolom Conversies."
+    ],
+    "juist": 1
+  },
+  "kern": "Voor een webshop is de aankoop het resultaat. Die staat in de kolom Conversies; de stappen ervoor tellen alleen mee in Alle conversies.",
+  "afleiders": [
+    "**Alle conversies:** het is andersom. Google Ads biedt op de primaire acties in de kolom Conversies. Alle conversies telt ook de secundaire acties mee, zoals winkelwagens.",
+    "",
+    "**Winkelwagens:** secundaire acties zijn alleen om mee te kijken. Google Ads biedt er niet op, tenzij ze in een eigen doel (custom goal) staan.",
+    "**Start afrekenen:** acties die je uit GA4 importeert, staan volgens Google standaard juist op secundair. Ze tellen dus niet in de kolom Conversies."
+  ],
+  "kort": "Denk aan een winkel die bij de deur telt hoeveel mensen een mandje pakken. Dat zegt iets, maar het is geen omzet. Wie zijn mandje bij de kassa laat staan, betaalt niets. Google Ads houdt die twee tellingen ook apart: het mandje mag je bekijken, maar de kassabon is het resultaat.",
+  "begrippen": [
+    { "term": "Primaire conversieactie", "uitleg": "een actie die meetelt in de kolom Conversies en die Google Ads gebruikt om op te bieden." },
+    { "term": "Secundaire conversieactie", "uitleg": "een actie die je alleen bekijkt. Hij staat in de kolom Alle conversies en telt niet mee voor het bieden." },
+    { "term": "GA4", "uitleg": "Google Analytics 4, het analysepakket van Google. Je kunt acties daaruit als conversie in Google Ads importeren." }
+  ],
+  "uitleg": "**Volgens de hulppagina over primaire en secundaire acties:**\n- Primaire acties staan in de kolom **Conversies** en worden gebruikt om te bieden, als hun doel voor bieden wordt gebruikt.\n- Secundaire acties zijn om te observeren. Ze staan in **Alle conversies** en niet in Conversies. Uitzondering: een secundaire actie in een eigen doel (custom goal) telt wel mee voor het bieden.\n- Conversies die je maakt uit GA4-events zijn standaard secundair. Je kunt ze alleen in Google Ads op primair zetten.\n\n**Wat je rapporteert (eigen advies):**\n- Webshop: aankopen en de omzet daaruit, uit de kolom Conversies.\n- Leadgen: aanvragen of afspraken, ook uit Conversies.\n- Secundaire acties zoals winkelwagens zijn nuttig om te zien waar de funnel lekt. Zet ze dan apart in het rapport, met een duidelijke naam, en nooit opgeteld bij de aankopen.\n- Een klein verschil tussen Google Ads en de winkel blijft normaal, bijvoorbeeld door toeschrijving en consent.",
+  "kernpunt": "Rapporteer een webshop op de kolom Conversies met alleen aankopen. Winkelwagens en afrekenstappen zet je er los naast.",
+  "toepassing": "Open vandaag de rapportage van één webshopklant en kijk of het resultaatgetal uit Conversies of uit Alle conversies komt.",
+  "bron": {
+    "titel": "About primary and secondary conversion actions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/11461796?hl=en"
+  }
+}

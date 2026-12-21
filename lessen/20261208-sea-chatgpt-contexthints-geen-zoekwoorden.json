@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-chatgpt-contexthints-geen-zoekwoorden",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Contexthints in ChatGPT Ads: sturing, geen exacte targeting",
+  "matrix": ["sea:3.1.4"],
+  "cel": "ecom",
+  "titel": "'Dus we verschijnen precies als iemand die zin typt?'",
+  "intro": "Een webshop in hardloopschoenen start met ChatGPT Ads. Een collega zet in de advertentiegroep 'trailschoenen' drie contexthints: 'trailschoenen kopen', 'trailrunning schoenen' en 'schoenen voor bospaden'. De eigenaar van de webshop leest mee en vraagt: 'Dus onze advertentie verschijnt precies als iemand een van die zinnen typt?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je?",
+    "opties": [
+      "Ja, want contexthints werken als exacte zoekwoorden, dus zonder een van die zinnen in het gesprek verschijnt de advertentie niet.",
+      "Nee, want contexthints gelden alleen voor de landingspagina, dus ChatGPT kijkt bij het kiezen helemaal niet naar het gesprek zelf.",
+      "Ja, als je per hint een bod instelt, want dan koppelt ChatGPT elke zin aan een vaste plek onder het antwoord in dat gesprek.",
+      "Nee, want de hints sturen mee naast het gesprek, de landingspagina en de advertentietekst, dus een vertoning is niet gegarandeerd."
+    ],
+    "juist": 3
+  },
+  "kern": "Contexthints vertellen ChatGPT bij welke gesprekken je aanbod past. Het systeem weegt ze mee met andere signalen, maar het zijn geen exacte zoekwoorden en ze garanderen geen vertoning.",
+  "afleiders": [
+    "**Exacte zoekwoorden:** OpenAI schrijft letterlijk dat contexthints geen exacte zoekwoorden zijn. Een advertentie kan ook verschijnen bij een gesprek waarin die zinnen niet voorkomen.",
+    "**Alleen de landingspagina:** het is andersom. De inhoud en bedoeling van het gesprek zijn juist een belangrijk signaal.",
+    "**Bod per hint:** hints staan op het niveau van de advertentiegroep, zonder eigen bod. Een vaste plek in een gesprek kun je niet kopen.",
+    ""
+  ],
+  "kort": "Vergelijk het met een verkoper in een sportwinkel die je vertelt: 'Help vooral mensen die over bospaden praten.' Hij luistert naar het hele gesprek en kiest zelf wanneer hij iets aanbiedt. Hij wacht niet op een vast zinnetje. Zo werken contexthints: ze geven richting, maar het systeem beslist per gesprek.",
+  "begrippen": [
+    { "term": "Contexthint", "uitleg": "een korte beschrijving per advertentiegroep van de gesprekken, onderwerpen of woorden waarbij je aanbod past." },
+    { "term": "Advertentiegroep", "uitleg": "een groep advertenties binnen een campagne met dezelfde instellingen, zoals de contexthints." },
+    { "term": "Exacte targeting", "uitleg": "je advertentie verschijnt alleen als precies jouw voorwaarde klopt, zoals bij een exact zoekwoord in Google Ads." }
+  ],
+  "uitleg": "**Hoe ChatGPT een advertentie kiest** (volgens het helpcentrum van OpenAI): het systeem kijkt naar verwachte relevantie en resultaten. Het weegt onder meer de context en bedoeling van het gesprek, de landingspagina, de titel en tekst van de advertentie, de contexthints en je targetingkeuzes. Heeft de gebruiker gepersonaliseerde advertenties aanstaan, dan tellen ook signalen uit eerdere ChatGPT-gesprekken mee.\n\n**Wat dat betekent voor je opzet:**\n- Maak per productgroep een eigen advertentiegroep met eigen hints, zodat je resultaten per thema ziet.\n- Beschrijf in de hints de situatie van de koper, niet alleen losse woorden.\n- Zorg dat landingspagina en advertentietekst over hetzelfde gaan als de hints: ook die tellen mee.\n- Leg de klant vooraf uit dat er geen lijst met zoektermen komt zoals in Google Ads. Je stuurt op de resultaten per advertentiegroep.",
+  "kernpunt": "Behandel contexthints als een richting voor het systeem, niet als een zoekwoordenlijst, en beoordeel ze op de resultaten per advertentiegroep.",
+  "toepassing": "Schrijf vandaag voor één productgroep van een webshop drie contexthints die de situatie van de koper beschrijven, en zet ze naast de landingspagina: passen ze?",
+  "bron": {
+    "titel": "Ads in ChatGPT: The Basics - OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261211-sea-channable-doelland-vast-duitsland",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Exportinstellingen in Channable: een feed per kanaal en per land",
+  "matrix": ["sea:4.1.4"],
+  "cel": "ecom",
+  "titel": "Vanaf februari ook Google Shopping in Duitsland: hoe richt je Channable in?",
+  "intro": "Een webshop in babyspullen gebruikt Channable met één feed voor Google Shopping in Nederland. Vanaf februari wil de klant ook in Duitsland adverteren, met Duitse producttitels. Je collega opent de bestaande Nederlandse feed in Channable en zoekt waar hij het land kan aanpassen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je de export voor Duitsland op?",
+    "opties": [
+      "Wijzig het doelland in de bestaande feed, want Channable past de export dan vanzelf aan voor Duitsland.",
+      "Maak een nieuwe feed met Duitsland als doelland, want het doelland van een bestaande feed ligt vast.",
+      "Zet Duitsland als extra land in dezelfde feed, want één Channable-feed bedient meerdere doellanden tegelijk.",
+      "Stuur de Nederlandse feed ongewijzigd door, want het doelland kies je pas in Google Merchant Center zelf."
+    ],
+    "juist": 1
+  },
+  "kern": "In Channable kies je het doelland bij het aanmaken van een feed, en daarna ligt het vast. Een nieuw land betekent een nieuwe feed.",
+  "afleiders": [
+    "**Doelland wijzigen:** dat kan niet. Channable zegt dat het gekozen land vastligt en dat je voor een ander land een nieuwe feed maakt.",
+    "",
+    "**Extra land in dezelfde feed:** een Channable-feed heeft één doelland. Voor Duitsland maak je dus een aparte feed.",
+    "**Ongewijzigd doorsturen:** de klant wil Duitse titels. Volgens Google hoort bij een andere taal een aparte bron met vertaalde productgegevens, dus de Nederlandse feed volstaat niet."
+  ],
+  "kort": "Denk aan een etiketprinter die per land een eigen rol heeft. De rol voor Nederland kun je niet ombouwen tot een Duitse rol. Voor Duitsland plaats je een nieuwe rol. Zo werkt een Channable-feed ook: elk land krijgt zijn eigen export, met zijn eigen titels.",
+  "begrippen": [
+    { "term": "Feed", "uitleg": "het bestand met alle producten en hun gegevens dat Channable naar een kanaal stuurt, zoals Google Shopping." },
+    { "term": "Doelland", "uitleg": "het land waarvoor een feed bedoeld is. In Channable kies je het één keer, bij het aanmaken." }
+  ],
+  "uitleg": "Zo maak je volgens de Channable-hulp een nieuwe feed:\n- Ga in je project naar Channels en klik op + Create channel.\n- Kies het kanaal, geef de feed een naam en kies het doelland. Dat land ligt daarna vast.\n- Kies het type markt. Dat kun je later in de feedinstellingen nog wel wijzigen.\n\nEen feed kopiëren binnen hetzelfde project kan via het tandwiel in de stap Settings. Of je daarbij het land opnieuw kiest, zegt de hulppagina niet. Controleer dat dus voor je erop rekent.\n\nIn Merchant Center hoort volgens de Google-hulp over meerdere landen bij een andere taal een aparte bron met vertaalde productgegevens. De Duitse feed wordt dus ook daar een eigen bron.",
+  "kernpunt": "Nieuw land in Channable? Nieuwe feed met dat land, en de titels in de taal van dat land.",
+  "toepassing": "Bekijk vandaag in Channable bij één webshopklant welke feeds er zijn en noteer per feed het kanaal en het doelland.",
+  "bron": {
+    "titel": "Set up a feed - Add a new feed | Channable Helpcenter",
+    "url": "https://helpcenter.channable.com/list-advertise/list-on-channels/set-up-a-feed/set-up-a-feed-add-a-new-feed"
+  }
+}

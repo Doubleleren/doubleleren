@@ -1,0 +1,42 @@
+{
+  "id": "20261210-gsc-api-ai-data-welke-tegel",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "AI-cijfers uit Search Console via de Search Analytics API (december 2026)",
+  "matrix": ["4.1.2", "12.1.6"],
+  "cel": "alle",
+  "titel": "AI-cijfers nu via de Search Console-API: welke dashboardtegel kan al?",
+  "intro": "Sinds 9 december 2026 kun je de AI-cijfers uit Search Console ook via de Search Analytics API ophalen, met een extra instelling in de aanvraag. Een klant wil in zijn dashboard vier nieuwe tegels over AI. De developer vraagt welke daarvan nu al te bouwen is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke tegel kan de developer nu met de API vullen?",
+    "opties": [
+      "AI-klikken per zoekopdracht, zodat de klant ziet bij welke vragen hij in AI-antwoorden wordt aangeklikt.",
+      "AI-klikken en -vertoningen per pagina per maand vanaf juni 2026, zodat de klant de groei per pagina volgt.",
+      "De gemiddelde positie in AI-antwoorden per pagina, zodat de klant ziet hoe hoog hij als bron genoemd wordt.",
+      "AI-klikken per maand vanaf januari 2026, zodat de klant een volledig jaaroverzicht van zijn AI-verkeer krijgt."
+    ],
+    "juist": 1
+  },
+  "kern": "De API geeft voor AI alleen klikken, vertoningen en CTR, bijvoorbeeld per pagina, land of apparaat, met gegevens vanaf 18 mei 2026.",
+  "afleiders": [
+    "**Per zoekopdracht:** in het gewone prestatierapport kan dat wel, dus het lijkt logisch. Maar voor AI-functies geeft Google geen uitsplitsing per zoekopdracht, ook niet via de API.",
+    "",
+    "**Gemiddelde positie:** dat cijfer ken je uit het gewone rapport. Voor AI levert de API alleen klikken, vertoningen en CTR, geen positie.",
+    "**Vanaf januari:** een jaaroverzicht klinkt vanzelfsprekend. Maar de AI-gegevens in de API gaan terug tot 18 mei 2026. Eerder is er niets op te halen."
+  ],
+  "kort": "Vergelijk het met een kassasysteem dat sinds een bepaalde datum ook bijhoudt wat er via de actiefolder verkocht is. Je ziet per product hoeveel er ging, maar niet wie het kocht of waarom. Wat vóór de invoering gebeurde, staat er niet in. De nieuwe API werkt net zo: per pagina zie je AI-klikken en -vertoningen, maar geen zoekopdrachten, geen positie en niets van vóór 18 mei.",
+  "begrippen": [
+    { "term": "Search Analytics API", "uitleg": "de koppeling waarmee je cijfers uit het prestatierapport van Search Console automatisch ophaalt, bijvoorbeeld voor een dashboard." },
+    { "term": "Vertoning", "uitleg": "een keer dat een link naar je pagina in beeld kwam, hier in een AI-antwoord van Google." },
+    { "term": "CTR", "uitleg": "click-through rate: het deel van de vertoningen waarop iemand klikte. 30 klikken op 1.000 vertoningen is 3%." }
+  ],
+  "uitleg": "**Wat er nieuw is (9 december 2026)**\n- In searchanalytics.query geeft de parameter scope met de waarde generativeAi klikken, vertoningen en CTR uit AI Overviews en AI Mode, en uit AI-functies in Discover.\n- Dimensies en filters volgen de AI-rapporten in Search Console, zoals pagina, land en apparaat.\n- Geen gemiddelde positie en geen uitsplitsing per zoekopdracht.\n- Gegevens vanaf 18 mei 2026. Geen AI-vertoningen in de gekozen periode? Dan krijg je geen rijen terug.\n\n**Ook nieuw:** property's voor YouTube, Instagram, TikTok en X zijn via de API op te vragen. Hun siteUrl begint met sc-creator-profile:.\n\n**Let op in je dashboard**\nDe AI-klikken zitten al in het totaal van het gewone prestatierapport. Toon ze als 'waarvan via AI', niet als extra klikken. En lege rijen betekenen: geen AI-vertoningen in die periode, geen kapotte koppeling.",
+  "kernpunt": "Beloof een nieuwe dashboardtegel pas als je weet welke cijfers, uitsplitsingen en periode de API echt levert.",
+  "toepassing": "Kies vandaag bij één klant de AI-tegel die je het liefst zou tonen. Controleer met de lijst in deze les of hij per pagina kan, en noteer vanaf welke datum de reeks begint.",
+  "bron": {
+    "titel": "Generative AI performance data and platform properties in the Search Console API | Google Search Central Blog",
+    "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+  }
+}

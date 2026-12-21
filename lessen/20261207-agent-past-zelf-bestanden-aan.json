@@ -1,0 +1,42 @@
+{
+  "id": "20261207-agent-past-zelf-bestanden-aan",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Het verschil tussen een chatassistent en een codeeragent: de agent past zelf aan",
+  "matrix": ["coderen-met-ai:1.1.1", "coderen-met-ai:3.3.1"],
+  "cel": "ecom",
+  "titel": "'Aangepast in 38 bestanden', terwijl je om uitleg vroeg",
+  "intro": "Je werkt voor een webshop in tuinartikelen. De grens voor gratis verzending gaat van €50 naar €40. In de chat kreeg je altijd een stappenplan terug. Nu typ je in Claude Code, in de map met de 40 categorieteksten: 'De verzendgrens wordt €40. Hoe pas ik dat aan?' Even later meldt Claude: 'Aangepast in 38 bestanden.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je nu als eerste?",
+    "opties": [
+      "De nieuwe teksten uit het antwoord naar de bestanden kopiëren, want Claude laat in zijn antwoord zien wat er moet komen.",
+      "Eerst op opslaan wachten, want de wijzigingen zijn pas een voorstel tot jij ze zelf in de bestanden bewaart.",
+      "De wijzigingen in de bestanden bekijken, want Claude heeft ze zelf al aangepast en jij wilt weten of dat goed ging.",
+      "Claude vragen het alsnog als stappenplan te geven, want een agent past pas iets aan als jij de stappen uitvoert."
+    ],
+    "juist": 2
+  },
+  "kern": "Een agent past je bestanden echt aan. Jouw werk verschuift dus van kopiëren naar controleren: wat is er veranderd, en waarom twee bestanden niet?",
+  "afleiders": [
+    "**Teksten overkopiëren:** zo werkte het in de chat, dus het voelt vertrouwd. Maar de bestanden zijn al aangepast. Wie nu nog kopieert, doet het werk dubbel of zet er fouten in.",
+    "**Wachten op opslaan:** in veel programma's klik je eerst op opslaan. Een agent schrijft de wijziging direct in het bestand. Er komt geen apart opslagmoment meer.",
+    "",
+    "**Toch een stappenplan:** dat kan, maar het verandert niets aan wat al gebeurd is. Een agent mag zelf aanpassen. Hoeveel hij zonder te vragen doet, hangt af van de toestemmingsstand."
+  ],
+  "kort": "Vergelijk het met een collega die je schrijfrechten geeft in een gedeeld document. Vroeger mailde hij zijn verbeteringen en voerde jij ze door. Nu past hij de tekst zelf aan. Dan wacht je niet op zijn mail, maar open je het document en kijk je wat er veranderd is.",
+  "begrippen": [
+    { "term": "Codeeragent", "uitleg": "een AI-tool die zelf bestanden leest, aanpast en opdrachten uitvoert op je computer, in plaats van alleen tekst terug te geven." },
+    { "term": "Toestemmingsstand", "uitleg": "de instelling die bepaalt wat Claude Code zonder te vragen mag doen, bijvoorbeeld bestanden aanpassen of commando's draaien." },
+    { "term": "Diff", "uitleg": "een overzicht van wat er in een bestand veranderd is: welke regels weg zijn en welke erbij kwamen." }
+  ],
+  "uitleg": "**Wat een agent zelf doet.** Claude Code heeft tools om bestanden te lezen en aan te passen, te zoeken en commando's te draaien. Daarom werkt het in rondes: informatie verzamelen, iets doen, het resultaat controleren.\n\n**Vraagt hij eerst?** Dat hangt af van de stand. Sinds versie 2.1.283 starten sessies in de terminal en VS Code standaard in auto mode: een tweede model beoordeelt de acties en houdt alleen riskante tegen. In Manual mode vraagt Claude Code vóór de meeste bewerkingen om akkoord.\n\n**Zo controleer je:**\n- vraag: 'Laat per bestand zien wat je veranderd hebt';\n- vraag waarom twee bestanden niet zijn aangepast. Misschien staat het bedrag daar anders geschreven, zoals 'vijftig euro';\n- klopt iets niet, druk dan twee keer op Esc om terug te spoelen, of vraag Claude het ongedaan te maken.",
+  "kernpunt": "Meldt een agent dat hij iets heeft aangepast, ga er dan van uit dat het echt in je bestanden staat, en bekijk de wijzigingen voordat je verdergaat.",
+  "toepassing": "Open vandaag een map waarin Claude Code iets aanpaste en vraag: 'Laat per bestand zien wat je veranderd hebt.' Kijk of er iets bij zit wat je niet verwachtte.",
+  "bron": {
+    "titel": "How Claude Code works | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/how-claude-code-works"
+  }
+}

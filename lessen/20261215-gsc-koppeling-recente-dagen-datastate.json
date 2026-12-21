@@ -1,0 +1,42 @@
+{
+  "id": "20261215-gsc-koppeling-recente-dagen-datastate",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een API-koppeling testen: recente dagen in de Search Console API",
+  "matrix": ["coderen-met-ai:7.2.2"],
+  "cel": "leadgen",
+  "titel": "Het dagrapport stopt steeds een paar dagen voor vandaag",
+  "intro": "Claude bouwde voor een advocatenkantoor met zes vestigingen een script dat elke ochtend klikken per dienstpagina ophaalt via de Search Console API. Het script vraagt de laatste zeven dagen op, zonder extra instellingen. Het antwoord telt maar een paar honderd rijen. De klant wil zo snel mogelijk zien of een nieuwe pagina over arbeidsrecht klikken krijgt. Maar de meest recente dagen ontbreken steeds in het rapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je Claude aanpassen in het verzoek aan de API?",
+    "opties": [
+      "rowLimit op 25.000 zetten, want met de standaard van 1.000 rijen vallen de nieuwste dagen als eerste weg.",
+      "dataState op all zetten, want zonder die instelling geeft de API alleen gegevens die al definitief zijn.",
+      "type op web zetten, want zonder die instelling telt de API alleen klikken uit Discover en Google News mee.",
+      "startRow op 1 zetten, want met de standaard van 0 slaat de API de rij met de meest recente datum over."
+    ],
+    "juist": 1
+  },
+  "kern": "Zonder dataState geeft de API alleen definitieve gegevens. Met all krijg je ook verse gegevens van de laatste dagen.",
+  "afleiders": [
+    "**rowLimit op 25.000:** de standaard van 1.000 rijen bestaat echt. Maar het antwoord telt maar een paar honderd rijen, dus die grens wordt hier niet geraakt. Het ligt aan de definitieve gegevens, niet aan het aantal rijen.",
+    "",
+    "**type op web:** web is al de standaard. Zonder instelling krijg je dus al de gewone zoekresultaten, niet alleen Discover of News.",
+    "**startRow op 1:** 0 is gewoon de eerste rij, want de telling begint bij nul. Met 1 sla je juist een rij over."
+  ],
+  "kort": "Vergelijk het met een boekhouder die alleen afgesloten maanden laat zien. De lopende maand bestaat wel, maar staat nog niet in zijn overzicht. Vraag je expliciet om de voorlopige cijfers, dan krijg je ze erbij. Met het stempel 'nog niet compleet'. Zo werkt deze API ook.",
+  "begrippen": [
+    { "term": "API", "uitleg": "een vaste manier waarop een programma gegevens opvraagt bij een ander systeem, hier bij Search Console." },
+    { "term": "dataState", "uitleg": "een instelling in het verzoek aan de Search Console API. Op all krijg je ook verse gegevens, die nog kunnen veranderen." },
+    { "term": "Definitieve gegevens", "uitleg": "cijfers die Google heeft afgerond en die niet meer veranderen." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:**\n- *dataState all:* de gegevens bevatten ook verse gegevens.\n- *dataState final, of weglaten:* alleen definitieve gegevens.\n- *dataState hourly_all:* een uitsplitsing per uur, voor gebruik met de dimensie HOUR.\n\nVraag je recente gegevens op met all of hourly_all, dan kunnen sommige rijen onvolledig zijn.\n\n**Daarom in het script:**\n- Gebruik all voor het snelle signaal van de laatste dagen.\n- Haal oudere dagen later opnieuw op. Dan kloppen de cijfers in je rapport ook achteraf.\n- Laat Claude in het rapport aangeven welke dagen nog voorlopig zijn.\n\n**Andere instellingen:** rowLimit gaat van 1 tot 25.000, met 1.000 als standaard. startRow begint bij 0. Datums zijn in Pacific-tijd (PT).",
+  "kernpunt": "Ontbreken de nieuwste dagen in een koppeling, kijk dan eerst of je om definitieve of om verse gegevens vraagt.",
+  "toepassing": "Zoek vandaag in een eigen Search Console-script naar dataState. Staat het er niet in, vraag Claude dan om all toe te voegen en de laatste dagen als voorlopig te markeren.",
+  "bron": {
+    "titel": "Search Analytics: query | Search Console API | Google for Developers",
+    "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query"
+  }
+}

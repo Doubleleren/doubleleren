@@ -1,0 +1,42 @@
+{
+  "id": "20261208-letselschade-ervaring-of-deskundigheid",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "E-E-A-T bij YMYL: wanneer telt ervaring en wanneer deskundigheid?",
+  "matrix": ["11.1.3"],
+  "cel": "leadgen",
+  "titel": "Ervaringsverhalen in plaats van de jurist: sterker voor E-E-A-T?",
+  "intro": "Een letselschadebureau wil meer aanvragen. De pagina 'Hoeveel smartengeld krijg ik?' is geschreven door een letselschadejurist, met voorbeelden uit uitspraken. De marketeer wil die tekst vervangen door vijf ervaringsverhalen van cliënten: 'Google waardeert sinds de extra E van Experience echte ervaringen.' Er is ook een pagina 'Hoe verloopt een letselschadezaak?', nu een droge opsomming van stappen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je?",
+    "opties": [
+      "De smartengeldpagina bij de jurist laten en de verhalen op de procespagina zetten, want bij een geldvraag telt deskundigheid en bij beleving ervaring.",
+      "Beide pagina's laten zoals ze zijn, want ervaringsverhalen van cliënten tellen bij juridische onderwerpen niet mee voor E-E-A-T, alleen diploma's.",
+      "De smartengeldpagina vervangen door de verhalen, want sinds de extra E weegt eigen ervaring zwaarder dan de vakkennis van een jurist.",
+      "De verhalen op beide pagina's zetten met de jurist als auteur, want dan telt de ervaring van de cliënten als deskundigheid van het bureau."
+    ],
+    "juist": 0
+  },
+  "kern": "Welk soort E het zwaarst weegt, hangt af van de vraag. Voor 'hoeveel krijg ik?' wil je een deskundige, voor 'hoe voelt zo'n zaak?' iemand die het meemaakte.",
+  "afleiders": [
+    "",
+    "**Alles laten zoals het is:** ervaring telt wel degelijk, ook bij juridische onderwerpen. Op de procespagina maken echte verhalen de stappen herkenbaar en geloofwaardig.",
+    "**Vervangen door verhalen:** de extra E vervangt de andere letters niet. Een cliënt weet hoe zijn zaak voelde, maar niet wat een rechter in een ander geval toekent. Bij een geldvraag wil je een vakman.",
+    "**De jurist als auteur:** een naam boven andermans verhaal maakt het geen vakkennis. Het verhult juist wie wat schreef, en dat kost vertrouwen."
+  ],
+  "kort": "Vergelijk het met een verbouwing. Wil je weten of een muur weg mag, dan vraag je een constructeur, niet de buren. Wil je weten hoe het is om drie maanden in het stof te wonen, dan vraag je juist de buren. Google kijkt op dezelfde manier: welk soort kennis past bij deze vraag?",
+  "begrippen": [
+    { "term": "E-E-A-T", "uitleg": "ervaring, deskundigheid, gezag en betrouwbaarheid: de vier dingen waarmee Google kijkt of content te vertrouwen is." },
+    { "term": "YMYL", "uitleg": "Your Money or Your Life: onderwerpen die grote gevolgen kunnen hebben voor iemands geld, gezondheid of veiligheid." },
+    { "term": "Smartengeld", "uitleg": "een vergoeding voor pijn, verdriet en gemiste levensvreugde na een ongeval of letsel." }
+  ],
+  "uitleg": "**Waar de extra E vandaan komt**\nIn december 2022 voegde Google 'Experience' toe aan de richtlijnen voor kwaliteitsbeoordelaars. Google gaf zelf het voorbeeld: wie wil weten hoe hij zijn belastingaangifte goed invult, zoekt content van een expert in boekhouden. Wie reviews van aangiftesoftware zoekt, heeft meer aan iemand die het programma zelf gebruikte.\n\n**Waarom het hier zwaar weegt**\nSmartengeld en letselschade zijn YMYL: een fout antwoord kan iemand geld kosten. Volgens Google krijgen sterke E-E-A-T-signalen bij zulke onderwerpen nog meer gewicht. Vertrouwen is daarbij de kern.\n\n**Een sterke opzet**\n- Smartengeldpagina: jurist als auteur met naam en achtergrond, bronnen en de datum van de laatste controle.\n- Procespagina: de stappen, aangevuld met korte cliëntverhalen (met toestemming), duidelijk als ervaring gemarkeerd.\n- Link de pagina's naar elkaar. Zo krijgt de bezoeker beide soorten kennis, elk op de juiste plek.",
+  "kernpunt": "Vraag bij YMYL-content eerst welk soort kennis de lezer nodig heeft: deskundigheid voor feiten en bedragen, ervaring voor hoe iets verloopt.",
+  "toepassing": "Kies vandaag bij één leadgen-klant drie belangrijke pagina's. Noteer per pagina of de hoofdvraag om deskundigheid of om ervaring vraagt, en of de huidige auteur daarbij past.",
+  "bron": {
+    "titel": "Google Search Central Blog: Our latest update to the quality rater guidelines: E-A-T gets an extra E for Experience",
+    "url": "https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261217-partnerpaginas-nieuwssite-reputatiebeleid",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "Spambeleid: site reputation abuse bij betaalde partnerpagina's op een nieuwssite",
+  "matrix": ["2.1.7", "10.1.1"],
+  "cel": "leadgen",
+  "titel": "€ 1.500 per maand voor 'beste installateur'-pagina's op een nieuwssite",
+  "intro": "Een installateur van warmtepompen krijgt een aanbod van een bureau. Voor € 1.500 per maand komen er op een regionale nieuwssite, onder /partners/, tien pagina's 'Beste warmtepompinstallateur in [stad]' met links naar de klant. Het bureau schrijft ze; de redactie van de nieuwssite bemoeit zich er niet mee. Dezelfde teksten staan ook op twee andere regionale sites.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "De klant werkt alleen in Nederland en vraagt of dit veilig is. Wat antwoord je?",
+    "opties": [
+      "Geen risico, want inhoud van derden op een nieuwssite telt als native advertising, dus valt die buiten het spambeleid.",
+      "Wel risico, want de pagina's leunen op de signalen van de nieuwssite zonder redactie, en betaalde links tellen als linkspam.",
+      "Groot risico, want Google keurt elke tekst van derden op een andere site af, dus ook een gewone gastcolumn van de klant.",
+      "Geen risico in Nederland, want binnen de EER volgt geen handmatige maatregel, dus de pagina's profiteren gewoon mee."
+    ],
+    "juist": 1
+  },
+  "kern": "De pagina's staan er vooral om mee te liften op de naam van de nieuwssite. Dat is precies wat het beleid voor sitereputatie bedoelt, en de betaalde links komen er nog bij.",
+  "afleiders": [
+    "**Native advertising:** advertorials mogen, maar alleen als ze er zijn voor de lezers. Pagina's die alleen bestaan om te ranken, vallen daar niet onder.",
+    "",
+    "**Elke tekst van derden:** dat is te streng. Google zegt dat inhoud van derden op zich geen overtreding is. Columns en ander redactioneel werk noemt het beleid juist als voorbeeld van wat mag.",
+    "**Geen maatregel in Nederland:** binnen de EER komt er inderdaad geen handmatige maatregel. Maar Google kan zulke pagina's dan los van de nieuwssite beoordelen, dus ze liften niet meer mee."
+  ],
+  "kort": "Vergelijk het met een kraam die je huurt in de hal van een bekend warenhuis. Klanten vertrouwen de kraam omdat het warenhuis erachter lijkt te staan. Maar het warenhuis kijkt er nooit naar, en dezelfde kraam staat ook in twee andere winkels. Google wil dat een pagina rankt op wat hij zelf waard is, niet op het vertrouwen dat een ander heeft opgebouwd.",
+  "begrippen": [
+    { "term": "Site reputation abuse", "uitleg": "inhoud van een ander die vooral op een sterke site wordt gezet om mee te liften op de naam van die site in Google." },
+    { "term": "Handmatige maatregel", "uitleg": "een straf die een medewerker van Google oplegt; je ziet hem in Search Console." },
+    { "term": "EER", "uitleg": "de Europese Economische Ruimte: de EU plus Noorwegen, IJsland en Liechtenstein." },
+    { "term": "rel=\"sponsored\"", "uitleg": "een label op een link dat zegt dat ervoor betaald is. Met dit label telt een betaalde link niet als linkspam." }
+  ],
+  "uitleg": "**Wanneer het beleid geldt**\nInhoud van derden die op een site staat vooral vanwege de rankingsignalen van die site, zodat hij beter rankt dan op eigen kracht. Inhoud van derden is op zich geen overtreding. Google kijkt of de site zelf genoeg inbreng en toezicht heeft. Signalen die het beleid noemt:\n- past ontwerp en kwaliteit bij de rest van de site?\n- is duidelijk wie de auteur en verantwoordelijke is?\n- staat dezelfde tekst (bijna) gelijk op meerdere andere sites?\nGeen enkel signaal beslist alleen.\n\n**Binnen en buiten de EER**\nBuiten de EER kan er een handmatige maatregel volgen. Binnen de EER niet, maar dan kan Google de pagina's los van het hoofddomein indelen en op eigen merites ranken.\n\n**De links**\nBetalen voor links is volgens het spambeleid linkspam, tenzij de links nofollow of sponsored hebben.\n\n**Wat je de klant wel adviseert**\nInvesteer in eigen vestigingspagina's met echte projecten, of in redactionele aandacht die de nieuwssite zelf kiest.",
+  "kernpunt": "Krijgt een klant een aanbod voor pagina's op een sterke site van een ander, vraag dan eerst: kijkt die site er zelf naar, of wordt er alleen geleend?",
+  "toepassing": "Zoek vandaag in de linkrapportage van één klant de drie sterkste verwijzende sites. Kijk of die links op een losse partner- of sponsorpagina staan, en of ze sponsored of nofollow hebben.",
+  "bron": {
+    "titel": "Spam policies for Google web search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  }
+}

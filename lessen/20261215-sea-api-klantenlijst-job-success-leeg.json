@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-api-klantenlijst-job-success-leeg",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads API: afgewezen operaties zien bij uploads naar een klantenlijst",
+  "matrix": ["sea:4.3.3"],
+  "cel": "leadgen",
+  "titel": "Elke week 'SUCCESS', en toch blijft de klantenlijst leeg",
+  "intro": "Een B2B-leverancier van bedrijfskleding krijgt aanvragen via Google Ads. Jullie eigen Python-tool zet elke maandag de klanten uit het CRM via de Google Ads API in een klantenlijst (Customer Match), om bestaande klanten uit te sluiten. De tool logt alleen de status van de job: elke week SUCCESS. Toch is de lijst na drie weken nog leeg.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat bouw je in de tool, zodat hij afgewezen klantgegevens voortaan wél meldt?",
+    "opties": [
+      "Alleen de jobstatus blijven controleren, want zodra Google ook maar één operatie afwijst, krijgt de job de status FAILED.",
+      "Elke klant in een eigen job versturen, want dan laat één afgewezen klant niet langer de hele job zonder enige melding mislukken.",
+      "Bij het toevoegen partial failure aanzetten en de fouten uitlezen, want een job meldt soms SUCCESS terwijl er operaties zijn afgewezen.",
+      "Niets aanpassen en elke dinsdag de lijstgrootte in Google Ads bekijken, want de API stuurt over afgewezen operaties niets terug."
+    ],
+    "juist": 2
+  },
+  "kern": "De status van een job zegt dat hij gedraaid heeft, niet dat de gegevens erin goed waren. De fouten per operatie krijg je alleen als je ze opvraagt.",
+  "afleiders": [
+    "**Status FAILED:** volgens Google kan een job SUCCESS melden terwijl operaties zijn afgewezen. Zijn alle operaties ongeldig, dan wordt er niets toegevoegd en is de job toch geslaagd.",
+    "**Eén job per klant:** ook zo'n kleine job kan SUCCESS melden terwijl de klant is afgewezen. Zonder partial_failure_error uit te lezen, zie je de fout nog steeds niet.",
+    "",
+    "**API zegt niets:** de API stuurt de fouten wel terug, in partial_failure_error. De tool leest ze alleen niet uit."
+  ],
+  "kort": "Vergelijk het met een postbode die meldt: 'route afgerond'. Dat zegt dat hij klaar is, niet dat elke brief is aangekomen. Brieven met een fout adres liggen apart, met een briefje erbij. Wie alleen naar 'afgerond' kijkt, mist die stapel. De status van een job werkt net zo.",
+  "begrippen": [
+    { "term": "Job", "uitleg": "een opdracht in de API (OfflineUserDataJob) waarmee je een pakket klantgegevens in één keer naar een klantenlijst stuurt." },
+    { "term": "Operatie", "uitleg": "één wijziging in een verzoek aan de API, hier: één klant toevoegen aan de lijst." },
+    { "term": "Partial failure", "uitleg": "een instelling waarmee de API de goede operaties uitvoert en per foute operatie een foutmelding teruggeeft." }
+  ],
+  "uitleg": "**Wat Google zegt over partial failure:** zonder deze instelling faalt een heel verzoek bij één fout. Bij AddOfflineUserDataJobOperationsRequest heet het veld enable_partial_failure. Een asynchrone job kan SUCCESS melden terwijl operaties zijn afgewezen; controleer daarom partial_failure_error in het antwoord. Per fout geeft de index aan welke operatie het was. Zijn alle operaties ongeldig, dan wordt er niets aan de job toegevoegd, en ook een job zonder operaties eindigt met SUCCESS.",
+  "kernpunt": "Lees bij elke upload via de API de fouten per operatie uit; een geslaagde job zegt niets over de gegevens erin.",
+  "toepassing": "Zoek vandaag in jullie eigen tool of script op of enable_partial_failure aanstaat bij uploads naar klantenlijsten, en of de fouten ergens worden gelogd.",
+  "bron": {
+    "titel": "Partial failures | Google Ads API | Google for Developers",
+    "url": "https://developers.google.com/google-ads/api/docs/best-practices/partial-failures"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261211-homepage-taal-kiezen-op-ip",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Locale-adaptive pagina's: één URL die de taal kiest op IP-adres of browsertaal",
+  "matrix": ["1.3.5", "2.1.17"],
+  "cel": "ecom",
+  "titel": "Eén homepage die zelf de taal kiest: slim of riskant?",
+  "intro": "Een Nederlandse webshop in fietsonderdelen verkoopt ook in Duitsland en Frankrijk. Nu heeft elke taal een eigen map (/de/, /fr/) met hreflang. De developer wil de mappen opheffen. Eén URL per pagina moet dan zelf de taal kiezen, op basis van het IP-adres van de bezoeker en de taalinstelling van zijn browser.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen de developer?",
+    "opties": [
+      "Goed plan, want Googlebot stuurt bij elke crawl de taal van de markt mee en krijgt zo steeds de juiste taalversie van elke pagina te zien.",
+      "Goed plan, want Google raadt voor meertalige sites zelf aan om per pagina één URL te gebruiken die de inhoud aanpast aan de bezoeker.",
+      "Riskant, want Googlebot crawlt standaard vanaf Amerikaanse IP-adressen zonder taalinstelling, en ziet dan vooral één taalversie.",
+      "Riskant, want Google indexeert alleen pagina's die voor elke bezoeker exact dezelfde tekst tonen, en anders telt het als cloaking."
+    ],
+    "juist": 2
+  },
+  "kern": "Googlebot laat zich niet als Duitser of Fransman herkennen. Kiest de server de taal op IP-adres of browsertaal, dan ziet Google vooral één versie en kunnen de andere talen buiten de index blijven.",
+  "afleiders": [
+    "**Googlebot stuurt de taal mee:** browsers doen dat wel, dus het lijkt logisch. Maar volgens Google stuurt de crawler geen taalinstelling (Accept-Language) mee in zijn verzoeken.",
+    "**Google raadt één URL aan:** één URL per pagina lijkt eenvoudiger. Maar Google raadt juist aparte URL's per taal of land aan, met hreflang ertussen.",
+    "",
+    "**Telt als cloaking:** het klinkt streng en dus veilig. Maar Google beschrijft pagina's die zich aanpassen aan de bezoeker als een bestaande aanpak met risico's voor crawlen en indexeren, niet als iets wat het nooit indexeert."
+  ],
+  "kort": "Stel je een hotel voor waar de receptionist de taal kiest op basis van je paspoort. Een inspecteur zonder paspoort krijgt dan steeds dezelfde Engelse rondleiding. Hij schrijft in zijn rapport dat het hotel alleen Engels spreekt. Googlebot is die inspecteur: zonder land en taal ziet hij maar één versie. Aparte deuren per taal, met bordjes ertussen, laten hem elke versie zien.",
+  "begrippen": [
+    { "term": "Locale-adaptive", "uitleg": "een pagina die op één URL andere inhoud toont, afhankelijk van het land of de taal van de bezoeker." },
+    { "term": "Accept-Language", "uitleg": "een regel die een browser meestuurt met de talen die de gebruiker wil zien." },
+    { "term": "Hreflang", "uitleg": "een aanwijzing in de code die Google vertelt welke pagina voor welke taal of welk land bedoeld is." }
+  ],
+  "uitleg": "Google beschrijft op zijn pagina over locale-adaptive pagina's:\n- De standaard IP-adressen van Googlebot lijken in de VS te liggen. Daarnaast crawlt Googlebot ook vanaf IP-adressen buiten de VS.\n- De crawler stuurt geen Accept-Language mee.\n- Daardoor crawlt, indexeert of rankt Google mogelijk niet al je content voor de verschillende landen en talen.\n- Google raadt aparte URL's per taal of land aan, met hreflang.\n\nVoor deze webshop betekent dat: de huidige opzet met mappen en hreflang is precies wat Google aanraadt. Zie je toch een reden om op IP of taal iets te doen (bijvoorbeeld een melding 'Bekijk de Duitse winkel'), houd dan de mappen en laat de bezoeker kiezen.\n\nBlokkeer je bezoekers uit bepaalde landen, behandel Googlebot uit dat land dan net zo. Houd ook de robots-regels voor alle taalversies gelijk.",
+  "kernpunt": "Wil een developer de taal laten kiezen op IP of browsertaal, houd dan aparte URL's per taal met hreflang en laat hooguit een melding zien.",
+  "toepassing": "Doe vandaag de URL-inspectie in Search Console op de homepage van een internationale klant en bekijk in de gecrawlde HTML welke taalversie Googlebot kreeg.",
+  "bron": {
+    "titel": "How Google crawls locale-adaptive pages | Google Search Central",
+    "url": "https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages"
+  }
+}

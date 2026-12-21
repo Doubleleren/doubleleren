@@ -1,0 +1,42 @@
+{
+  "id": "20261207-export-punt-als-duizendtal",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een export laten verwerken: Nederlandse getallen goed inlezen",
+  "matrix": ["coderen-met-ai:7.1.1", "coderen-met-ai:6.1.3"],
+  "cel": "ecom",
+  "titel": "Het script telt ruim € 300 omzet, Excel ruim € 300.000",
+  "intro": "De eigenaar van een webshop in kookgerei stuurt een export uit Excel: omzet per categorie in hele euro's, met Nederlandse instellingen. Je laat Claude een script schrijven dat alle categorieën optelt. Het script geeft ruim € 300. In Excel stond onderaan ruim € 300.000.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "Het script slaat de meeste rijen over, want bij een groot bestand leest het standaard alleen de eerste rijen in.",
+      "Het script leest de punt als decimaalteken, want in Nederlandse getallen scheidt de punt juist de duizendtallen.",
+      "Excel heeft het totaal verkeerd berekend, want bij een export telt Excel verborgen rijen en subtotalen dubbel mee.",
+      "De export is beschadigd geraakt, want een CSV-bestand kan bedragen met punten en komma's niet goed bewaren."
+    ],
+    "juist": 1
+  },
+  "kern": "In '12.500' is de punt een duizendtal, maar het script leest 12,5. Zo wordt elk groot bedrag duizend keer te klein, en het totaal dus ook.",
+  "afleiders": [
+    "**Alleen de eerste rijen:** sommige tools tonen een voorbeeld van een paar rijen. Maar een script dat optelt, leest het hele bestand. En een paar rijen missen geeft niet zo netjes een factor duizend.",
+    "",
+    "**Excel telt dubbel:** subtotalen kunnen een totaal opblazen, dat klopt. Maar dan scheelt het hooguit een factor twee, geen factor duizend.",
+    "**Beschadigde export:** een CSV is gewoon tekst en bewaart punten en komma's prima. Het gaat mis bij het inlezen, niet bij het bewaren."
+  ],
+  "kort": "Vergelijk het met een Amerikaanse collega die '1.250' op een bonnetje ziet. Voor hem is dat één komma vijfentwintig. Voor jou is het twaalfhonderdvijftig. Een script leest getallen standaard op de Engelse manier, tenzij je zegt dat het anders moet.",
+  "begrippen": [
+    { "term": "Script", "uitleg": "een klein programma dat een vaste klus uitvoert, zoals een bestand inlezen en kolommen optellen." },
+    { "term": "CSV", "uitleg": "een tekstbestand met een tabel: elke regel is een rij, en een teken zoals een komma of puntkomma scheidt de kolommen." },
+    { "term": "Decimaalteken", "uitleg": "het teken voor de cijfers achter de komma. In Nederland is dat de komma, in het Engels de punt." }
+  ],
+  "uitleg": "**Waarom dit gebeurt.** Scripts in Python lezen een CSV vaak met de bibliotheek pandas. Die gebruikt standaard de punt als decimaalteken en kent geen duizendtalteken. Zo wordt 12.500 gelezen als 12,5. Bedragen onder de duizend blijven goed, dus het totaal is niet precies duizend keer te klein.\n\n**Zo los je het op.** Vraag Claude het bestand in te lezen met de punt als duizendtal en de komma als decimaal. In pandas zijn dat de opties *thousands='.'* en *decimal=','*. Een CSV uit een Nederlandse Excel heeft vaak ook een puntkomma tussen de kolommen (*sep=';'*).\n\n**Zo controleer je.** Leg het totaal van het script naast het totaal in Excel. Kijk ook naar twee of drie losse categorieën. Klopt dat, dan weet je dat het inlezen goed gaat.",
+  "kernpunt": "Scheelt een totaal een ronde factor, zoals duizend, kijk dan eerst hoe het script punten en komma's leest.",
+  "toepassing": "Neem vandaag een export die je met een script verwerkt. Vergelijk het totaal van één kolom met het totaal in Excel of Sheets. Wijkt het af, vraag Claude dan hoe het script de getallen inleest.",
+  "bron": {
+    "titel": "pandas.read_csv | pandas documentation",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+  }
+}

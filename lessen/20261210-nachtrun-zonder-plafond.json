@@ -1,0 +1,42 @@
+{
+  "id": "20261210-nachtrun-zonder-plafond",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een onbewaakte run met claude -p een grens geven: --max-turns en --max-budget-usd",
+  "matrix": ["coderen-met-ai:5.1.2"],
+  "cel": "leadgen",
+  "titel": "Vannacht 400 dienstpagina's: wat als Claude op één pagina blijft hangen?",
+  "intro": "Je wilt vannacht met claude -p de metabeschrijvingen van 400 dienstpagina's van een installatiebedrijf laten herschrijven. Je script geeft Claude per pagina één opdracht, met alleen de tools om te lezen en te bewerken. Gisteren testte je het op drie pagina's. Dat ging goed, maar bij één pagina bleef Claude twintig minuten zoeken naar een bestand dat niet bestond.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat voeg je toe voordat de run 's nachts zonder jou draait?",
+    "opties": [
+      "--max-turns en --max-budget-usd meegeven, zodat een pagina waar Claude vastloopt vanzelf stopt.",
+      "In de opdracht zetten 'stop als je vastloopt', zodat Claude zelf afbreekt als een pagina te lang duurt.",
+      "--permission-mode bypassPermissions meegeven, zodat Claude nergens op wacht en niet blijft hangen.",
+      "Een /loop van tien minuten in een open sessie starten, zodat je ziet of de run nog goed doorloopt."
+    ],
+    "juist": 0
+  },
+  "kern": "Een run zonder toezicht heeft een plafond nodig. Met een maximum aan stappen en kosten stopt een vastgelopen pagina vanzelf, en gaat je script door naar de volgende.",
+  "afleiders": [
+    "",
+    "**Stoppen in de opdracht:** Claude zal dat vaak doen. Maar of hij vindt dat hij vastloopt, blijft zijn eigen oordeel. Een vlag in het commando dwingt Claude Code af.",
+    "**bypassPermissions:** wachten op toestemming was het probleem niet: Claude bleef zoeken. Deze stand haalt alleen grenzen weg en hoort volgens de documentatie in een afgeschermde wegwerpomgeving.",
+    "**/loop:** die herhaalt een opdracht in een open sessie. Je laptop moet dus aan blijven, en een vastgelopen pagina stopt er niet door."
+  ],
+  "kort": "Vergelijk het met prepaid beltegoed. Is het op, dan stopt het bellen vanzelf, ook als niemand meekijkt. Een abonnement zonder grens loopt gewoon door. Een nachtrun zonder plafond is dat abonnement: niemand ziet dat Claude op één pagina blijft zoeken.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code één opdracht laten uitvoeren zonder venster, bijvoorbeeld in een script dat 's nachts draait." },
+    { "term": "--max-turns", "uitleg": "het maximum aantal stappen dat Claude voor één opdracht mag zetten. Daarna stopt de run." },
+    { "term": "--max-budget-usd", "uitleg": "een bedrag in dollars. Komen de geschatte kosten daar, dan stopt de run." }
+  ],
+  "uitleg": "De documentatie noemt vijf vragen voor een run zonder toezicht. Een ervan: **wat laat hem stoppen?**\n\n- **--max-turns:** het maximum aantal stappen voor één opdracht. Standaard is er geen grens. Een run die de grens raakt, stopt met een foutmelding. Je script kan die pagina dan op een lijst zetten voor morgen.\n- **--max-budget-usd:** stopt de run als de geschatte kosten het bedrag bereiken. Het is een schatting, en de kosten kunnen er iets overheen gaan. Houd dus wat ruimte.\n\nBeide werken alleen met claude -p.\n\n**De andere vier vragen:** weet hij wanneer het klaar is, kan hij zijn werk controleren, wat mag hij aanraken, en wie keurt het resultaat goed? Laat de nieuwe teksten daarom op een eigen branch landen, zodat iemand ze nakijkt voordat ze live gaan.",
+  "kernpunt": "Geef een nachtrun altijd een plafond voor stappen of kosten mee. Er kijkt niemand mee om hem te stoppen.",
+  "toepassing": "Open vandaag één script of geplande taak met claude -p. Staat er geen --max-turns in, voeg er dan een toe, bijvoorbeeld 20, en draai het één keer op een enkele pagina.",
+  "bron": {
+    "titel": "CLI reference | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/cli-reference"
+  }
+}

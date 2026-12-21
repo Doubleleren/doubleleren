@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-uet-doel-bedankpagina-offerte",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "UET-tag via GTM en een conversiedoel voor offerteaanvragen",
+  "matrix": ["sea:2.4.1"],
+  "cel": "leadgen",
+  "titel": "UET-tag laadt overal, toch nul offerteaanvragen in Microsoft Ads",
+  "intro": "Een installateur van warmtepompen adverteert in Microsoft Ads. Na het offerteformulier komt de bezoeker op een eigen pagina: /offerte-bedankt. Je hebt de UET-tag via Google Tag Manager op alle pagina's gezet, en de UET Tag Helper ziet hem laden. In Microsoft Ads staan na een week nog nul conversies.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat stel je in om de offerteaanvragen te tellen?",
+    "opties": [
+      "Een doel van het type Destination URL met de offertepagina, want daar vult de bezoeker het formulier in en begint de aanvraag.",
+      "Een doel van het type Destination URL met /offerte-bedankt, want die pagina zie je alleen na het versturen en de tag laadt er al.",
+      "Niets extra, want de UET-tag met paginaweergave telt een bezoek aan /offerte-bedankt vanzelf als conversie zodra hij daar laadt.",
+      "Een doel van het type Event met een eigen GTM-tag, want Microsoft Ads telt een aanvraag alleen als hij als event binnenkomt."
+    ],
+    "juist": 1
+  },
+  "kern": "De UET-tag ziet het bezoek aan de bedankpagina al. Een Destination URL-doel vertelt Microsoft Ads dat dat bezoek als aanvraag telt.",
+  "afleiders": [
+    "**De offertepagina:** dan tel je iedereen die het formulier opent, ook wie afhaakt. Alleen de bedankpagina laat zien dat het formulier verstuurd is.",
+    "",
+    "**Niets extra:** de tag verzamelt paginabezoeken, maar een conversie wordt het pas als je in Microsoft Ads een conversiedoel aanmaakt.",
+    "**Altijd een event:** een event heb je nodig als de aanvraag geen eigen pagina heeft. Kun je hem aan het adres herkennen, dan is een URL-doel genoeg."
+  ],
+  "kort": "Denk aan een camera bij de uitgang van een parkeergarage. Hij ziet elke auto, maar telt zelf niets. Pas als je zegt 'tel elke auto die bij uitgang B naar buiten rijdt', krijg je een getal. De UET-tag is de camera, het conversiedoel is de opdracht wat er geteld moet worden.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meettag van Microsoft Ads. Hij staat op elke pagina en geeft bezoeken en acties door." },
+    { "term": "Conversiedoel", "uitleg": "de instelling in Microsoft Ads die zegt welke actie als conversie telt." },
+    { "term": "Destination URL", "uitleg": "een doeltype dat telt als iemand op een bepaald adres komt, zoals een bedankpagina." },
+    { "term": "UET Tag Helper", "uitleg": "een Chrome-extensie die laat zien welke UET-gegevens een pagina doorstuurt." }
+  ],
+  "uitleg": "Zo zet je het op, volgens Analytics Mania:\n- Maak in Microsoft Ads onder Conversies een UET-tag en kopieer de Tag ID.\n- Voeg in GTM een tag toe met het sjabloon 'Microsoft Advertising Universal Event Tracking', plak de ID en hang hem aan de trigger 'Initialization - All pages'.\n- Maak onder Conversies > Conversiedoelen een doel: Create > Business website > Manual setup. Kies een categorie, het type Destination URL, en vul naam, adres en waarde in.\n\nGeen eigen bedankpagina, bijvoorbeeld omdat het formulier een bedankmelding op dezelfde pagina toont? Dan stuur je met een extra GTM-tag een event en maak je een doel op basis van dat event.\n\nTesten: zet de UET Tag Helper aan en ververs de site zelf (niet het tabblad van GTM Preview). Klik op het icoon en open 'Parameter details' om te zien wat er naar Microsoft gaat.",
+  "kernpunt": "Tel een aanvraag op de pagina die je alleen ná het versturen ziet, nooit op de pagina met het formulier.",
+  "toepassing": "Open vandaag bij één leadgenklant in Microsoft Ads de conversiedoelen en controleer of elk doel naar een bedankpagina of een event wijst, niet naar het formulier zelf.",
+  "bron": {
+    "titel": "Microsoft Ads (Bing Ads) Conversion Tracking with Google Tag Manager - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
+  }
+}

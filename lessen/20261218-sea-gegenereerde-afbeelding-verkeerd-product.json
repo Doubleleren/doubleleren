@@ -1,0 +1,42 @@
+{
+  "id": "20261218-sea-gegenereerde-afbeelding-verkeerd-product",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Gegenereerde afbeeldingen in Google Ads beoordelen vóór gebruik",
+  "matrix": ["sea:9.1.2"],
+  "cel": "ecom",
+  "titel": "Zes AI-beelden voor de buitenkeukens, op één staat een barbecue die je niet verkoopt",
+  "intro": "Een webshop in buitenkeukens start een Performance Max-campagne. Je laat de AI-tool in Google Ads zes afbeeldingen maken op basis van de landingspagina. Vijf zien er goed uit. Op de zesde staat een sfeervolle buitenkeuken met een grote kamado-barbecue, een type dat de webshop niet verkoopt. Je collega vindt het juist de mooiste.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met de zesde afbeelding?",
+    "opties": [
+      "Je gebruikt hem, want beelden die Google zelf maakt zijn al door het beleid gekeurd en worden dus altijd goedgekeurd.",
+      "Je gebruikt hem, want het onzichtbare watermerk laat kopers zien dat het beeld met AI gemaakt is, dus misleidt hij niet.",
+      "Je laat hem weg, want Google vraagt gegenereerde beelden op juistheid te controleren voordat ze in een campagne komen.",
+      "Je laat hem staan en meet het, want Google haalt een beeld met producten die niet op de site staan vanzelf uit de campagne."
+    ],
+    "juist": 2
+  },
+  "kern": "Een AI-beeld moet kloppen met wat de klant echt verkoopt. Google legt die controle bij jou, vóórdat het beeld in de campagne komt.",
+  "afleiders": [
+    "**Al gekeurd:** volgens Google is een gegenereerd beeld niet gegarandeerd goedgekeurd. Het krijgt dezelfde beleidscontrole als elk ander beeld.",
+    "**Het watermerk:** SynthID is volgens Google onzichtbaar. Het zegt dat het beeld met AI is gemaakt, niet dat wat erop staat klopt. Een koper ziet er niets van.",
+    "",
+    "**Google haalt het weg:** Google zegt nergens dat het zo'n beeld zelf verwijdert. Het vraagt jou om beelden vóór gebruik te controleren."
+  ],
+  "kort": "Denk aan een folder die een ontwerper voor je maakt. Hij is mooi, maar op de voorkant staat een product dat niet in je winkel ligt. Klanten komen ervoor, vinden het niet en lopen teleurgesteld weg. De drukker controleert alleen of de folder mag, niet of hij klopt met jouw schappen. Dat doe jij.",
+  "begrippen": [
+    { "term": "Performance Max", "uitleg": "een campagnetype van Google Ads dat met één campagne advertenties toont op onder meer Zoeken, Shopping, YouTube en Display." },
+    { "term": "Gegenereerde afbeelding", "uitleg": "een beeld dat een AI-tool in Google Ads maakt op basis van een tekstopdracht of je landingspagina." },
+    { "term": "SynthID", "uitleg": "een onzichtbaar digitaal watermerk van Google dat aangeeft dat een beeld met AI is gemaakt." }
+  ],
+  "uitleg": "**Wat de hulppagina 'About generated images in Google Ads' zegt:**\n- Je vindt de tools bij het opzetten van een campagne, in een advertentie- of assetgroep, in de Asset Library en bij sommige aanbevelingen. Ze kunnen ook beelden voorstellen op basis van je teksten of landingspagina.\n- Zorg dat gegenereerde beelden kloppen voordat je ze aan een campagne toevoegt. Kijk ook naar misleidende inhoud en beleid.\n- Gegenereerde beelden zijn niet gegarandeerd goedgekeurd.\n- De tools maken geen beelden van kinderen of van herkenbare bekende personen, en vermijden merken en logo's die je niet zelf aanleverde. Mensen worden alleen als volwassene gemaakt.\n- Voor gevoelige sectoren, zoals politiek en farmacie, stelt Google niet vanzelf beelden voor.\n- Elk beeld krijgt een SynthID-watermerk en metadata.\n\n**Beschikbaarheid:** de functie komt geleidelijk beschikbaar, onder meer voor accounts die al minstens 30 dagen adverteren.\n\nIn de praktijk: leg de beelden naast het assortiment voordat je ze goedkeurt.",
+  "kernpunt": "Een AI-beeld gaat pas live als alles wat erop staat ook echt te koop is.",
+  "toepassing": "Open vandaag bij één webshopklant de beeldassets in Performance Max en kijk of er AI-beelden tussen staan met producten die de winkel niet verkoopt.",
+  "bron": {
+    "titel": "About generated images in Google Ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14150986?hl=en"
+  }
+}

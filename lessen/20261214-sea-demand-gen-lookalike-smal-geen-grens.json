@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-demand-gen-lookalike-smal-geen-grens",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Lookalike-segmenten in Demand Gen: signaal in plaats van grens (2026)",
+  "matrix": ["sea:6.1.1"],
+  "cel": "ecom",
+  "titel": "Lookalike op 'Smal', toch een breed publiek in Demand Gen",
+  "intro": "Een webshop in hardloopschoenen start een Demand Gen-campagne in Nederland. Als doelgroep kies je een lookalike-segment op basis van de klantenlijst, met het bereik op Smal. De klant verwacht daardoor alleen mensen die sterk op zijn kopers lijken. Na twee weken ziet hij dat de campagne ook veel mensen bereikt die daar niet op lijken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verklaart dit het best?",
+    "opties": [
+      "De stand Smal geeft juist meer bereik dan Breed, dus je moet hem op Breed zetten om alleen sterk lijkende mensen te bereiken.",
+      "Smal betekent 2,5% van alle gebruikers wereldwijd, dus bij een Nederlandse campagne valt een groot deel buiten de kopers.",
+      "Bij Demand Gen zijn de bereikstand en de klantenlijst nu signalen, dus het systeem mag ook geschikte mensen daarbuiten bereiken.",
+      "Een nieuw segment heeft 72 uur nodig om te vullen, dus Google toont de advertenties de eerste weken aan een breed publiek."
+    ],
+    "juist": 2
+  },
+  "kern": "Sinds de wijziging van 2026 gebruikt Demand Gen een lookalike-segment standaard als suggestie. Klantenlijst en bereikstand sturen, maar begrenzen niet meer.",
+  "afleiders": [
+    "**Smal is breder:** het is andersom. Smal stond voor 2,5% van de gebruikers in het doelgebied, Breed voor 10%, met de minst lijkende mensen.",
+    "**2,5% wereldwijd:** de percentages gingen over gebruikers in het doelgebied van de advertentie, niet over de hele wereld.",
+    "",
+    "**72 uur vullen:** een nieuw segment heeft ongeveer 72 uur nodig. Na twee weken verklaart dat het brede bereik niet meer."
+  ],
+  "kort": "Vergelijk het met een taxichauffeur aan wie je een route geeft. Vroeger reed hij precies die route. Nu ziet hij je route als een tip, en kiest hij een andere weg als die volgens hem beter is. Je klantenlijst is voor Google nu zo'n tip, geen afgezette weg.",
+  "begrippen": [
+    { "term": "Demand Gen", "uitleg": "een campagnetype van Google Ads om nieuwe mensen te bereiken en interesse te wekken, met beeld en video." },
+    { "term": "Lookalike-segment", "uitleg": "een doelgroep van mensen die lijken op een lijst die je zelf aanlevert, zoals je klanten." },
+    { "term": "Seedlijst", "uitleg": "de lijst waarop het lookalike-segment is gebaseerd, bijvoorbeeld een klantenlijst of websitebezoekers." },
+    { "term": "Bereikstand", "uitleg": "de schuif Smal, Gebalanceerd of Breed bij een lookalike-segment." }
+  ],
+  "uitleg": "**Hoe het was:** de schuif begrensde het bereik. Smal was 2,5% van de gebruikers in het doelgebied, Gebalanceerd 5% en Breed 10%.\n\n**Wat er in 2026 veranderde:** Google zet lookalike-segmenten in Demand Gen gefaseerd om naar een suggestiemodus.\n- De schuif werkt niet meer als grens. Het systeem gebruikt de gekozen stand en de seedlijst als signalen.\n- Dit is de standaard, tenzij een advertentiegroep is afgemeld. Afmelden ging eerst via een formulier; knoppen in de interface zouden later in 2026 volgen.\n- De oude minimumeis van 100 gebruikers voor een seedlijst geldt niet meer.\n- Een nieuw segment heeft ongeveer 72 uur nodig om te vullen.\n- Staan suggestiemodus en geoptimaliseerde targeting allebei aan, dan kan de prestatie verschuiven naar het lookalike-segment.\n\nGoogle raadt seedlijsten met veel koopintentie aan, zoals recente kopers.\n\nIn de praktijk: wil een klant een harde grens, kijk dan eerst of afmelden voor zijn account kan, en stem de verwachting daarop af.",
+  "kernpunt": "Beloof bij Demand Gen geen afgebakend lookalike-publiek: de seedlijst stuurt het bereik, maar begrenst het niet meer.",
+  "toepassing": "Kijk vandaag bij één webshop met Demand Gen welke advertentiegroepen een lookalike-segment gebruiken, en zet in het klantdossier dat dit een signaal is en geen grens.",
+  "bron": {
+    "titel": "Use Lookalike segments to grow your audience - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13541369"
+  }
+}

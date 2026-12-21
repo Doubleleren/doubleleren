@@ -1,0 +1,43 @@
+{
+  "id": "20261216-sea-promotietitel-tot-50-procent",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Promoties in Merchant Center: titels met alleen een maximale korting ('Tot 50%') niet meer toegestaan (december 2026)",
+  "matrix": ["sea:1.8.9", "sea:9.2.2"],
+  "cel": "ecom",
+  "titel": "'Tot 50% korting op loungesets': mag die promotie nog?",
+  "intro": "Een webshop in tuinmeubelen houdt in januari een uitverkoop op loungesets. De korting verschilt per set: van 10% tot 50%. De rest van de winkel doet niet mee. Een collega zet in Merchant Center een promotie klaar met de titel 'Tot 50% korting op loungesets'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met de titel?",
+    "opties": [
+      "Je laat hem zo, want een titel met 'tot' mag zolang er minstens één set echt voor 50% korting in de actie zit.",
+      "Je maakt er '10%-50% korting op loungesets' van, want bij wisselende kortingen moet de laagste korting in de titel.",
+      "Je maakt er '50% korting op loungesets' van, want Google wil één vast percentage en geen bereik in een titel.",
+      "Je haalt het percentage uit de titel, want een kortingspercentage hoort bij een promotie alleen in de feed."
+    ],
+    "juist": 1
+  },
+  "kern": "Verschilt de korting per product, dan noemt de titel de laagste korting, bijvoorbeeld '10%-50%' of '10%+'. Alleen een maximum noemen mag bij een gewone promotie meestal niet.",
+  "afleiders": [
+    "**'Tot' mag als één set klopt:** het gaat niet om de vraag of de 50% ergens klopt. Een titel die alleen het plafond noemt, is bij een gewone promotie meestal niet toegestaan.",
+    "",
+    "**Eén vast percentage:** een bereik als '10%-50%' is juist een voorbeeld van Google zelf. '50% korting' klopt bovendien niet voor de sets met minder korting.",
+    "**Percentage alleen in de feed:** een kortingspercentage in de promotietitel is gewoon toegestaan; Google geeft er zelf voorbeelden van. Het moet alleen de laagste korting noemen als die per product verschilt."
+  ],
+  "kort": "Denk aan een etalage met 'Alles tot 70% korting'. Binnen blijkt bijna alles 10% af te zijn. Dat voelt als een lokkertje. In Shopping moet de titel daarom laten zien wat je minstens krijgt, niet wat je hooguit krijgt. Dan weet de koper vooraf waar hij aan toe is.",
+  "begrippen": [
+    { "term": "Promotie", "uitleg": "een actie die je in Merchant Center aanmeldt, zodat er bij je producten in Google een aanbiedingslabel verschijnt." },
+    { "term": "Sitebrede actie", "uitleg": "een actie voor de hele winkel, zoals een grote uitverkoop. Daarvoor gelden bij 'Tot'-titels andere regels." }
+  ],
+  "uitleg": "Volgens het promotiebeleid van Merchant Center:\n- Verschilt de korting per product, dan moet de titel de **laagste korting** noemen, zoals '10%-50% off' of '10%+ off'.\n- Een titel die alleen een **plafond** noemt ('Up to 50% off') is bij een gewone promotie meestal niet toegestaan. De uitzondering is een geschikte **sitebrede Event Promotion**.\n- Een korting moet minstens **5%** zijn (of het equivalent van $5, als dat lager is).\n- Titels van meer dan **60 tekens** worden afgekeurd.\n- Een losse verzendpromotie heeft een **kortingscode** nodig, tenzij je hem combineert met een geldkorting.\n\nGoogle noemt op de beleidspagina geen datum voor deze regel.\n\nIn de praktijk: loop vóór de januari-uitverkoop alle klaargezette promoties na op titels met 'tot'.",
+  "kernpunt": "Wisselt de korting per product, zet dan de laagste korting in de promotietitel, niet de hoogste.",
+  "toepassing": "Open vandaag bij één webshopklant de promoties in Merchant Center en pas elke titel aan die alleen een maximale korting noemt.",
+  "herzien": "2026-12-17",
+  "wijziging": "Na een lage score opnieuw gecontroleerd tegen het promotiebeleid van Merchant Center: vraag, antwoord en uitleg kloppen. De regel is nieuw en vraagt om nuance, daarom is het niveau naar gevorderd gezet.",
+  "bron": {
+    "titel": "Promotions policies - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/2877565?hl=en"
+  }
+}

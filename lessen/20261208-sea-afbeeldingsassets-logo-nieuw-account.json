@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-afbeeldingsassets-logo-nieuw-account",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Afbeeldingsassets in zoekcampagnes: voorwaarden voor account en beeld",
+  "matrix": ["sea:1.5.2"],
+  "cel": "leadgen",
+  "titel": "Vier tuinfoto's met logo, en de klant wil ze morgen live",
+  "intro": "Een hoveniersbedrijf opende zes weken geleden een Google Ads-account. De zoekcampagne voor offerteaanvragen loopt sinds de eerste dag. De designer levert vier vierkante foto's van aangelegde tuinen, elk met het logo rechtsonder en de tekst 'Gratis ontwerp'. De klant wil ze morgen naast de advertenties zien.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk plan klopt?",
+    "opties": [
+      "Foto's zonder logo en tekst laten maken en 'Gratis ontwerp' in een highlight zetten, want het account is ook nog te jong voor afbeeldingen.",
+      "De foto's uploaden en bij een afkeuring bezwaar maken, want een logo en een feitelijk aanbod vallen binnen de regels voor afbeeldingen.",
+      "Ook liggende versies laten maken, want zoekadvertenties tonen alleen afbeeldingen als er naast vierkant ook een liggend formaat is.",
+      "De tekst laten staan maar het logo weghalen, want alleen een logo is verboden en een korte tekst op een foto is wel toegestaan."
+    ],
+    "juist": 0
+  },
+  "kern": "Afbeeldingen bij zoekadvertenties mogen geen toegevoegde tekst, logo's of grafische lagen hebben. Daarnaast moet het account minstens 60 dagen open zijn; na zes weken is dat nog niet zo.",
+  "afleiders": [
+    "",
+    "**Uploaden en bezwaar maken:** Google keurt beelden met digitaal toegevoegde tekst, logo's of overlays meteen af. Een bezwaar verandert die regel niet.",
+    "**Liggend formaat erbij:** vierkant is verplicht, liggend is aanbevolen. Met alleen vierkante foto's kun je dus prima starten.",
+    "**Alleen het logo weg:** de regel geldt voor alle toegevoegde tekst. Ook 'Gratis ontwerp' op de foto leidt tot afkeuring."
+  ],
+  "kort": "Vergelijk het met een fotowedstrijd waarbij de jury alleen pure foto's toelaat. Een foto met een stempel erop wordt geweigerd, hoe mooi hij ook is. En wie net lid is, mag pas na een proeftijd meedoen. Zo werkt het met afbeeldingen bij zoekadvertenties: de boodschap hoort in de tekst, en het account moet eerst wat geschiedenis hebben.",
+  "begrippen": [
+    { "term": "Afbeeldingsasset", "uitleg": "een foto die Google naast je zoekadvertentie kan tonen." },
+    { "term": "Highlight", "uitleg": "een korte extra tekst onder je advertentie, zoals 'Gratis ontwerp' of 'Binnen 24 uur reactie'. Vroeger heette dit een callout." },
+    { "term": "Overlay", "uitleg": "tekst, een logo of een grafisch element dat over een foto heen is gelegd." }
+  ],
+  "uitleg": "**Voorwaarden voor het account** (volgens Google):\n- minstens 60 dagen open;\n- een goede geschiedenis met het advertentiebeleid;\n- actieve campagnes, actieve tekstadvertenties en zoekuitgaven in de laatste 30 dagen;\n- geen gevoelige branche (zoals seksuele content).\n\n**Eisen aan het beeld:**\n- vierkant (1:1) is verplicht, minimaal 300x300, aanbevolen 1200x1200;\n- liggend (1,91:1) is optioneel maar aanbevolen, minimaal 600x314;\n- PNG of JPG, hooguit 5120 KB;\n- belangrijke inhoud in de middelste 80%;\n- geen digitaal toegevoegde tekst, logo's of overlays.\n\n**Aanpak:** briefen op echte projectfoto's, minstens vier verschillende beelden per campagne of advertentiegroep, met een vierkant en een liggend formaat. Het aanbod gaat naar koppen, highlights en sitelinks. Het logo hoort in de asset voor het bedrijfslogo, niet op de foto.",
+  "kernpunt": "Brief afbeeldingen voor zoekadvertenties als pure foto's, en controleer eerst of het account er al voor in aanmerking komt.",
+  "toepassing": "Bekijk vandaag in één account de afbeeldingsassets van een zoekcampagne en zoek beelden met tekst of een logo erop: vervang die door een pure foto.",
+  "bron": {
+    "titel": "About image assets - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9566341"
+  }
+}

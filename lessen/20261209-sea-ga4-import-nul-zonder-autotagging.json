@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-ga4-import-nul-zonder-autotagging",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "GA4-conversies importeren in Google Ads: de voorwaarden",
+  "matrix": ["sea:5.3.1"],
+  "cel": "ecom",
+  "titel": "GA4 ziet 61 aankopen via Google Ads, de import staat op nul",
+  "intro": "Een webshop in sportvoeding koppelde vijf dagen geleden GA4 aan Google Ads en importeerde de key event purchase als conversie. GA4 toont in die dagen 61 aankopen uit sessies met google / cpc. In Google Ads staat de actie op nul, ook in Alle conversies. De klant gebruikt consent mode, heeft een eigen UTM-sjabloon op alle advertenties en de actie is primair.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "Autotagging staat uit, dus GA4 ziet wel google / cpc uit de UTM's maar kan de aankopen niet aan een klik in dit Google Ads-account koppelen.",
+      "Consent mode houdt de aankopen tegen, omdat GA4 bij geweigerde toestemming helemaal niets doorgeeft aan Google Ads, ook geen modellen.",
+      "De koppeling heeft eerst dertig dagen nodig, omdat Google Ads pas importeert als GA4 een volledige maand aan data voor het account heeft.",
+      "De actie staat op primair, dus hij telt alleen in de kolom Conversies en blijft in Alle conversies leeg tot de biedstrategie hem gebruikt."
+    ],
+    "juist": 0
+  },
+  "kern": "Voor de import moet GA4 een aankoop aan een advertentieklik koppelen. Dat gaat via de klik-ID van autotagging; UTM's geven alleen een label.",
+  "afleiders": [
+    "",
+    "**Consent mode:** dat kost hooguit een deel van de aankopen, niet allemaal. Het verklaart geen nul bij 61 aankopen.",
+    "**Dertig dagen wachten:** het duurt tot 24 uur voor geïmporteerde data verschijnt, geen maand. Wel komt er geen data van vóór de import mee.",
+    "**Primair:** een primaire actie telt in Conversies én in Alle conversies. Een nul in beide kolommen komt dus niet door die instelling."
+  ],
+  "kort": "Vergelijk het met een pakketje waarop alleen 'van: Google' staat. De ontvanger weet van welke winkel het komt, maar niet bij welke bestelling het hoort. De klik-ID is het ordernummer. Zonder dat nummer kan Google Ads de aankoop niet terugleggen bij de klik.",
+  "begrippen": [
+    { "term": "Autotagging", "uitleg": "een instelling in Google Ads die aan elke advertentie-URL een klik-ID (gclid) toevoegt, zodat andere tools een bezoek aan een klik kunnen koppelen." },
+    { "term": "UTM-tags", "uitleg": "zelf toegevoegde labels in een URL, zoals bron en campagne. Ze zeggen waar verkeer vandaan komt, maar niet om welke klik het ging." },
+    { "term": "Key event", "uitleg": "een event dat in GA4 als belangrijk is gemarkeerd. Alleen key events kun je als conversie in Google Ads importeren." }
+  ],
+  "uitleg": "**Voorwaarden voor GA4-conversies in Google Ads:**\n- GA4 en Google Ads zijn gekoppeld (minimaal de rol Marketeer in GA4 en beheerderstoegang in Google Ads).\n- Autotagging staat aan in Google Ads.\n- Het event is in GA4 een key event.\n\n**Na de import:**\n- Data kan tot 24 uur nodig hebben, en er komt geen historie van vóór de import mee.\n- Een actie die je vanuit GA4 aanmaakt, staat in Google Ads eerst op secundair.\n\n**Autotagging en UTM's samen:** dat kan. Zet autotagging aan en laat het UTM-sjabloon staan. Controleer daarna of de klik-ID de landingspagina haalt: een redirect of een strenge URL-filter op de site kan hem eraf halen.",
+  "kernpunt": "Blijven geïmporteerde GA4-conversies op nul terwijl GA4 betaalde aankopen ziet, controleer dan eerst of autotagging aanstaat.",
+  "toepassing": "Open vandaag bij één klant de accountinstellingen in Google Ads en kijk of autotagging aanstaat, en of er GA4-acties zijn geïmporteerd.",
+  "bron": {
+    "titel": "Create conversions from Google Analytics events in Google Ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2375435?hl=en"
+  }
+}

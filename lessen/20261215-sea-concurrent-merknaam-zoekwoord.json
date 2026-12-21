@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-concurrent-merknaam-zoekwoord",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Concurrentzoekwoorden: wat het merkenbeleid van Google toestaat",
+  "matrix": ["sea:1.4.3"],
+  "cel": "leadgen",
+  "titel": "Adverteren op de naam van de grote concurrent: mag dat?",
+  "intro": "Een installateur van zonnepanelen in Brabant wil meer offerteaanvragen. Hij ziet dat veel mensen zoeken op de naam van een landelijke concurrent, ZonVast. Hij wil op die naam adverteren, met de kop 'Goedkoper dan ZonVast'. Hij vraagt of dat mag, want hij wil geen gedoe met Google.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zegt het merkenbeleid van Google over zijn plan?",
+    "opties": [
+      "Beide mogen vrij, want het merkenbeleid van Google kijkt alleen naar de landingspagina en niet naar de advertentietekst.",
+      "Het zoekwoord mag, want Google beperkt merknamen als zoekwoord niet; de naam in de advertentietekst kan wel beperkt worden.",
+      "Het zoekwoord mag niet, want Google blokkeert een merknaam als zoekwoord zodra de eigenaar het merk heeft laten registreren.",
+      "Het zoekwoord mag alleen op exact, want brede en woordgroepvarianten van een merknaam keurt Google altijd automatisch af."
+    ],
+    "juist": 1
+  },
+  "kern": "Op de naam van een concurrent bieden, beperkt Google niet. Zijn naam in je eigen advertentietekst is iets anders: daar kan de merkeigenaar wel bezwaar tegen maken.",
+  "afleiders": [
+    "**Alleen de landingspagina:** het is andersom. Volgens het beleid moet het merk in de advertentie zelf staan, niet alleen op de landingspagina, voordat er een beperking kan volgen.",
+    "",
+    "**Geblokkeerd als zoekwoord:** het beleid zegt juist dat Google merken als zoekwoord niet beperkt, ook niet als ze geregistreerd zijn.",
+    "**Alleen exact:** het beleid maakt geen onderscheid tussen matchtypes. Merken als zoekwoord worden in geen enkele vorm beperkt."
+  ],
+  "kort": "Vergelijk het met een winkel die zich vestigt naast een bekende keten. Je mag daar gewoon zitten, op de plek waar mensen voor die keten komen. Maar je mag hun naam niet op je eigen gevel zetten. Het zoekwoord is je plek in de straat, de advertentietekst is je gevel.",
+  "begrippen": [
+    { "term": "Concurrentzoekwoord", "uitleg": "een zoekwoord met de naam van een concurrent, zodat je advertentie verschijnt als iemand naar hem zoekt." },
+    { "term": "Merkenbeleid", "uitleg": "de regels van Google over het gebruik van beschermde merknamen in advertenties." },
+    { "term": "Merkeigenaar", "uitleg": "het bedrijf dat de rechten op een merknaam heeft en daarover een klacht bij Google kan indienen." }
+  ],
+  "uitleg": "Volgens het merkenbeleid van Google Ads:\n- Merken als zoekwoord gebruiken, beperkt Google niet.\n- Beperkingen gaan over het merk in de advertentie zelf, niet alleen op de landingspagina. Ze kunnen gelden bij een directe concurrent of bij gebruik dat verwarrend of misleidend is.\n- Google houdt zich aan lokale merkenwetten en behandelt klachten alleen in landen en branches waar de merkeigenaar zijn rechten heeft aangetoond.\n\nIn de praktijk verdeel je zoekwoorden in vier soorten: merk (de eigen naam), generiek ('zonnepanelen laten plaatsen'), concurrent en long tail (lange, specifieke zoekopdrachten). Zet concurrentzoekwoorden in een eigen campagne met een eigen budget. Ze gedragen zich anders dan de rest, en zo zie je apart wat ze kosten en opleveren. Laat de concurrentnaam uit de advertentietekst; vertel liever waarom jouw klant de betere keus is.",
+  "kernpunt": "Bied gerust op de naam van een concurrent, maar zet die naam niet in je advertentietekst.",
+  "toepassing": "Kijk vandaag bij één leadgenklant of er concurrentnamen in advertentieteksten staan, en of de concurrentzoekwoorden in een eigen campagne zitten.",
+  "bron": {
+    "titel": "Trademarks - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6118"
+  }
+}

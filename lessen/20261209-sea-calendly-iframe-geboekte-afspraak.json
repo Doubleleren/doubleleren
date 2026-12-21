@@ -1,0 +1,43 @@
+{
+  "id": "20261209-sea-calendly-iframe-geboekte-afspraak",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Debuggen met GTM Preview: conversies in een ingesloten agenda (iframe)",
+  "matrix": ["sea:5.1.4"],
+  "cel": "leadgen",
+  "titel": "De agenda zit vol, maar Google Ads telt nul geboekte gesprekken",
+  "intro": "Een IT-dienstverlener laat prospects een kennismaking inplannen via een Calendly-agenda die in de pagina /demo is ingesloten. Google Ads telt sinds de lancering nul geboekte gesprekken, terwijl de agenda vol raakt. Je boekt een testafspraak met GTM Preview aan. De tijdlijn toont tijdens het boeken geen nieuwe events, en Tag Assistant meldt 'Unknown domain: calendly.com'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de juiste volgende stap?",
+    "opties": [
+      "Tag Assistant ook laten verbinden met calendly.com en daar de container laten plaatsen, omdat de melding laat zien dat de tag daar nog ontbreekt.",
+      "Met een listener de berichten van de agenda aan de pagina opvangen en daarop de conversietag laten vuren, omdat GTM niet in de agenda kan kijken.",
+      "De trigger Formulierverzending zonder validatie op alle formulieren zetten, omdat de standaardinstelling het formulier van Calendly overslaat.",
+      "Een kliktrigger op de knop 'Bevestigen' bouwen op basis van de knoptekst, omdat die knop gewoon zichtbaar is voor de bezoeker op de pagina."
+    ],
+    "juist": 1
+  },
+  "kern": "De agenda draait in een iframe van een ander domein. Calendly stuurt wel berichten naar de pagina; een listener zet 'afspraak geboekt' in de dataLayer.",
+  "afleiders": [
+    "**Container op calendly.com:** dat domein is niet van de klant, dus daar plaats je geen GTM. De melding is bij een ingesloten agenda normaal en mag je negeren.",
+    "",
+    "**Formulierverzending zonder validatie:** het formulier staat in de agenda, op een ander domein. GTM op de pagina ziet het niet, met welke instelling ook.",
+    "**Kliktrigger op de knop:** je ziet de knop wel, maar hij staat in de agenda. GTM op de pagina krijgt die klik niet door, en een klik is nog geen geboekte afspraak."
+  ],
+  "kort": "Denk aan een loket achter dik glas. Je ziet de medewerker praten, maar hoort niets. Wat er achter het glas gebeurt, weet je alleen als hij een briefje door de gleuf schuift. Calendly schuift zulke briefjes naar je pagina. De listener vangt ze op en geeft ze door aan GTM.",
+  "begrippen": [
+    { "term": "iframe", "uitleg": "een venster in een webpagina waarin een andere site wordt geladen, hier de agenda van Calendly." },
+    { "term": "Listener", "uitleg": "een stukje code (in GTM een Aangepaste HTML-tag) dat wacht op berichten en ze doorzet naar de dataLayer." },
+    { "term": "postMessage", "uitleg": "de manier waarop een iframe berichten naar de pagina eromheen stuurt, bijvoorbeeld 'afspraak geboekt'." },
+    { "term": "Aangepast event", "uitleg": "een triggertype in GTM dat vuurt op een eventnaam die in de dataLayer wordt gezet." }
+  ],
+  "uitleg": "**Zo herken je dit in Preview:** acties in een ingesloten tool van een ander domein verschijnen niet in de tijdlijn. Controleer met Inspecteren in de browser of het formulier of de agenda in een iframe-element staat.\n\n**De oplossing:**\n- Calendly stuurt bij belangrijke stappen een bericht met window.postMessage, zoals calendly.event_scheduled bij een geboekte afspraak.\n- Een Aangepaste HTML-tag luistert naar die berichten, controleert of ze van calendly.com komen, en zet een event in de dataLayer.\n- Een trigger Aangepast event op dat event laat de Google Ads-conversietag vuren.\n\n**Controle:** boek opnieuw een testafspraak. In Preview zie je nu je eigen event in de tijdlijn, en de conversietag vuurt daarop.\n\n**Grenzen:** dit werkt alleen als de agenda in de eigen pagina staat. Stuurt de site bezoekers via een link naar calendly.com, dan laadt GTM daar niet en zie je de boeking niet. Hetzelfde patroon werkt bij andere tools in een iframe, zoals formulieren van HubSpot of Typeform, elk met eigen berichten.",
+  "kernpunt": "Zie je bij een ingesloten tool niets in de tijdlijn, zoek dan naar de berichten die de tool naar de pagina stuurt, in plaats van een trigger op klik of formulier.",
+  "toepassing": "Kijk vandaag bij één leadgenklant of afspraken of offertes via een ingesloten tool binnenkomen, en test in Preview of een boeking als event in de tijdlijn verschijnt.",
+  "bron": {
+    "titel": "Track Calendly with Google Tag Manager and GA4 - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/how-to-track-calendly-with-google-tag-manager-and-google-analytics-4/"
+  }
+}

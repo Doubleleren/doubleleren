@@ -1,0 +1,42 @@
+{
+  "id": "20261218-clear-met-naam-spoedklus-tussendoor",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Contextbeheer: met /clear een sessie wegzetten en later precies terughalen",
+  "matrix": ["coderen-met-ai:3.2.2"],
+  "cel": "leadgen",
+  "titel": "Spoedklus tussendoor: hoe vind je je leadrapport straks terug?",
+  "intro": "Je bouwt sinds vanochtend met Claude Code een leadrapport per vestiging voor een installatiebedrijf. Je gaf de sessie meteen de naam leadrapport met /rename. Dan belt de klant: het offerteformulier op de site stuurt geen mails meer. Dat gaat nu voor. Straks wil je met claude --resume leadrapport precies verder waar je was.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat typ je voordat je aan het formulier begint?",
+    "opties": [
+      "/clear, want Claude Code bewaart de oude sessie en de nieuwe sessie begint dan helemaal zonder naam.",
+      "/clear formulier, zodat de nieuwe sessie de naam formulier krijgt en leadrapport apart blijft staan.",
+      "/clear leadrapport, zodat de sessie die je verlaat die naam houdt en de nieuwe zonder naam begint.",
+      "/compact en dan verder, zodat het leadrapport als samenvatting in dezelfde sessie bewaard blijft."
+    ],
+    "juist": 2
+  },
+  "kern": "Met een naam achter /clear geef je de sessie die je verlaat die naam. De nieuwe sessie begint zonder naam, dus claude --resume leadrapport vindt precies je rapport.",
+  "afleiders": [
+    "**/clear zonder naam:** de oude sessie wordt inderdaad bewaard. Maar volgens de documentatie neemt de nieuwe sessie dan de naam mee die je met /rename gaf. Dan draagt je formuliersessie de naam leadrapport.",
+    "**/clear formulier:** het lijkt logisch dat de naam bij de nieuwe klus hoort. Maar een naam achter /clear gaat naar de sessie die je verlaat. Je leadrapport heet dan formulier.",
+    "",
+    "**/compact:** zo blijft alles in één sessie. Maar dan loopt het formulier door je leadrapport heen. Bij elke beurt leest Claude beide klussen, terwijl ze niets met elkaar te maken hebben."
+  ],
+  "kort": "Vergelijk het met een map met een etiket op je bureau. Komt er een spoedklus, dan leg je de map met het etiket in de kast en pak je een lege map. Plak je het etiket op de nieuwe map, dan zoek je straks op de verkeerde plek. /clear met een naam plakt het etiket op de map die je wegzet.",
+  "begrippen": [
+    { "term": "/clear", "uitleg": "maakt het gesprek leeg en begint een nieuwe sessie. De oude sessie bewaart Claude Code, zodat je er later naar terug kunt." },
+    { "term": "/rename", "uitleg": "geeft de sessie waarin je zit een naam, zodat je hem later makkelijk terugvindt." },
+    { "term": "claude --resume", "uitleg": "een terminalopdracht om een eerdere sessie te openen. Met een naam erachter opent hij die sessie meteen." }
+  ],
+  "uitleg": "**Wat de pagina over sessies zegt:**\n- Claude Code slaat sessies doorlopend op. Ook na /clear kun je terug naar de vorige, met /resume.\n- /clear zonder naam: de nieuwe sessie houdt een naam die je met --name of /rename gaf. Een door Claude bedachte titel gaat niet mee.\n- /clear met een naam, zoals /clear release-prep: die naam gaat naar de sessie die je verlaat. De nieuwe begint zonder naam.\n- claude --resume <naam> opent een sessie met precies die naam meteen. Delen meer sessies de naam, dan krijg je eerst een keuzelijst.\n\n**Waarom niet alles in één sessie:** volgens de best practices stuurt elk verzoek het hele gesprek mee. /clear tussen losse taken kost niets.\n\n**Daarna:** geef ook de formuliersessie een naam met /rename, zodat je die later terugvindt.",
+  "kernpunt": "Zet je een klus even weg, typ dan /clear met de naam van die klus. Je haalt hem later op naam terug.",
+  "toepassing": "Geef vandaag je volgende Claude Code-sessie met /rename een korte naam voor de klus. Sluit hem af en open hem opnieuw met claude --resume en die naam.",
+  "bron": {
+    "titel": "Manage sessions | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/sessions"
+  }
+}

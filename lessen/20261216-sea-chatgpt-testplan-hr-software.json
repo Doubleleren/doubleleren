@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-chatgpt-testplan-hr-software",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Een nieuw kanaal testen met hypothese, budget en succescriteria: ChatGPT Ads voor B2B-leads",
+  "matrix": ["sea:7.4.2"],
+  "cel": "leadgen",
+  "titel": "Zes weken ChatGPT Ads voor HR-software: welk testplan houdt stand?",
+  "intro": "Een leverancier van HR-software voor het mkb wil ChatGPT Ads testen. Er is €3.000 voor zes weken. Uit Google Ads weet je dat dit budget daar zo'n zes demo-aanvragen oplevert. De OpenAI-pixel stuurt al lead_created bij elke demo-aanvraag. De directeur wil na de test kunnen kiezen: doorgaan of stoppen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk onderdeel van het testplan klopt?",
+    "opties": [
+      "Je start op lead_created en kiest halverwege in dezelfde campagne een ander event, want dan hoeft hij niet opnieuw te leren.",
+      "Je kiest het event en het succescriterium vóór de start en oordeelt pas na genoeg volume, want het event ligt na het aanmaken vast.",
+      "Je vergelijkt elke week de kosten per demo met Google Ads en stopt meteen zodra ChatGPT duurder is, want zo beperk je het risico.",
+      "Je laat de pixel een eigen event demo_test sturen en kiest dat als conversie-event, want dan staan testdemo's los van de rest."
+    ],
+    "juist": 1
+  },
+  "kern": "Bij een conversiegerichte campagne ligt het event vast zodra je hem aanmaakt. Leg dus vooraf vast waarop je stuurt en waarop je oordeelt.",
+  "afleiders": [
+    "**Halverwege een ander event:** het conversie-event kun je na het aanmaken niet meer wijzigen. Voor een ander event maak je een nieuwe campagne, en dan begint de test opnieuw.",
+    "",
+    "**Elke week afrekenen:** met een handvol demo's zegt één week bijna niets. OpenAI raadt aan om eerst genoeg volume te bekijken voor je grote wijzigingen doet.",
+    "**Eigen event als doel:** eigen events worden nu niet ondersteund als event waarop een conversiegerichte campagne stuurt."
+  ],
+  "kort": "Een kanaaltest is als een proefrit met een afspraak vooraf. Je spreekt eerst af waar je op let en hoe lang je rijdt. Stap je na één rotonde uit, dan weet je niets. Wissel je halverwege van auto, dan vergelijk je twee halve ritten. Bij ChatGPT Ads ligt de 'auto' (het event) bovendien vast zodra je vertrekt.",
+  "begrippen": [
+    { "term": "Hypothese", "uitleg": "een toetsbare verwachting vooraf, zoals: 'ChatGPT Ads levert demo's op tegen hooguit 1,5 keer de kosten van Google Ads'." },
+    { "term": "Succescriterium", "uitleg": "de vooraf afgesproken grens waarmee je na de test kiest: doorgaan, aanpassen of stoppen." },
+    { "term": "lead_created", "uitleg": "een standaardevent van de OpenAI-pixel voor een aanvraag of ingevuld formulier." }
+  ],
+  "uitleg": "**Wat de OpenAI-hulppagina over conversiegerichte campagnes zegt:**\n- Een campagne stuurt op één standaardevent. Eigen events worden voor dit doel nu niet ondersteund.\n- Het event kun je na het aanmaken niet wijzigen. Voor een ander event maak je een nieuwe campagne.\n- Een event dat te zelden gebeurt, maakt de resultaten moeilijker te beoordelen.\n- Bekijk de prestaties over genoeg volume voor je grote wijzigingen doet aan biedingen, budget of advertenties.\n\n**Een testplan in de praktijk (eigen advies):**\n- Hypothese: wat verwacht je, in een getal?\n- Budget en looptijd: vast, en niet tussentijds verschuiven.\n- Succescriterium: bijvoorbeeld kosten per demo, plus een tweede signaal als het aantal demo's te klein is om hard te oordelen.\n- Beslismoment: op een vaste datum, niet na een slechte week.\n- Leg de uitkomst vast, ook als de test mislukt. Dan hoeft niemand hem over een jaar opnieuw te doen.",
+  "kernpunt": "Schrijf vóór de start op waarop de campagne stuurt, waarop je oordeelt en wanneer. Verander dat niet halverwege.",
+  "toepassing": "Kies vandaag één lopende kanaaltest bij een klant en schrijf in drie regels op: de hypothese, het succescriterium en de datum waarop je beslist.",
+  "bron": {
+    "titel": "Conversion-optimized Campaigns | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

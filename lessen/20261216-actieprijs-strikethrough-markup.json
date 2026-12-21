@@ -1,0 +1,45 @@
+{
+  "id": "20261216-actieprijs-strikethrough-markup",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Product-markup: een actieprijs met doorgestreepte prijs in merchant listings",
+  "matrix": ["2.2.1", "2.2.9"],
+  "cel": "ecom",
+  "titel": "Winteractie van € 129 naar € 99: hoe zet je dat in de markup?",
+  "intro": "Een schoenenwebshop verlaagt een wandelschoen van € 129 naar € 99. De actie loopt van 18 december tot en met 2 januari. Op de productpagina staat de oude prijs al doorgestreept. De developer vraagt hoe hij de actie in de JSON-LD van het product zet, zodat Google ook in de zoekresultaten een actieprijs kan tonen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet geef je de developer?",
+    "opties": [
+      "Zet price op 129 en voeg een priceSpecification toe met 99 en priceType StrikethroughPrice, want dat type markeert de actieprijs.",
+      "Zet price op 99 en geef die prijs ook priceType SalePrice mee, want zo ziet Google welke van de twee prijzen de actieprijs is.",
+      "Zet price op 99 en zet priceValidUntil op 2 januari in een priceSpecification, want daar hoort de einddatum van een actie thuis.",
+      "Zet price op 99 en voeg een priceSpecification toe met 129 en priceType StrikethroughPrice, want dat type markeert de oude prijs."
+    ],
+    "juist": 3
+  },
+  "kern": "De actieprijs is de gewone price. De oude, hogere prijs krijgt priceType StrikethroughPrice. Daardoor wordt de actieve prijs vanzelf een actieprijs.",
+  "afleiders": [
+    "**129 als price, 99 doorgestreept:** het woord 'strikethrough' doet denken aan 'de speciale prijs'. Maar het is juist de hogere, gewone prijs die tijdens de actie doorgestreept wordt.",
+    "**SalePrice op de actieprijs:** een label op de actieprijs lijkt duidelijk. Maar Google zegt: zet geen priceType op de actieve prijs. SalePrice wordt niet ondersteund: alleen StrikethroughPrice, en tijdelijk nog ListPrice.",
+    "**priceValidUntil in een priceSpecification:** een einddatum hoort er wel bij. Maar priceValidUntil werkt niet in een PriceSpecification. En de oude prijs van 129 ontbreekt dan, dus er is geen doorgestreepte prijs.",
+    ""
+  ],
+  "kort": "Denk aan een prijskaartje in een winkel. De prijs die je aan de kassa betaalt, staat groot. De oude prijs staat erboven, met een streep erdoor. De streep zit dus op de oude prijs, niet op de nieuwe. In de markup werkt het net zo: je vertelt Google welke prijs de doorgestreepte is, en de andere wordt dan vanzelf de actieprijs.",
+  "begrippen": [
+    { "term": "JSON-LD", "uitleg": "een stukje code in de pagina waarmee je zoekmachines in vaste velden vertelt wat er op de pagina staat, zoals naam en prijs van een product." },
+    { "term": "Offer", "uitleg": "het deel van de product-markup over het aanbod: prijs, valuta, voorraad en levering." },
+    { "term": "priceSpecification", "uitleg": "een extra prijsblok in de Offer, bijvoorbeeld voor een tweede prijs naast de prijs die nu geldt." },
+    { "term": "Merchant listing", "uitleg": "een productvermelding in Google waarin onder meer prijs, levering en retour getoond kunnen worden." }
+  ],
+  "uitleg": "Google kent volgens de documentatie over merchant listings drie soorten prijzen. De doorgestreepte prijs is 'the higher regular price at which the product is normally offered' tijdens een actie.\n\n**Zo zet je het op:**\n- `price` op de Offer is de actieve prijs (hoger dan nul).\n- Voeg een priceSpecification toe met de oude prijs en `priceType` `https://schema.org/StrikethroughPrice`. Een tijdje mag ook `ListPrice` nog.\n- Zet geen `priceType` op de actieve prijs.\n\n**Actieperiode:** gebruik `validFrom` voor de start en `validThrough` of `priceValidUntil` voor het einde, in ISO 8601 met tijd en tijdzone. Staat de actieprijs in `price` op de Offer, dan horen die datums op de Offer. `priceValidUntil` werkt niet in een PriceSpecification.\n\n**Let op:** staat `priceValidUntil` in het verleden, dan wordt de vermelding misschien niet getoond. Vergeet de datum dus niet bij te werken na de actie. Of de doorgestreepte prijs ook wettelijk klopt, is een aparte vraag.",
+  "kernpunt": "Zet je een actie in de markup, geef dan de oude prijs het label StrikethroughPrice en laat de actieprijs zonder label.",
+  "toepassing": "Zoek vandaag bij een webshopklant een product in de aanbieding. Open de Rich Results Test en kijk of er een StrikethroughPrice in de Offer staat.",
+  "herzien": "2026-12-17",
+  "wijziging": "Opties dezelfde vorm gegeven.",
+  "bron": {
+    "titel": "How To Add Merchant Listing Structured Data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-pmax-merkuitsluiting-eigen-merk",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Merkverkeer scheiden met merkuitsluitingen in Performance Max",
+  "matrix": ["sea:1.1.3"],
+  "cel": "ecom",
+  "titel": "Performance Max haalt zijn ROAS vooral uit je eigen merknaam",
+  "intro": "Een webshop in matrassen heeft een merkcampagne in Search en daarnaast Performance Max. In de zoektermeninzichten van Performance Max staat bovenaan de eigen merknaam, goed voor een groot deel van de omzet. De klant vraagt: 'Wint Performance Max nu nieuwe klanten, of pakt hij mensen die ons al zochten?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat merkzoekopdrachten naar de merkcampagne gaan?",
+    "opties": [
+      "De merknaam uit alle koppen en teksten van Performance Max halen, zodat Google hem niet meer aan merkzoekers kan tonen.",
+      "Een merklijst met de eigen merknaam als merkuitsluiting op Performance Max zetten, zodat merkzoekers naar Search gaan.",
+      "Een doelgroepsignaal zonder bestaande klanten toevoegen, zodat Performance Max alleen nog nieuwe mensen bereikt.",
+      "Het budget van Performance Max verlagen, zodat er minder geld overblijft voor zoekopdrachten met de merknaam."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een merklijst als uitsluiting toont Performance Max geen advertenties meer bij zoekopdrachten met je merk. Die gaan dan naar de merkcampagne, en je ziet wat Performance Max zelf oplevert.",
+  "afleiders": [
+    "**Merknaam uit de teksten:** Google koppelt zoekopdrachten aan je site en producten, niet alleen aan de woorden in je advertentie. Hij kan merkzoekers dus nog steeds bereiken.",
+    "",
+    "**Signaal zonder klanten:** een doelgroepsignaal is een hint, geen grens. Performance Max mag ook buiten het signaal adverteren.",
+    "**Budget verlagen:** dan krimpt alles, ook het nieuwe verkeer. Merkzoekopdrachten zijn juist goedkoop, dus die houdt de campagne het langst."
+  ],
+  "kort": "Denk aan een verkoper die op commissie werkt en bij de ingang staat. Hij spreekt ook mensen aan die toch al naar binnen liepen, en telt die verkoop als de zijne. Zet je hem een stuk verderop, dan zie je wie hij echt binnenhaalt. Een merkuitsluiting doet dat: Performance Max mag de mensen die je merk al zoeken niet meer claimen.",
+  "begrippen": [
+    { "term": "Merkverkeer", "uitleg": "zoekopdrachten waarin je eigen merknaam staat. Die mensen kennen je al." },
+    { "term": "Merklijst", "uitleg": "een lijst met merken in de gedeelde bibliotheek van Google Ads, die je op campagnes als uitsluiting kunt zetten." },
+    { "term": "Doelgroepsignaal", "uitleg": "informatie over je doelgroep die Performance Max als startpunt gebruikt, maar die het bereik niet beperkt." }
+  ],
+  "uitleg": "Een merklijst maak je in **Tools > Gedeelde bibliotheek > Merklijsten**. Daarna zet je hem op de campagne: **Instellingen > Aanvullende instellingen > Merkuitsluitingen**.\n\nWat je moet weten:\n- In Performance Max gelden merkuitsluitingen voor Search-, Shopping- en YouTube-zoekinventaris, niet voor de andere plaatsingen.\n- Er is een vinkje om Shopping-advertenties wél te tonen bij zoekopdrachten met een uitgesloten merk. Kies bewust: een productadvertentie bij een merkzoekopdracht kan nuttig zijn als de merkcampagne geen Shopping heeft.\n- Merklijsten vangen ook spelfouten en varianten in andere talen, beter dan losse uitsluitingszoekwoorden.\n- Kun je je merk niet vinden, vraag het dan aan via de lijst.\n\nVerwacht na de uitsluiting een lagere ROAS bij Performance Max. Dat is geen verslechtering: je ziet nu wat hij zelf binnenhaalt.",
+  "kernpunt": "Houd merkzoekopdrachten in één campagne, dan zie je per campagne wat nieuw is en wat er toch al was.",
+  "toepassing": "Open vandaag bij één webshopklant de zoektermeninzichten van Performance Max, en noteer hoeveel van de conversies uit de eigen merknaam komt.",
+  "bron": {
+    "titel": "Apply brand exclusions to Performance Max or Search campaigns - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14505308?hl=en"
+  }
+}

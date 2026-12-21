@@ -1,0 +1,43 @@
+{
+  "id": "20261214-repo-openbaar-actions-logs-namen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een privérepository openbaar maken: wat er meer zichtbaar wordt dan de code",
+  "matrix": ["coderen-met-ai:2.3.3", "coderen-met-ai:6.2.2"],
+  "cel": "leadgen",
+  "titel": "De code is schoon. Kan de aanvragentool nu openbaar?",
+  "intro": "Een collega bouwde met Claude Code een tool die elke ochtend de nieuwe aanvragen van een installatiebedrijf telt. Een geplande GitHub Actions-workflow draait het script. Tijdens het testen printte het script maandenlang de namen van aanvragers. De code is nu schoon en de sleutel staat in een secret. Hij wil de privérepository openbaar maken, als voorbeeld voor andere bureaus.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat regelt hij eerst?",
+    "opties": [
+      "Alleen de huidige code nog eens nalezen, want de Actions-logs blijven na openbaar maken alleen voor de eigenaren zichtbaar.",
+      "De oude workflow-runs met de namen verwijderen, want de Actions-geschiedenis en -logs worden dan voor iedereen zichtbaar.",
+      "Niets meer, want gaat er iets mis, dan maak je hem weer privé en verdwijnen ook de kopieën die anderen ervan maakten.",
+      "Alleen de README herschrijven, want na openbaar maken toont GitHub eerst de README en pas na jouw akkoord de code."
+    ],
+    "juist": 1
+  },
+  "kern": "Bij openbaar maken worden ook de geschiedenis en logs van GitHub Actions voor iedereen zichtbaar. Wat het script ooit printte, staat daar nog in.",
+  "afleiders": [
+    "**Alleen de code nalezen:** de code is inderdaad schoon. Maar GitHub waarschuwt dat ook de Actions-geschiedenis en -logs openbaar worden. Daar staan de namen nog in.",
+    "",
+    "**Later weer privé maken:** dat kan. Maar volgens GitHub blijven bestaande forks dan openbaar, los van jouw repository. Wat eenmaal gekopieerd is, haal je niet terug.",
+    "**Alleen de README:** een nette README is fijn. Maar GitHub vraagt geen akkoord per bestand. Na openbaar maken is de code voor iedereen op GitHub zichtbaar."
+  ],
+  "kort": "Vergelijk het met een kantoor dat je openstelt voor bezoekers. Je ruimt je bureau netjes op, maar vergeet het prikbord met oude telefoonnotities. Bezoekers lezen die gewoon. De Actions-logs zijn dat prikbord: ze horen bij de repository en gaan mee open.",
+  "begrippen": [
+    { "term": "GitHub Actions", "uitleg": "een dienst van GitHub die scripts vanzelf draait, bijvoorbeeld elke ochtend of bij elke push." },
+    { "term": "Workflow-run en log", "uitleg": "elke keer dat een workflow draait, bewaart GitHub een verslag. Daarin staat alles wat het script op het scherm zette." },
+    { "term": "Secret", "uitleg": "een geheime waarde, zoals een API-sleutel, die GitHub apart bewaart in plaats van in je code." },
+    { "term": "Fork", "uitleg": "een kopie van een repository onder het account van iemand anders." }
+  ],
+  "uitleg": "**Wat GitHub noemt bij privé naar openbaar:**\n- de code wordt zichtbaar voor iedereen op GitHub.com;\n- iedereen kan de repository forken;\n- de Actions-geschiedenis en -logs worden voor iedereen zichtbaar;\n- alle push-rulesets worden uitgeschakeld.\n\nGitHub verwijst daarbij naar uitleg over het verwijderen van workflow-runs en artifacts.\n\n**En terug naar privé?** Bestaande forks blijven dan openbaar en worden losgekoppeld van jouw repository.\n\n**In de praktijk:** laat Claude Code het script zo aanpassen dat het alleen aantallen print, nooit namen of e-mailadressen. Ook in een privérepository kan iedereen met toegang de logs lezen. En vraag je af of je de hele repository moet delen, of alleen een opgeschoonde kopie zonder geschiedenis.",
+  "kernpunt": "Maak je een repository openbaar, kijk dan niet alleen naar de code, maar ook naar alles wat workflows ooit in hun logs schreven.",
+  "toepassing": "Open vandaag het tabblad Actions van een repository met een geplande workflow. Open de log van de laatste run en kijk of er namen, e-mailadressen of sleutels in staan.",
+  "bron": {
+    "titel": "Setting repository visibility | GitHub Docs",
+    "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261208-sea-betaald-organisch-advertentie-stoppen",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Het samenspel tussen SEA en SEO: advertenties naast een organische toppositie",
+  "matrix": ["sea:7.4.3"],
+  "cel": "leadgen",
+  "titel": "'We staan toch al bovenaan': stop je de advertentie dan?",
+  "intro": "Een administratiekantoor voor zzp'ers staat organisch op 1 voor 'boekhouder zzp utrecht' en adverteert ook op die zoekterm. De klant wil de advertenties daar stoppen: 'we staan toch al bovenaan'. Je hebt Search Console vorige week aan Google Ads gekoppeld, zodat je het rapport Betaald en organisch kunt gebruiken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het sterkste advies?",
+    "opties": [
+      "Stoppen, want betaald adverteren heeft geen invloed op de organische positie, dus de klikken gaan vanzelf naar het organische resultaat.",
+      "Laten staan, want Google geeft adverteerders op dezelfde zoekterm een betere organische positie, dus stoppen kost je ook die plek.",
+      "Eerst een paar weken data verzamelen, want het rapport start bij de koppeling, en dan een pauzetest uitlezen op betaald plus organisch.",
+      "Alleen zoektermen met organische klikken uitsluiten, want het rapport laat zien dat die aanvragen ook zonder advertentie wel komen."
+    ],
+    "juist": 2
+  },
+  "kern": "Of een advertentie naast een organische toppositie iets oplevert, weet je pas als je het totaal van betaald en organisch meet. Daarvoor heb je eerst een nulmeting nodig.",
+  "afleiders": [
+    "**Stoppen:** de eerste helft klopt, de conclusie niet. Een deel van de betaalde klikken gaat bij stoppen naar een concurrent, niet naar je eigen organische resultaat. Hoe groot dat deel is, moet je meten.",
+    "**Laten staan voor de ranking:** Google zegt zelf dat betaald adverteren geen invloed heeft op de organische positie.",
+    "",
+    "**Uitsluiten:** het rapport toont waar je betaald en organisch verschijnt. Het laat niet zien welke aanvragen er zonder advertentie ook waren gekomen."
+  ],
+  "kort": "Denk aan een winkel met een etalage en een folder in de bus. Stop je de folder, dan loopt een deel van de mensen toch langs de etalage binnen. Een ander deel gaat naar de buren. Hoeveel er nog binnenkomt, weet je pas als je alle klanten telt, niet alleen die met een folder. Zo werkt het met advertenties en organische resultaten: tel ze samen.",
+  "begrippen": [
+    { "term": "Rapport Betaald en organisch", "uitleg": "een rapport in Google Ads dat per zoekterm laat zien hoe vaak je advertentie en je gewone zoekresultaat verschenen en werden aangeklikt." },
+    { "term": "Pauzetest", "uitleg": "een test waarbij je advertenties op een paar zoektermen tijdelijk stopt en meet wat er met het totaal aan klikken en aanvragen gebeurt." },
+    { "term": "Nulmeting", "uitleg": "de cijfers van vóór de test, waarmee je de uitkomst vergelijkt." }
+  ],
+  "uitleg": "**Wat het rapport kan:**\n- Het werkt alleen na een koppeling met Search Console, en de organische data begint pas op de dag van de koppeling.\n- Het telt alleen tekstadvertenties, geen Shopping.\n- Je ziet per zoekterm advertentieklikken, organische klikken en 'Advertenties en organische klikken' samen.\n\n**Zo pak je het aan:**\n- Verzamel een paar weken nulmeting.\n- Kies een paar zoektermen met een sterke organische positie en pauzeer daar de advertenties, of verlaag de biedingen.\n- Vergelijk het totaal aan klikken en vooral aanvragen met de nulmeting. Let op seizoen en concurrenten in de veilinginzichten.\n\n**Andersom:** zoektermen waar je alleen organisch verschijnt, zijn volgens Google kandidaten voor nieuwe zoekwoorden. Zoektermen met weinig organisch verkeer zijn kansen om betaald sterker aanwezig te zijn.",
+  "kernpunt": "Beslis over advertenties naast een organische toppositie pas op het totaal van betaald en organisch, na een nulmeting en een test.",
+  "toepassing": "Kijk vandaag bij één leadgenklant of Search Console aan Google Ads gekoppeld is. Zo niet, koppel hem, zodat de nulmeting vanaf vandaag loopt.",
+  "bron": {
+    "titel": "About the paid and organic report - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/3097241"
+  }
+}

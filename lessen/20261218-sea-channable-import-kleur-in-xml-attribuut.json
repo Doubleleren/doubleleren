@@ -1,0 +1,43 @@
+{
+  "id": "20261218-sea-channable-import-kleur-in-xml-attribuut",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een Channable-project opzetten: de importfile en wat Channable ervan inleest",
+  "matrix": ["sea:4.1.1"],
+  "cel": "ecom",
+  "titel": "Nieuw Channable-project: bij 2.000 sportshirts is de kleur leeg",
+  "intro": "Je zet voor een webshop in sportkleding een nieuw project op in Channable. De developer levert een XML-export aan op een vaste URL. Daarin staat per product onder meer: <kleur waarde=\"zwart\"/>. Na de import is het veld kleur bij alle 2.000 producten leeg. In de XML zelf staat de kleur er gewoon bij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oplossing?",
+    "opties": [
+      "Je bouwt een regel die de kleur uit het XML-attribuut naar een eigen veld kopieert, want regels kunnen elk deel van de importfile lezen.",
+      "Je zet AI-productcategorisatie aan, want die leest ontbrekende velden zoals kleur en maat alsnog uit de importfile van de webshop.",
+      "Je activeert de feed alvast, want Channable leest pas na het activeren de volledige importfile in, met alle attributen erbij.",
+      "Je vraagt de developer de kleur als eigen element in platte XML te zetten, want Channable leest geen waarden uit XML-attributen."
+    ],
+    "juist": 3
+  },
+  "kern": "Channable leest geen waarden die in een XML-attribuut staan. De kleur moet als eigen element in de file staan, bijvoorbeeld <kleur>zwart</kleur>.",
+  "afleiders": [
+    "**Een regel bouwen:** een regel werkt met velden die Channable heeft ingelezen. Een waarde uit een XML-attribuut komt volgens Channable niet binnen, dus de regel heeft niets om te kopiëren.",
+    "**AI-categorisatie:** die functie kent volgens Channable producten een categorie toe. Ze leest geen extra velden uit de importfile.",
+    "**Eerst activeren:** activeren zet de feed naar het kanaal klaar. Aan wat er uit de importfile wordt gelezen, verandert dat niets.",
+    ""
+  ],
+  "kort": "Denk aan een postsorteerder die alleen kijkt wat er op de envelop staat. Schrijf je het adres in kleine letters op de flap aan de achterkant, dan ziet hij het niet. Het adres is er wel, maar op een plek waar hij niet kijkt. Channable leest zo de inhoud van elementen, niet wat er als attribuut in de tag zelf staat.",
+  "begrippen": [
+    { "term": "Channable", "uitleg": "een tool om productgegevens van een webshop in te lezen, te verbeteren met regels en als feed naar kanalen zoals Google Shopping te sturen." },
+    { "term": "XML-element", "uitleg": "een stukje data tussen een openings- en sluitingstag, zoals <kleur>zwart</kleur>." },
+    { "term": "XML-attribuut", "uitleg": "extra informatie binnen de tag zelf, zoals waarde=\"zwart\" in <kleur waarde=\"zwart\"/>." },
+    { "term": "Platte XML", "uitleg": "een XML-bestand zonder geneste lagen: per product één rij velden naast elkaar." }
+  ],
+  "uitleg": "**Eisen aan een importfile** (volgens de Channable-hulppagina):\n- De file staat op een online URL en is daar altijd te downloaden.\n- Hij wordt op dezelfde URL bijgewerkt, liefst minstens één keer per dag.\n- Toegestane formaten: XML, CSV, TXT, Google Spreadsheet of JSON.\n- Alleen **platte** XML en JSON worden ondersteund, geen geneste structuren.\n- **Waarden uit XML-attributen worden niet geïmporteerd.**\n- Het veld id is verplicht en uniek, liefst met kleur en maat erin.\n\n**De rest van het project** (volgens de Channable-gids voor Google Shopping): een feed aanmaken onder Channels, categorieën toekennen, velden koppelen (mapping), regels toevoegen, de Quality-stap nalopen, en pas na activeren krijg je de feed-URL voor Merchant Center.\n\nIn de praktijk: vraag de developer om een voorbeeld van de export vóór je het project bouwt. Dan zie je zulke problemen meteen.",
+  "kernpunt": "Controleer bij een nieuwe importfile eerst of alle gegevens als eigen element in een platte structuur staan.",
+  "toepassing": "Open vandaag de importfile van één Channable-project en kijk of er waarden in XML-attributen of geneste lagen staan die niet worden ingelezen.",
+  "bron": {
+    "titel": "Requirements for import files - Channable Helpcenter",
+    "url": "https://helpcenter.channable.com/import-data/import-how-to/import-your-product-data/import-via-a-data-file/requirements-for-import-files"
+  }
+}

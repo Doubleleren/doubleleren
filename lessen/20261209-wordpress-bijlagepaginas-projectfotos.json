@@ -1,0 +1,42 @@
+{
+  "id": "20261209-wordpress-bijlagepaginas-projectfotos",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "WordPress: bijlagepagina's van afbeeldingen als dunne pagina's",
+  "matrix": ["5.1.4", "2.1.7"],
+  "cel": "leadgen",
+  "titel": "Honderden pagina's met alleen een projectfoto in Google",
+  "intro": "Een dakdekker heeft een WordPress-site uit 2019 met 900 projectfoto's. In Search Console staan honderden URL's als /dakkapel-utrecht/img_4412/. Op zo'n pagina staat alleen één foto, met de bestandsnaam als titel. Een deel ervan is geïndexeerd. De developer zegt: 'Dat zijn bijlagepagina's, die maakt WordPress voor elke geüploade foto.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "De bijlage-URL's blokkeren in robots.txt, want als Google ze niet meer mag crawlen, verdwijnen ze vanzelf snel uit de index.",
+      "Bijlagepagina's uitzetten, zodat die URL's naar het fotobestand doorsturen, want de foto's blijven op de projectpagina's staan.",
+      "De 900 foto's uit de mediabibliotheek verwijderen, want zonder die foto's bestaan de dunne bijlagepagina's ook niet meer.",
+      "Elke bijlagepagina een eigen tekst van 150 woorden geven, want dan zijn het geen dunne pagina's meer en trekken ze verkeer."
+    ],
+    "juist": 1
+  },
+  "kern": "Een bijlagepagina voegt niets toe aan de projectpagina waar de foto al op staat. Zet je ze uit, dan verdwijnen de lege pagina's en blijven de foto's gewoon in gebruik.",
+  "afleiders": [
+    "**Blokkeren in robots.txt:** dat voelt als de snelste weg. Maar een geblokkeerde URL kan in de index blijven staan, en Google ziet de doorverwijzing of noindex dan niet meer.",
+    "",
+    "**Foto's verwijderen:** dan zijn de bijlagepagina's weg, maar ook de foto's op de projectpagina's. Juist die foto's laten het werk van de dakdekker zien.",
+    "**Tekst per bijlage:** dat maakt de pagina's minder leeg. Maar 900 teksten over één foto concurreren met de projectpagina's en kosten veel tijd zonder dat een bezoeker ze zoekt."
+  ],
+  "kort": "Denk aan een fotoalbum van een verbouwing. Voor elke foto maakt de printer ook een losse pagina met alleen die foto en een nummer. Niemand bladert door die losse pagina's, want het album vertelt het verhaal. WordPress doet hetzelfde met bijlagepagina's. Laat je ze naar de foto zelf doorsturen, dan blijft alleen het album over.",
+  "begrippen": [
+    { "term": "Bijlagepagina", "uitleg": "een pagina die WordPress automatisch maakt voor elk bestand dat je uploadt, zoals een foto (attachment page)." },
+    { "term": "Mediabibliotheek", "uitleg": "de plek in WordPress waar alle geüploade foto's en bestanden staan." },
+    { "term": "Dunne pagina", "uitleg": "een pagina met zo weinig eigen inhoud dat hij een bezoeker niets oplevert (thin content)." }
+  ],
+  "uitleg": "**Wat er veranderd is**\nSinds WordPress 6.4 staan bijlagepagina's bij nieuwe installaties uit. Een verzoek naar zo'n pagina stuurt dan door naar het bestand zelf. Bestaande sites die updaten, houden hun bijlagepagina's. Een site uit 2019 heeft ze dus vaak nog.\n\n**Zo zet je ze uit**\n- De optie heet wp_attachment_pages_enabled. Zet hem op 0, bijvoorbeeld met WP-CLI: wp option set wp_attachment_pages_enabled 0.\n- Veel SEO-plugins, zoals Yoast, hebben ook een instelling om bijlage-URL's naar het bestand door te sturen.\n\n**Daarna controleren**\n- Open een paar oude bijlage-URL's en kijk of ze doorsturen.\n- Kijk of de projectpagina's de foto's nog tonen.\n- Haal bijlage-URL's uit de XML-sitemap als die er nog in staan.\n- Volg in Pagina-indexering of het aantal geïndexeerde bijlagepagina's daalt. Dat kan weken duren.",
+  "kernpunt": "Zie je bij een oudere WordPress-site losse pagina's per foto in Google, zet dan de bijlagepagina's uit in plaats van ze te blokkeren of te vullen.",
+  "toepassing": "Zoek vandaag in Google naar site:domein.nl/ met een fotonaam als 'img_' of 'dsc_' bij een WordPress-klant. Staan er losse fotopagina's tussen, noteer dan of de site nog bijlagepagina's heeft.",
+  "bron": {
+    "titel": "Changes to attachment pages | Make WordPress Core",
+    "url": "https://make.wordpress.org/core/2023/10/16/changes-to-attachment-pages/"
+  }
+}

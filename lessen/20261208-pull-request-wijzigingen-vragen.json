@@ -1,0 +1,43 @@
+{
+  "id": "20261208-pull-request-wijzigingen-vragen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een pull request reviewen en een fout terugmelden",
+  "matrix": ["coderen-met-ai:2.3.2", "coderen-met-ai:3.3.1"],
+  "cel": "leadgen",
+  "titel": "In de pull request van je collega tellen chataanvragen dubbel",
+  "intro": "Een collega heeft met Claude Code het leadrapport van een installatiebedrijf uitgebreid en een pull request geopend. Jij bent gevraagd hem na te kijken. In de wijzigingen zie je dat een aanvraag via de chat nu twee keer wordt geteld: bij 'chat' en bij 'contactformulier'. De rest ziet er goed uit.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je op GitHub?",
+    "opties": [
+      "Goedkeuren met een opmerking over de dubbele telling erbij, want je collega lost het dan na het mergen vast nog wel even op.",
+      "Een opmerking bij die regel zetten en de review insturen met Request changes, want dit moet opgelost zijn vóór het mergen.",
+      "Zelf de fout direct op main verbeteren en de pull request sluiten, want zo staat de juiste telling het snelst in het rapport.",
+      "Alleen een algemene opmerking plaatsen zonder keuze, want goedkeuren of afkeuren is de taak van wie de pull request opende."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een opmerking bij de regel ziet je collega precies waar het misgaat. Request changes zegt erbij dat het eerst opgelost moet worden.",
+  "afleiders": [
+    "**Goedkeuren met opmerking:** dat voelt vriendelijk en snel. Maar goedkeuren zegt 'dit mag erin'. Wordt er gemergd, dan staat de dubbele telling in het rapport dat de klant ziet.",
+    "",
+    "**Zelf op main verbeteren:** dat lijkt efficiënt. Maar je slaat dan juist de controle over die een pull request biedt, en je collega leert niet wat er misging.",
+    "**Alleen een opmerking:** een opmerking zonder keuze is prima voor een vraag of een tip. Maar de reviewer kiest zelf of iets erin mag. Bij een echte fout hoort die keuze erbij."
+  ],
+  "kort": "Vergelijk het met een collega die een offerte laat meelezen voor hij hem verstuurt. Zie je een rekenfout, dan schrijf je die in de kantlijn bij het juiste bedrag. Je zegt er ook bij: zo nog niet versturen. Een pull request werkt net zo. De opmerking wijst de plek aan, Request changes is het 'nog niet versturen'.",
+  "begrippen": [
+    { "term": "Pull request", "uitleg": "een voorstel om wijzigingen van een branch in de hoofdversie op te nemen, zodat anderen ze eerst kunnen bekijken." },
+    { "term": "Mergen", "uitleg": "de wijzigingen uit een pull request echt in de hoofdversie opnemen." },
+    { "term": "Main", "uitleg": "de hoofdversie van een repository, die het team gebruikt." },
+    { "term": "Request changes", "uitleg": "een keuze bij het insturen van een review: er moet eerst iets veranderen voor het gemergd mag worden." }
+  ],
+  "uitleg": "**De drie keuzes van GitHub:**\n- *Comment*: algemene feedback, zonder goed- of afkeuring;\n- *Approve*: je keurt het mergen goed;\n- *Request changes*: feedback die eerst opgelost moet worden.\n\n**Zo doe je het:** open het tabblad *Files changed* en ga met je muis over de regel en klik op het blauwe opmerkingsicoon. Schrijf wat er misgaat en waarom: 'Een chataanvraag telt hier ook als formulier, dus het totaal is te hoog.' Je opmerkingen blijven zichtbaar voor alleen jou tot je de review instuurt. Met een *suggestion* kun je meteen een verbeterde regel voorstellen.\n\n**Hoe streng?** Of GitHub het mergen echt tegenhoudt, hangt af van de regels van de repository.\n\n**Daarna:** je collega kan je opmerking aan Claude geven. Kijk na de nieuwe commit opnieuw en keur dan goed.",
+  "kernpunt": "Zie je een fout in een pull request, wijs dan de regel aan en kies Request changes. Goedkeuren doe je pas als het klopt.",
+  "toepassing": "Open vandaag een pull request in een repository van je team. Zet bij één regel een opmerking of vraag, en kijk welke drie keuzes GitHub je geeft bij het insturen.",
+  "bron": {
+    "titel": "Reviewing proposed changes in a pull request | GitHub Docs",
+    "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+  }
+}

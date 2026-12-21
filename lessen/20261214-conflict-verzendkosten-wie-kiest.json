@@ -1,0 +1,43 @@
+{
+  "id": "20261214-conflict-verzendkosten-wie-kiest",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een mergeconflict na git pull: wie kiest welke versie blijft",
+  "matrix": ["coderen-met-ai:2.2.3"],
+  "cel": "ecom",
+  "titel": "4,95 of 5,95? Git meldt een conflict in de verzendkosten",
+  "intro": "Jij en een collega werken in dezelfde repository aan het feedscript van een webshop in fietsonderdelen. Jullie pasten allebei in config.py de regel met de verzendkosten aan. Na git pull meldt Git een conflict. In config.py staan nu jouw 4,95 en de 5,95 van je collega onder elkaar, tussen vreemde tekens. Claude stelt voor: 'Ik houd jouw versie, die is het nieuwst.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Akkoord geven, want bij een conflict geldt in Git de regel dat de wijziging die het laatst gemaakt is, wint.",
+      "De tekens laten staan en committen, want dan bewaart Git beide bedragen tot iemand later de juiste kiest.",
+      "Alleen de regel ======= weghalen, want die scheidt de versies en de andere tekens doen niets in het bestand.",
+      "Eerst met je collega afstemmen welk bedrag klopt, want bij een conflict laat Git jou kiezen wat er blijft."
+    ],
+    "juist": 3
+  },
+  "kern": "Git kiest niet voor je. Jij beslist welke versie blijft, of maakt er een combinatie van. Pas dan leg je de oplossing vast.",
+  "afleiders": [
+    "**Het nieuwste wint:** dat klinkt logisch. Maar zo werkt een conflict niet: Git stopt juist en laat jou kiezen. Of 4,95 klopt, weet alleen wie de afspraak met de klant kent.",
+    "**Laten staan en committen:** dan zitten de conflicttekens in je code. In de praktijk crasht je script dan, want die tekens zijn geen geldige code. Het conflict is pas opgelost als ze weg zijn.",
+    "**Alleen ======= weghalen:** dat is maar één van de drie tekens. Volgens GitHub Docs haal je ze alle drie weg: <<<<<<<, ======= en >>>>>>>.",
+    ""
+  ],
+  "kort": "Vergelijk het met twee collega's die tegelijk hetzelfde prijskaartje in de winkel vervangen. De een hangt 4,95 op, de ander 5,95. De bedrijfsleider kan niet raden welke prijs klopt. Hij hangt beide kaartjes naast elkaar en vraagt het jou. Zo werkt een conflict in Git.",
+  "begrippen": [
+    { "term": "Mergeconflict", "uitleg": "Git kan twee wijzigingen niet vanzelf samenvoegen, omdat ze dezelfde regel raken. Jij moet kiezen." },
+    { "term": "git pull", "uitleg": "de nieuwste versie van GitHub naar je laptop halen en samenvoegen met jouw werk." },
+    { "term": "Conflicttekens", "uitleg": "de regels <<<<<<<, ======= en >>>>>>> die Git in het bestand zet om de twee versies te laten zien." },
+    { "term": "Commit", "uitleg": "een vastgelegd moment in Git, met een kort bericht over wat er veranderde." }
+  ],
+  "uitleg": "**Zo lees je een conflict:**\n- na <<<<<<< HEAD staat de versie van de branch waar je op staat;\n- ======= scheidt de twee versies;\n- na >>>>>>> en een branchnaam eindigt de versie van de andere kant.\n\n**Zo los je het op, volgens GitHub Docs:**\n- git status laat zien welke bestanden een conflict hebben. Ze staan er als 'both modified';\n- kies je eigen versie, die van de ander, of een nieuwe versie die beide combineert;\n- haal de drie conflicttekens weg;\n- leg het vast met git add en git commit, met een duidelijk bericht.\n\n**Met Claude Code:** Claude kan de tekens weghalen en committen. Maar welk bedrag klopt, is een beslissing over de klant. Zeg Claude dus welke versie blijft, en lees de diff voordat je commit.",
+  "kernpunt": "Bij een conflict kies jij welke versie klopt. Laat Claude daarna pas opruimen en committen.",
+  "toepassing": "Typ vandaag in een repository die je met anderen deelt git status voordat je begint. Staat er een bestand als 'both modified', zoek daarin dan naar <<<<<<< en kijk welke versies er staan.",
+  "bron": {
+    "titel": "Resolving a merge conflict using the command line | GitHub Docs",
+    "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line"
+  }
+}

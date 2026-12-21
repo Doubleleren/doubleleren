@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-chatgpt-beta-eerlijk-adviseren",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Eerlijk uitleggen wat ChatGPT Ads in beta wel en niet kan",
+  "matrix": ["sea:3.1.5"],
+  "cel": "leadgen",
+  "titel": "De rijschool wil in januari met ChatGPT Ads starten: wat beloof je?",
+  "intro": "Een rijschool met vier vestigingen hoort van ChatGPT Ads en wil in januari starten. De eigenaar vraagt je om een kort advies voor het overleg met zijn compagnon: wat kan het platform nu, en waar moeten ze rekening mee houden? Je wilt eerlijk zijn, zonder het kanaal af te kraken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke zin zet je in het advies?",
+    "opties": [
+      "Het platform is uit de testfase, dus levering en uitgaven per dag liggen vast en het budget is goed vooraf te plannen.",
+      "Een account aanmaken geeft meteen toegang, want OpenAI opent Ads Manager voor elk land zodra daar een account bestaat.",
+      "Het platform is nog in beta, dus levering en uitgaven kunnen schommelen terwijl OpenAI de systemen nog verbetert.",
+      "Bij conversiegericht bieden maakt het systeem altijd het hele budget op, dus een lager budget geeft minder aanvragen."
+    ],
+    "juist": 2
+  },
+  "kern": "OpenAI noemt ChatGPT Ads zelf nog beta. Wie dat vooraf zegt, voorkomt dat de klant schommelingen in de eerste weken als mislukking ziet.",
+  "afleiders": [
+    "**Uit de testfase:** OpenAI noemt het platform zelf nog beta, in een vroege fase van opschalen. Een vast patroon per dag belooft het niet.",
+    "**Meteen toegang:** volgens OpenAI geeft een account geen toegang zolang je land nog niet wordt ondersteund. Kijk dus eerst of het land meedoet.",
+    "",
+    "**Altijd het hele budget:** OpenAI zegt juist dat het bij conversiegerichte campagnes gaat om betere resultaten, niet om het budget opmaken."
+  ],
+  "kort": "Vergelijk het met een restaurant dat net open is en nog proefdraait. Je kunt reserveren, eten en betalen. Maar de kaart en de wachttijden kunnen nog wisselen terwijl de kok bijstuurt. Wie dat vooraf hoort, is niet verrast als het een avond anders loopt. Een klant die weet wat beta betekent, beoordeelt de eerste weken net zo.",
+  "begrippen": [
+    { "term": "Beta", "uitleg": "een versie die al werkt, maar nog wordt bijgesteld. Functies en resultaten kunnen nog veranderen." },
+    { "term": "Ads Manager", "uitleg": "de omgeving waarin je ChatGPT Ads-campagnes aanmaakt, betaalt en de resultaten bekijkt." },
+    { "term": "Conversiegericht bieden", "uitleg": "het systeem stuurt de advertenties naar mensen die waarschijnlijk een aanvraag of andere gekozen actie doen." }
+  ],
+  "uitleg": "Wat OpenAI in de FAQ voor adverteerders zegt:\n- ChatGPT Ads is in beta en in een vroege fase van opschalen. Na een pilot van februari tot april gaat de toegang via Ads Manager Beta.\n- Ads Manager Beta ondersteunt nu het aanmaken van campagnes, facturering, toegangsbeheer en rapportage, plus conversiemeting en bieden per klik (CPC).\n- Door verbeteringen aan de systemen en modellen kunnen levering en uitgaven tijdens de beta schommelen.\n- Een account aanmaken geeft geen toegang voordat je land wordt ondersteund. De lijst met landen staat in een apart artikel.\n- Bij conversiegerichte campagnes is het doel betere resultaten, niet het hele budget gebruiken.\n\nIn de praktijk: verkoop het kanaal als test met een vaste looptijd, een begrensd budget en vooraf afgesproken succescriteria. Lees de FAQ opnieuw vóór elk klantadvies, want OpenAI werkt die regelmatig bij.",
+  "kernpunt": "Breng ChatGPT Ads als test: zeg vooraf wat beta betekent, dan leest de klant schommelingen niet als falen.",
+  "toepassing": "Lees vandaag de FAQ voor adverteerders van OpenAI en zet in het advies voor één klant drie zinnen: wat nu kan, wat kan schommelen en of zijn land meedoet.",
+  "bron": {
+    "titel": "ChatGPT Ads FAQ for advertisers | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers"
+  }
+}

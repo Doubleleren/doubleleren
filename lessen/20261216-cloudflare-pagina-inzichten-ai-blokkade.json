@@ -1,0 +1,42 @@
+{
+  "id": "20261216-cloudflare-pagina-inzichten-ai-blokkade",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Cloudflare deelt vanaf 15 januari 2027 standaard pagina-inzichten met AI-diensten: wat betekent dat voor een AI-blokkade?",
+  "matrix": ["12.1.6"],
+  "cel": "alle",
+  "titel": "Cloudflare deelt je pagina's met AI-diensten: is de blokkade nu lek?",
+  "intro": "Een klant draait zijn site via Cloudflare. Een paar maanden geleden heeft hij daar met AI Crawl Control een aantal AI-crawlers geblokkeerd. Nu leest hij dat Cloudflare vanaf 15 januari 2027 standaard 'site- en pagina-inzichten' deelt met AI-diensten. Hij mailt je: \"Wordt onze blokkade dan omzeild? Moeten we iets doen?\"",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Nee, maar de instelling geldt alleen voor sites die na 8 december bij Cloudflare kwamen, dus bestaande sites zoals de zijne blijven erbuiten.",
+      "Ja, vanaf 15 januari stuurt Cloudflare zelf de tekst van zijn pagina's door, dus de blokkade helpt dan alleen nog tegen losse crawlers.",
+      "Nee, de blokkade blijft staan: Cloudflare deelt alleen gegevens over zijn pagina's, zoals adressen en wijzigingen, geen tekst of beelden.",
+      "Nee, maar alleen als hij de nieuwe instelling uitzet, want die schakelaar is vanaf dan de plek waar hij AI-crawlers echt tegenhoudt."
+    ],
+    "juist": 2
+  },
+  "kern": "De blokkade blijft werken. De instelling deelt alleen gegevens over pagina's, geen inhoud. Wil de klant ook dat niet, dan zet hij de schakelaar vóór 15 januari uit.",
+  "afleiders": [
+    "**Alleen nieuwe sites:** nieuwe sites doen sinds 8 december mee. Maar bestaande sites op alle abonnementen volgen op 15 januari 2027.",
+    "**Cloudflare stuurt de tekst door:** dat klinkt logisch, want al het verkeer loopt via Cloudflare. Maar Cloudflare zegt uitdrukkelijk dat het geen tekst, beelden of bestanden van je pagina's deelt.",
+    "",
+    "**Uitzetten is de blokkade:** de naam doet denken aan een slot. Maar uitzetten stopt alleen het delen van de inzichten. Crawlers die je toelaat, komen gewoon langs. Blokkeren doe je nog steeds met je eigen regels."
+  ],
+  "kort": "Vergelijk het met een portier die een lijst bijhoudt van alle kamers in een gebouw. Hij vertelt bezorgers welke kamers er zijn en welke net zijn opgeknapt. Maar hij geeft geen sleutels mee, en wie op de zwarte lijst staat, komt er nog steeds niet in. De lijst helpt bezorgers alleen om kamers te vinden die ze anders over het hoofd zien.",
+  "begrippen": [
+    { "term": "Cloudflare", "uitleg": "een dienst die tussen de bezoeker en de server van een site staat. Hij maakt sites sneller en veiliger, en ziet daardoor elk bezoek langskomen." },
+    { "term": "AI Crawl Control", "uitleg": "een onderdeel van Cloudflare waarmee je per AI-crawler kiest of hij je site mag bezoeken." },
+    { "term": "AI-crawler", "uitleg": "een programma van een AI-bedrijf dat pagina's ophaalt, bijvoorbeeld voor een AI-zoekfunctie of om een model te trainen." }
+  ],
+  "uitleg": "Cloudflare kondigde de instelling 'Share site and page insights' aan op 8 december 2026. Je vindt hem in het dashboard onder Agent Readiness → Overview.\n\n**Wat wordt gedeeld:**\n- welke pagina's er zijn, of ze laden en wat voor pagina het is (gewone pagina, RSS-feed of API);\n- of de inhoud nieuw of veranderd is sinds de vorige keer;\n- de interesse van mensen en bots, alleen opgeteld en per land.\n\n**Wat niet:** de tekst, beelden en bestanden zelf, en niets over losse bezoekers (geen IP-adressen of cookies).\n\nDe inzichten gaan naar diensten waarvan de crawlers zich aan de principes van Cloudflare voor nette AI-bots houden. OpenAI is de enige partij die Cloudflare met naam noemt, als partner in de proef.\n\nCloudflare richt zich vooral op openbare pagina's waar weinig links naartoe gaan, zoals een agenda of een rooster. Je WAF-regels, botbeheer en AI Crawl Control blijven gelden.",
+  "kernpunt": "Vraagt een klant of een nieuwe Cloudflare-instelling zijn AI-blokkade omzeilt, kijk dan wat er gedeeld wordt: gegevens óver pagina's of de pagina's zelf.",
+  "toepassing": "Kijk vandaag welke van je klanten via Cloudflare draaien. Spreek met één van hen af of 'Share site and page insights' aan blijft na 15 januari.",
+  "bron": {
+    "titel": "Cloudflare Blog: AI discovery (8 december 2026)",
+    "url": "https://blog.cloudflare.com/ai-discovery/"
+  }
+}

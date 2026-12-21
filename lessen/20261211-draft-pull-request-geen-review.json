@@ -1,0 +1,42 @@
+{
+  "id": "20261211-draft-pull-request-geen-review",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude laten reviewen via GitHub Actions: wanneer de review wel en niet start",
+  "matrix": ["coderen-met-ai:5.1.3", "coderen-met-ai:2.3.2"],
+  "cel": "leadgen",
+  "titel": "Drie pull requests kregen een review van Claude, die van jou niet",
+  "intro": "Een collega zette vorige week met /install-github-app de reviewworkflow van Claude op in de repo van een leadrapport. Bij drie pull requests plaatste Claude netjes opmerkingen. Jij pusht je eigen branch naar dezelfde repo en opent een pull request voor een nieuw offerteformulier, als draft omdat je nog bezig bent. Er komt geen review, ook niet na twee nieuwe commits.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke reden?",
+    "opties": [
+      "Je hebt geen schrijfrechten op de repo, want alleen wie daar mag schrijven kan een review van Claude starten.",
+      "Je moet eerst @claude review in een reactie typen, want de reviewworkflow start pas na zo'n vermelding.",
+      "Je wijzigingen moeten eerst in main staan, want de reviewworkflow bekijkt alleen wat al is samengevoegd.",
+      "Je pull request staat nog als draft, want zo'n pull request slaat de reviewworkflow over tot hij klaar is."
+    ],
+    "juist": 3
+  },
+  "kern": "De reviewworkflow slaat een draft over. In het voorbeeld uit de documentatie start hij weer zodra je de pull request op 'Ready for review' zet.",
+  "afleiders": [
+    "**Geen schrijfrechten:** die controle bestaat echt. Maar je kon je branch naar dezelfde repo pushen, dus je hebt schrijfrechten.",
+    "**@claude typen:** dat geldt voor de workflow die op vermeldingen reageert. De reviewworkflow heeft een vaste opdracht en start vanzelf bij een pull request.",
+    "**Eerst in main:** dan komt de review te laat. De workflow start juist bij het openen of bijwerken van een pull request, vóór het samenvoegen.",
+    ""
+  ],
+  "kort": "Vergelijk het met een drukker die alleen definitieve bestanden drukt. Staat er 'concept' op, dan legt hij het opzij, hoe vaak je het ook bijwerkt. Pas als je zegt dat het klaar is, gaat het de pers in. Een draft is zo'n concept: de review wacht tot jij zegt dat het klaar is.",
+  "begrippen": [
+    { "term": "Draft", "uitleg": "een pull request die je als concept markeert. Iedereen ziet hem, maar hij geldt nog niet als klaar om te bekijken." },
+    { "term": "Workflow", "uitleg": "een vast stappenplan in je repo dat GitHub automatisch uitvoert, bijvoorbeeld bij een nieuwe pull request." },
+    { "term": "Schrijfrechten", "uitleg": "toestemming om wijzigingen naar een repo te pushen, zoals een eigen branch." }
+  ],
+  "uitleg": "**Twee workflows via /install-github-app** (volgens de documentatie over GitHub Actions):\n- de **@claude-workflow** reageert als iemand @claude noemt in een issue of pull request;\n- de **reviewworkflow** heeft een vaste opdracht en draait zonder vermelding.\n\n**Wat de review overslaat:** drafts en gesloten pull requests, pull requests die volgens Claude geen review nodig hebben (zoals automatische of kleine), en pull requests waar Claude al op reageerde.\n\n**Wanneer hij start:** in het voorbeeld uit de documentatie bij openen, bijwerken, heropenen en bij 'ready for review'.\n\n**Wie mag starten:** bij issues en pull requests moet de gebruiker schrijfrechten hebben. Bots worden geweigerd, tenzij ze op een lijst staan.\n\n**In de praktijk:** wil je al vroeg feedback op een draft en staat de @claude-workflow ook aan, noem dan @claude in een reactie met een concrete vraag.",
+  "kernpunt": "Komt een automatische review niet, kijk dan eerst of de pull request nog als draft staat.",
+  "toepassing": "Open vandaag een repo met een Claude-workflow en kijk in de map .github/workflows welke er staan. Zoek per workflow uit of hij op @claude wacht of vanzelf start.",
+  "bron": {
+    "titel": "Claude Code GitHub Actions | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/github-actions"
+  }
+}

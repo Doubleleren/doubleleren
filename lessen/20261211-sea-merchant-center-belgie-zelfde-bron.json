@@ -1,0 +1,41 @@
+{
+  "id": "20261211-sea-merchant-center-belgie-zelfde-bron",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Merchant Center: een extra land met dezelfde taal toevoegen",
+  "matrix": ["sea:1.8.10"],
+  "cel": "ecom",
+  "titel": "Ook verkopen in Vlaanderen: tweede feed, of niet?",
+  "intro": "Een Nederlandse webshop in fietsonderdelen verkoopt vanaf januari ook in België, met dezelfde Nederlandse site en prijzen in euro. In Merchant Center staat één Nederlandstalige productbron met Nederland als doelland. De klant wil voor Vlaanderen zo weinig mogelijk extra werk. Je collega stelt voor om een gekopieerde productbron voor België te maken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Maak toch een kopie voor België, want één productbron kan in Merchant Center maar één doelland hebben.",
+      "Breid alleen de locaties in Google Ads uit met België, want Merchant Center volgt die instelling vanzelf.",
+      "Voeg België als doelland toe aan dezelfde bron en target het in Google Ads, want taal en munt zijn gelijk.",
+      "Maak een Franstalige bron voor België, want Nederlandstalige producten toont Google alleen in Nederland."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij dezelfde taal en munt voeg je het land toe aan de bestaande bron. De locaties in Google Ads moeten dan wel met de doellanden in Merchant Center overeenkomen.",
+  "afleiders": [
+    "**Kopie voor België:** één productbron kan juist meerdere doellanden hebben. Een kopie geeft je twee bronnen om bij te houden, zonder voordeel.",
+    "**Alleen Google Ads:** het werkt andersom niet vanzelf. De locaties in Google Ads moeten overeenkomen met de doellanden die je in Merchant Center kiest.",
+    "",
+    "**Franstalige bron:** volgens Google kun je producten in meerdere landen tonen, en bij dezelfde taal hoef je je gegevens niet aan te passen. Een Franse bron is alleen nodig als je Franstaligen wilt bereiken."
+  ],
+  "kort": "Denk aan een folder die je al in Nederland bezorgt. Wil je hem ook in Vlaanderen bezorgen, dan druk je geen tweede, identieke folder. Je geeft de bezorger er gewoon een extra wijk bij. Maar de bezorger moet die wijk dan wel echt op zijn route hebben: dat is de locatie-instelling in Google Ads.",
+  "begrippen": [
+    { "term": "Productbron", "uitleg": "de feed of koppeling waarmee je productgegevens in Merchant Center komen." },
+    { "term": "Doelland", "uitleg": "een land waarin je producten mogen verschijnen. Je stelt het per productbron in." }
+  ],
+  "uitleg": "Zo voeg je volgens de Merchant Center-hulp een land toe: pas op de pagina Databronnen, onder het tabblad met de instellingen van de bron, het veld Landen van je productgegevens aan en kies het extra land.\n\nWanneer wel een tweede bron?\n- **Zelfde taal en munt** (Nederland en Vlaanderen): geen extra stappen voor je productgegevens.\n- **Zelfde taal, andere munt:** Google rekent de prijs automatisch om naar de lokale munt.\n- **Andere taal** (bijvoorbeeld Franstalig België): maak een aparte bron met vertaalde productgegevens.\n\nIn de praktijk: regel ook de verzendinstellingen voor België, en kijk een paar dagen na het toevoegen of er producten zijn afgekeurd voor het nieuwe land.",
+  "kernpunt": "Nieuw land met dezelfde taal en munt? Land toevoegen aan de bestaande bron, en Google Ads op dezelfde landen laten targeten.",
+  "toepassing": "Vergelijk vandaag bij één webshopklant de doellanden van de productbron met de locaties in de Shopping- of Performance Max-campagne.",
+  "bron": {
+    "titel": "Show products in multiple target countries - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/14991840?hl=en"
+  }
+}

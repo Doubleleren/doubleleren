@@ -1,0 +1,42 @@
+{
+  "id": "20261211-command-not-found-claude-na-installatie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code installeren: 'command not found' na een geslaagde installatie",
+  "matrix": ["coderen-met-ai:1.2.1", "coderen-met-ai:2.1.2"],
+  "cel": "alle",
+  "titel": "'Successfully installed', en toch: command not found: claude",
+  "intro": "Je installeert Claude Code op je Mac. Je plakt het installatiecommando in de terminal en wacht. Het eindigt met 'Claude Code successfully installed!' en daaronder een blokje Setup notes. Je typt claude en drukt op Enter. De terminal antwoordt: command not found: claude.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Het installatiecommando nog een keer draaien, want de installatie is kennelijk halverwege misgegaan.",
+      "macOS bijwerken naar de nieuwste versie, want deze melding betekent dat je Mac te oud is voor Claude Code.",
+      "Het commando uit Setup notes draaien en een nieuw venster openen, want de terminal vindt claude nog niet.",
+      "Claude Code via Homebrew installeren, want het gewone installatiecommando werkt niet goed op een Mac."
+    ],
+    "juist": 2
+  },
+  "kern": "De installatie is gelukt, maar de terminal zoekt nog niet in de map waar claude staat. Het commando uit Setup notes voegt die map toe.",
+  "afleiders": [
+    "**Opnieuw installeren:** dat lijkt logisch bij een fout. Maar de melding zei dat het gelukt is. Nog eens installeren verandert niet waar de terminal zoekt.",
+    "**macOS bijwerken:** een te oude Mac geeft een andere melding, zoals een dyld-fout. 'command not found' gaat over waar de terminal zoekt.",
+    "",
+    "**Homebrew:** dat is een andere manier van installeren. De documentatie noemt hem voor als het commando een webpagina teruggeeft. Hier werkte de installatie gewoon."
+  ],
+  "kort": "Vergelijk het met een nieuwe collega die nog niet in het telefoonboek staat. Hij zit gewoon op kantoor, maar wie zijn naam opzoekt, vindt niets. Dus zet je hem eerst in het telefoonboek. De terminal zoekt programma's ook in een vaste lijst van mappen, en de map van claude staat daar nog niet in.",
+  "begrippen": [
+    { "term": "Terminal", "uitleg": "een venster waarin je de computer opdrachten geeft door ze te typen." },
+    { "term": "PATH", "uitleg": "de lijst met mappen waarin de terminal zoekt als je een commando typt." },
+    { "term": "Setup notes", "uitleg": "het blokje tekst aan het eind van de installatie met wat je nog zelf moet doen." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** zie je na de installatie command not found: claude, dan staat de map waarin de installer claude zette niet in je PATH. De installer zet de oplossing onder Setup notes.\n\n**Voor Zsh, de standaard op de Mac,** is dat een regel die $HOME/.local/bin aan je PATH toevoegt in ~/.zshrc. Daarna open je een nieuw terminalvenster en probeer je claude opnieuw.\n\n**Nog steeds niets?** Kijk of het bestand ~/.local/bin/claude bestaat. Zo niet, dan is de installatie niet afgemaakt.\n\n**Op Windows** heet dezelfde melding 'claude is not recognized'. Ook daar voeg je de map toe aan je PATH en open je een nieuw PowerShell-venster.\n\n**Liever geen terminal?** Met de desktop-app van Claude sla je de terminal helemaal over.",
+  "kernpunt": "Zegt de installer dat het gelukt is maar vindt de terminal claude niet, lees dan eerst de Setup notes en open daarna een nieuw venster.",
+  "toepassing": "Typ vandaag in je terminal claude --version. Zie je een versienummer, dan vindt je terminal Claude Code. Zie je command not found, volg dan de Setup notes.",
+  "bron": {
+    "titel": "Terminal guide for new users | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/terminal-guide"
+  }
+}

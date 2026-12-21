@@ -1,0 +1,43 @@
+{
+  "id": "20261218-uitlegvideos-key-moments-seektoaction",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Video structured data: key moments met SeekToAction als niemand tijd heeft om hoofdstukken te schrijven",
+  "matrix": ["2.2.2"],
+  "cel": "ecom",
+  "titel": "140 uitlegvideo's, geen tijd voor hoofdstukken: hoe toch key moments?",
+  "intro": "Een webshop in gereedschap heeft 140 eigen uitlegvideo's van 2 tot 8 minuten, gesproken in het Nederlands. Ze spelen in een eigen player op de productpagina's, met geldige VideoObject-markup. De klant wil key moments in Google, maar niemand heeft tijd om per video hoofdstukken met tijden uit te schrijven. Met ?t=120 achter de URL start de video op seconde 120.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je om toch kans te maken op key moments?",
+    "opties": [
+      "Clip-markup per video, want Google toont alleen key moments als je elk fragment zelf een naam en starttijd geeft.",
+      "Geen markup: key moments zijn er alleen voor YouTube, want Google haalt ze uit de beschrijving op YouTube.",
+      "SeekToAction-markup toevoegen, want dan zoekt Google de momenten zelf en linkt naar dat punt in de video.",
+      "Geen markup: SeekToAction werkt alleen voor Engelstalige video's, want Nederlandse spraak herkent Google niet."
+    ],
+    "juist": 2
+  },
+  "kern": "Met SeekToAction vertel je alleen hoe een tijdstempel in je URL staat. Google zoekt dan zelf de key moments.",
+  "afleiders": [
+    "**Clip per video:** met Clip bepaal je inderdaad zelf naam en starttijd. Maar het is niet de enige route: met SeekToAction kiest Google de momenten. Clip kost hier juist het werk waar niemand tijd voor heeft.",
+    "**Alleen YouTube:** bij YouTube zet je tijden in de beschrijving, dat klopt. Maar Clip en SeekToAction zijn er juist voor video's in een eigen player op je eigen site.",
+    "",
+    "**Alleen Engels:** SeekToAction werkt niet in alle talen, dat klopt. Maar Nederlands staat volgens Google in de lijst met ondersteunde talen."
+  ],
+  "kort": "Vergelijk het met een dik boek zonder inhoudsopgave. Je kunt er zelf een schrijven, hoofdstuk voor hoofdstuk. Je kunt ook zorgen dat elke bladzijde een nummer heeft en een ander de inhoudsopgave laten maken. Die tweede route werkt alleen als je echt naar elke bladzijde kunt bladeren. Daarom moet de player via de link naar een seconde kunnen springen.",
+  "begrippen": [
+    { "term": "Key moments", "uitleg": "tijdstempels in Google onder een video, die direct naar een stap in de video springen." },
+    { "term": "Clip", "uitleg": "markup waarmee je zelf per fragment een naam, starttijd en eindtijd opgeeft." },
+    { "term": "SeekToAction", "uitleg": "markup waarmee je Google vertelt hoe je in de URL naar een tijdstip springt. Google kiest dan zelf de momenten." },
+    { "term": "target", "uitleg": "het veld in SeekToAction met de URL van de videopagina, met een plek waar Google het aantal seconden invult." }
+  ],
+  "uitleg": "**Wat SeekToAction nodig heeft**\n- De video moet via de URL naar een ander punt dan het begin kunnen springen.\n- In target staat de URL van de pagina met de placeholder {seek_to_second_number}, bijvoorbeeld `https://shop.nl/boormachine?t={seek_to_second_number}`.\n- startOffset-input krijgt de waarde `required name=seek_to_second_number`.\n- Google moet de videobestanden zelf kunnen ophalen.\n- De video duurt minstens 30 seconden.\n\n**Talen**\nClip werkt in alle talen van Google Search. SeekToAction in een vaste lijst, waaronder Nederlands, Engels, Duits en Frans.\n\n**Clip of SeekToAction?**\nWil je de momenten zelf bepalen, dan raadt Google Clip aan in plaats van SeekToAction. Wil je key moments juist helemaal niet, dan kan dat met nosnippet.\n\n**Voorwaarde voor allebei**\nDe VideoObject-markup staat op een pagina waar je de video echt kunt bekijken.",
+  "kernpunt": "Geen tijd voor hoofdstukken per video? Kies SeekToAction, maar test eerst of de player via de link echt naar dat moment springt.",
+  "toepassing": "Open vandaag bij één klant een pagina met een eigen videoplayer, zet ?t=60 (of de parameter van die player) achter de URL en kijk of de video op 1:00 begint.",
+  "bron": {
+    "titel": "Video (VideoObject, Clip, BroadcastEvent) structured data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/video"
+  }
+}

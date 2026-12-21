@@ -1,0 +1,42 @@
+{
+  "id": "20261215-sea-merchant-center-sticker-op-productfoto",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatische afbeeldingsverbeteringen in Merchant Center",
+  "matrix": ["sea:1.8.11"],
+  "cel": "ecom",
+  "titel": "Een '-20%'-sticker op 300 productfoto's, en de ontwerper kan pas in januari",
+  "intro": "Een webshop in speelgoed heeft voor de feestdagen op 300 productfoto's een sticker '-20%' gezet. Merchant Center meldt bij die producten een probleem met de afbeelding. De ontwerper heeft pas in januari tijd om de foto's opnieuw te maken. De klant vraagt of Merchant Center zelf iets kan doen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat klopt er over automatische afbeeldingsverbeteringen?",
+    "opties": [
+      "Je hoeft niets aan te zetten, want de functie staat standaard aan; Google haalt de sticker dan bij de volgende verwerking weg.",
+      "Je zet de functie aan bij Automations; hij haalt de sticker weg als dat lukt zonder kwaliteitsverlies, anders blijft de foto staan.",
+      "Je zet de functie aan bij Automations; hij maakt dan van elke foto een nieuwe sfeerfoto met achtergrond, zonder de sticker.",
+      "Je zet de functie aan bij Automations; hij vervangt dan elke foto met een sticker, ook als het resultaat er slechter uitziet."
+    ],
+    "juist": 1
+  },
+  "kern": "De functie staat standaard uit. Aangezet haalt hij stickers en tekst weg, maar alleen als de foto daar niet slechter van wordt.",
+  "afleiders": [
+    "**Staat al aan:** de functie staat standaard uit. Zonder hem aan te zetten, gebeurt er niets.",
+    "",
+    "**Nieuwe sfeerfoto:** de functie maakt geen nieuwe scènes of andere creatieve elementen. Hij werkt alleen de bestaande foto bij.",
+    "**Altijd vervangen:** Merchant Center vervangt een foto alleen als de nieuwe versie aan de eisen voldoet zonder kwaliteitsverlies. Anders blijft het origineel staan."
+  ],
+  "kort": "Vergelijk het met een fotograaf die een vlek van een foto wegpoetst. Lukt dat netjes, dan krijg je de schone foto terug. Zou de foto er wazig van worden, dan laat hij hem liever zoals hij was. Merchant Center gaat net zo voorzichtig met je productfoto's om.",
+  "begrippen": [
+    { "term": "Promotionele overlay", "uitleg": "tekst, een watermerk of een logo over de productfoto heen, zoals een kortingssticker." },
+    { "term": "Automations", "uitleg": "het tabblad bij de producten in Merchant Center waar je automatische functies aan- en uitzet." },
+    { "term": "Upscaling", "uitleg": "een foto met te weinig pixels automatisch groter en scherper maken." }
+  ],
+  "uitleg": "Volgens de hulppagina over automatische afbeeldingsverbeteringen:\n- De functie lost twee veelvoorkomende problemen op: hij haalt promotionele overlays weg (tekst, watermerken, logo's) en maakt foto's met een lage resolutie scherper. Dat laatste wordt geleidelijk uitgerold.\n- Hij maakt geen nieuwe scènes of creatieve elementen.\n- Hij staat standaard uit. Je zet hem aan via Products & shop > Products > tabblad Automations > View details. Subaccounts kunnen de instelling van het hoofdaccount overnemen.\n- Het werkt het best met een duidelijke foto met hoge resolutie, zonder veel tekst, dichte watermerken of collages. Lukt verbeteren niet zonder kwaliteitsverlies, dan moet je zelf een nieuwe foto uploaden.\n- Vanaf 31 januari 2027 moeten productfoto's minstens 500 x 500 pixels zijn. Google raadt 1500 x 1500 of groter aan.\n\nIn de praktijk: zet de functie aan als vangnet, en spreek met de klant af dat korting voortaan niet meer op de foto komt.",
+  "kernpunt": "Zet automatische afbeeldingsverbeteringen aan als vangnet, maar lever voor de lange termijn foto's zonder stickers aan.",
+  "toepassing": "Kijk vandaag bij één webshopklant in Merchant Center op het tabblad Automations of automatische afbeeldingsverbeteringen aanstaat.",
+  "bron": {
+    "titel": "About automatic image improvements - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/9242973"
+  }
+}

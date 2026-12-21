@@ -1,0 +1,42 @@
+{
+  "id": "20261215-breadcrumb-markup-twee-routes",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Breadcrumb-markup (BreadcrumbList): het pad van de bezoeker, en meerdere paden voor één pagina",
+  "matrix": ["2.2.8", "2.2.9"],
+  "cel": "leadgen",
+  "titel": "Eén dienstpagina, twee routes in het menu: welk kruimelpad in de markup?",
+  "intro": "Een installatiebedrijf heeft een vlakke URL-structuur: de pagina over warmtepomponderhoud staat op /warmtepomp-onderhoud/. Bezoekers komen er via twee menu's: Diensten › Onderhoud › Warmtepomp, en Particulier › Warmtepomp › Onderhoud. Beide routes worden ongeveer even vaak gebruikt. De developer bouwt BreadcrumbList-markup en vraagt wat hij op deze pagina moet zetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de developer?",
+    "opties": [
+      "Eén pad volgens de URL, dus Home › Warmtepomp onderhoud, want Google wil dat de breadcrumb de mappen in de URL volgt.",
+      "Beide routes als aparte BreadcrumbList opnemen, want Google staat meerdere paden toe voor een pagina met meer routes.",
+      "Alleen de route met de meeste klikken opnemen, want twee BreadcrumbList-blokken op één pagina keurt Google af als dubbel.",
+      "Alleen de pagina zelf als enig item opnemen, want het laatste item heeft geen URL nodig en de rest leidt Google zelf af."
+    ],
+    "juist": 1
+  },
+  "kern": "Google raadt aan dat de breadcrumb volgt hoe bezoekers lopen, niet hoe de URL eruitziet. Kan dat via twee routes, dan mogen er twee paden in de markup.",
+  "afleiders": [
+    "**Pad volgens de URL:** het lijkt netjes, want de URL is objectief. Maar Google raadt juist aan een gangbaar bezoekerspad te tonen in plaats van de URL-structuur na te bootsen.",
+    "",
+    "**Alleen de drukste route:** dubbele markup klinkt als een fout. Maar de documentatie zegt dat je meerdere breadcrumb-paden voor één pagina mag opgeven.",
+    "**Alleen de pagina zelf:** het klopt dat het laatste item geen URL nodig heeft. Maar een BreadcrumbList moet minstens twee items hebben, anders is het geen pad."
+  ],
+  "kort": "Vergelijk het met de bordjes in een ziekenhuis. Een kamernummer zegt weinig over hoe je er komt. Goede bordjes volgen de route die mensen echt lopen, vanaf de ingang. Heeft een afdeling twee ingangen, dan hangen er bordjes langs beide routes. Breadcrumb-markup werkt net zo: hij beschrijft de route, niet het adres.",
+  "begrippen": [
+    { "term": "Breadcrumb", "uitleg": "het kruimelpad bovenaan een pagina, zoals Home › Diensten › Onderhoud. Het laat zien waar je op de site bent." },
+    { "term": "BreadcrumbList", "uitleg": "het type structured data waarmee je dat pad in de code beschrijft, met per stap een naam, een positie en meestal een URL." },
+    { "term": "Vlakke URL-structuur", "uitleg": "alle pagina's staan direct onder het domein, zonder mappen ertussen." }
+  ],
+  "uitleg": "**Wat Google vraagt**\n- Een BreadcrumbList met minstens twee ListItems, elk met position (1 is het begin van het pad) en name.\n- item (de URL) mag bij het laatste item weg. Google gebruikt dan de URL van de pagina zelf.\n- Het domein hoeft niet als losse stap in het pad.\n- Meerdere routes? Zet in JSON-LD meerdere BreadcrumbList-objecten in één array.\n\n**Waarvoor Google het gebruikt**\nVolgens de documentatie gebruikt Google de markup om de informatie van de pagina in de zoekresultaten in te delen. De weergave is beschikbaar op desktop.\n\n**In de praktijk**\nLaat de markup overeenkomen met het zichtbare kruimelpad op de pagina. Toont de pagina maar één pad, kies dan in de markup ook dat pad, of laat beide paden zichtbaar zien. Test daarna met de Rich Results Test of de paden herkend worden.",
+  "kernpunt": "Laat breadcrumb-markup de route van de bezoeker volgen, niet de URL. Zijn er twee gangbare routes, geef dan twee paden op.",
+  "toepassing": "Open vandaag bij een leadgenklant één dienstpagina in de Rich Results Test. Kijk of er breadcrumb-markup is en of dat pad hetzelfde is als het kruimelpad dat de bezoeker ziet.",
+  "bron": {
+    "titel": "Breadcrumb (BreadcrumbList) structured data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb"
+  }
+}

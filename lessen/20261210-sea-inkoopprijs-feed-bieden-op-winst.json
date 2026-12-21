@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-inkoopprijs-feed-bieden-op-winst",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Bieden op winst: inkoopprijs in de feed of winst als conversiewaarde",
+  "matrix": ["sea:1.7.2"],
+  "cel": "ecom",
+  "titel": "Inkoopprijs in de feed gezet: biedt Google nu op winst?",
+  "intro": "Een webshop in elektronica verkoopt koptelefoons met 45% marge en spelcomputers met 6% marge. Performance Max stuurt op omzet en duwt vooral de spelcomputers. De developer heeft deze week de inkoopprijs (cost_of_goods_sold) aan de feed toegevoegd en winkelwagengegevens aangezet. De klant denkt: 'Nu biedt Google op winst.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Klopt dat?",
+    "opties": [
+      "Ja, want zodra de inkoopprijs in de feed staat, rekent Smart Bidding zelf met de brutowinst in plaats van met de omzet.",
+      "Ja, maar pas na een leerperiode van twee weken, want Google moet de winst per product eerst een tijd lang meten.",
+      "Nee, want de inkoopprijs werkt alleen in Shopping-campagnes, dus voor Performance Max moet je hem apart opgeven.",
+      "Nee, want de inkoopprijs is voor rapportage, dus wil je op winst bieden, dan moet de conversiewaarde zelf de winst zijn."
+    ],
+    "juist": 3
+  },
+  "kern": "De inkoopprijs in de feed geeft rapporten over brutowinst. Het bieden blijft op de conversiewaarde draaien. Wil je op winst sturen, dan moet die waarde de winst weergeven.",
+  "afleiders": [
+    "**Smart Bidding rekent zelf met winst:** Merchant Center zegt dat de inkoopprijs voor rapportage is. Het bieden kijkt naar de conversiewaarde die je meestuurt.",
+    "**Na twee weken leren:** er is niets om te leren. Het rapport toont de winst meteen, maar het bieden verandert niet, hoe lang je ook wacht.",
+    "**Alleen voor Shopping:** de inkoopprijs geldt niet per campagnetype. Hij zit in de feed en voedt de winstrapporten van aankopen met winkelwagengegevens.",
+    ""
+  ],
+  "kort": "Denk aan een verkoper met een bonus op omzet. Je kunt hem elke maand een lijstje geven met de winst per product. Interessant, maar zolang zijn bonus op omzet blijft, verkoopt hij de dure spelcomputers. Pas als je de bonus op winst zet, verandert zijn gedrag. Bij Google Ads is de conversiewaarde die bonus.",
+  "begrippen": [
+    { "term": "Inkoopprijs (COGS)", "uitleg": "wat een product de webshop zelf kost. In Merchant Center het attribuut cost_of_goods_sold." },
+    { "term": "Winkelwagengegevens", "uitleg": "extra gegevens bij een aankoop: welke producten erin zaten. Google koppelt die aan de feed voor winstrapporten." },
+    { "term": "Conversiewaarde", "uitleg": "het bedrag dat je bij een conversie aan Google Ads meegeeft. Daarop stuurt het bieden." }
+  ],
+  "uitleg": "Met **conversies met winkelwagengegevens** en de inkoopprijs in de feed krijg je in Google Ads extra kolommen: kosten van verkochte goederen, brutowinst en brutowinstmarge. Merchant Center zegt dat de inkoopprijs voor rapportage is en niet precies hoeft te zijn.\n\nRoutes om echt op winst te sturen:\n- **Winst als conversiewaarde:** stuur bij de aankoop de brutowinst mee in plaats van de omzet, bijvoorbeeld via de dataLayer. Zet het ROAS-doel dan op winst per euro.\n- **Doel-ROAS op marge:** zet producten met een vergelijkbare marge samen (bijvoorbeeld met custom labels) en geef elke groep een eigen doel.\n- **Conversiewaarderegels:** pas waarden aan voor bijvoorbeeld een locatie, apparaat of doelgroep. Ze werken niet per product.\n\nDe winstkolommen zijn wel nuttig: ze laten zien welke campagne echt verdient.",
+  "kernpunt": "Google biedt op de conversiewaarde die je meestuurt; wil je winst, stuur dan winst mee of zet doelen per margegroep.",
+  "toepassing": "Kijk vandaag bij één webshopklant welk bedrag het purchase-event als waarde meestuurt: omzet incl. btw, excl. btw, of winst.",
+  "bron": {
+    "titel": "Cost of goods (cogs) [cost_of_goods_sold] - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/9017895"
+  }
+}

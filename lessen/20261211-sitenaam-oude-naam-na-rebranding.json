@@ -1,0 +1,43 @@
+{
+  "id": "20261211-sitenaam-oude-naam-na-rebranding",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Sitenaam in Google: WebSite-markup op de homepage",
+  "matrix": ["2.2.5", "2.2.9"],
+  "cel": "leadgen",
+  "titel": "Nieuwe bedrijfsnaam, maar Google toont nog de oude sitenaam",
+  "intro": "Een installatiebedrijf heet sinds de zomer Warmtegroep Noord. Boven de zoekresultaten toont Google als sitenaam nog steeds de oude naam. De developer heeft WebSite-markup met de nieuwe naam op de pagina /over-ons/ gezet. De title van de homepage begint nog met de oude naam, en og:site_name ook.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pak je als eerste aan?",
+    "opties": [
+      "De nieuwe naam als alternateName toevoegen aan de markup op /over-ons/, want Google weegt alternateName zwaarder dan het veld name.",
+      "De WebSite-markup op de homepage zetten en daar ook title en og:site_name aanpassen, want Google haalt de sitenaam van de homepage.",
+      "De naam controleren in de Rich Results Test en het resultaat daarna indienen, want via die test geef je Google je sitenaam door.",
+      "Een submap /warmtegroep/ met een eigen homepage en WebSite-markup maken, want dan pakt Google de nieuwe naam op als aparte site."
+    ],
+    "juist": 1
+  },
+  "kern": "Google kiest de sitenaam op basis van de homepage. De markup moet daar staan, en de title en og:site_name daar moeten dezelfde naam gebruiken.",
+  "afleiders": [
+    "**alternateName op /over-ons/:** een extra naam opgeven klinkt als een sterker signaal. Maar markup op een andere pagina dan de homepage telt niet, en alternateName is een reserve als Google niet zeker is van de naam.",
+    "",
+    "**Rich Results Test:** die test lijkt de plek om markup te controleren. Maar hij ondersteunt geen sitenamen. Google raadt daarvoor de Schema Markup Validator aan, en indienen gaat niet via een test.",
+    "**Submap met eigen homepage:** een aparte start lijkt een frisse kans. Maar Google ondersteunt geen sitenamen op submapniveau, alleen op domein of subdomein."
+  ],
+  "kort": "Denk aan het naambord boven de deur van een winkel. Voorbijgangers lezen de naam bij de ingang, niet op een briefje in het magazijn. Voor Google is de homepage die ingang. Staan daar drie keer de oude naam en nergens de nieuwe, dan houdt Google het bij de oude. Pas als alles bij de ingang dezelfde naam noemt, kan Google wisselen.",
+  "begrippen": [
+    { "term": "Sitenaam", "uitleg": "de naam van de website die Google boven een zoekresultaat toont, los van de title van de pagina." },
+    { "term": "WebSite-markup", "uitleg": "structured data op de homepage met de naam (name) en het adres (url) van de site." },
+    { "term": "og:site_name", "uitleg": "een tag in de code van een pagina die de naam van de site doorgeeft, onder meer aan sociale media." },
+    { "term": "alternateName", "uitleg": "een veld in de WebSite-markup voor andere namen, zoals een afkorting, in volgorde van voorkeur." }
+  ],
+  "uitleg": "Volgens de pagina van Google over sitenamen moet de WebSite-markup op de homepage staan, op domein- of subdomeinniveau. Een submap zoals /nieuws ondersteunt Google niet.\n\nGoogle kijkt naast de markup ook naar og:site_name, de title, koppen en andere tekst op de homepage. De markup weegt het zwaarst als je een voorkeur wilt opgeven.\n\nToont Google de verkeerde naam, dan adviseert Google:\n- Controleer de markup met de Schema Markup Validator (de Rich Results Test ondersteunt geen sitenamen).\n- Gebruik dezelfde naam in de rest van de homepage.\n- Controleer of redirects werken; de sitenaam volgt het doel van de redirect.\n- Zet een alternateName erbij, en als reserve het domein in kleine letters als laatste alternateName.\n\nNa de wijziging moet Google de homepage opnieuw crawlen. Dat kan dagen tot weken duren. Je kunt het versnellen door met de URL-inspectie opnieuw crawlen aan te vragen.",
+  "kernpunt": "Wil je een andere sitenaam in Google, zorg dan dat de homepage op elke plek dezelfde naam noemt, te beginnen met de WebSite-markup.",
+  "toepassing": "Plak vandaag de homepage van een klant in de Schema Markup Validator en vergelijk de name in de WebSite-markup met de title en og:site_name van die homepage.",
+  "bron": {
+    "titel": "Provide a site name to Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/site-names"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-doel-roas-stapsgewijs-verlagen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Doel-ROAS onderbouwen met marge en stapsgewijs bijsturen",
+  "matrix": ["sea:1.6.3"],
+  "cel": "ecom",
+  "titel": "Doel-ROAS 550%, break-even 250%: hoe groei je zonder verlies?",
+  "intro": "Een webshop in outdoorkleding draait Performance Max met een doel-ROAS van 550% en haalt dat ook. De marge is gemiddeld 40%, dus de break-even ROAS is 250%. De klant wil in het voorjaar meer omzet en vraagt wat er met het doel moet gebeuren. Een bestelling komt meestal binnen 3 dagen na de klik.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat stel je voor?",
+    "opties": [
+      "Het doel meteen naar 250% zetten, want daar draait de klant quitte en haal je dus het meeste volume zonder verlies.",
+      "Het doel elke dag met 20 procentpunt verlagen, want zo zie je snel bij welk doel de omzet het hardst groeit.",
+      "Het doel op 550% laten en alleen het budget verdubbelen, want een hoger budget geeft vanzelf meer omzet erbij.",
+      "Het doel in stappen verlagen met 1–2 conversiecycli ertussen, want zo zie je waar extra omzet nog winst geeft."
+    ],
+    "juist": 3
+  },
+  "kern": "Verlaag een doel-ROAS in stappen en geef elke stap 1–2 conversiecycli. Zo zie je wat elke stap oplevert en blijf je boven het punt waar de klant geld verliest.",
+  "afleiders": [
+    "**Meteen naar 250%:** op break-even verdient de klant niets meer aan de extra omzet. En een sprong zo groot maakt niet zichtbaar waar het optimum lag.",
+    "**Elke dag verlagen:** het systeem heeft na elke wijziging tijd nodig om het nieuwe doel te halen. Dagelijks bijstellen geeft ruis, geen inzicht.",
+    "**Alleen budget verdubbelen:** haalt de campagne het doel en wordt hij niet door budget beperkt, dan blijft extra budget grotendeels liggen. Het doel remt de groei.",
+    ""
+  ],
+  "kort": "Denk aan het verwarmen van een kamer. Draai je de thermostaat in één keer naar 30 graden, dan schiet je voorbij en weet je niet wat 21 had gedaan. Draai je elke minuut, dan reageert de verwarming nooit echt. Je draait een paar graden, wacht tot de kamer warm is, en kijkt dan opnieuw. Zo stuur je ook een doel-ROAS bij.",
+  "begrippen": [
+    { "term": "Break-even ROAS", "uitleg": "de ROAS waarbij de marge precies de advertentiekosten dekt. Bij 40% marge is dat 1 / 0,40 = 250%." },
+    { "term": "Conversiecyclus", "uitleg": "de tijd tussen de klik en de aankoop. Hier ongeveer 3 dagen." },
+    { "term": "Performance Max", "uitleg": "een campagnetype van Google dat op alle kanalen tegelijk adverteert met één budget en één doel." }
+  ],
+  "uitleg": "Google adviseert om een doel-ROAS **geleidelijk** te verlagen voor meer volume, en na een wijziging **1–2 conversiecycli** te wachten tot het systeem het nieuwe doel haalt. Beoordeel resultaten over langere tijd, niet per dag.\n\nEen werkbare aanpak:\n- Leg de ondergrens vast: break-even plus de winst die de klant minimaal wil, bijvoorbeeld 350%.\n- Verlaag in stappen, bijvoorbeeld 550% → 480% → 420%.\n- Vergelijk per stap de extra omzet met de extra kosten. Zakt de extra omzet per extra euro onder de break-even, stop dan.\n\nHoud daarbij seizoen en acties in de gaten. Verlaag niet vlak voor een piek, want dan weet je niet wat door het doel kwam.",
+  "kernpunt": "Verlaag een doel-ROAS in stappen, wacht per stap 1–2 conversiecycli, en zet vooraf de ondergrens vast.",
+  "toepassing": "Reken vandaag bij één webshopklant de break-even ROAS uit de marge uit, en zet hem naast het huidige doel in het klantdossier.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637"
+  }
+}

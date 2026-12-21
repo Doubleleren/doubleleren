@@ -1,0 +1,42 @@
+{
+  "id": "20261207-screenshot-foutmelding-meegeven",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een eerste opdracht geven: geef mee wat je al hebt",
+  "matrix": ["coderen-met-ai:1.2.2", "coderen-met-ai:3.1.2"],
+  "cel": "leadgen",
+  "titel": "De klant mailt een screenshot van een foutmelding. Hoe begin je?",
+  "intro": "Een advocatenkantoor mailt je een screenshot. Bij het versturen van het contactformulier verschijnt een rode melding. Het formulier staat in een kleine repository die jij met Claude Code onderhoudt. Je opent de terminal in die map en start Claude Code.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe begin je je opdracht aan Claude?",
+    "opties": [
+      "Je typt de melding na zo goed als het gaat, want Claude Code werkt in de terminal en kan daar geen afbeeldingen lezen.",
+      "Je laat Claude eerst alle code lezen zonder iets te noemen, want dan zoekt hij de fout zonder jouw vooroordeel.",
+      "Je typt alleen 'fix het contactformulier', want Claude vindt de fout zelf terug door de code van het formulier te lezen.",
+      "Je plakt de screenshot in je bericht en zegt wat er moet gebeuren, want dan ziet Claude precies wat de bezoeker zag."
+    ],
+    "juist": 3
+  },
+  "kern": "Heb je al iets wat Claude nodig heeft, zoals een screenshot, geef het dan mee. Zeg er ook bij wanneer het opgelost is. Dat scheelt een ronde heen en weer.",
+  "afleiders": [
+    "**Overtypen:** een terminal toont alleen tekst, dus dit klinkt logisch. Maar je kunt een afbeelding in Claude Code plakken of erin slepen. Overtypen kost tijd, en details gaan verloren.",
+    "**Geen vooroordeel:** Claude leest de code toch al zelf. Wat hij niet kan zien, is wat de bezoeker zag. Zonder die melding zoekt hij in het wilde weg.",
+    "**Alleen 'fix het formulier':** Claude vindt veel zelf, dat klopt. Maar de melding uit de mail staat niet in de code. Zonder het symptoom moet hij raden wat er mis is.",
+    ""
+  ],
+  "kort": "Vergelijk het met de garage bellen over een lampje op je dashboard. Je kunt het omschrijven als 'iets oranjes met een golfje', of je stuurt een foto. Met de foto weet de monteur meteen welk lampje het is. Claude Code kijkt net zo goed naar een plaatje als naar tekst.",
+  "begrippen": [
+    { "term": "Terminal", "uitleg": "een venster waarin je opdrachten typt in plaats van klikt. Claude Code draait daar, maar ook in VS Code en de desktop-app." },
+    { "term": "Repository", "uitleg": "een projectmap met alle bestanden en hun geschiedenis, bijvoorbeeld op GitHub." },
+    { "term": "Symptoom", "uitleg": "wat je ziet dat er misgaat, zoals een melding of een getal dat niet klopt. Niet de oorzaak zelf." }
+  ],
+  "uitleg": "**Een afbeelding meegeven** kan op drie manieren:\n- sleep het bestand in het venster van Claude Code;\n- kopieer de afbeelding en plak hem met Ctrl+V (op Windows Alt+V);\n- noem het pad, bijvoorbeeld: bekijk de afbeelding in Downloads/melding.png.\n\nEen bestand geef je mee met @ en het pad, zoals @formulier.js.\n\n**Een goede eerste opdracht** heeft drie delen. De documentatie noemt ze: waar het zit, wat het symptoom is en hoe 'opgelost' eruitziet. Bijvoorbeeld:\n\n*[screenshot] Deze melding krijgen bezoekers bij het versturen van het contactformulier. Zoek uit waarom. Het is opgelost als een testaanvraag zonder melding binnenkomt.*\n\nZo hoeft Claude niet te raden. Jij hoeft daarna minder te corrigeren.",
+  "kernpunt": "Heb je al iets wat de fout laat zien, geef het Claude dan mee in plaats van het te omschrijven.",
+  "toepassing": "Maak vandaag een screenshot van iets wat je in een tool of op een klantsite wilt laten aanpassen. Plak het in Claude Code met Ctrl+V (op Windows Alt+V) en vraag wat Claude erop ziet.",
+  "bron": {
+    "titel": "Common workflows | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/common-workflows"
+  }
+}

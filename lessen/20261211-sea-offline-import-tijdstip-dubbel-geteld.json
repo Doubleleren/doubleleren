@@ -1,0 +1,42 @@
+{
+  "id": "20261211-sea-offline-import-tijdstip-dubbel-geteld",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Offline conversies importeren: hoe Google Ads dubbele uploads herkent",
+  "matrix": ["sea:5.1.7"],
+  "cel": "leadgen",
+  "titel": "Google Ads telt 96 gewonnen opdrachten, het CRM maar 31",
+  "intro": "Een dakdekkersbedrijf importeert gewonnen opdrachten uit het CRM in Google Ads, met de GCLID van de klik. Sinds een nieuwe koppeling loopt de upload elke nacht. Elk bestand bevat de deals van de afgelopen zeven dagen. In de kolom Conversion Time zet de koppeling het moment waarop het CRM-record het laatst is bijgewerkt. Deze maand: 96 gewonnen opdrachten in Google Ads, 31 in het CRM.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak van het verschil?",
+    "opties": [
+      "De overlap van zeven dagen, want Google Ads telt elke regel die opnieuw binnenkomt altijd als een nieuwe conversie.",
+      "De GCLID's zijn te oud, want Google Ads verdeelt een conversie bij een oude klik over alle klikken van die klant.",
+      "Het tijdstip in de upload, want dat verandert per export, dus ziet Google Ads dezelfde deal telkens als nieuw.",
+      "De conversieactie is te nieuw, want de eerste dagen na het aanmaken telt Google Ads elke conversie dubbel mee."
+    ],
+    "juist": 2
+  },
+  "kern": "Google Ads herkent een dubbele upload aan conversieactie, tijdstip en GCLID. Verandert het tijdstip per export, dan lijkt elke herhaling een nieuwe conversie.",
+  "afleiders": [
+    "**Overlap van zeven dagen:** overlap op zich is geen probleem. Google Ads telt dubbele conversies niet mee en meldt welke regels dubbel zijn, zolang actie, tijdstip en GCLID gelijk blijven.",
+    "**Te oude GCLID's:** volgens de foutcodes van de Google Ads API wordt een conversie bij een klik van vóór het conversievenster niet verdeeld, maar geweigerd. Dat levert minder conversies op, niet meer.",
+    "",
+    "**Te nieuwe conversieactie:** na het aanmaken wacht je 4 tot 6 uur met uploaden. Een te vroege upload mislukt, maar telt niets dubbel."
+  ],
+  "kort": "Denk aan een kassa die dubbele bonnen herkent aan drie dingen: de kassa, de klant en het tijdstip op de bon. Print je dezelfde aankoop elke avond opnieuw met het tijdstip van printen erop, dan ziet de kassa steeds een nieuwe aankoop. Zo gaat het hier ook: het tijdstip moet het moment van de deal zijn, niet het moment van de export.",
+  "begrippen": [
+    { "term": "GCLID", "uitleg": "een unieke code die Google Ads aan elke advertentieklik hangt. Het CRM bewaart die bij de aanvraag, zodat je de deal later aan de klik kunt koppelen." },
+    { "term": "Conversion Time", "uitleg": "de kolom in het uploadbestand met de datum en tijd waarop de conversie echt gebeurde." },
+    { "term": "Conversievenster", "uitleg": "hoe lang na een klik een conversie nog aan die klik mag worden toegekend." }
+  ],
+  "uitleg": "Volgens de Google Ads-hulppagina over het importeren van conversies uit bestanden bepaalt Google Ads of een conversie uniek is met drie gegevens: de naam van de conversieactie, het tijdstip van de conversie en de unieke id (hier de GCLID). Dubbele regels telt Google Ads niet en je krijgt een melding welke dat zijn. Conversion Time is volgens die pagina 'het moment waarop de conversie plaatsvond'.\n\nHerstel in drie stappen (eigen advies):\n- Laat de koppeling een vast tijdstip sturen, bijvoorbeeld het moment waarop de deal op gewonnen ging.\n- Voeg een tijdzone toe aan dat tijdstip. Google raadt een tijdzone-id aan, zoals Europe/Amsterdam, om fouten rond zomer- en wintertijd te voorkomen.\n- Corrigeer de al te veel getelde conversies. Zoek daarvoor de juiste aanpak op in de hulp van Google Ads.\n\nLet ook op: verwerkte data kan 24 tot 48 uur nodig hebben voordat hij in je rapporten staat.",
+  "kernpunt": "Bij een terugkerende upload moet elke deal altijd hetzelfde tijdstip houden, anders telt Google Ads hem opnieuw.",
+  "toepassing": "Open vandaag bij één klant met offline import het laatste uploadbestand en controleer of Conversion Time het moment van de deal is, met tijdzone.",
+  "bron": {
+    "titel": "Import conversions from ad clicks into Google Ads using files (legacy) - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7014069"
+  }
+}

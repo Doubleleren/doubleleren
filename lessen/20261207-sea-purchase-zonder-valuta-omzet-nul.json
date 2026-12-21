@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-purchase-zonder-valuta-omzet-nul",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Conversiewaarde controleren in het purchase-event",
+  "matrix": ["sea:5.1.5"],
+  "cel": "leadgen",
+  "titel": "38 cursussen verkocht, maar GA4 toont €0 omzet",
+  "intro": "Een opleidingsinstituut krijgt vooral brochure-aanvragen, maar verkoopt sinds kort ook online cursussen van €195. De developer heeft de events view_item, add_to_cart en purchase ingebouwd. Na een maand staan er in GA4 38 aankopen, maar de omzet is €0. In de dataLayer staan bij purchase: transaction_id, value: 195 en de items.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de waarschijnlijkste oorzaak van de omzet van €0?",
+    "opties": [
+      "De btw zit in value, en GA4 zet een waarde met btw op nul, omdat omzet in rapporten altijd zonder btw hoort te staan.",
+      "De valutacode ontbreekt, en zonder currency rekent GA4 de waarde niet goed om naar omzet, ook al staat value erin.",
+      "De transaction_id staat erbij, en daardoor telt GA4 de aankoop wel maar laat het de waarde weg om dubbeltelling te voorkomen.",
+      "De waarde staat in purchase, maar GA4 telt omzet alleen op als view_item en add_to_cart dezelfde waarde meesturen."
+    ],
+    "juist": 1
+  },
+  "kern": "Zodra je value meestuurt, heeft GA4 ook currency nodig, zoals 'EUR'. Zonder valutacode weet GA4 niet wat 195 betekent, en blijft de omzet leeg.",
+  "afleiders": [
+    "**Btw in value:** Google adviseert btw en verzendkosten weg te laten. Maar GA4 zet een waarde met btw niet op nul; je omzet wordt dan alleen te hoog.",
+    "",
+    "**Transaction_id:** die is juist verplicht bij purchase. Hij voorkomt dat dezelfde bestelling twee keer telt, maar hij gooit de waarde niet weg.",
+    "**Waarde in eerdere stappen:** elk event staat op zichzelf. De omzet komt uit purchase; de waarde bij view_item telt zelfs nooit mee als omzet."
+  ],
+  "kort": "Denk aan een bonnetje waarop alleen '195' staat. Is dat in euro's, dollars of yen? Een boekhouder die het niet weet, boekt het liever niet. GA4 doet hetzelfde: zonder munteenheid kan het de waarde niet als omzet tellen. Daarom moeten bedrag en munteenheid altijd samen mee.",
+  "begrippen": [
+    { "term": "Event", "uitleg": "een melding van één actie op de site, zoals een bekeken product (view_item) of een aankoop (purchase)." },
+    { "term": "dataLayer", "uitleg": "een lijstje gegevens dat de website klaarzet, zodat Google Tag Manager het kan doorsturen naar GA4 en Google Ads." },
+    { "term": "currency", "uitleg": "de valutacode van drie letters, zoals EUR. Verplicht zodra je een waarde meestuurt." },
+    { "term": "transaction_id", "uitleg": "een uniek nummer per bestelling, zodat dezelfde aankoop niet twee keer meetelt." }
+  ],
+  "uitleg": "**Wat Google verwacht bij purchase:**\n- transaction_id (verplicht), items (verplicht), value en currency.\n- Stuur je value, dan is currency nodig om omzet goed te berekenen. Gebruik de ISO-code van drie letters: EUR.\n- value is een getal (195 of 195.00), geen tekst met een komma of euroteken.\n- value is de som van prijs × aantal van de items, zonder btw en verzending. Maak met de klant een afspraak en houd die overal gelijk.\n\n**Gevolgen voor Google Ads:** importeer je de GA4-aankoop als conversie, dan komt die zonder waarde binnen. Bieden op waarde (doel-ROAS) stuurt dan op niets.\n\n**Controle in 5 minuten:** doe een testaankoop met GTM Preview of GA4 DebugView, open het purchase-event en kijk of value en currency er allebei staan. Doe hetzelfde voor add_to_cart: ook daar hoort currency bij een waarde.",
+  "kernpunt": "Zie je aankopen zonder omzet, kijk dan eerst of elk event met een value ook een currency meestuurt.",
+  "toepassing": "Open vandaag bij één klant met online verkoop GA4 DebugView, doe een testaankoop en controleer of purchase zowel value als currency bevat.",
+  "bron": {
+    "titel": "Recommended events: purchase - Google Analytics",
+    "url": "https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtag#purchase"
+  }
+}

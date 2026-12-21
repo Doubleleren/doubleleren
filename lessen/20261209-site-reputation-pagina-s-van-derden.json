@@ -1,0 +1,42 @@
+{
+  "id": "20261209-site-reputation-pagina-s-van-derden",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Spambeleid: pagina's van derden op een sterk domein (site reputation abuse)",
+  "matrix": ["2.1.7", "10.1.1"],
+  "cel": "ecom",
+  "titel": "Een vergelijker wil 30 pagina's over leningen op de webshop zetten",
+  "intro": "Een webshop in tuinartikelen staat al jaren goed in Google. Een vergelijkingsbedrijf stelt voor om onder /geld/ dertig pagina's over leningen en verzekeringen te plaatsen. Het bedrijf schrijft ze zelf, en dezelfde teksten staan ook op andere sites. Vanuit het menu komt er geen link naartoe. De shop krijgt een vergoeding per aanvraag. De eigenaar vraagt je advies.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Doen, als de links op die pagina's nofollow krijgen, want dan ziet Google de samenwerking niet meer als linkspam.",
+      "Afraden, want teksten van een derde die vooral hier staan om de rankingsignalen van de shop, vallen onder het spambeleid.",
+      "Doen, als er duidelijk 'in samenwerking met' boven staat, want met die vermelding is content van derden altijd toegestaan.",
+      "Afraden, want elke pagina die niet over het eigen assortiment gaat, verlaagt bij een core update de rankings van de hele shop."
+    ],
+    "juist": 1
+  },
+  "kern": "Google noemt dit misbruik van de reputatie van een site: content van een ander die vooral op jouw domein staat omdat dat domein goed rankt.",
+  "afleiders": [
+    "**Nofollow op de links:** dat lost een linkprobleem op. Maar het probleem hier zijn de pagina's zelf: ze staan er om mee te liften op de shop.",
+    "",
+    "**Een vermelding erboven:** eerlijk zijn over de samenwerking is goed. Maar het verandert niet waarom de pagina's er staan. Ook gemarkeerde content van derden kan onder dit beleid vallen.",
+    "**Elk ander onderwerp schaadt:** een webshop mag best een blog of koopgids hebben die verder gaat dan het assortiment. Het gaat om wie de content maakt en waarom die er staat."
+  ],
+  "kort": "Stel dat een bekende bakker een hoekje van zijn winkel verhuurt aan iemand die energiecontracten verkoopt. De klanten vertrouwen de bakker, dus de verkoper lift mee op dat vertrouwen. Zelf weet de bakker niets van energie. Google kijkt op dezelfde manier naar pagina's van een ander op jouw domein. Staan ze er vooral om mee te liften op jouw goede naam in Google, dan is dat spam.",
+  "begrippen": [
+    { "term": "Site reputation abuse", "uitleg": "content van een derde die vooral op een site staat omdat die site al goed rankt in Google. Valt onder het spambeleid van Google." },
+    { "term": "Rankingsignalen", "uitleg": "alles waarmee Google bepaalt hoe hoog een pagina komt, zoals links naar de site en hoe nuttig de content is." },
+    { "term": "Spambeleid", "uitleg": "de regels van Google over trucs om hoger te komen. Wie ze overtreedt, kan lager komen of uit de resultaten verdwijnen." }
+  ],
+  "uitleg": "**Wanneer is het misbruik?**\nContent van derden is op zich prima. Het wordt misbruik als die vooral gepubliceerd wordt vanwege de rankingsignalen van de host. Google kijkt onder meer naar:\n- of de host genoeg inbreng of redactioneel toezicht had;\n- of de content past bij de rest van de site en vanuit de site te vinden is;\n- of dezelfde tekst ook op andere sites staat.\nGeen enkel punt beslist alleen.\n\n**Wat mag wel**\nPersberichten, gebruikersreviews, reacties op een forum en affiliate links met de juiste linkattributen. Een eigen sectie met kortingscodes kan ook, als de shop die zelf samenstelt, vanuit de homepage bereikbaar maakt en duidelijk als commercieel aangeeft.\n\n**Gevolgen**\nBuiten de EER kan Google een handmatige actie opleggen. Binnen de EER, dus ook in Nederland, krijgt zo'n sectie geen handmatige actie. Google kan hem dan wel los van het hoofddomein beoordelen, zodat hij niet meeprofiteert van de shop.",
+  "kernpunt": "Wil een partij content op het domein van je klant zetten, vraag dan: zou dit hier staan als het domein niet goed rankte?",
+  "toepassing": "Zoek vandaag bij één webshopklant met site:-zoeken naar mappen of subdomeinen die niet bij de shop horen, zoals /partners/ of /deals/. Kijk wie die pagina's maakt.",
+  "bron": {
+    "titel": "Spam policies for Google web search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  }
+}

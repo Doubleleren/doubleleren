@@ -1,0 +1,42 @@
+{
+  "id": "20261215-voor-en-nadelen-markup-welke-pagina",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Voor- en nadelen in Google (positiveNotes en negativeNotes): welke pagina's komen in aanmerking?",
+  "matrix": ["2.2.1", "2.2.3"],
+  "cel": "ecom",
+  "titel": "Voor- en nadelen onder je resultaat: op welke pagina zet je de markup?",
+  "intro": "Een webshop in stofzuigers wil voor- en nadelen onder zijn resultaten in Google. Hij heeft drie soorten pagina's met plus- en minpunten: productpagina's met drie voordelen onder de prijs, klantreviews op die productpagina's, en testartikelen op de blog waarin twee medewerkers modellen naast elkaar gebruiken en beoordelen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar heeft markup met positiveNotes en negativeNotes kans op voor- en nadelen in Google?",
+    "opties": [
+      "In de testartikelen, want alleen redactionele productreviews komen in aanmerking, en daar beoordeelt de redactie zelf.",
+      "Op de productpagina's, want daar staan bij elk model al drie voordelen die je zo in de markup kunt overnemen.",
+      "Bij de klantreviews, want daarin noemen kopers zelf hun plus- en minpunten, en die weegt Google als onafhankelijk.",
+      "In de testartikelen, maar alleen als elk model minstens één pluspunt én één minpunt heeft, anders toont Google niets."
+    ],
+    "juist": 0
+  },
+  "kern": "Google toont voor- en nadelen alleen bij redactionele productreviews. Productpagina's van een verkoper en klantreviews komen er niet voor in aanmerking.",
+  "afleiders": [
+    "",
+    "**Productpagina's:** de voordelen staan er al, dus het lijkt een kleine stap. Maar Google sluit productpagina's van verkopers uitdrukkelijk uit van deze weergave.",
+    "**Klantreviews:** reviews van kopers voelen betrouwbaar. Toch sluit Google ook klantreviews uit. Alleen redactionele reviews komen in aanmerking.",
+    "**Eén plus én één min verplicht:** er is wel een minimum, maar dat is twee uitspraken in elke mix. Twee pluspunten zonder minpunt is ook geldig."
+  ],
+  "kort": "Vergelijk het met een producttest in een consumentenblad tegenover de tekst op de verpakking. Op de doos staan alleen voordelen, want de maker wil verkopen. Een test weegt plus en min van buitenaf. Zo kun je onthouden waar Google voor- en nadelen toont: bij een echte beoordeling, niet bij de verkooptekst.",
+  "begrippen": [
+    { "term": "positiveNotes en negativeNotes", "uitleg": "velden in de Review-markup voor de pluspunten en minpunten van een product." },
+    { "term": "Redactionele productreview", "uitleg": "een artikel waarin een schrijver of redactie een product test en beoordeelt, los van de verkooptekst." },
+    { "term": "Markup", "uitleg": "extra code (structured data) die zoekmachines vertelt wat er op een pagina staat, zoals een product, prijs of review." }
+  ],
+  "uitleg": "**Wat Google vraagt**\n- Zet positiveNotes en/of negativeNotes in de Review die bij het Product hoort.\n- Geef minstens twee uitspraken, in elke combinatie van plus en min.\n- Alleen redactionele productreviewpagina's komen in aanmerking, geen productpagina's van verkopers en geen klantreviews.\n- Google probeert voor- en nadelen in een review ook zelf te herkennen. Met markup maak je ze expliciet.\n\n**Wat Google niet zegt**\nOf elk testartikel op de site van een winkel als redactionele review telt. In de praktijk: laat zien wie testte en hoe, en schrijf een echte beoordeling, geen verkooptekst met een andere kop.\n\n**Op de productpagina**\nDaar blijft gewone productmarkup, met prijs, beschikbaarheid en eventueel reviews van kopers, de juiste keuze.",
+  "kernpunt": "Voor- en nadelen in markup horen in een echte test of vergelijking, niet op de productpagina.",
+  "toepassing": "Zoek vandaag bij een webshopklant één test- of vergelijkingsartikel op de blog. Kijk in de Rich Results Test of er Review-markup op staat en of de plus- en minpunten er al in zitten.",
+  "bron": {
+    "titel": "Product snippet (Product, Review, Offer) structured data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+  }
+}

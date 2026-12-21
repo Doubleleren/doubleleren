@@ -1,0 +1,41 @@
+{
+  "id": "20261211-subsidietekst-naast-officiele-bron",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat AI goed kan en waar het voorspelbaar misgaat: recente en specifieke feiten",
+  "matrix": ["coderen-met-ai:1.1.4", "coderen-met-ai:6.1.3"],
+  "cel": "leadgen",
+  "titel": "Claude schreef de subsidietekst in de bevestigingsmail. Klopt hij?",
+  "intro": "Je bouwt met Claude Code een tool voor een installateur van warmtepompen. Bij elke offerteaanvraag stuurt de tool een bevestigingsmail met een korte uitleg over de subsidie. Claude schrijft die tekst in een paar seconden: vlot, stellig en met bedragen en voorwaarden erin.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat controleer je vóór de tool live gaat?",
+    "opties": [
+      "Vooral de opmaak en de toon van de mail, want bij nette tekst schrijven gaat een taalmodel het vaakst de mist in.",
+      "Of Claude zelf zegt dat hij zeker is, want een model geeft bij twijfel vanzelf aan dat het een bedrag niet goed weet.",
+      "De bedragen en voorwaarden naast de actuele pagina van de regeling, want recente en specifieke regels mist een model vaak.",
+      "Niets extra, want zo'n stellige tekst met precieze bedragen schrijft een model alleen als het de feiten echt kent."
+    ],
+    "juist": 2
+  },
+  "kern": "Een taalmodel weet wat in zijn trainingsdata stond. Wat recent of heel specifiek is, kent het slechter, en een fout antwoord kan dan even zeker klinken.",
+  "afleiders": [
+    "**Opmaak en toon:** daar zie je fouten het snelst. Maar samenvatten en nette tekst schrijven gaat een taalmodel juist goed af. Het risico zit in de feiten.",
+    "**Claude laten zeggen of hij zeker is:** dat voelt als een eerlijke check. Maar hoe zeker een model klinkt, past niet altijd bij hoe juist het is.",
+    "",
+    "**Niets extra:** precieze bedragen wekken vertrouwen. Maar een model kan vol overtuiging iets verzinnen. Zo'n antwoord klinkt waar, terwijl het niet klopt."
+  ],
+  "kort": "Vergelijk het met een collega die een jaar op wereldreis was. Hij vertelt vol overtuiging over de regels van toen. Hij liegt niet, hij weet het gewoon niet. Een taalmodel leerde ook tot een bepaald moment. Wat daarna veranderde, of wat zelden ergens stond, moet je het zelf laten zien.",
+  "begrippen": [
+    { "term": "Taalmodel", "uitleg": "het soort AI achter Claude. Het schrijft tekst door steeds het volgende stukje te voorspellen, op basis van wat het tijdens de training las." },
+    { "term": "Trainingsdata", "uitleg": "de teksten waarvan een model leerde. Wat daarna gebeurde of veranderde, zit er niet in." }
+  ],
+  "uitleg": "**Wat AI goed kan:** volgens de cursus AI capabilities and limitations van Claude Academy is een model sterk in bekende klussen, zoals samenvatten of tekst omzetten.\n\n**Waar het voorspelbaar misgaat:**\n- **Kennis:** sterk in gangbare onderwerpen, zwakker in alles wat zeldzaam, recent, nichig of omstreden is;\n- **Verzinnen:** een model kan vol vertrouwen een bron verzinnen die niet bestaat;\n- **Zekerheid:** de cursus noemt onder meer naar de mond praten en een zekerheid die niet goed past bij de juistheid.\n\n**Wat helpt:** breng de kennis zelf in. De cursus noemt zoeken op het web, informatie ophalen of tools. In Claude Code geef je bijvoorbeeld de URL van de officiële pagina mee en vraag je Claude de tekst daarop te baseren.\n\n**In de praktijk:** laat de tool de bedragen uit één bestand halen dat jij bijhoudt. Verandert de regeling, dan pas je één plek aan.",
+  "kernpunt": "Gaat een tekst over regels, bedragen of iets van de laatste tijd, leg hem dan naast de officiële bron voordat hij naar klanten gaat.",
+  "toepassing": "Kies vandaag één tekst die Claude voor een klant schreef met bedragen of regels erin. Zoek de officiële bron op en vergelijk elke bewering.",
+  "bron": {
+    "titel": "AI capabilities and limitations | Claude Academy",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+  }
+}

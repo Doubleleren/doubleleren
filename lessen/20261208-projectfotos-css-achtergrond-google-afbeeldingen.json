@@ -1,0 +1,42 @@
+{
+  "id": "20261208-projectfotos-css-achtergrond-google-afbeeldingen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "HTML: afbeeldingen als img-element of als CSS-achtergrond (vindbaarheid in Google Afbeeldingen)",
+  "matrix": ["5.3.2"],
+  "cel": "leadgen",
+  "titel": "40 projectfoto's, en geen enkele in Google Afbeeldingen",
+  "intro": "Een dakkapelbouwer heeft een pagina met 40 foto's van opgeleverde projecten. Ze staan in een slider: elke dia is een div met style=\"background-image:url(...)\". De bestandsnamen zijn goed, zoals dakkapel-kunststof-utrecht.jpg. Na een jaar komt geen enkele foto voor in Google Afbeeldingen. De klant wil daar juist gevonden worden door mensen die inspiratie zoeken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de developer?",
+    "opties": [
+      "Elke div een title-attribuut en een aria-label met de projectnaam geven, want daarmee koppelt Google de achtergrondfoto aan een beschrijving.",
+      "De bestandsnamen nog specifieker maken, met plaats en type dakkapel, want Google beoordeelt een achtergrondfoto vooral op de bestandsnaam.",
+      "De CSS met de background-image van inline naar een stylesheet in de head verplaatsen, want Google leest stijlregels in de body niet uit.",
+      "Elke foto als img-element met src en alt-tekst in de HTML zetten, want Google indexeert geen afbeeldingen die alleen via CSS laden."
+    ],
+    "juist": 3
+  },
+  "kern": "Google neemt alleen afbeeldingen op die als echt beeld in de HTML staan. Een CSS-achtergrond is voor Google opmaak, geen foto.",
+  "afleiders": [
+    "**Title en aria-label:** die helpen bij toegankelijkheid. Maar zolang de foto een achtergrond blijft, is er voor Google geen afbeelding om die beschrijving aan te koppelen.",
+    "**Betere bestandsnamen:** een goede bestandsnaam helpt een afbeelding die Google al kan indexeren. Een achtergrondfoto komt niet eens zo ver.",
+    "**CSS naar de head:** waar de stijlregel staat, maakt niet uit. Ook vanuit een stylesheet blijft het een achtergrond, en die indexeert Google niet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een museum. Een schilderij aan de muur krijgt een bordje en komt in de catalogus. Behang met een fotoprint hoort bij de inrichting: niemand schrijft het op. Een img-element is zo'n schilderij met een bordje, de alt-tekst. Een CSS-achtergrond is behang, hoe mooi de foto ook is.",
+  "begrippen": [
+    { "term": "img-element", "uitleg": "het HTML-element waarmee je een afbeelding als inhoud in een pagina zet, met in src het adres van het bestand." },
+    { "term": "Alt-tekst", "uitleg": "een korte beschrijving van een afbeelding in de HTML, voor wie de foto niet kan zien en voor zoekmachines." },
+    { "term": "CSS-achtergrond", "uitleg": "een afbeelding die via de opmaakcode (CSS) als achtergrond van een blok wordt getoond, niet als losse afbeelding." }
+  ],
+  "uitleg": "**Wat Google zegt**\nIn de richtlijnen voor Google Afbeeldingen staat letterlijk dat Google geen CSS-afbeeldingen indexeert. Google vindt afbeeldingen in het src-attribuut van een img-element, ook als dat in een ander element staat, zoals een picture-element.\n\n**Zo bouw je de slider om**\n- Per dia een img met src, width, height en een alt-tekst die het project beschrijft (bijvoorbeeld 'kunststof dakkapel met draaikiepramen op een jaren-30-woning').\n- Werk je met picture of srcset voor verschillende schermen, zet dan altijd een src als terugval.\n- Laat foto's onder de vouw lui laden (loading=\"lazy\"), maar niet de eerste dia: die is vaak het grootste element in beeld.\n\n**Wanneer CSS wel prima is**\nVoor sfeerbeelden, patronen en decoratie die niet gevonden hoeven te worden. Vuistregel: zou je de foto in een catalogus willen? Dan hoort hij in de HTML.",
+  "kernpunt": "Moet een foto gevonden worden, zet hem dan als img met alt-tekst in de HTML. Een CSS-achtergrond is alleen voor decoratie.",
+  "toepassing": "Open vandaag de projecten- of realisatiepagina van één leadgen-klant. Klik met rechts op een foto en kies Inspecteren: staat er een img-element of een background-image?",
+  "bron": {
+    "titel": "Google Search Central: Google image SEO best practices",
+    "url": "https://developers.google.com/search/docs/appearance/google-images"
+  }
+}

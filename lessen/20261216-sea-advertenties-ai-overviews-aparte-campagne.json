@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-advertenties-ai-overviews-aparte-campagne",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Advertenties in AI Overviews en AI Mode: wie meedoet, wat je kunt instellen en waar het al draait",
+  "matrix": ["sea:9.1.3"],
+  "cel": "ecom",
+  "titel": "'Bouw een aparte campagne voor AI Overviews': kan dat?",
+  "intro": "Een webshop in babyspullen verkoopt alleen in Nederland en adverteert met Search, Shopping en Performance Max. De eigenaar las dat Google advertenties toont in AI Overviews en AI Mode. Hij wil een aparte campagne die alleen daar verschijnt, met een eigen budget, zodat hij de resultaten los kan zien.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vertel je de eigenaar?",
+    "opties": [
+      "Je bouwt een aparte campagne met AI Overviews als netwerk, want zo zie je de kosten los van de gewone zoekadvertenties.",
+      "Je zet AI Max aan in alle campagnes, want zonder AI Max kunnen Shopping-advertenties nooit in AI Overviews verschijnen.",
+      "Je vraagt per campagne deelname aan bij Google, want campagnes doen pas mee nadat je je daar zelf voor aanmeldt.",
+      "Je bouwt niets apart, want bestaande campagnes doen vanzelf mee, alleen staat Nederland nog niet in Googles landenlijst."
+    ],
+    "juist": 3
+  },
+  "kern": "Bestaande Search-, Shopping- en Performance Max-campagnes komen vanzelf in aanmerking. Alleen-AI-targeting bestaat niet, en Nederland staat nog niet in de lijst.",
+  "afleiders": [
+    "**Aparte campagne:** je kunt advertenties niet alleen op AI Overviews of AI Mode richten. Ze draaien mee met je gewone campagnes.",
+    "**AI Max verplicht:** Shopping- en Performance Max-campagnes komen zonder extra instelling al in aanmerking. AI Max is één van de manieren om bij Search meer zoekopdrachten te matchen.",
+    "**Zelf aanmelden:** volgens Google komen bestaande campagnes automatisch in aanmerking. Een aanmelding per campagne is er niet.",
+    ""
+  ],
+  "kort": "Denk aan een winkel die in een groot winkelcentrum staat. Opent het centrum een nieuwe vleugel, dan staat je reclame daar vanzelf ook. Je kunt geen reclame huren voor alleen die vleugel. En zolang de vleugel in jouw stad nog niet open is, verandert er voor jou niets.",
+  "begrippen": [
+    { "term": "AI Overviews", "uitleg": "de samenvatting die Google met AI boven de zoekresultaten zet." },
+    { "term": "AI Mode", "uitleg": "een zoekmodus van Google waarin je in gesprek met AI zoekt en doorvraagt." },
+    { "term": "AI Max", "uitleg": "een instelling voor zoekcampagnes waarmee Google je advertentie bij meer passende zoekopdrachten laat zien." }
+  ],
+  "uitleg": "Volgens de hulppagina over advertenties in AI Overviews en AI Mode:\n- Bestaande **Search-, Shopping- en Performance Max-campagnes** komen automatisch in aanmerking.\n- AI-gestuurde targeting, zoals **AI Max for Search** en **breed zoeken**, kan matchen op de zoekopdracht én op de context uit het AI-antwoord.\n- Je kunt advertenties **niet alleen** op AI Overviews of AI Mode richten, en ook niet apart uitsluiten. Met negatieve zoekwoorden en merkuitsluitingen beperk je wel waar je verschijnt.\n- Vertoningen, klikken, conversies en kosten staan gewoon in je **standaardrapporten**. De zoekopdrachten staan samengevoegd in het zoektermenrapport.\n- Het draait nu in het **Engels**, in onder meer de VS, Australië, Canada, India en Singapore. Google noemt de lijst niet volledig en zegt dat hij groeit.\n\nIn de praktijk: houd de landenlijst in de gaten, zodat je de klant vooraf kunt vertellen wat er verandert als Nederland erbij komt.",
+  "kernpunt": "Advertenties in AI Overviews koop je niet los: je gewone campagnes doen mee zodra het in jouw land en taal draait.",
+  "toepassing": "Kijk vandaag bij één klant die ook in het Engels buiten Nederland adverteert, of hij in een land uit de lijst van Google draait, en noteer dat in het klantdossier.",
+  "bron": {
+    "titel": "About ads in AI Overviews and AI Mode - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/16297775?hl=en"
+  }
+}

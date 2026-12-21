@@ -1,0 +1,43 @@
+{
+  "id": "20261210-worktree-mist-env-bestand",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Genegeerde bestanden zoals .env meenemen naar een worktree",
+  "matrix": ["coderen-met-ai:2.2.2", "coderen-met-ai:6.2.1"],
+  "cel": "ecom",
+  "titel": "In de worktree faalt het voorraadscript: de API-sleutel ontbreekt",
+  "intro": "Je laat twee Claude Code-sessies tegelijk werken aan het voorraadscript van een webshop in fietsonderdelen. De tweede start je met claude --worktree levertijden. In die sessie faalt het script meteen: de API-sleutel voor het voorraadsysteem ontbreekt. In je gewone projectmap werkt alles. De sleutel staat daar in .env, en .env staat in .gitignore.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat elke nieuwe worktree de sleutel heeft?",
+    "opties": [
+      ".env toch committen in de repository, want een worktree krijgt alleen bestanden mee die Git bijhoudt.",
+      "De sleutel in de CLAUDE.md van het project zetten, want die leest elke sessie, ook in een worktree.",
+      "Elke keer .env met de hand kopiëren, want Claude Code neemt geen bestanden buiten Git mee naar een worktree.",
+      ".env in een .worktreeinclude zetten, want Claude Code kopieert dat genegeerde bestand dan naar elke worktree."
+    ],
+    "juist": 3
+  },
+  "kern": "Een worktree is een verse kopie zonder genegeerde bestanden. Met .worktreeinclude kopieert Claude Code ze toch mee, zonder dat ze in Git komen.",
+  "afleiders": [
+    "**.env committen:** dan werkt de worktree wel. Maar dan staat de sleutel in je Git-geschiedenis, en na een push ook op GitHub.",
+    "**Sleutel in CLAUDE.md:** dat bestand staat meestal gewoon in de repository. Dan komt de sleutel er alsnog in, en Claude leest hem in elke sessie mee.",
+    "**Met de hand kopiëren:** dat werkt, maar Claude Code kan dit zelf. En de keer dat je het vergeet, faalt de sessie weer.",
+    ""
+  ],
+  "kort": "Vergelijk het met een tweede bureau voor een nieuwe collega. Je legt kopieën van alle dossiers neer, maar de sleutel van de kluis zat los in je la. Die gaat dus niet mee. Daarom hang je een briefje op: bij elk nieuw bureau ook de kluissleutel neerleggen. Dat briefje is .worktreeinclude.",
+  "begrippen": [
+    { "term": "Worktree", "uitleg": "een aparte map met een eigen branch uit dezelfde repository, zodat twee sessies elkaars bestanden niet raken." },
+    { "term": ".gitignore", "uitleg": "een lijst met bestanden die Git moet negeren, zodat ze niet in de repository komen." },
+    { "term": ".worktreeinclude", "uitleg": "een lijst met genegeerde bestanden die Claude Code naar elke nieuwe worktree kopieert." },
+    { "term": ".env", "uitleg": "een bestand met geheime instellingen, zoals API-sleutels, dat buiten de repository blijft." }
+  ],
+  "uitleg": "**Waarom de sleutel ontbreekt:** een worktree is een verse kopie van de repository. Claude Code zet er alleen bestanden in die Git bijhoudt. Wat in .gitignore staat, zoals .env, komt niet mee.\n\n**Zo werkt .worktreeinclude:** je zet het bestand in de hoofdmap van je project. Het gebruikt dezelfde schrijfwijze als .gitignore, bijvoorbeeld:\n- .env\n- .env.local\n\nClaude Code kopieert alleen bestanden die aan een regel voldoen én door Git genegeerd worden. Dat geldt voor --worktree, voor subagents in een worktree en voor parallelle sessies in de desktop-app.\n\n**Twee aandachtspunten:**\n- Houd het bij kleine bestanden: ze worden gekopieerd, niet gekoppeld.\n- Bij het afsluiten telt een genegeerd bestand niet als werk. Pas je in de worktree iets aan in .env, kopieer dat dan zelf terug voordat de worktree wordt opgeruimd.",
+  "kernpunt": "Mist een worktree een geheim bestand, zet het dan in .worktreeinclude, nooit in Git of in CLAUDE.md.",
+  "toepassing": "Kijk vandaag in een project met een .env of er een .worktreeinclude in de hoofdmap staat. Zo niet, maak hem met de regel .env, start één keer claude --worktree test en kijk of .env is meegekomen.",
+  "bron": {
+    "titel": "Run parallel sessions with worktrees: Copy gitignored files into worktrees | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/worktrees"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261214-sea-conversion-lift-geo-winkelverkopen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Conversion Lift op geografie: extra verkopen meten, ook in de winkel",
+  "matrix": ["sea:5.3.5"],
+  "cel": "ecom",
+  "titel": "Leveren YouTube-campagnes ook extra winkelverkopen op?",
+  "intro": "Een webshop in tuinmeubelen heeft ook 12 winkels in Nederland. De klant wil weten of de YouTube- en Demand Gen-campagnes echt extra verkopen opleveren, online én in de winkels. De winkelverkopen staan per postcode in het kassasysteem. Google Ads toont nu alleen toegerekende online aankopen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak past het best bij deze vraag?",
+    "opties": [
+      "Het datagedreven attributiemodel, want dat verdeelt de verkopen over de kanalen en laat zo zien wat de advertenties extra opleverden.",
+      "Conversion Lift op basis van gebruikers, want die splitst op leeftijd en geslacht, en zo zie je ook welke winkels extra verkopen.",
+      "Conversion Lift op basis van geografie, want die maakt testgroepen van regio's en kan offline data meenemen, zoals winkelverkopen.",
+      "Oktober naast november leggen, want het verschil in totale omzet sinds de start van de campagnes is wat de advertenties opleverden."
+    ],
+    "juist": 2
+  },
+  "kern": "Conversion Lift op geografie vergelijkt regio's met en zonder advertenties, en kan offline verkopen meenemen die per postcode of plaats zijn samengevoegd.",
+  "afleiders": [
+    "**Attributiemodel:** een model verdeelt de toegerekende verkopen over klikken en kanalen. Het vergelijkt niet met een groep die géén advertenties zag, en dat is nodig om 'extra' te meten.",
+    "**Op gebruikers:** die methode deelt in op kenmerken zoals leeftijd en geslacht, niet op regio. Offline data noemt Google bij de methode op geografie.",
+    "",
+    "**Maand naast maand:** in november verandert er meer dan je campagnes, zoals het seizoen en acties. Zonder controlegroep weet je niet wat er zonder advertenties was gebeurd."
+  ],
+  "kort": "Denk aan een tuinder die wil weten of een nieuwe mest werkt. Hij geeft de helft van zijn bedden mest en de andere helft niet. Het verschil in oogst is het effect van de mest. Conversion Lift op geografie doet dat met regio's: in de ene helft draaien de advertenties, in de andere niet.",
+  "begrippen": [
+    { "term": "Incrementeel", "uitleg": "extra: wat er dankzij de advertenties bij kwam, bovenop wat er zonder ook was gebeurd." },
+    { "term": "Controlegroep", "uitleg": "de groep die de advertenties niet ziet, zodat je kunt vergelijken." },
+    { "term": "Conversion Lift", "uitleg": "een onderzoek in Google Ads dat een groep met advertenties vergelijkt met een groep zonder." },
+    { "term": "Offline data", "uitleg": "verkopen die niet via de site binnenkomen, zoals aankopen aan de kassa in de winkel." }
+  ],
+  "uitleg": "Google kent twee methodes voor Conversion Lift:\n- **Op gebruikers:** testgroepen op basis van samengevoegde gebruikerskenmerken, zodat je kunt opsplitsen op bijvoorbeeld leeftijd en geslacht.\n- **Op geografie:** testgroepen op basis van samengevoegde geografische data, met ondersteuning voor offline data.\n\nVolgens de hulppagina over het instellen op geografie:\n- Je kunt elke offline conversie gebruiken die is samengevoegd per postcode of plaats, naast de Google Ads-conversietag.\n- Geschikte campagnetypes zijn onder meer Video, Demand Gen, Search, Shopping en Performance Max.\n- De campagnes moeten op één land richten.\n- Google deelt het land op in Google Marketing Areas: regio's die zo zijn gekozen dat iemand zelden de advertentie in de ene regio ziet en in een andere koopt.\n- In de bèta kun je alleen holdback- en go-dark-studies doen.\n\nConversion Lift is niet voor elk account beschikbaar. Je vraagt toegang aan via je contactpersoon bij Google.",
+  "kernpunt": "Wil je weten wat advertenties extra opleveren, vergelijk dan met een groep die ze niet zag; voor winkelverkopen is dat een groep regio's.",
+  "toepassing": "Vraag vandaag bij één webshop met fysieke winkels na of de winkelverkopen per postcode of plaats uit het kassasysteem te halen zijn.",
+  "bron": {
+    "titel": "Set up Conversion Lift based on geography - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14097193"
+  }
+}

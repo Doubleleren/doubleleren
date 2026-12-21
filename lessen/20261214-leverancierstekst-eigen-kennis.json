@@ -1,0 +1,42 @@
+{
+  "id": "20261214-leverancierstekst-eigen-kennis",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Body copy: productteksten van de leverancier aanvullen in plaats van herformuleren",
+  "matrix": ["2.1.13", "2.1.7"],
+  "cel": "ecom",
+  "titel": "1.200 productteksten van de leverancier en 80 uur budget: wat doe je?",
+  "intro": "Een webshop in robotmaaiers heeft 1.200 producten. Alle productteksten komen van de leveranciers en staan woord voor woord ook bij tientallen andere webshops. De klant heeft budget voor 80 uur tekstwerk en vraagt jou om een plan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk plan past bij wat Google over nuttige content zegt?",
+    "opties": [
+      "Alle 1.200 teksten met een tool laten herformuleren, want als de zinnen anders zijn dan bij de leverancier, ziet Google ze als origineel.",
+      "De bestsellers eerst aanvullen met eigen kennis, zoals vragen bij de klantenservice, want Google vraagt om waarde bovenop andere bronnen.",
+      "Bij elke tekst 600 woorden toevoegen over het merk, want Google geeft de voorkeur aan productpagina's met een vaste, ruime lengte.",
+      "De teksten laten staan en de datum op elke pagina maandelijks vernieuwen, want dan ziet Google de pagina's als vers en actueel."
+    ],
+    "juist": 1
+  },
+  "kern": "Google vraagt of content die op andere bronnen leunt meer doet dan kopiëren of herschrijven. Eigen kennis toevoegen doet dat, in andere woorden zetten niet.",
+  "afleiders": [
+    "**Laten herformuleren:** andere zinnen lijken een unieke tekst. Maar Google vraagt of je meer doet dan bronnen 'kopiëren of herschrijven', en noemt veel automatisering om content te maken een waarschuwingssignaal.",
+    "",
+    "**600 woorden erbij:** meer tekst lijkt meer waarde. Google zegt zelf geen voorkeur te hebben voor een aantal woorden.",
+    "**Datum vernieuwen:** een nieuwe datum oogt actueel. Google noemt het aanpassen van de datum zonder echte inhoudelijke wijziging juist een teken van content die vooral voor zoekmachines gemaakt is."
+  ],
+  "kort": "Denk aan tien boekwinkels die allemaal dezelfde flaptekst bij een boek leggen. Een winkel die de flaptekst in andere woorden opschrijft, voegt niets toe. Een winkel die er een eigen leestip bij legt, wel. Een zoekmachine laat liever de pagina zien die iets vertelt wat de andere niet vertellen.",
+  "begrippen": [
+    { "term": "Body copy", "uitleg": "de lopende tekst op een pagina, zoals de productbeschrijving, los van titel, koppen en menu." },
+    { "term": "Nuttige content (helpful content)", "uitleg": "content die Google ziet als gemaakt voor mensen, met eigen waarde, en niet vooral om in zoekresultaten te komen." },
+    { "term": "Bestsellers", "uitleg": "de producten die het meest verkocht worden; hier de plek waar extra tekstwerk het meeste kan opleveren." }
+  ],
+  "uitleg": "**Wat Google vraagt**\nIn de zelftoets over nuttige content staan onder meer deze vragen:\n- Biedt de content originele informatie, onderzoek of analyse?\n- Leunt de content op andere bronnen, vermijdt hij dan het simpelweg kopiëren of herschrijven daarvan, en biedt hij flinke extra waarde?\n- Schrijf je naar een bepaald aantal woorden omdat je denkt dat Google dat wil? Google: 'No, we don't.'\n- Pas je de datum aan zonder dat de inhoud wezenlijk veranderde?\n\n**Waar haal je eigen waarde vandaan** (eigen advies)\n- Vragen die de klantenservice steeds krijgt, zoals 'past dit op een helling van 30%?'.\n- Redenen waarom klanten iets terugsturen.\n- Eigen ervaring of tests van het team, met foto's.\n\n**Prioriteren** (eigen advies): begin bij producten met de meeste omzet of zoekvraag. Met 80 uur maak je liever 100 pagina's echt beter dan 1.200 een beetje anders.",
+  "kernpunt": "Herschrijf een leverancierstekst niet in andere woorden; vul hem aan met wat alleen de webshop zelf weet.",
+  "toepassing": "Vraag vandaag bij één webshopklant de vijf meest gestelde klantenservicevragen over een bestseller op, en kijk of de antwoorden al op de productpagina staan.",
+  "bron": {
+    "titel": "Creating helpful, reliable, people-first content | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  }
+}

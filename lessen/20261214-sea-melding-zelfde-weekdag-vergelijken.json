@@ -1,0 +1,42 @@
+{
+  "id": "20261214-sea-melding-zelfde-weekdag-vergelijken",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Automatische meldingen bij afwijkingen: waarmee vergelijk je?",
+  "matrix": ["sea:4.3.2"],
+  "cel": "leadgen",
+  "titel": "Elke zaterdag een alarm, en niemand leest de mails nog",
+  "intro": "Een B2B-verhuurder van bouwmachines krijgt op werkdagen zo'n 30 aanvragen via Google Ads, in het weekend bijna niets. Een collega maakte een melding: 'Mail me als de klikken vandaag de helft lager zijn dan gisteren.' Nu komt er elke zaterdag en zondag een alarm, en niemand leest de mails nog.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe maak je de melding betrouwbaarder?",
+    "opties": [
+      "Vergelijk met hetzelfde dagdeel van gisteren in plaats van de hele dag, want dan valt het verschil tussen ochtend en avond weg.",
+      "Vergelijk vandaag met het gemiddelde van dezelfde weekdag in eerdere weken, want dan meet je een zaterdag tegen andere zaterdagen.",
+      "Laat de melding alleen op conversies letten in plaats van klikken, want aanvragen schommelen minder tussen werkdag en weekend.",
+      "Laat de melding elk uur kijken in plaats van eens per dag, want dan zie je eerder dat de daling van zaterdag weer voorbij is."
+    ],
+    "juist": 1
+  },
+  "kern": "Een account gedraagt zich per weekdag anders. Een melding die een dag met dezelfde weekdag in eerdere weken vergelijkt, gaat alleen af als er echt iets afwijkt.",
+  "afleiders": [
+    "**Zelfde dagdeel gisteren:** op zaterdag vergelijk je dan nog steeds met vrijdag. Het verschil tussen werkdag en weekend blijft, dus het alarm ook.",
+    "",
+    "**Alleen conversies:** in het weekend komen er bijna geen aanvragen. Een melding op conversies gaat dan nog vaker af dan een op klikken.",
+    "**Elk uur:** vaker kijken verandert de vergelijking niet. Je krijgt hetzelfde valse alarm, alleen eerder op de dag."
+  ],
+  "kort": "Denk aan een bakker die zijn verkoop van zondag vergelijkt met die van zaterdag. Elke week schrikt hij, terwijl zondag gewoon rustig is. Legt hij zondag naast eerdere zondagen, dan ziet hij alleen nog wat echt afwijkt. Bij een melding werkt het net zo: de vergelijking bepaalt of een alarm iets betekent.",
+  "begrippen": [
+    { "term": "Google Ads-script", "uitleg": "een stukje JavaScript in je account dat cijfers ophaalt, vergelijkt en bijvoorbeeld een e-mail stuurt." },
+    { "term": "Account Anomaly Detector", "uitleg": "een kant-en-klaar script van Google dat mailt als een account opvallend anders loopt dan normaal." },
+    { "term": "Drempel", "uitleg": "hoe groot een afwijking moet zijn voordat de melding afgaat." }
+  ],
+  "uitleg": "Google biedt hiervoor een kant-en-klaar script: de **Account Anomaly Detector**.\n- Het vergelijkt de cijfers van vandaag tot nu toe met het gemiddelde van dezelfde weekdag in eerdere weken.\n- Het kijkt naar klikken, vertoningen, conversies en kosten. Per cijfer stel je in een spreadsheet een drempel in.\n- Hoeveel weken het terugkijkt, kies je zelf. Google raadt aan dat af te stemmen op de leeftijd en stabiliteit van het account.\n- Per afwijking stuurt het hooguit één e-mail per dag.\n- Google raadt aan het elk uur te laten draaien. Geeft dat te veel meldingen, dan kan één keer per dag rond het middaguur beter passen.\n\nInstallatie: zet het script in het account, maak een kopie van de spreadsheet, vul de URL van die spreadsheet in het script in en plan het.\n\nIn de praktijk: rond feestdagen wijkt elk account af. Zet dan even een hogere drempel, zodat de mailbox niet weer volloopt.",
+  "kernpunt": "Vergelijk een dag met dezelfde weekdag in eerdere weken, nooit met gisteren.",
+  "toepassing": "Kijk vandaag bij één leadgenklant welke meldingen er lopen, en of ze met gisteren of met dezelfde weekdag vergelijken.",
+  "bron": {
+    "titel": "Account Anomaly Detector - Google Ads scripts | Google for Developers",
+    "url": "https://developers.google.com/google-ads/scripts/docs/solutions/account-anomaly-detector"
+  }
+}

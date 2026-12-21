@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-shorts-versie-bedrijfsvideo-abcd",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Videocreatives beoordelen: de ABCD's van YouTube Shorts tegenover gewone video-advertenties",
+  "matrix": ["sea:6.1.3"],
+  "cel": "leadgen",
+  "titel": "Bedrijfsfilm bijsnijden tot Short: goed idee voor meer aanvragen?",
+  "intro": "Een installateur van thuisbatterijen wil meer aanvragen voor een gratis adviesgesprek. Er ligt een strakke bedrijfsfilm van 30 seconden (16:9): drone-beelden, rustige muziek, het logo in beeld en een vlotte montage. Voor Demand Gen wil de videomaker er ook een staande Shorts-versie van maken. Zijn voorstel: dezelfde opbouw, alleen bijgesneden naar 9:16.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke feedback geef je op de Shorts-versie, volgens Googles ABCD-richtlijn voor Shorts?",
+    "opties": [
+      "Je vindt het goed, want de ABCD-volgorde geldt voor elk YouTube-formaat, dus een goede 16:9-video werkt bijgesneden ook als Short.",
+      "Je vraagt om een monteur of klant die zelf vertelt, met geluid aan, want bij Shorts staat de verbinding met mensen voorop.",
+      "Je vraagt om het logo groot in beeld vanaf de eerste seconde, want bij Shorts weegt merkherkenning het zwaarst van de vier.",
+      "Je vraagt om een stille versie met alleen ondertitels en tekst in beeld, want bij Shorts trek je de aandacht vooral met beeld."
+    ],
+    "juist": 1
+  },
+  "kern": "Voor Shorts zet Google de ABCD in een andere volgorde: Connection eerst, want die weegt het zwaarst: echte mensen die zelf vertellen. Daarna Attention, onder meer met geluid.",
+  "afleiders": [
+    "**Zelfde opbouw, bijgesneden:** Google geeft voor Shorts een eigen volgorde: Connection, Attention, Branding, Direction. Bijsnijden verandert de opbouw van de film niet.",
+    "",
+    "**Groot logo vanaf seconde één:** bij Shorts staat Branding op de derde plek. Google vraagt daar om een merk dat natuurlijk in het verhaal past.",
+    "**Stil met tekst:** voor Shorts vraagt Google juist het omgekeerde: luid en duidelijk zijn en jezelf met geluid aankondigen. Een stille versie laat dat middel liggen."
+  ],
+  "kort": "Denk aan een verjaardag. Een folder op tafel leest bijna niemand. Maar als de buurman vertelt hoe blij hij is met zijn nieuwe cv-ketel, luistert iedereen mee. Shorts voelen als zo'n gesprek tussen mensen, niet als een reclamespot. Een gepolijste bedrijfsfilm is daar de folder op tafel.",
+  "begrippen": [
+    { "term": "Shorts", "uitleg": "korte, staande video's op YouTube (9:16) waar kijkers doorheen swipen." },
+    { "term": "ABCD", "uitleg": "Googles vier principes voor video-advertenties: Attention (aandacht), Branding (merk), Connection (verbinding) en Direction (oproep)." },
+    { "term": "Demand Gen", "uitleg": "een campagnetype van Google Ads met beeld en video, onder meer op YouTube en in Shorts, om nieuwe vraag te wekken." }
+  ],
+  "uitleg": "Google beschrijft op de hulppagina over de ABCD's twee varianten.\n\n**Gewone video-advertenties:** Attention (snel naar de kern, strak in beeld, verhaal ondersteund met audio en tekst), Branding (merk vroeg, vaak en rijk, ook in de audio), Connection (mensen, één eenvoudige boodschap, emotie) en Direction (een duidelijke oproep, ook ingesproken).\n\n**Shorts:** de volgorde is bewust anders. Volgens Google geeft die het belang aan:\n- Connection: authentieke mensen, het product in gebruik, echte mensen met hun eigen verhaal, een luchtige toon.\n- Attention: luid en duidelijk, jezelf met geluid aankondigen, strak in beeld.\n- Branding: het merk past natuurlijk in het verhaal.\n- Direction: een duidelijke, relevante oproep.\n\n**Beoordelen:** kijk eerst naar de eerste seconden. Zie je meteen een mens en hoor je een stem? Komt 'plan een gratis adviesgesprek' duidelijk in beeld?\n\nIn de praktijk levert bijsnijden dit zelden op. Reken voor Shorts op een aparte, staande opname.",
+  "kernpunt": "Brief een Short als een gesprek met een echt mens, niet als een ingekorte reclamefilm.",
+  "toepassing": "Bekijk vandaag van één leadgenklant de staande video's in Demand Gen. Zie je in de eerste seconden geen mens en hoor je geen stem, zet dat dan op de briefing voor de videomaker.",
+  "bron": {
+    "titel": "About the ABCDs of effective video ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/14783551?hl=en"
+  }
+}

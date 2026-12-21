@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-customer-match-uitsluiten-wel-targeten-niet",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Customer Match: wat een account mag met een klantenlijst",
+  "matrix": ["sea:6.2.1"],
+  "cel": "ecom",
+  "titel": "3.000 klanten op een lijst: alleen hen een aanbod tonen, kan dat?",
+  "intro": "Een jonge webshop in thee adverteert sinds vier maanden en gaf in totaal zo'n €18.000 uit. De eigenaar wil met een klantenlijst van 3.000 e-mailadressen twee dingen: in een zoekcampagne alleen bestaande klanten een aanbod tonen, en in een campagne voor nieuwe klanten de bestaande klanten uitsluiten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat kan dit account nu met de klantenlijst?",
+    "opties": [
+      "Alleen uitsluiten en de lijst op Observatie zetten, omdat Targeting met een klantenlijst pas kan na 90 dagen én meer dan $50.000 aan uitgaven.",
+      "Beide plannen uitvoeren, omdat elk account met een goede betaalgeschiedenis een klantenlijst mag gebruiken voor Targeting en voor uitsluiten.",
+      "Geen van beide plannen, omdat een klantenlijst minstens 10.000 actieve gebruikers per netwerk nodig heeft voordat Google hem laat draaien.",
+      "Alleen Targeting op bestaande klanten, omdat uitsluiten met een klantenlijst pas kan als het account langer dan een jaar adverteert."
+    ],
+    "juist": 0
+  },
+  "kern": "Uitsluiten en Observatie mag elk account met een goede geschiedenis. Targeting op de lijst vraagt 90 dagen historie én meer dan $50.000 totale uitgaven.",
+  "afleiders": [
+    "",
+    "**Beide plannen:** een goede beleids- en betaalgeschiedenis geeft toegang tot Observatie en uitsluiten. Voor Targeting gelden extra eisen aan looptijd en uitgaven.",
+    "**10.000 gebruikers:** de drempel is veel lager: 100 gebruikers per netwerk die de afgelopen 30 dagen actief waren. Met 3.000 adressen lukt dat meestal.",
+    "**Uitsluiten pas na een jaar:** het is andersom. Uitsluiten mag elk account met een goede geschiedenis; voor Targeting gelden de extra eisen."
+  ],
+  "kort": "Vergelijk het met een clubhuis. Elk lid mag bij de deur zeggen wie er niet in mag, en mag meekijken wie er binnen is. Een eigen zaal waar alleen jouw gasten in komen, krijg je pas als je een tijdje lid bent en genoeg hebt besteed. Google behandelt een klantenlijst net zo.",
+  "begrippen": [
+    { "term": "Customer Match", "uitleg": "een eigen lijst met gegevens van klanten, zoals e-mailadressen, uploaden naar Google Ads om die mensen te herkennen." },
+    { "term": "Observatie", "uitleg": "de campagne bereikt iedereen, maar je ziet apart hoe mensen op de lijst presteren." },
+    { "term": "Targeting", "uitleg": "de campagne bereikt alleen mensen op de lijst." }
+  ],
+  "uitleg": "**Toegang tot Customer Match:**\n- Elk account met een goede beleids- en betaalgeschiedenis: Observatie en uitsluitingen.\n- Accounts met 90 dagen historie en meer dan $50.000 totale uitgaven (andere valuta worden omgerekend): ook Targeting en handmatige bodaanpassingen.\n\n**Lijstgrootte:**\n- Een upload heeft minstens 100 records.\n- Om te draaien heeft de lijst per netwerk (zoeken, YouTube, Display) minstens 100 gebruikers nodig die de afgelopen 30 dagen actief waren.\n- Lidmaatschappen verlopen na 540 dagen; ververs de lijst dus regelmatig.\n\n**Voor deze klant:** sluit bestaande klanten uit in de campagne voor nieuwe klanten. Zet de lijst in de zoekcampagne op Observatie, dan zie je hoe bestaande klanten presteren. Het aanbod alleen voor bestaande klanten kan later, of via e-mail.",
+  "kernpunt": "Check bij Customer Match eerst wat het account mag: uitsluiten en Observatie kan altijd, Targeting pas na 90 dagen en $50.000.",
+  "toepassing": "Kijk vandaag bij één webshopklant of er een klantenlijst is die je kunt uitsluiten in een campagne die op nieuwe klanten mikt.",
+  "bron": {
+    "titel": "Customer Match policy - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6299717?hl=en"
+  }
+}

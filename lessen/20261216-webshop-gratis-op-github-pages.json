@@ -1,0 +1,42 @@
+{
+  "id": "20261216-webshop-gratis-op-github-pages",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Iets live zetten met GitHub Pages: niet als gratis hosting voor een webshop",
+  "matrix": ["coderen-met-ai:7.2.3"],
+  "cel": "ecom",
+  "titel": "'Kan de webshop niet gratis op GitHub Pages?' vraagt de klant",
+  "intro": "Een klein bedrijf verkoopt handgemaakte kaarsen via een eigen webshop en betaalt daar elke maand voor hosting. Je hebt met Claude Code eens een productoverzicht gebouwd en dat via GitHub Pages laten zien. De eigenaar vraagt nu: 'Kan de hele webshop, met winkelwagen en betalen, niet ook gratis op GitHub Pages? Dan zijn we van die kosten af.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Ja, zolang de shop onder de 100 GB verkeer per maand blijft, want dat is de grens die GitHub aan Pages stelt.",
+      "Nee, want volgens GitHub is Pages niet bedoeld als gratis hosting voor een webshop of ander online bedrijf.",
+      "Ja, als je de repository privé houdt, want dan gelden de regels voor openbare Pages-sites niet voor de shop.",
+      "Ja, als het betalen via een betaalknop van een bank loopt, want dan gaat er geen betaling via GitHub zelf."
+    ],
+    "juist": 1
+  },
+  "kern": "GitHub Pages is geen gratis hosting voor een webshop. GitHub staat dat niet toe, hoe klein de shop ook is.",
+  "afleiders": [
+    "**Onder de 100 GB:** die grens voor verkeer bestaat echt. Maar het is niet de enige regel. Los van het verkeer zegt GitHub dat Pages niet als gratis hosting voor een online bedrijf gebruikt mag worden.",
+    "",
+    "**Repository privé houden:** dat gaat over wie de bestanden in GitHub ziet. Waarvoor je de site gebruikt, verandert er niet door. Een webshop blijft een webshop.",
+    "**Betaalknop van een bank:** dan lopen de kaartgegevens niet via GitHub, dat klopt. Maar de regel gaat over de site zelf: een webshop hoort niet op Pages, ook als het betalen elders gebeurt."
+  ],
+  "kort": "Vergelijk het met het gratis prikbord in de bibliotheek. Je mag er een poster ophangen voor je kaarsenmarkt. Maar je mag er geen kassa naast zetten en de bibliotheek als winkel gebruiken. GitHub Pages is zo'n prikbord: prima om iets te laten zien, niet om een winkel te runnen.",
+  "begrippen": [
+    { "term": "GitHub Pages", "uitleg": "een dienst van GitHub die bestanden uit een repository als website online zet." },
+    { "term": "Hosting", "uitleg": "een plek op een server waar je website draait, zodat bezoekers hem kunnen openen. Meestal betaal je daar per maand voor." },
+    { "term": "Repository", "uitleg": "een projectmap met versiegeschiedenis op GitHub, waar de bestanden van de site in staan." }
+  ],
+  "uitleg": "**Wat GitHub zegt** (pagina over de grenzen van GitHub Pages):\n- Pages is niet bedoeld en niet toegestaan als gratis hosting om je online bedrijf te runnen. Daar vallen ook webshops onder, en andere sites die vooral bedoeld zijn voor commerciële transacties.\n- Gebruik een Pages-site niet voor gevoelige transacties, zoals het versturen van wachtwoorden of creditcardnummers.\n- Daarnaast zijn er technische grenzen: een gepubliceerde site is hooguit 1 GB, en er is een zachte grens van 100 GB verkeer per maand.\n\n**Waar is Pages wel goed voor?** In de praktijk: een demo met nepdata, documentatie of een kleine tool zonder klantgegevens.\n\n**Advies aan de klant:** houd de webshop bij een gewone host of een webshopplatform. Kosten besparen kan, maar niet via GitHub Pages.\n\n**Let op met Claude:** Claude kan een site bouwen die technisch op Pages draait. Of dat mag, beslis jij.",
+  "kernpunt": "Pages is om iets te laten zien, niet om te verkopen. Een site waar bestellingen of gevoelige gegevens doorheen gaan, hoort bij een echte host.",
+  "toepassing": "Kijk vandaag bij je eigen repositories met een Pages-site wat erop staat. Zit er iets bij waarmee een klant verkoopt of gegevens verzamelt, bespreek dan waar dat beter kan draaien.",
+  "bron": {
+    "titel": "GitHub Pages limits | GitHub Docs",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+  }
+}

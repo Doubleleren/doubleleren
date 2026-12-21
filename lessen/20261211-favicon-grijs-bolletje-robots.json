@@ -1,0 +1,42 @@
+{
+  "id": "20261211-favicon-grijs-bolletje-robots",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Favicon in Google: wat Google nodig heeft om het icoon te tonen",
+  "matrix": ["1.3.6", "5.1.2"],
+  "cel": "ecom",
+  "titel": "Een grijs bolletje in Google in plaats van het logo-icoon",
+  "intro": "Een webshop in keukengerei ziet in de zoekresultaten al weken een grijs standaardicoon in plaats van zijn eigen favicon. Wat je ziet:\n\n- de favicon is een vierkante png van 64×64 pixels\n- het bestand staat op /assets/img/favicon.png\n- de link-tag staat in de head van de homepage, niet op andere pagina's\n- robots.txt bevat Disallow: /assets/",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "De link-tag staat alleen op de homepage, en Google wil hem op elke pagina zien voordat het icoon in beeld komt.",
+      "Het icoon is 64×64 pixels, en Google toont alleen een favicon van precies 48×48 pixels in de zoekresultaten.",
+      "De map /assets/ staat dicht in robots.txt, en Google moet het bestand zelf kunnen ophalen om het icoon te tonen.",
+      "Het bestand staat niet in de hoofdmap, en Google zoekt een favicon alleen direct onder het domein zelf."
+    ],
+    "juist": 2
+  },
+  "kern": "Google moet zowel de homepage als het favicon-bestand mogen crawlen. Een Disallow op de map met het bestand houdt het icoon buiten de zoekresultaten.",
+  "afleiders": [
+    "**Link-tag op elke pagina:** wat op elke pagina staat, lijkt sterker. Maar Google vraagt de link-tag juist op de homepage. Eén favicon geldt voor de hele site.",
+    "**Precies 48×48 pixels:** 48 pixels is een getal dat je vaak ziet. Maar Google vraagt een vierkant van minstens 8×8 pixels en raadt groter dan 48×48 aan. 64×64 is dus prima.",
+    "",
+    "**Niet in de hoofdmap:** een vaste plek voor zo'n klein bestand klinkt logisch. Maar Google volgt gewoon de URL in de link-tag, relatief of volledig, en die mag zelfs op een CDN staan."
+  ],
+  "kort": "Vergelijk het met een uithangbord dat je laat drukken. De drukker kan het pas maken als hij het ontwerp mag ophalen. Zit het ontwerp in een kamer met een bordje 'verboden toegang', dan blijft het bij een leeg bord. Robots.txt is dat bordje: wat erachter staat, haalt Google niet op, ook niet het kleine icoontje.",
+  "begrippen": [
+    { "term": "Favicon", "uitleg": "het kleine icoontje van een site, in het browsertabblad en naast de resultaten in Google." },
+    { "term": "robots.txt", "uitleg": "een bestand dat zoekmachines vertelt welke delen van de site ze niet mogen crawlen." },
+    { "term": "Googlebot-Image", "uitleg": "de crawler van Google die afbeeldingen ophaalt, ook het favicon-bestand." }
+  ],
+  "uitleg": "Volgens de richtlijnen van Google voor favicons:\n- Zet een link-tag met rel=\"icon\" in de head van de **homepage**.\n- Googlebot moet de homepage kunnen crawlen, en **Googlebot-Image** het favicon-bestand. Robots.txt of andere maatregelen mogen dat niet blokkeren.\n- Het icoon is vierkant, minstens 8×8 pixels; Google raadt groter dan 48×48 aan.\n- Houd de URL stabiel.\n- Eén favicon per hostnaam: een subdomein kan een eigen icoon hebben, een submap niet.\n\nNa een correctie duurt het dagen tot weken voordat Google de homepage opnieuw crawlt. Met de URL-inspectie kun je om indexering van de homepage vragen.\n\nLet op: ook als alles klopt, garandeert Google niet dat het icoon verschijnt.\n\nIn de praktijk: een Disallow op een hele map met afbeeldingen of scripts heeft vaak meer gevolgen dan bedoeld. Sta in zo'n geval het favicon-bestand apart toe met een Allow-regel, of zet het in een map die open is.",
+  "kernpunt": "Toont Google een standaardicoon, kijk dan eerst of robots.txt de homepage of het favicon-bestand blokkeert.",
+  "toepassing": "Open vandaag het robots.txt-rapport in Search Console van een webshopklant en controleer of de map met de favicon onder een Disallow valt.",
+  "bron": {
+    "titel": "Define a favicon to show in search results | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/favicon-in-search"
+  }
+}

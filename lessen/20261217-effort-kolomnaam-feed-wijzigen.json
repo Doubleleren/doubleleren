@@ -1,0 +1,42 @@
+{
+  "id": "20261217-effort-kolomnaam-feed-wijzigen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Effort kiezen: hoger als het aankomt op wat je snel over het hoofd ziet",
+  "matrix": ["coderen-met-ai:1.1.4", "coderen-met-ai:3.1.2"],
+  "cel": "ecom",
+  "titel": "Tien scripts lezen de kolom 'prijs'. Die heet voortaan anders",
+  "intro": "In de productexport van een webshop heet de kolom prijs voortaan prijs_incl_btw. In de repository lezen een stuk of tien scripts die kolom: de feed voor Merchant Center, het voorraadrapport, de prijscheck en meer. Mist Claude er één, dan rekent dat script straks met lege prijzen. Verder is het een gewone klus.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zorg je dat Claude bij deze wijziging grondiger werkt?",
+    "opties": [
+      "'Think harder' en 'wees grondig' in de opdracht zetten, want die woorden zetten de effort-instelling hoger.",
+      "Voor deze klus /effort high zetten, want dan controleert Claude meer randgevallen voordat hij antwoordt.",
+      "/effort max zetten en zo laten voor al je werk, want meer nadenken geeft bij elke klus een beter antwoord.",
+      "/effort low zetten en elke stap zelf nakijken, want snel heen en weer werken vangt de gemiste scripts op."
+    ],
+    "juist": 1
+  },
+  "kern": "Effort bepaalt hoe lang Claude nadenkt. Hoog helpt juist als het aankomt op plekken die je snel mist, zoals elk script dat de oude kolom leest.",
+  "afleiders": [
+    "**'Think harder' in de opdracht:** dat klinkt als een knop. Maar volgens de documentatie is het gewone tekst die de effort niet verhoogt. Alleen ultrathink vraagt om extra denkwerk, en dan voor één bericht.",
+    "",
+    "**/effort max voor alles:** meer klinkt altijd beter. Maar bij gewone klussen gaat Claude dan overdenken. Het kost meer, en het antwoord is misschien niet beter dan met high.",
+    "**/effort low:** die stand is voor snel schetsen, als je elk resultaat toch naleest. Hier zit het risico juist in een script dat jij en Claude allebei over het hoofd zien."
+  ],
+  "kort": "Vergelijk het met een monteur die je auto nakijkt. Voor een snelle bandencheck loopt hij er even omheen. Voor een APK werkt hij zijn hele lijst af. Dat duurt langer, maar dan vindt hij ook het lampje dat jij nooit ziet. Effort is hoe grondig je Claude laat kijken.",
+  "begrippen": [
+    { "term": "Effort", "uitleg": "de instelling voor hoe lang Claude nadenkt en controleert voordat hij antwoordt. Je zet hem met /effort." },
+    { "term": "Randgeval", "uitleg": "een situatie die niet vaak voorkomt en daardoor makkelijk vergeten wordt, zoals dat ene script dat niemand meer kent." },
+    { "term": "ultrathink", "uitleg": "een woord dat je in één bericht zet om voor die vraag extra denkwerk te krijgen, zonder je instelling te veranderen." }
+  ],
+  "uitleg": "**Wat effort is:** volgens de best practices van Claude Code de belangrijkste knop voor hoe lang Claude nadenkt. Fable 5.2, Opus 5.5, Sonnet 5.5 en Haiku 5.5 staan standaard op medium. Dat is genoeg voor gewoon werk met een duidelijke afbakening.\n\n**Wanneer anders:**\n- **high of xhigh:** als het goed doen afhangt van gevallen die je snel mist. De pagina noemt een wijziging waarbij Claude elke plek moet vinden die de oude vorm leest. Claude checkt dan meer randgevallen en controleert meer van zijn eigen werk.\n- **low:** snel heen en weer, als je elk resultaat toch naleest.\n- **max:** voor een lastig probleem dat Claude zonder jou uitzoekt.\n\nHeeft maar één vraag extra denkwerk nodig, zet dan ultrathink in dat bericht.\n\n**In de praktijk:** geef Claude ook een controle. Laat hem na afloop zoeken of de oude kolomnaam nog ergens voorkomt.",
+  "kernpunt": "Hangt een klus af van plekken die je snel over het hoofd ziet, zet de effort dan hoger. Laat gewoon werk op medium.",
+  "toepassing": "Zet vandaag bij je eerstvolgende klus die veel bestanden raakt /effort high. Zet hem daarna weer terug, en vergelijk of Claude meer plekken vond dan je verwachtte.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

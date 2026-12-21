@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-microsoft-msn-outlook-audienceplaatsingen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Advertising: zoekplaatsingen en audienceplaatsingen (MSN, Outlook.com, Edge) inzetten",
+  "matrix": ["sea:6.2.3"],
+  "cel": "ecom",
+  "titel": "Kookgerei op MSN en in Outlook.com: welke campagne zet je op?",
+  "intro": "Een webshop in kookgerei adverteert in Microsoft Ads alleen met een Shopping-campagne in de zoekresultaten. De klant wil zijn producten nu ook laten zien aan mensen die nog niet zoeken, bijvoorbeeld op MSN en in Outlook.com. Een collega stelt voor om daarvoor de bestaande campagne aan te passen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "In de bestaande Shopping-campagne de advertentiedistributie op het hele netwerk zetten, want daarmee kies je ook MSN en Outlook.com.",
+      "Een aparte Shopping Audience-campagne opzetten, want die draait op de audienceplaatsingen van Microsoft, zoals MSN en Outlook.com.",
+      "Dynamic Search Ads toevoegen aan het account, want MSN en Outlook.com horen bij de zoekplaatsingen waar die advertenties draaien.",
+      "Het bod in de bestaande Shopping-campagne flink verhogen, want met een hoger bod komt hij vanzelf ook op MSN en Outlook.com."
+    ],
+    "juist": 1
+  },
+  "kern": "Microsoft scheidt zoekplaatsingen en audienceplaatsingen. MSN en Outlook.com zijn audienceplaatsingen, en daar draait onder meer de Shopping Audience-campagne.",
+  "afleiders": [
+    "**Advertentiedistributie:** die instelling is voor zoekadvertenties. Voor audienceplaatsingen gebruik je volgens Microsoft de instellingen voor advertentieplaatsing.",
+    "",
+    "**Dynamic Search Ads:** dat is een zoekadvertentie. MSN en Outlook.com noemt Microsoft juist bij de audienceplaatsingen.",
+    "**Hoger bod:** een Shopping-campagne in de zoekresultaten blijft een zoekcampagne. Het bod verandert niet op welk soort plaatsing hij draait."
+  ],
+  "kort": "Denk aan een winkel met een vaste zaak en een kraam op de markt. Wie de winkel binnenloopt, zoekt al iets. Op de markt spreek je mensen aan die nog niet zochten. Microsoft werkt net zo: zoekplaatsingen voor wie zoekt, audienceplaatsingen voor wie leest of mailt. Voor elke plek heb je een eigen soort campagne.",
+  "begrippen": [
+    { "term": "Zoekplaatsing", "uitleg": "een plek bij zoekresultaten, zoals op Bing of Yahoo, voor mensen die actief zoeken." },
+    { "term": "Audienceplaatsing", "uitleg": "een plek op sites als MSN, Microsoft Edge en Outlook.com, waar je mensen bereikt op basis van interesses." },
+    { "term": "Shopping Audience-campagne", "uitleg": "een productcampagne van Microsoft die op audienceplaatsingen draait in plaats van in de zoekresultaten." }
+  ],
+  "uitleg": "Volgens Microsoft Learn ('What is the Microsoft Advertising Network?') bestaat het netwerk uit twee delen.\n\n**Zoekadvertenties** verschijnen bij zoekresultaten op onder meer Bing, AOL, Yahoo, DuckDuckGo en Ecosia. Met de instellingen voor advertentiedistributie kies je het hele netwerk of alleen Microsoft-sites en geselecteerd verkeer. Hier draaien onder meer Responsive Search Ads, Dynamic Search Ads en Shopping Search-campagnes.\n\n**Audienceadvertenties** zijn beeldrijke advertenties op onder meer MSN, Microsoft Start, Microsoft Edge, Outlook.com en partnersites. Je bereikt mensen op basis van interesses en koopintentie. Met de instellingen voor advertentieplaatsing kies je de plaatsingen. Hier draaien Audience-campagnes (display, native en video), Performance Max en Shopping Audience-campagnes.\n\nPerformance Max staat in beide lijsten.\n\nIn de praktijk: houd de audiencecampagne los van de Shopping-zoekcampagne. Dan kun je kosten en resultaten per soort plaatsing vergelijken.",
+  "kernpunt": "Wil een klant op MSN of Outlook.com staan, kies dan een campagnetype voor audienceplaatsingen, niet een zoekcampagne met andere instellingen.",
+  "toepassing": "Kijk vandaag in één Microsoft Ads-account van een webshop welke campagnetypes er draaien, en noteer of er al iets op audienceplaatsingen loopt.",
+  "bron": {
+    "titel": "What is the Microsoft Advertising Network? - Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutadvertisingnetwork"
+  }
+}

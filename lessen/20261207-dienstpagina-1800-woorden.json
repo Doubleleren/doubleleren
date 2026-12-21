@@ -1,0 +1,40 @@
+{
+  "id": "20261207-dienstpagina-1800-woorden",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Body copy: een dienstpagina beoordelen op wat de klant mist, niet op het aantal woorden",
+  "matrix": ["2.1.13", "2.1.5"],
+  "cel": "leadgen",
+  "titel": "'De top 10 heeft gemiddeld 1.800 woorden', zegt de contenttool",
+  "intro": "Een schildersbedrijf wil hoger komen op 'houten kozijnen schilderen'. De dienstpagina telt 600 woorden: de werkwijze, een prijsvoorbeeld voor een tussenwoning, foto's van eigen projecten en een offerteknop. Een contenttool meldt dat de top 10 gemiddeld 1.800 woorden heeft. Hij adviseert de tekst tot dat aantal aan te vullen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je het schildersbedrijf?",
+    "opties": [
+      "Aanvullen tot 1.800 woorden, want Google gebruikt de lengte van de best scorende pagina's als richtgetal voor dat zoekwoord.",
+      "Niet tot een aantal aanvullen, maar kijken welke vraag van de klant nog open blijft, want Google wil geen vaste lengte.",
+      "Aanvullen tot 1.800 woorden met een FAQ onderaan, want zo groeit de tekst zonder dat de bezoeker verder hoeft te lezen.",
+      "Inkorten tot 300 woorden, want korte pagina's laden sneller en Google beloont snelheid zwaarder dan de hoeveelheid tekst."
+    ],
+    "juist": 1
+  },
+  "kern": "Google heeft geen voorkeur voor een aantal woorden. Vul alleen aan wat een klant nog mist om te kunnen kiezen.",
+  "afleiders": [
+    "**Lengte als richtgetal:** de top 10 lijkt een maatstaf. Maar die pagina's staan er niet door hun lengte, en Google zegt zelf geen voorkeur voor een aantal woorden te hebben.",
+    "",
+    "**Aanvullen met een FAQ:** een FAQ helpt als hij echte vragen beantwoordt. Maar tekst toevoegen om een getal te halen, is schrijven voor de tool, niet voor de klant.",
+    "**Inkorten voor snelheid:** een paar honderd woorden tekst maken een pagina nauwelijks trager. Weghalen kost je juist de antwoorden die de klant zoekt."
+  ],
+  "kort": "Vergelijk het met de offerte van een schilder. Een klant kiest niet de offerte met de meeste pagina's, maar die waaruit hij snapt wat hij krijgt en wat het kost. Tien pagina's algemene tekst maken hem niet overtuigender. Google kijkt op dezelfde manier: helpt deze pagina de zoeker verder? Het gemiddelde van de top 10 is een uitkomst, geen recept.",
+  "begrippen": [
+    { "term": "Contenttool", "uitleg": "software die je tekst vergelijkt met de best scorende pagina's en daar adviezen over geeft, zoals een aantal woorden." }
+  ],
+  "uitleg": "Google stelt in zijn richtlijnen voor nuttige content zelf de vraag: schrijf je naar een bepaald aantal woorden, omdat je hoorde dat Google een voorkeur heeft? Het antwoord staat erbij: die is er niet.\n\nDe gemiddelde lengte in een contenttool is een samenhang, geen oorzaak. Lange pagina's in de top 10 staan er door wat ze beantwoorden, niet door hun omvang.\n\nZo bepaal je wat er wél bij moet:\n- Bekijk de top 10 op **onderwerpen**, niet op lengte. Welke vraag beantwoorden zij en de klant niet? Bijvoorbeeld: hoe vaak moet je kozijnen schilderen, of wat kost het bij een hoekwoning?\n- Gebruik vragen van **echte klanten**: telefoontjes, offerteaanvragen, zoekopdrachten in Search Console.\n- Voeg alleen toe wat de keuze makkelijker maakt. Vooral samenvatten wat anderen al schreven, zonder iets toe te voegen, noemt Google zelf een waarschuwingssignaal.",
+  "kernpunt": "Adviseert een tool een aantal woorden, zoek dan de vraag die nog niet beantwoord is en schrijf alleen dat erbij.",
+  "toepassing": "Leg vandaag één dienstpagina van een klant naast de top 3 voor het hoofdzoekwoord. Noteer twee vragen die zij beantwoorden en de klant niet.",
+  "bron": {
+    "titel": "Creating helpful, reliable, people-first content | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  }
+}

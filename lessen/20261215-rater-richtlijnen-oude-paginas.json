@@ -1,0 +1,47 @@
+{
+  "id": "20261215-rater-richtlijnen-oude-paginas",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Nieuwe richtlijnen voor kwaliteitsbeoordelaars (10 december 2026): oude pagina's en nepdatums",
+  "matrix": ["11.1.4", "2.1.7"],
+  "cel": "alle",
+  "titel": "Nieuwe Google-richtlijnen over oude pagina's: 240 blogs schrappen?",
+  "intro": "Google publiceerde op 10 december 2026 een nieuwe versie van de richtlijnen voor zijn kwaliteitsbeoordelaars, met een nieuw deel over verouderde inhoud. Een klant heeft 240 blogartikelen uit 2018 tot en met 2023 en een pagina met zijn tarieven. Hij las het nieuws en wil deze week 'iets doen met al die oude artikelen'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Alle artikelen ouder dan twee jaar de datum van vandaag geven, want de nieuwe richtlijnen belonen pagina's die recent lijken.",
+      "Alle artikelen ouder dan twee jaar verwijderen, want volgens de nieuwe richtlijnen krijgen oude pagina's voortaan een lage score.",
+      "Per pagina kijken of het doel actuele informatie vraagt, want tarieven moeten kloppen en een gedateerd artikel mag blijven.",
+      "Elk oud artikel licht herschrijven en opnieuw dateren, want een bijgewerkte pagina krijgt volgens de richtlijnen een hoge score."
+    ],
+    "juist": 2
+  },
+  "kern": "De beoordelaars kijken eerst naar het doel van een pagina. Een oud artikel is niet vanzelf slecht, en een nieuwe datum maakt het niet beter.",
+  "afleiders": [
+    "**Datum van vandaag:** het lijkt een snelle opfrisbeurt. Maar de richtlijnen noemen pagina's met een nepdatum, die oude inhoud nieuw laten lijken, juist Low of Lowest.",
+    "**Alles verwijderen:** het klinkt als opruimen. Maar een oude pagina kan volgens de richtlijnen nog High scoren, als hij goed was voor zijn doel en de lezer ziet van wanneer hij is.",
+    "",
+    "**Herschrijven en dateren:** dat voelt als echt werk. Maar volgens de richtlijnen maakt bijwerken een pagina vaak niet van hoge kwaliteit. Het gaat om wat de lezer nodig heeft."
+  ],
+  "kort": "Vergelijk het met een stapel oude kranten. Niemand vindt een krant uit 2019 slecht omdat hij oud is: je ziet de datum en leest hem als toen. Een dienstregeling van vorig jaar is wél een probleem, want die moet nu kloppen. En een oude krant met de datum van vandaag erop is misleidend. Zo kijken de beoordelaars ook: wat moet deze pagina doen, en klopt hij daarvoor?",
+  "begrippen": [
+    { "term": "Kwaliteitsbeoordelaars", "uitleg": "mensen die voor Google zoekresultaten beoordelen (quality raters). Hun oordeel helpt Google zien of de systemen goed werken. Zelf verschuiven ze geen posities." },
+    { "term": "Nepdatum", "uitleg": "een datum die een pagina recenter laat lijken dan de inhoud is." },
+    { "term": "Low en Lowest", "uitleg": "lage beoordelingen die een beoordelaar aan een pagina kan geven, tegenover High en Highest." }
+  ],
+  "uitleg": "**Wat er nieuw is (versie van 10 december 2026)**\n- Een nieuw deel 9.4 over pagina's met verouderde inhoud. Beoordelaars kijken eerst of het doel van een pagina regelmatig bijwerken vraagt. Bij contactpagina's van bedrijven en medische informatie wel, bij gedateerde nieuwsberichten meestal niet.\n- Een oude pagina kan nog High of Highest krijgen, als de lezer ziet dat de informatie van toen is.\n- Nepdatums en verouderde informatie die lezers kan schaden: Low of Lowest.\n\n**Wat het niet is**\nVolgens de Google-pagina over nuttige content hebben beoordelaars geen invloed op hoe pagina's ranken. Dezelfde pagina vraagt of je datums verandert om pagina's vers te laten lijken terwijl de inhoud niet wezenlijk veranderde.\n\n**Aanpak in de praktijk**\nKies per paginatype: bijwerken (tarieven, voorwaarden), laten staan met een duidelijke datum (nieuws, cases), of samenvoegen als niemand er nog iets aan heeft.",
+  "kernpunt": "Vraag bij een oude pagina eerst of de inhoud nu nog moet kloppen. Pas de datum alleen aan als de inhoud echt verandert.",
+  "toepassing": "Open vandaag bij één klant de tien best bezochte blogartikelen van vóór 2024. Noteer per artikel of de inhoud nu nog moet kloppen, zoals prijzen of regels, of dat het een gedateerd stuk is dat zo mag blijven.",
+  "bron": {
+    "titel": "Search Engine Journal: Google's Rater Guidelines Add Guidance On Old Pages & Fake Dates",
+    "url": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/"
+  },
+  "video": {
+    "titel": "Content Audit: How to Uncover Hidden Gems & Boost Visibility",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=1HDX5M2TTUY"
+  }
+}

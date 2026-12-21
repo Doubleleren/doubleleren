@@ -1,0 +1,43 @@
+{
+  "id": "20261207-sea-breed-zoeken-eerlijk-testen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Matchtypes testen met een experiment",
+  "matrix": ["sea:1.4.6"],
+  "cel": "ecom",
+  "titel": "Breed zoeken proberen zonder te gokken: hoe test je het eerlijk?",
+  "intro": "Een webshop in koffiebonen en koffiemachines heeft een zoekcampagne met exacte en woordgroepzoekwoorden op doel-ROAS. De ROAS is stabiel, maar het volume groeit niet. Een collega wil breed zoeken proberen. De klant wil het pas definitief doen als duidelijk is dat de ROAS niet onder het doel zakt. Januari en februari zijn rustige maanden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe test je dit het eerlijkst?",
+    "opties": [
+      "Een experiment waarin de helft van het verkeer een kopie met breed zoeken krijgt, want beide versies draaien dan tegelijk.",
+      "Twee weken alles op breed zetten en vergelijken met de twee weken ervoor, want dan zie je meteen het effect op het hele account.",
+      "Een tweede campagne met dezelfde zoekwoorden op breed ernaast zetten, want dan kiest Google zelf welke van de twee beter werkt.",
+      "Eén advertentiegroep op breed zetten en vergelijken met de rest, want de andere groepen zijn dan de controlegroep voor de test."
+    ],
+    "juist": 0
+  },
+  "kern": "Een experiment splitst dezelfde veilingen in twee helften. Alleen het matchtype verschilt, dus seizoen, concurrentie en budget raken beide kanten gelijk.",
+  "afleiders": [
+    "",
+    "**Voor en na vergelijken:** de twee periodes verschillen in meer dan het matchtype, zoals seizoen en concurrentie. Bovendien moet Smart Bidding opnieuw leren.",
+    "**Tweede campagne ernaast:** de twee campagnes concurreren in dezelfde veilingen. Je meet dan wie de veiling wint, niet wat breed zoeken toevoegt.",
+    "**Eén advertentiegroep op breed:** die groep heeft andere zoekwoorden en producten dan de rest. Het verschil zegt dan vooral iets over de producten."
+  ],
+  "kort": "Vergelijk het met een bakker die een nieuw recept wil testen. Bak je het nieuwe brood deze week en het oude vorige week, dan meet je ook het weer en de vakantie. Bak je beide tegelijk en leg je ze om en om in de schappen, dan is het recept het enige verschil. Een experiment in Google Ads doet dat met je veilingen.",
+  "begrippen": [
+    { "term": "Breed zoeken", "uitleg": "een matchtype waarbij je advertentie ook verschijnt op zoekopdrachten die verwant zijn aan je zoekwoord, niet alleen op bijna dezelfde woorden." },
+    { "term": "Experiment", "uitleg": "een test in Google Ads waarbij een aangepaste kopie van een campagne tegelijk draait met het origineel, elk op een deel van het verkeer." },
+    { "term": "Smart Bidding", "uitleg": "biedstrategieën waarbij Google per veiling zelf het bod bepaalt, zoals doel-ROAS." },
+    { "term": "Controlegroep", "uitleg": "het deel van de test dat niet verandert, zodat je ziet wat er zonder de aanpassing gebeurd was." }
+  ],
+  "uitleg": "**Zo zet je het op:**\n- Maak een eigen experiment op basis van de zoekcampagne. In de testversie zet je de zoekwoorden op breed; verder verander je niets.\n- Kies de verdeling. Een helft-helft-verdeling geeft het snelst een betrouwbaar antwoord.\n- Kies bij zoekcampagnes tussen een verdeling op **cookies** (een gebruiker ziet steeds dezelfde versie) of op **zoekopdrachten** (per zoekopdracht opnieuw verdeeld, sneller maar minder zuiver).\n\n**Uitlezen:**\n- Spreek vooraf af waarop je beslist: hier ROAS boven het doel én meer omzet.\n- Kijk pas na een paar weken; Smart Bidding moet ook in de testversie leren.\n- Neem de conversievertraging mee: de laatste dagen zijn nog niet compleet.\n\n**Toepassen:** wint de testversie, dan zet je de wijziging met één klik door naar de originele campagne. Dat kan ook automatisch als je dat bij het opzetten aanzet.",
+  "kernpunt": "Wil je weten wat één wijziging doet, verander dan alleen die en laat hem tegelijk met het origineel draaien.",
+  "toepassing": "Open vandaag bij één webshopklant de pagina Experimenten en kijk of er een test loopt of is afgerond; noteer welke beslissing eruit kwam.",
+  "bron": {
+    "titel": "Set up a custom experiment - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6261395?hl=en"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-breed-zoeken-handmatige-cpc-fietsonderdelen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Matchtypes kiezen en combineren met Smart Bidding: breed zoeken bij handmatige CPC",
+  "matrix": ["sea:1.4.2"],
+  "cel": "ecom",
+  "titel": "Alles op breed zoeken, maar de campagne biedt nog met handmatige CPC",
+  "intro": "Een webshop in fietsonderdelen heeft een zoekcampagne met 200 zoekwoorden op exact en woordgroep. De campagne biedt met handmatige CPC: je stelt per zoekwoord zelf een bod in. Het volume groeit niet meer. Een collega wil morgen alle zoekwoorden omzetten naar breed zoeken en de biedingen laten zoals ze zijn.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen je collega?",
+    "opties": [
+      "Prima plan, want handmatige CPC past juist bij breed zoeken: je bod per zoekwoord geldt dan voor elke zoekopdracht precies goed.",
+      "Niet nodig, want nieuwe zoekwoorden staan standaard op woordgroep, en breed zoeken werkt pas als je het per campagne aanzet.",
+      "Eerst Smart Bidding, want Google noemt dat essentieel bij breed zoeken: het bod past zich dan per zoekopdracht aan de context aan.",
+      "Niet doen, want breed zoeken toont de advertentie alleen bij zoekopdrachten met precies dezelfde woorden in een andere volgorde."
+    ],
+    "juist": 2
+  },
+  "kern": "Breed zoeken laat je advertentie zien bij gerelateerde zoekopdrachten. Google noemt Smart Bidding daarbij essentieel, omdat het bod dan per zoekopdracht meebeweegt.",
+  "afleiders": [
+    "**Handmatige CPC past bij breed:** je bod staat vast per zoekwoord, terwijl breed zoeken op veel verschillende zoekopdrachten kan matchen. Smart Bidding past het bod juist per zoekopdracht aan.",
+    "**Standaard woordgroep:** het is andersom. Breed zoeken is het standaard matchtype voor elk zoekwoord.",
+    "",
+    "**Alleen andere volgorde:** breed zoeken gaat veel verder. Je advertentie kan verschijnen bij zoekopdrachten die gerelateerd zijn aan je zoekwoord, ook met andere woorden."
+  ],
+  "kort": "Vergelijk het met een marktkoopman die bij elke klant één vaste prijs roept. Met tien vaste klanten gaat dat prima. Maar staat er ineens een hele markt vol nieuwe mensen, dan is één prijs voor iedereen te veel of te weinig. Breed zoeken brengt die drukke markt. Smart Bidding is de koopman die per klant inschat wat hij waard is.",
+  "begrippen": [
+    { "term": "Matchtype", "uitleg": "de instelling die bepaalt hoe dicht een zoekopdracht bij je zoekwoord moet liggen: breed, woordgroep of exact." },
+    { "term": "Handmatige CPC", "uitleg": "een biedstrategie waarbij je zelf per zoekwoord het maximale bedrag per klik instelt." },
+    { "term": "Smart Bidding", "uitleg": "biedstrategieën van Google die in elke veiling zelf het bod bepalen, op basis van de kans op een conversie." }
+  ],
+  "uitleg": "Volgens de hulppagina over matchtypes:\n- **Breed zoeken** is het standaard matchtype. Je advertentie kan verschijnen bij zoekopdrachten die gerelateerd zijn aan je zoekwoord.\n- **Woordgroep** (tussen aanhalingstekens) bereikt meer zoekopdrachten dan exact en minder dan breed.\n- **Exact** (tussen vierkante haken) geeft de meeste controle, maar het kleinste bereik.\n- Google schrijft dat het **cruciaal** is om Smart Bidding te gebruiken met breed zoeken. Smart Bidding past het bod in elke veiling aan op de context van de zoekopdracht.\n\nIn de praktijk:\n- Zet niet alles in één keer om. Begin met een deel van de zoekwoorden of test het eerst in een experiment.\n- Kijk de eerste weken extra vaak in het zoektermenrapport, en vul je negatieve zoekwoorden aan.",
+  "kernpunt": "Wil je breed zoeken, regel dan eerst Smart Bidding. Breed zoeken met een vast bod per zoekwoord is sturen zonder stuur.",
+  "toepassing": "Zoek vandaag bij één klant een campagne met breed zoeken, en controleer of die campagne een Smart Bidding-strategie gebruikt.",
+  "bron": {
+    "titel": "About keyword matching options - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7478529?hl=en"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-videocampagne-lichter-event-eettafels",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Mid-funnel doelen en micro-conversies kiezen als er te weinig aankopen zijn",
+  "matrix": ["sea:6.3.3"],
+  "cel": "ecom",
+  "titel": "Zes eettafels per maand via YouTube: waarom komt de campagne niet op gang?",
+  "intro": "Een meubelwebshop verkoopt eettafels van gemiddeld €1.400. De klant wil via YouTube meer verkopen, met een videocampagne voor conversies op het event Aankoop. Via YouTube komen zo'n zes aankopen per maand binnen. Het dagbudget kan niet omhoog. Na zes weken komt de campagne nog steeds niet op gang.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseert Google in zo'n situatie?",
+    "opties": [
+      "Zoekwoorden en plaatsingen over interieur toevoegen, zodat de video alleen draait waar mensen al met meubels bezig zijn.",
+      "Het dagbudget verdelen over drie kleinere campagnes, zodat elke campagne apart kan leren welke doelgroep het best koopt.",
+      "Elke paar dagen een nieuwe video uploaden, zodat het systeem sneller ontdekt welke creative de meeste aankopen oplevert.",
+      "De campagne laten sturen op een lichter event, zoals In winkelwagen, zodat het systeem meer signalen krijgt om van te leren."
+    ],
+    "juist": 3
+  },
+  "kern": "Google raadt bij videocampagnes voor conversies aan om op lichtere events te optimaliseren, zoals In winkelwagen of Sitebezoek. Met zes aankopen per maand heeft het systeem weinig voorbeelden.",
+  "afleiders": [
+    "**Zoekwoorden en plaatsingen:** Google raadt dat bij videocampagnes voor conversies af. Deze targeting wordt daar zelfs uitgefaseerd.",
+    "**Drie kleinere campagnes:** dan krijgt elke campagne nog minder budget en nog minder aankopen. Google adviseert juist een dagbudget van minstens 10 keer de verwachte kosten per conversie.",
+    "**Elke paar dagen een nieuwe video:** Google adviseert na de start 7 tot 10 dagen de resultaten te volgen voor je optimaliseert. Het probleem zit bovendien in het aantal aankopen, niet in de video.",
+    ""
+  ],
+  "kort": "Denk aan een hengelaar die maar één keer per maand een vis vangt. Hij leert zo nauwelijks welk aas werkt. Telt hij ook elke beet, dan weet hij na een week al veel meer. Een lichter event is zo'n beet: het gebeurt vaker en zegt toch iets over interesse in kopen.",
+  "begrippen": [
+    { "term": "Micro-conversie", "uitleg": "een kleinere stap richting een aankoop, zoals iets in de winkelwagen leggen." },
+    { "term": "Event", "uitleg": "een actie op de site die je meet, zoals een aankoop of een klik op 'In winkelwagen'." },
+    { "term": "Primaire conversieactie", "uitleg": "een conversie waarop Google biedt en die meetelt in de kolom Conversies." }
+  ],
+  "uitleg": "Volgens de hulppagina 'Optimise your video campaign for more conversions' kun je optimaliseren op lichtere events, zoals 'Add to cart' of 'Site visit', mits de Google-tag goed werkt. Verder adviseert Google:\n- meerdere varianten, bij voorkeur minstens 5, met andere oproepen, koppen of video's;\n- de aandacht pakken in de eerste 5 tot 10 seconden en het aanbod herhalen in voice-over of beeld;\n- na de start 7 tot 10 dagen de resultaten volgen voor je optimaliseert;\n- geen zoekwoorden, onderwerpen of plaatsingen gebruiken.\n\nIn de praktijk:\n- Kies een micro-conversie die vaak genoeg gebeurt en samenhangt met kopen. In winkelwagen zegt meer dan alleen een pagina bekijken.\n- Maak een lichter event niet voor het hele account primair. Dan sturen Search en Shopping er ook op, en lijken de resultaten ineens veel beter. Gebruik een conversiedoel voor alleen deze campagne.\n- Blijf aan de klant de echte aankopen rapporteren.",
+  "kernpunt": "Komen er te weinig aankopen binnen om van te leren, laat een videocampagne dan sturen op een lichter event dat samenhangt met kopen.",
+  "toepassing": "Tel vandaag bij één videocampagne voor conversies hoeveel conversies er per week binnenkomen. Zijn het er maar een paar, kijk dan of 'In winkelwagen' al als conversieactie bestaat.",
+  "bron": {
+    "titel": "Optimise your video campaign for more conversions - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9424882?hl=en"
+  }
+}

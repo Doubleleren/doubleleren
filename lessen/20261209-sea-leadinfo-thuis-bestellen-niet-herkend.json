@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-leadinfo-thuis-bestellen-niet-herkend",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Leadinfo: hoe het bedrijven herkent en welke bezoekers het mist",
+  "matrix": ["sea:4.2.1"],
+  "cel": "ecom",
+  "titel": "Leadinfo staat erop, maar vaste zakelijke klanten ontbreken",
+  "intro": "Een zakelijke webshop in kantoorbenodigdheden heeft Leadinfo geïnstalleerd. De tag laadt op elke pagina; dat heb je in Preview gecontroleerd. Na twee weken herkent Leadinfo maar een klein deel van de bezoeken als bedrijf. Ook veel vaste zakelijke klanten die in die weken bestelden, staan er niet in.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verklaart dit het best?",
+    "opties": [
+      "Leadinfo herkent alleen bezoekers die cookies accepteren, omdat de herkenning loopt via een cookie die pas na toestemming wordt geplaatst.",
+      "Leadinfo heeft eerst een paar maanden data nodig, omdat het systeem per website moet leren welke bezoekers bij welk bedrijf horen.",
+      "Leadinfo koppelt het IP-adres aan een bedrijfsnetwerk, dus wie thuis of via een mobiel netwerk bestelt, krijgt geen bedrijfsnaam.",
+      "Leadinfo mist de bezoeken bij het afrekenen, omdat het betaalscherm van de betaalprovider de tag niet laadt en daar de bestelling gebeurt."
+    ],
+    "juist": 2
+  },
+  "kern": "Leadinfo herkent een bedrijf aan het netwerk waarmee iemand surft. Thuis op wifi of op 4G is dat een consumentenverbinding zonder bedrijfsnaam.",
+  "afleiders": [
+    "**Alleen met cookies:** voor het herkennen van bedrijven plaatst Leadinfo geen cookie. Cookies gebruikt het alleen voor extra analysegegevens.",
+    "**Eerst leren:** er valt niets te leren. Een IP-adres hoort bij een bekend bedrijfsnetwerk of niet, vanaf het eerste bezoek.",
+    "",
+    "**Betaalscherm:** dan zou je die klanten wel zien op de product- en winkelwagenpagina's. Ze ontbreken helemaal, dus de oorzaak zit in de herkenning zelf."
+  ],
+  "kort": "Vergelijk het met een afzender herkennen aan de envelop. Komt de brief in een envelop met bedrijfslogo, dan weet je van wie hij is. Schrijft dezelfde medewerker thuis op een blanco envelop, dan zie je alleen een postcode. Leadinfo kijkt naar die envelop: het IP-adres. Een thuisverbinding heeft geen bedrijfslogo.",
+  "begrippen": [
+    { "term": "IP-adres", "uitleg": "het adres van de internetverbinding waarmee iemand je site bezoekt. Elk netwerk heeft er een." },
+    { "term": "Bedrijfsnetwerk", "uitleg": "een eigen netwerk van een bedrijf met vaste IP-adressen die op naam van dat bedrijf geregistreerd staan." },
+    { "term": "Leadinfo", "uitleg": "een tool die laat zien welke bedrijven je site bezochten, door bezoeken aan bedrijfsnetwerken te koppelen." }
+  ],
+  "uitleg": "**Hoe de herkenning werkt:**\n- De trackingcode leest het IP-adres van het bezoek en zoekt dat op in een database van bedrijfsnetwerken.\n- Bedrijven met een eigen netwerk gebruiken vaste IP-reeksen, vaak geregistreerd onder een eigen netwerknummer (ASN). Valt het adres daarin, dan komt er een bedrijfsnaam bij.\n- Wie thuis op een consumentenverbinding of op een mobiel netwerk surft, zit niet op een bedrijfsnetwerk. Een goede tool gokt dan niet.\n- Cookies zijn voor de herkenning niet nodig; alleen extra analysegegevens en herkenning op persoonsniveau gebruiken cookies.\n\n**Wat dit betekent voor je analyse:**\n- Herkende bezoeken zijn altijd een deel van het geheel, en dat deel verschilt per doelgroep en tijdstip.\n- Vergelijk campagnes daarom op het aandeel herkende bedrijven en het soort bedrijf, niet op absolute aantallen.\n- Wil je ook klanten koppelen die thuis bestellen, dan heb je gegevens uit het klantaccount of de bestelling nodig.",
+  "kernpunt": "Lees Leadinfo als een deel van de bezoeken vanaf bedrijfsnetwerken, niet als een volledige lijst van zakelijke bezoekers.",
+  "toepassing": "Vergelijk vandaag bij één zakelijke webshopklant het aantal bezoeken met een bedrijfsnaam in Leadinfo met het totaal aantal sessies in GA4 over dezelfde week.",
+  "bron": {
+    "titel": "Identify website visitors without cookies: how it works and what you trade off - Leadinfo",
+    "url": "https://www.leadinfo.com/en/blog/identifying-website-visitors-without-cookies-heres-how-it-works/"
+  }
+}

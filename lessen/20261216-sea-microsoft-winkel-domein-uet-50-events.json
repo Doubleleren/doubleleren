@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-microsoft-winkel-domein-uet-50-events",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Merchant Center: een winkel aanmaken en het domein valideren vóór de feed",
+  "matrix": ["sea:2.3.1"],
+  "cel": "leadgen",
+  "titel": "Tuinhout in Microsoft Shopping, maar het domein staat niet in de lijst",
+  "intro": "Een hoveniersbedrijf krijgt de meeste klussen via offerteaanvragen voor tuinaanleg. Daarnaast verkoopt het 30 soorten tuinhout in een kleine webshop. Die producten wil het ook in Microsoft Shopping. De UET-tag staat sinds gisteren op de site. Bij Create store in Microsoft Merchant Center kies je validatie via de UET-tag, maar het domein staat niet in de lijst.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak, en wat doe je?",
+    "opties": [
+      "Je uploadt eerst de productfeed, want Microsoft zet het domein pas in de lijst als er producten met die URL binnen zijn.",
+      "Je maakt eerst een Shopping-campagne aan, want die maakt de winkel in Merchant Center met het juiste domein voor je aan.",
+      "Je zet een conversiedoel op de bedankpagina, want de tag valideert het domein pas als hij daar een conversie heeft gemeten.",
+      "Je wacht tot de tag minstens 50 events heeft gemeten, of je valideert het domein in Bing Webmaster Tools, want beide werken."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij validatie via de UET-tag verschijnt het domein pas als de tag minstens 50 events heeft geregistreerd. Bing Webmaster Tools is de andere route.",
+  "afleiders": [
+    "**Eerst de feed:** de volgorde is andersom. Eerst maak je de winkel aan en wordt die goedgekeurd, pas daarna maak je een feed.",
+    "**Eerst een campagne:** de winkel maak je zelf aan in Merchant Center. Een Shopping-campagne gebruikt daarna de producten uit die winkel.",
+    "**Conversiedoel instellen:** voor de validatie telt het aantal events dat de tag meet, niet of er een conversiedoel is.",
+    ""
+  ],
+  "kort": "Vergelijk het met een nieuwe huurder die zijn naam op de brievenbus wil. De verhuurder wil eerst zien dat er echt post op dat adres binnenkomt. Microsoft doet hetzelfde: pas als de tag een tijdje echte bezoekjes meet, gelooft het dat de site van jou is. Daarna kun je de winkel openen en pas dan de producten erin zetten.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Advertising op de site. Hij telt bezoeken en acties, en kan ook laten zien dat het domein van jou is." },
+    { "term": "Microsoft Merchant Center", "uitleg": "de plek in Microsoft Advertising waar je een winkel aanmaakt en je productfeed aanlevert voor Shopping." },
+    { "term": "Domeinvalidatie", "uitleg": "bewijzen dat de website van jou is, voordat je er een winkel voor mag aanmaken." }
+  ],
+  "uitleg": "Volgens het antwoord van Microsoft Advertising Support op Microsoft Q&A gaat het zo:\n- Ga naar Tools > Merchant center > Manage stores en kies **Create store**.\n- Kies de domeinvalidatie: via **Bing Webmaster Tools** of via de **UET-tag**.\n- Bij de UET-tag moet de tag eerst **minstens 50 events** registreren, voordat het domein als keuze verschijnt.\n- Een nieuwe winkel wordt automatisch goedgekeurd, afgewezen of handmatig beoordeeld. Dat kan **tot vijf dagen** duren; je krijgt een mail.\n- Pas **na goedkeuring** maak je de feed. Dat is een tekstbestand met tabs, met op elke regel één product.\n\nIn de praktijk: plan bij een nieuwe klant een paar dagen speling in. Een kleine site met weinig bezoek heeft meer tijd nodig voor die 50 events.",
+  "kernpunt": "Microsoft Shopping start in deze volgorde: domein valideren, winkel laten goedkeuren, dan pas de feed.",
+  "toepassing": "Kijk vandaag bij één klant met de UET-tag in Microsoft Advertising of de tag events binnenkrijgt, en noteer of het domein al te kiezen is bij Create store.",
+  "bron": {
+    "titel": "Microsoft Merchant Centre - Help understanding setup process and feeds - Microsoft Q&A",
+    "url": "https://learn.microsoft.com/en-us/answers/questions/2288935/microsoft-merchant-centre-help-understanding-setup"
+  }
+}

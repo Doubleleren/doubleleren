@@ -1,0 +1,43 @@
+{
+  "id": "20261215-sea-in-market-of-affiniteit-ebikes",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Doelgroepsegmenten kiezen: in-market, affiniteit, demografie en eigen gegevens",
+  "matrix": ["sea:6.2.2"],
+  "cel": "ecom",
+  "titel": "E-bikes verkopen aan nieuwe klanten: welk doelgroepsegment kies je?",
+  "intro": "Een webshop in e-bikes start een Display-campagne voor nieuwe klanten. Het doel: mensen bereiken die de komende weken een e-bike gaan kopen. Mensen die alleen graag fietsen, zijn minder interessant. De klant heeft ook een lijst met 4.000 eerdere kopers.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk soort doelgroepsegment past het best bij dit doel?",
+    "opties": [
+      "Een affiniteitssegment voor fietsliefhebbers, want zo'n segment bevat de mensen die nu actief op zoek zijn naar een nieuwe fiets.",
+      "Een in-market segment dat bij e-bikes past, want zo'n segment is samengesteld op basis van de recente koopintentie van mensen.",
+      "Gedetailleerde demografie zoals huiseigenaren, want die vaste levensfeiten laten zien wie er deze maand een e-bike gaat kopen.",
+      "Een segment met eigen gegevens van de 4.000 kopers, want daarmee bereik je de nieuwe klanten die nu een e-bike zoeken."
+    ],
+    "juist": 1
+  },
+  "kern": "In-market segmenten draaien om recente koopintentie, en dat is precies de groep die deze klant zoekt.",
+  "afleiders": [
+    "**Affiniteit:** affiniteitssegmenten gaan over passies, gewoonten en interesses, niet over een aankoop die nu speelt. Een fietsliefhebber heeft vaak al een fiets.",
+    "",
+    "**Gedetailleerde demografie:** die gaat over levensfeiten voor de lange termijn. Of iemand nu een e-bike wil kopen, zegt dat niet.",
+    "**Eigen gegevens:** dat zijn mensen die al met het bedrijf te maken hadden, hier dus bestaande kopers. Nieuwe klanten vind je er niet mee."
+  ],
+  "kort": "Vergelijk het met een fietsenwinkel die folders uitdeelt. Bij de wielerclub bereik je mensen die van fietsen houden, maar die hebben al een fiets. Bij de ingang van een fietsbeurs bereik je mensen die nu aan het kiezen zijn. Affiniteit is de wielerclub, in-market is de beurs.",
+  "begrippen": [
+    { "term": "Doelgroepsegment", "uitleg": "een groep mensen die Google samenstelt op basis van interesses, gedrag of gegevens, en waarop je een campagne kunt richten." },
+    { "term": "In-market segment", "uitleg": "mensen die volgens Google recent laten zien dat ze iets willen kopen." },
+    { "term": "Affiniteitssegment", "uitleg": "mensen met een blijvende interesse of gewoonte, zoals fietsen of koken." },
+    { "term": "Eigen gegevens", "uitleg": "segmenten met mensen die al met het bedrijf te maken hadden, zoals bezoekers of klanten." }
+  ],
+  "uitleg": "De soorten segmenten volgens de hulppagina van Google Ads:\n- **Affiniteit:** passies, gewoonten en interesses.\n- **In-market:** recente koopintentie.\n- **Aangepaste segmenten:** je stelt ze zelf samen met zoekwoorden, URL's en apps.\n- **Levensgebeurtenissen:** mensen midden in een belangrijke mijlpaal.\n- **Gedetailleerde demografie:** levensfeiten voor de lange termijn.\n- **Eigen gegevens:** mensen die met het bedrijf te maken hadden.\n\nNiet elk segment werkt in elk campagnetype. Affiniteit, in-market en gedetailleerde demografie kun je volgens de tabel gebruiken in Demand Gen, Display, Search, Shopping en Video. Levensgebeurtenissen alleen in Demand Gen, Display en Video.\n\nIn de praktijk: sluit de lijst met eerdere kopers uit in een campagne voor nieuwe klanten. En vul het in-market segment eventueel aan met een aangepast segment op zoekwoorden zoals 'e-bike kopen'.",
+  "kernpunt": "Zoek je mensen die nu gaan kopen, kies dan in-market; affiniteit is voor wie ergens blijvend van houdt.",
+  "toepassing": "Open vandaag bij één webshopklant de doelgroepen van een Display- of Demand Gen-campagne en noteer per segment of het om interesse of koopintentie gaat.",
+  "bron": {
+    "titel": "About audience segments - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2497941"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-verzendkosten-feed-overschrijft-account",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Verzendinstellingen in Merchant Center: account of feed",
+  "matrix": ["sea:1.8.1"],
+  "cel": "ecom",
+  "titel": "Gratis verzending ingesteld, toch €4,95 in de Shopping-advertentie",
+  "intro": "Een webshop in huisdierbenodigdheden verstuurt sinds deze week alles gratis. Jij hebt in Merchant Center bij de verzendinstellingen van het account 'Gratis' gezet. Twee dagen later tonen de Shopping-advertenties nog steeds €4,95 verzendkosten. De feed komt uit een plug-in van de webshop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "Google past nieuwe verzendkosten pas na een volledige controle van de site toe, dus je wacht nog een week af.",
+      "De plug-in stuurt per product een verzendprijs mee, dus die gaat voor op wat je in het account hebt ingesteld.",
+      "Gratis verzending kun je alleen als promotie instellen, dus de accountinstelling op 'Gratis' telt hier nog niet mee.",
+      "De verzendinstelling geldt alleen voor nieuwe producten, dus de bestaande producten houden hun oude verzendprijs."
+    ],
+    "juist": 1
+  },
+  "kern": "Een verzendprijs in de feed gaat voor op de verzendinstellingen van het account. Zolang de plug-in €4,95 meestuurt, ziet de zoeker €4,95.",
+  "afleiders": [
+    "**Wachten op controle:** de accountinstelling werkt gewoon. Ze wordt alleen overschreven door wat de feed per product meestuurt. Wachten lost dat niet op.",
+    "",
+    "**Alleen als promotie:** 'Gratis' is een gewone kostenoptie in de verzendinstellingen. Een promotie is iets anders, voor tijdelijke acties.",
+    "**Alleen nieuwe producten:** de accountinstelling geldt voor alle producten die geen eigen verzendprijs in de feed hebben, oud of nieuw."
+  ],
+  "kort": "Denk aan een restaurant met een vaste menukaart, waar op één bord met krijt een andere prijs staat. De ober rekent de krijtprijs, want die is specifieker. In Merchant Center is de accountinstelling de menukaart en de feed het krijtbord. Wat per product in de feed staat, wint.",
+  "begrippen": [
+    { "term": "Merchant Center", "uitleg": "de omgeving van Google waar je productgegevens en winkelinstellingen beheert voor Shopping-advertenties." },
+    { "term": "Feed", "uitleg": "het bestand met al je producten en hun gegevens, zoals prijs, voorraad en verzendkosten, dat de webshop aan Google levert." },
+    { "term": "Plug-in", "uitleg": "een uitbreiding van de webshop die hier automatisch de feed maakt en bijwerkt." }
+  ],
+  "uitleg": "Volgens Google overschrijft het attribuut **shipping** in de feed de accountinstellingen, als er een prijs in staat. Dat geldt ook voor levertijden. Automatische updates, bijvoorbeeld uit een webshopplatform, kunnen daarnaast handmatige wijzigingen in Merchant Center overschrijven.\n\nZo los je het op:\n- Kijk bij een product naar de definitieve kenmerken. Staat er een verzendprijs uit de feed, dan komt die van de plug-in.\n- Kies één plek voor verzendkosten. Meestal is dat het account: dat is overzichtelijk en geldt voor alles. Zet dan in de plug-in het meesturen van verzendkosten uit.\n- Kun je kosten niet precies gelijk krijgen met de webshop, schat ze dan iets te hoog, niet te laag.\n\nControleer na een wijziging altijd een paar producten, en ook de checkout van de site.",
+  "kernpunt": "Zet verzendkosten op één plek: wat de feed per product meestuurt, wint altijd van de accountinstelling.",
+  "toepassing": "Open vandaag bij één webshopklant in Merchant Center één product en vergelijk de verzendkosten in de definitieve kenmerken met de checkout van de site.",
+  "bron": {
+    "titel": "Set up shipping settings for an entire account - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/6069284?hl=en"
+  }
+}

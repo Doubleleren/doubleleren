@@ -1,0 +1,41 @@
+{
+  "id": "20261215-terugspoelen-wist-eigen-aanpassing",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Terugspoelen: wat er gebeurt met je eigen wijzigingen",
+  "matrix": ["coderen-met-ai:3.2.3", "coderen-met-ai:3.3.1"],
+  "cel": "ecom",
+  "titel": "Terugspoelen, maar je eigen merknamen staan ook in dat bestand",
+  "intro": "Claude paste voor een webshop in koffiebonen het bestand mapping.py aan, dat de productfeed vult. Daarna verbeterde je zelf in je editor drie merknamen in hetzelfde bestand. Nu vraag je Claude om ook de titels in te korten. Dat pakt slecht uit. Je wilt terug naar het moment vóór die laatste opdracht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat je in het menu van /rewind kiest voor 'Restore code'?",
+    "opties": [
+      "Niets, want terugspoelen draait alleen terug wat Claude zelf veranderde en laat jouw drie merknamen dus staan.",
+      "Eerst /clear typen, want anders zet Claude bij het terugspoelen ook je oudere opdrachten weer terug in het gesprek.",
+      "Eerst committen of het bestand kopiëren, want bij terugzetten kunnen jouw latere merknamen in dat bestand verdwijnen.",
+      "Eerst Claude Code afsluiten, want je kunt alleen terugspoelen als je de sessie daarna weer opnieuw hebt geopend."
+    ],
+    "juist": 2
+  },
+  "kern": "Terugzetten zet het hele bestand terug naar dat moment. Wat jij er daarna zelf in veranderde, kan dan ook weg zijn.",
+  "afleiders": [
+    "**Alleen Claudes wijzigingen:** dat lijkt logisch, want Claude houdt zijn eigen stappen bij. Maar hij zet een bestand terug zoals het toen was. Jouw latere aanpassingen in dat bestand kunnen dan verdwijnen.",
+    "**Eerst /clear:** /clear begint een nieuw gesprek. Dat lost niets op voor je bestand, en je raakt er de context van je klus mee kwijt.",
+    "",
+    "**Eerst afsluiten:** terugspoelen werkt gewoon in de sessie waarin je zit. Je hoeft niets opnieuw te openen."
+  ],
+  "kort": "Vergelijk het met een tekst in Word waarin je op 'ongedaan maken' blijft klikken. Je ziet niet welke wijziging van wie was. Alles na dat punt gaat weg, ook wat jij typte. Terugspoelen werkt per bestand net zo. Leg je eigen werk dus eerst veilig.",
+  "begrippen": [
+    { "term": "Terugspoelen (/rewind)", "uitleg": "teruggaan naar een eerder moment in je sessie. Je kiest of je de code, het gesprek of allebei terugzet." },
+    { "term": "Committen", "uitleg": "een vast bewaarpunt maken in Git. Daar kun je later altijd naar terug." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** heeft Claude een bestand met zijn eigen bewerkingstools aangepast, dan kan terugzetten wijzigingen weggooien die jij of een andere sessie daarna in dat bestand maakte. Commit of kopieer het bestand daarom eerst. Bestanden die Claude niet aanraakte, blijven zoals ze zijn.\n\n**Het menu van /rewind** (of twee keer Esc bij een leeg invoerveld):\n- *Restore code and conversation:* code en gesprek terug.\n- *Restore conversation:* alleen het gesprek terug, de code blijft.\n- *Restore code:* alleen de bestanden terug, het gesprek blijft.\n\n**Geen vervanging voor Git.** Terugspoelen is een snel vangnet binnen één sessie. Voor een vaste geschiedenis gebruik je commits.\n\n**In de praktijk:** pas je zelf iets aan in een bestand waar Claude aan werkt, commit dan meteen. Dan kun je daarna gerust terugspoelen.",
+  "kernpunt": "Heb je zelf iets veranderd in een bestand van Claude, commit dan eerst. Pas daarna spoel je terug.",
+  "toepassing": "Kijk vandaag in je project met git status of er eigen wijzigingen openstaan in bestanden waar Claude aan werkt. Commit ze voordat je verdergaat.",
+  "bron": {
+    "titel": "Checkpointing | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/checkpointing"
+  }
+}

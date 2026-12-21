@@ -1,0 +1,42 @@
+{
+  "id": "20261209-sea-titeltest-controlegroep-producten",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Feedoptimalisaties eerlijk testen: test- en controlegroep van producten",
+  "matrix": ["sea:1.8.8"],
+  "cel": "alle",
+  "titel": "Merk vooraan in de titel: hoe weet je of het echt beter werkt?",
+  "intro": "Ook met vooral leadgenklanten telt dit: zo test je elke wijziging die je niet per campagne kunt splitsen. Een webshop in fietsonderdelen wil weten of titels met het merk vooraan beter werken. Er zijn 1.200 producten in vergelijkbare categorieën. De klant wil een eerlijk antwoord voordat alle titels om gaan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke testopzet geeft het meest betrouwbare antwoord?",
+    "opties": [
+      "De helft van de producten per categorie nieuwe titels geven via een aanvullende bron en de rest laten staan, omdat je dan in dezelfde weken vergelijkt.",
+      "Alle titels in één keer aanpassen en de vier weken erna vergelijken met de vier weken ervoor, omdat je dan de meeste klikken hebt om op te beslissen.",
+      "Een Google Ads-experiment met een 50/50-verdeling starten waarin de testcampagne de nieuwe titels gebruikt, omdat Google het verkeer dan eerlijk verdeelt.",
+      "Een tweede Performance Max-campagne met dezelfde producten en nieuwe titels naast de huidige zetten, omdat beide versies dan tegelijk in de veiling zitten."
+    ],
+    "juist": 0
+  },
+  "kern": "Een titel hoort bij het product, niet bij de campagne. Je test hem dus door producten te splitsen: een testgroep en een vergelijkbare controlegroep in dezelfde periode.",
+  "afleiders": [
+    "",
+    "**Voor en na:** in vier weken verandert meer dan de titel: seizoen, acties, concurrenten en biedingen. Een verschil kun je dan niet aan de titel toeschrijven.",
+    "**Google Ads-experiment:** een product heeft in Merchant Center één titel per land en taal. Beide helften van het experiment tonen dus dezelfde titel, en je test niets.",
+    "**Tweede campagne:** ook die campagne leest de titel uit Merchant Center, dus beide tonen dezelfde titel. Je vergelijkt dan twee campagnes, niet twee titels."
+  ],
+  "kort": "Denk aan twee rijen tomatenplanten. Je geeft één rij nieuwe mest en de andere niet, in hetzelfde seizoen. Groeit de eerste rij harder, dan ligt het aan de mest en niet aan het weer. Geef je alles mest en vergelijk je met vorig jaar, dan meet je vooral het weer.",
+  "begrippen": [
+    { "term": "Controlegroep", "uitleg": "een groep producten die je niet verandert. Daarmee zie je wat er in dezelfde periode zonder wijziging was gebeurd." },
+    { "term": "Aanvullende bron", "uitleg": "een extra bron in Merchant Center die velden van bestaande producten overschrijft, zoals de titel." },
+    { "term": "Custom label", "uitleg": "een vrij veld in de feed waarmee je producten groepeert, bijvoorbeeld 'test' en 'controle', om ze apart te rapporteren." }
+  ],
+  "uitleg": "**Zo zet je de test op:**\n- Deel per categorie de producten willekeurig in twee groepen, bijvoorbeeld op even en oneven id. Zo zit in elke groep een vergelijkbare mix.\n- Leg de groep vast in een custom label, zodat je in Google Ads per groep kunt rapporteren.\n- Geef alleen de testgroep nieuwe titels, via een aanvullende bron met id en title.\n- Kijk naar het verschil in ontwikkeling tussen de groepen, niet naar de groei van de testgroep alleen.\n\n**Waar je op let:**\n- Een titel beïnvloedt eerst vertoningen en CTR. Omzet en ROAS schommelen meer, dus die hebben meer tijd nodig.\n- Draai enkele weken en zet geen piek als Black Friday midden in de test.\n- Eén bestseller kan een kleine groep scheef trekken. Bekijk uitschieters apart.\n- Google raadt zelf aan zulke feedwijzigingen te testen en het effect op je belangrijkste cijfers te meten.",
+  "kernpunt": "Test een feedwijziging met een controlegroep van vergelijkbare producten in dezelfde periode, nooit met voor en na.",
+  "toepassing": "Kies vandaag bij één webshopklant een categorie en schrijf op hoe je de producten met een custom label in een test- en controlegroep zou splitsen.",
+  "bron": {
+    "titel": "Tips to optimize your product data - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/7380908?hl=en"
+  }
+}

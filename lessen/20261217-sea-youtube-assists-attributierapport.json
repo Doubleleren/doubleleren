@@ -1,0 +1,42 @@
+{
+  "id": "20261217-sea-youtube-assists-attributierapport",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Het effect van upperfunnel op bottom-funnel laten zien met ondersteunde conversies",
+  "matrix": ["sea:6.4.3"],
+  "cel": "ecom",
+  "titel": "YouTube levert 'bijna niets' op: weg met dat budget?",
+  "intro": "Een webshop in outdoorkleding draait sinds september YouTube-campagnes naast Search en Shopping. In het campagneoverzicht van Google Ads staan bij YouTube weinig aankopen. De klant wil het YouTube-budget daarom naar Shopping verschuiven. Je wilt hem eerst laten zien wat YouTube doet vóór een aankoop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarmee laat je de klant zien welke rol YouTube speelt vóór een aankoop?",
+    "opties": [
+      "Met het rapport Assisted conversions bij Attribution, want dat toont hoe vaak YouTube in het pad zat zonder de laatste klik te zijn.",
+      "Met het rapport Path metrics bij Attribution, want dat toont per campagne welk deel van de omzet uit YouTube-vertoningen komt.",
+      "Met de kolom Conversies in het campagneoverzicht, want daar telt Google alle eerdere YouTube-interacties al volledig mee.",
+      "Met het zoektermenrapport van de zoekcampagnes, want daarin zie je welke zoekopdrachten na een YouTube-video zijn gedaan."
+    ],
+    "juist": 0
+  },
+  "kern": "Het rapport Assisted conversions toont hoe vaak een campagne in het pad naar een aankoop zat, ook als een andere advertentie de laatste klik kreeg.",
+  "afleiders": [
+    "",
+    "**Path metrics:** dat rapport toont hoe lang het duurt en hoeveel interacties er zijn vóór een conversie. Het verdeelt geen omzet over campagnes.",
+    "**Kolom Conversies:** daar staat wat een campagne krijgt volgens het attributiemodel. Dat model wijst de eer toe; het telt niet elke eerdere interactie volledig mee.",
+    "**Zoektermenrapport:** dat toont waarop mensen zochten, niet wat ze daarvoor zagen. Over eerdere YouTube-interacties zegt het niets."
+  ],
+  "kort": "Denk aan een voetbalteam. De spits scoort en krijgt de eer. Maar zonder de voorzet van de middenvelder was er geen doelpunt. Wie alleen doelpunten telt, zet de middenvelder op de bank. Het assistrapport telt ook de voorzetten.",
+  "begrippen": [
+    { "term": "Assist", "uitleg": "een klik of interactie met een advertentie die hielp bij een conversie, maar niet de laatste stap ervoor was." },
+    { "term": "Attributie", "uitleg": "de manier waarop de eer voor een conversie over de stappen ervoor wordt verdeeld." },
+    { "term": "Conversiepad", "uitleg": "de reeks advertentie-interacties die iemand had voordat hij kocht." }
+  ],
+  "uitleg": "Volgens de hulppagina 'About attribution reports' heeft Google Ads vier attributierapporten:\n- **Conversion paths:** de meest voorkomende paden naar een conversie.\n- **Path metrics:** hoe lang het duurt en hoeveel interacties er zijn vóór een conversie.\n- **Assisted conversions:** hoe vaak een netwerk, campagne of advertentiegroep in het pad zat.\n- **Model comparison:** wat een ander attributiemodel verandert.\n\nEen **click and view assist** is een interactie die hielp, maar niet de laatste was. Het voorbeeld van Google: in het pad YouTube > Search > YouTube > YouTube krijgt YouTube 2 assists en 1 last-click-conversie.\n\nLet op:\n- YouTube-vertoningen zie je pas als je de schakelaar daarvoor aanzet.\n- De rapporten tellen standaard alle primaire conversieacties.\n- Conversies op basis van alleen een vertoning ondersteunt Google Analytics niet. Vergelijk dus niet zomaar met GA4.\n\nIn de praktijk: een assist bewijst nog geen extra omzet. Wil je weten wat YouTube echt toevoegt, dan heb je een experiment nodig.",
+  "kernpunt": "Beoordeel een upperfunnelcampagne niet alleen op laatste klikken. Kijk ook hoe vaak hij eerder in het pad zat.",
+  "toepassing": "Open vandaag bij één klant met YouTube-campagnes het rapport Assisted conversions. Noteer voor YouTube de verhouding tussen assists en last-click-conversies.",
+  "bron": {
+    "titel": "About attribution reports - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/1722023?hl=en"
+  }
+}

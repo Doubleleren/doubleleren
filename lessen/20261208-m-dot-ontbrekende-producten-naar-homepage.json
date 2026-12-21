@@ -1,0 +1,47 @@
+{
+  "id": "20261208-m-dot-ontbrekende-producten-naar-homepage",
+  "type": "herhaling",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Aparte mobiele site (m-dot): ontbrekende pagina's doorsturen naar de mobiele homepage",
+  "matrix": ["8.2.2"],
+  "cel": "ecom",
+  "titel": "4.000 producten ontbreken op m-dot en zakken weg uit Google",
+  "intro": "Een webshop heeft nog een aparte mobiele site op een m-subdomein. Daar staan 7.000 van de 11.000 producten; de rest is nooit overgezet. Wie op een telefoon een van de 4.000 ontbrekende productpagina's opent, wordt doorgestuurd naar de mobiele homepage. Op desktop werken die pagina's gewoon. Sinds een paar maanden verdwijnen juist die 4.000 producten uit Google.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak, en wat adviseer je?",
+    "opties": [
+      "De desktoppagina's missen een canonical naar zichzelf, dus Google kiest de mobiele homepage als hoofdversie; zet die canonical op elk product.",
+      "De ontbrekende producten staan niet in een mobiele sitemap, dus Googlebot Smartphone vindt ze niet; zet ze alsnog in een aparte mobiele sitemap.",
+      "Google haalt pagina's vooral op als smartphone en landt dus op de homepage; geef elk ontbrekend product een mobiele versie of stop de doorverwijzing.",
+      "De mobiele site heeft te weinig servercapaciteit voor de extra crawl, dus Google slaat die producten over; vraag de host om een zwaarder pakket."
+    ],
+    "juist": 2
+  },
+  "kern": "Google indexeert de versie die de smartphone-crawler ziet. Voor die 4.000 producten is dat de homepage, dus er valt niets eigens te indexeren.",
+  "afleiders": [
+    "**Canonical op desktop:** bij een m-dot-site is de desktop-URL al de hoofdversie. Een extra canonical verandert niets aan wat de smartphone-crawler te zien krijgt: nog steeds de homepage.",
+    "**Mobiele sitemap:** Google vindt de URL's prima, ook zonder sitemap. Het probleem is wat er gebeurt als hij ze opent: hij wordt naar de homepage gestuurd.",
+    "",
+    "**Meer servercapaciteit:** Google raadt genoeg capaciteit aan op een m-dot-site, want daar komt meer crawl. Maar hier verdwijnen precies de producten die doorsturen, niet willekeurige pagina's. Dat wijst op de doorverwijzing."
+  ],
+  "kort": "Stel je een postbode voor die alleen nog de achterdeur gebruikt. Bij 4.000 huizen staat achter die deur een bordje 'Ga naar het gemeentehuis'. Dan bezorgt hij daar geen post meer, ook al is de voordeur open. Google komt tegenwoordig vooral als smartphone langs. Wat de mobiele bezoeker ziet, is dus wat Google opslaat.",
+  "begrippen": [
+    { "term": "m-dot-site", "uitleg": "een aparte mobiele versie van een site op een eigen adres, zoals m.winkel.nl, naast de gewone desktopsite." },
+    { "term": "Mobile-first indexing", "uitleg": "Google gebruikt de mobiele versie van een pagina om hem op te nemen in de zoekresultaten en te ranken." },
+    { "term": "Googlebot Smartphone", "uitleg": "de crawler van Google die pagina's ophaalt zoals een telefoon dat doet." }
+  ],
+  "uitleg": "**Wat Google zegt over aparte mobiele URL's**\n- Sturen verschillende URL's door naar één URL, bijvoorbeeld de homepage op mobiel, dan kunnen die pagina's uit de index vallen.\n- Desktoppagina's met eigen inhoud hebben een gelijkwaardige mobiele pagina nodig.\n- De desktop-URL blijft de canonical; de mobiele pagina verwijst ernaar met rel=canonical, de desktoppagina naar mobiel met rel=alternate.\n- Gebruik dezelfde robots.txt-regels en dezelfde foutstatus op beide versies, en zorg voor genoeg servercapaciteit op de m-dot-site.\n\n**Controleren**\nOpen in Search Console de URL-inspectie van zo'n product en bekijk de gecrawlde pagina. Of crawl een steekproef met een smartphone-user-agent en kijk waar je uitkomt.\n\n**Oplossen**\nKort: de ontbrekende producten op m-dot zetten, of mobiele bezoekers van die producten op de desktoppagina laten. Lange termijn: overstappen op responsive design, met één URL en één HTML voor elk apparaat.",
+  "kernpunt": "Stuurt een mobiele site pagina's door die op desktop wel bestaan, dan raakt Google die pagina's kwijt. Geef elke pagina een gelijkwaardige mobiele versie.",
+  "toepassing": "Neem vandaag bij een klant met een aparte mobiele site vijf willekeurige productpagina's. Open ze met de smartphone-emulatie in Chrome DevTools en noteer waar je op uitkomt.",
+  "bron": {
+    "titel": "Google Search Central: Mobile site and mobile-first indexing best practices",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+  },
+  "video": {
+    "titel": "Mobile-First Indexing",
+    "kanaal": "Google Search Central",
+    "url": "https://www.youtube.com/watch?v=TTUzxHdx2jY"
+  }
+}

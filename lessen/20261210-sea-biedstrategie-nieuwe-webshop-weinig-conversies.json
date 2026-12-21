@@ -1,0 +1,42 @@
+{
+  "id": "20261210-sea-biedstrategie-nieuwe-webshop-weinig-conversies",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De biedstrategie kiezen op basis van doel en conversievolume",
+  "matrix": ["sea:1.6.2"],
+  "cel": "ecom",
+  "titel": "Negen bestellingen per maand en de klant wil een ROAS van 600%",
+  "intro": "Een nieuwe webshop in handgemaakte kaarsen adverteert sinds zes weken met één Shopping-campagne. De omzet per bestelling wordt goed gemeten. In de laatste 30 dagen kwamen er 9 bestellingen binnen. De eigenaar heeft gelezen over doel-ROAS en wil meteen een doel van 600% instellen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke biedstrategie adviseer je nu?",
+    "opties": [
+      "Doel-ROAS van 600% instellen, want met een vast doel bewaakt Google de winst vanaf de eerste dag het best.",
+      "Waarde maximaliseren zonder doel, want met 9 bestellingen heeft Google te weinig data voor een ROAS-doel.",
+      "Handmatige CPC met lage biedingen, want automatisch bieden werkt pas goed bij honderden bestellingen per maand.",
+      "Klikken maximaliseren, want met meer bezoekers komen er vanzelf meer bestellingen en dus ook een hogere ROAS."
+    ],
+    "juist": 1
+  },
+  "kern": "Google adviseert voor doel-ROAS in Shopping minstens 15 conversies in 30 dagen. Met 9 is conversiewaarde maximaliseren zonder doel de logische eerste stap.",
+  "afleiders": [
+    "**Meteen doel-ROAS 600%:** met 9 bestellingen heeft het systeem te weinig om op te leren. Een hoog doel beperkt het verkeer dan nog verder.",
+    "",
+    "**Handmatige CPC:** automatisch bieden vraagt geen honderden bestellingen. Voor doel-ROAS noemt Google 15 per 30 dagen, en waarde maximaliseren kan al eerder.",
+    "**Klikken maximaliseren:** dit stuurt op bezoekers, niet op omzet. Je krijgt veel goedkope klikken die niet per se kopen."
+  ],
+  "kort": "Denk aan een nieuwe medewerker in een winkel. Je geeft hem niet op dag één een omzetdoel per uur. Eerst laat je hem zoveel mogelijk verkopen, zodat hij leert welke klanten kopen. Als hij genoeg ervaring heeft, spreek je een doel af. Biedstrategieën werken net zo: eerst waarde verzamelen, dan pas een doel.",
+  "begrippen": [
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij Google probeert een vaste omzet per euro advertentiekosten te halen, bijvoorbeeld 600% = €6 per €1." },
+    { "term": "Conversiewaarde maximaliseren", "uitleg": "Google besteedt het budget zo dat de totale omzet zo hoog mogelijk is, zonder vast rendementsdoel." },
+    { "term": "Handmatige CPC", "uitleg": "je stelt zelf in hoeveel je maximaal per klik betaalt, zonder automatische hulp." }
+  ],
+  "uitleg": "Volgens Google helpt doel-ROAS als je conversiewaarde wilt halen bij een vast rendement. Waarde maximaliseren besteedt het budget voor zoveel mogelijk waarde, zonder doel.\n\nVoor doel-ROAS noemt Google als voorwaarde voor Search en Shopping minstens **15 conversies in de afgelopen 30 dagen**. Meet ook eerst conversiewaarden gedurende 4 weken of 1–2 conversiecycli, wat langer is.\n\nZo bouw je het op:\n- Start met conversiewaarde maximaliseren en een budget dat de klant kan missen.\n- Houd de ROAS per week bij.\n- Zitten er 15 of meer bestellingen per 30 dagen in, voeg dan een doel toe dat dicht bij de gehaalde ROAS ligt. Niet meteen 600%.\n\nVolgens Google presteren minder, grotere campagnes met meer conversies doorgaans beter. Splits een kleine webshop dus niet op in veel campagnes.",
+  "kernpunt": "Kies eerst een strategie die waarde verzamelt; zet pas een ROAS-doel als er minstens 15 conversies per 30 dagen zijn.",
+  "toepassing": "Kijk vandaag bij één kleine webshopklant hoeveel conversies elke campagne met doel-ROAS in de laatste 30 dagen had, en markeer de campagnes onder de 15.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637"
+  }
+}

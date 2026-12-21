@@ -1,0 +1,42 @@
+{
+  "id": "20261216-sea-seizoensaanpassing-hele-december",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Seizoenen voorbereiden: wanneer een seizoensaanpassing past en wanneer niet",
+  "matrix": ["sea:7.3.4"],
+  "cel": "ecom",
+  "titel": "Kerstversiering: een seizoensaanpassing van +40% voor heel december?",
+  "intro": "Een webshop in kerstversiering verkoopt elk jaar het meest van half november tot eind december. De Shopping- en Performance Max-campagnes bieden al twee jaar met doel-ROAS. Een collega wil volgend jaar een seizoensaanpassing van +40% instellen, van 1 tot en met 31 december, 'zodat Google het weet'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Doen, maar zet er in januari een aanpassing van -40% achteraan, want anders blijft Smart Bidding na de feestdagen te hoog bieden.",
+      "Doen, want een seizoensaanpassing werkt het best over een lange periode, zodat Smart Bidding genoeg tijd heeft om bij te sturen.",
+      "Niet voor de hele maand, want Smart Bidding kent een vast seizoen al; de aanpassing is voor korte acties van 1 tot 7 dagen.",
+      "Alleen bij Shopping, want bij Performance Max kun je geen seizoensaanpassing instellen zolang die campagne op doel-ROAS biedt."
+    ],
+    "juist": 2
+  },
+  "kern": "Smart Bidding houdt zelf al rekening met terugkerende seizoenen. Een seizoensaanpassing is voor een korte, grote verandering in de conversieratio.",
+  "afleiders": [
+    "**Daarna -40%:** na afloop gaat de aanpassing vanzelf terug. Een negatieve aanpassing achteraf is niet nodig.",
+    "**Lange periode:** Google schrijft het tegenovergestelde. Aanpassingen voor langer dan 14 dagen werken mogelijk minder goed.",
+    "",
+    "**Niet bij Performance Max:** Performance Max ondersteunt seizoensaanpassingen juist bij alle biedstrategieën."
+  ],
+  "kort": "Vergelijk het met een navigatiesysteem dat de dagelijkse spits al kent. Je hoeft het niet elke ochtend te vertellen dat het druk is. Alleen bij iets bijzonders, zoals een afgesloten brug voor één dag, geef je een seintje. Kerst komt elk jaar terug; een flashsale van twee dagen niet.",
+  "begrippen": [
+    { "term": "Seizoensaanpassing", "uitleg": "een melding aan Smart Bidding dat de conversieratio in een bepaalde periode veel hoger of lager zal zijn dan normaal." },
+    { "term": "Conversieratio", "uitleg": "het deel van de klikken dat een aankoop of andere conversie oplevert." },
+    { "term": "Doel-ROAS", "uitleg": "een Smart Bidding-strategie die stuurt op een gewenste omzet per uitgegeven euro." }
+  ],
+  "uitleg": "Volgens de hulppagina over seizoensaanpassingen:\n- Gebruik ze **alleen** als je een grote verandering in de conversieratio verwacht, omdat Smart Bidding seizoensmomenten al zelf verwerkt.\n- Ze zijn ideaal voor **korte acties van 1 tot 7 dagen**. Bij langere periodes, zoals **meer dan 14 dagen**, werken ze mogelijk minder goed.\n- Je plant een aanpassing van de conversieratio (omhoog of omlaag). Na afloop gaat die **vanzelf terug**; een negatieve correctie is niet nodig.\n- Beschikbaar voor Search, Shopping, Demand Gen en Display met doel-ROAS of doel-CPA. Performance Max ondersteunt ze bij **alle biedstrategieën**.\n\nIn de praktijk: bereid december voor met budget, voorraad in de feed en advertentieteksten. Bewaar de seizoensaanpassing voor een echte uitschieter, zoals een actie van een paar dagen met veel meer korting dan normaal.",
+  "kernpunt": "Terugkerend seizoen: laat Smart Bidding het doen. Korte, bijzondere piek van een paar dagen: seizoensaanpassing.",
+  "toepassing": "Zoek vandaag bij één webshopklant op of er seizoensaanpassingen ingesteld staan, en schrap of verkort elke aanpassing die langer dan 14 dagen duurt.",
+  "bron": {
+    "titel": "About seasonality adjustments - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10369906?hl=en"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261218-gsc-annotaties-klant-leest-mee",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Annotaties in het prestatierapport van Search Console: wie ze ziet en hoe lang ze blijven",
+  "matrix": ["4.1.2"],
+  "cel": "leadgen",
+  "titel": "Annotaties in Search Console: welke teamafspraak klopt?",
+  "intro": "Je team beheert de Search Console-property van een installatiebedrijf met twaalf vestigingen. De marketingmanager van de klant is er volledige gebruiker. Jullie willen voortaan annotaties zetten in het prestatierapport: bij Google-updates, nieuwe dienstpagina's en andere momenten die de cijfers kunnen verklaren. Je stelt een korte afspraak op voor het team.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke afspraak over annotaties klopt met hoe Search Console werkt?",
+    "opties": [
+      "Iedereen zet zijn eigen annotaties, want een annotatie ziet alleen wie hem maakt, dus de klant leest niet mee.",
+      "Gebruik annotaties als vast jaarlogboek, want Search Console bewaart ze zolang de property blijft bestaan.",
+      "Noteer de datum gerust globaal, want een annotatie kun je later nog bewerken als het precies moet kloppen.",
+      "Schrijf er alleen in wat de klant mag lezen, want iedereen met toegang tot de property ziet de annotaties."
+    ],
+    "juist": 3
+  },
+  "kern": "Annotaties zijn gedeeld binnen de property. Iedereen met toegang ziet ze, ook de klant.",
+  "afleiders": [
+    "**Eigen annotaties:** het voelt als een persoonlijke notitie in je eigen scherm. Maar annotaties zijn gedeeld binnen de property, dus de marketingmanager ziet alles wat jullie noteren.",
+    "**Vast jaarlogboek:** het lijkt handig om alles in Search Console te bewaren. Maar annotaties die ouder zijn dan 500 dagen verwijdert Search Console automatisch.",
+    "**Later bewerken:** dat kan bij de meeste notities. Maar annotaties bewerken kan in Search Console (nog) niet. Een fout los je op door te verwijderen en opnieuw te zetten.",
+    ""
+  ],
+  "kort": "Een annotatie is geen post-it op je eigen beeldscherm. Het is een briefje op het prikbord in een gedeelde kantine. Iedereen die binnenloopt, leest mee, ook de klant. Daarom schrijf je er alleen op wat iedereen mag zien. Wat alleen voor het team is, hoort in je eigen dossier.",
+  "begrippen": [
+    { "term": "Property", "uitleg": "een website (of deel ervan) zoals je die in Search Console hebt toegevoegd. Rechten en gegevens horen bij de property." },
+    { "term": "Annotatie", "uitleg": "een korte notitie op een datum in de grafiek van het prestatierapport, bijvoorbeeld 'nieuwe dienstpagina live'." },
+    { "term": "Volledige gebruiker", "uitleg": "een gebruiker met meer rechten dan een beperkte gebruiker. Hij kan onder meer annotaties toevoegen, bekijken en verwijderen." }
+  ],
+  "uitleg": "**Wie wat mag**\nEigenaren en volledige gebruikers kunnen annotaties toevoegen, bekijken en verwijderen, ook die van een ander. Beperkte gebruikers kunnen ze alleen bekijken.\n\n**Grenzen**\n- Hooguit 120 tekens per annotatie.\n- Hooguit 200 annotaties per property.\n- Bewerken kan niet; verwijderen wel.\n- Na 500 dagen verdwijnen ze automatisch.\n\n**Waar je ze ziet**\nIn de grafieken van het prestatierapport, ook als je filtert. Niet in de vergelijkingsweergave en niet in de 24-uursweergave. Search Console zet zelf ook systeemannotaties bij problemen met het verwerken van gegevens.\n\n**In de praktijk**\nGebruik annotaties voor feiten die iedereen mag zien: updates, livegangen, migraties. Houd voor vergelijkingen over meer dan een jaar ook een eigen logboek bij, want na 500 dagen zijn de annotaties weg.",
+  "kernpunt": "Schrijf in een annotatie alleen wat de klant mag lezen, en houd voor de lange termijn een eigen logboek bij.",
+  "toepassing": "Zet vandaag bij één klant de start van de core update van december 2026 (2 december) als annotatie in het prestatierapport, in hooguit 120 tekens.",
+  "bron": {
+    "titel": "Search Console Help: annotaties in het prestatierapport",
+    "url": "https://support.google.com/webmasters/answer/16530728"
+  }
+}

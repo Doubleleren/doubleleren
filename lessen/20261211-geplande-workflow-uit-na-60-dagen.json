@@ -1,0 +1,42 @@
+{
+  "id": "20261211-geplande-workflow-uit-na-60-dagen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een geplande taak die vanzelf draait, en blijft draaien",
+  "matrix": ["coderen-met-ai:5.1.1", "coderen-met-ai:6.1.4"],
+  "cel": "ecom",
+  "titel": "Het ochtendrapport over afgekeurde producten komt niet meer",
+  "intro": "Een openbare GitHub-repo van je team bevat een workflow die elke ochtend om 09:00 UTC met Claude een rapport maakt over afgekeurde producten in de feed van een webshop. Dat ging maandenlang goed. Sinds een paar weken komt er niets meer. In het tabblad Actions staat geen mislukte run: er is helemaal geen run. De laatste commit is van ruim twee maanden geleden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "De API-sleutel in de secret is verlopen, want dan slaat GitHub de geplande runs stil over zonder melding.",
+      "GitHub heeft het schema uitgezet, want in een openbare repo zonder activiteit stopt een schema na 60 dagen.",
+      "Claude Code staat niet meer open op je laptop, want de geplande workflow draait via jouw eigen installatie.",
+      "De tijd staat in UTC in plaats van Nederlandse tijd, want daardoor valt het moment van de run steeds weg."
+    ],
+    "juist": 1
+  },
+  "kern": "In een openbare repo zet GitHub een geplande workflow uit als er 60 dagen niets gebeurt. Er gaat dan niets mis: er start gewoon geen run meer.",
+  "afleiders": [
+    "**Verlopen sleutel:** dan mislukt de run. Maar de run start wel, en je ziet hem met een fout in het tabblad Actions.",
+    "",
+    "**Je laptop:** een workflow in GitHub Actions draait op computers van GitHub, los van jouw laptop. Of Claude Code daar openstaat, maakt niet uit.",
+    "**UTC:** dan draait het rapport op een ander uur dan je dacht. Maar het draait wel. Hier is er helemaal geen run."
+  ],
+  "kort": "Vergelijk het met de krant bij een vakantiehuis. Haalt al twee maanden niemand de krant uit de bus, dan stopt de bezorger. Er gaat niets kapot, er wordt gewoon niets meer bezorgd. Zo gaat GitHub om met een schema in een openbare repo waar niemand meer iets aan doet.",
+  "begrippen": [
+    { "term": "Workflow", "uitleg": "een vast stappenplan in je repo dat GitHub automatisch uitvoert, bijvoorbeeld elke ochtend op een vast tijdstip." },
+    { "term": "Run", "uitleg": "één keer dat een workflow wordt uitgevoerd. Je ziet de runs in het tabblad Actions van de repo." },
+    { "term": "UTC", "uitleg": "de wereldtijd waarin het schema van de workflow staat. In de winter is 09:00 UTC in Nederland 10:00 uur." }
+  ],
+  "uitleg": "**De regel:** volgens GitHub Docs wordt een geplande workflow in een openbare repository automatisch uitgezet als er 60 dagen geen activiteit in de repository is geweest. De documentatie van Claude Code noemt dit ook bij geplande runs van de Claude-actie.\n\n**Weer aanzetten:**\n- open het tabblad Actions van de repo;\n- kies links de workflow;\n- klik op Enable workflow.\n\n**Meer over schema's** (volgens de documentatie van Claude Code):\n- GitHub draait geplande workflows alleen vanaf de standaardbranch;\n- elke run verbruikt Actions-minuten en tokens.\n\n**In de praktijk:** een rapport dat stil wegvalt, merkt niemand op. Laat de workflow daarom ook een bericht sturen als er niets te melden is. Dan valt het op als dat bericht ontbreekt.",
+  "kernpunt": "Komt een gepland rapport niet meer, kijk dan eerst of er nog runs zijn. Geen enkele run wijst op een schema dat uit staat.",
+  "toepassing": "Open vandaag het tabblad Actions van een repo met een geplande workflow en kijk wanneer de laatste run was. Staat de workflow uit, zet hem dan aan met Enable workflow.",
+  "bron": {
+    "titel": "Disabling and enabling a workflow | GitHub Docs",
+    "url": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows"
+  }
+}

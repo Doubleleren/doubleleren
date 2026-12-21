@@ -1,0 +1,42 @@
+{
+  "id": "20261210-plan-bijsturen-voor-akkoord",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een plan uit plan mode bijsturen voordat je akkoord geeft",
+  "matrix": ["coderen-met-ai:3.2.1"],
+  "cel": "leadgen",
+  "titel": "Het plan klopt, op stap 4 na: de mail van de klant",
+  "intro": "Je laat Claude Code in plan mode uitzoeken hoe het aanvraagformulier van een schildersbedrijf een extra veld 'gewenste startdatum' krijgt. Het plan is klaar en heeft vijf stappen. Stap 4 wil je niet: daarin past Claude ook de bevestigingsmail aan, en die beheert de klant zelf. De rest klopt. Claude vraagt hoe je verder wilt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat kies je?",
+    "opties": [
+      "Yes, manually approve edits, zodat je straks bij stap 4 de wijziging aan de mail zelf kunt weigeren.",
+      "Yes, and use auto mode, en dan zeggen dat stap 4 vervalt, zodat het bouwen meteen kan doorlopen.",
+      "No, keep planning, en zeggen dat stap 4 eruit moet, zodat het plan klopt voordat er iets verandert.",
+      "Op Esc drukken en opnieuw beginnen, zodat Claude met een nieuwe opdracht een plan zonder de mail maakt."
+    ],
+    "juist": 2
+  },
+  "kern": "Klopt een deel van het plan niet, stuur dan bij vóór je akkoord geeft. Zo begint Claude pas met bouwen als elke stap klopt.",
+  "afleiders": [
+    "**Elke wijziging zelf goedkeuren:** dat kan, maar stap 4 staat nog in het plan. Claude gaat er dus van uit dat hij moet, en jij moet op het juiste moment opletten.",
+    "**Akkoord met auto mode:** Claude gaat direct aan de slag zonder te vragen. Je bericht over stap 4 kan dan te laat komen.",
+    "",
+    "**Opnieuw beginnen:** dan gooi je vier goede stappen weg en begint het uitzoeken opnieuw. Bijsturen kost één zin."
+  ],
+  "kort": "Vergelijk het met een offerte van een aannemer. Staat er een post in die je niet wilt, dan laat je die eruit halen voordat je tekent. Tekenen en dan tijdens de klus roepen dat iets niet hoeft, gaat vaak mis. Dan is hij er al mee bezig.",
+  "begrippen": [
+    { "term": "Plan mode", "uitleg": "een stand waarin Claude bestanden leest en een plan schrijft, maar je code nog niet aanpast." },
+    { "term": "Auto mode", "uitleg": "een stand waarin Claude zonder te vragen doorwerkt. Een veiligheidscontrole houdt alleen riskante acties tegen." },
+    { "term": "Akkoord", "uitleg": "je goedkeuring van het plan. Daarna verlaat Claude plan mode en begint hij met aanpassen." }
+  ],
+  "uitleg": "Als het plan klaar is, krijg je drie keuzes:\n- **Yes, and use auto mode:** akkoord, en Claude bouwt zonder te vragen. Heeft je sessie geen auto mode, dan heet deze optie Yes, auto-accept edits.\n- **Yes, manually approve edits:** akkoord, en je keurt elke wijziging apart goed.\n- **No, keep planning:** je blijft in plan mode en zegt wat er anders moet.\n\n**Zelf het plan aanpassen:** druk op Ctrl+G. Het plan opent dan in je teksteditor. Haal stap 4 weg, sla op en ga verder.\n\n**Na akkoord** verlaat de sessie plan mode en begint Claude met bewerken. Wil je later opnieuw plannen, druk dan op Shift+Tab tot plan mode, of zet /plan voor je volgende opdracht.\n\n**Let op:** Shift+Tab bij de akkoordvraag keurt het plan goed. Wil je daar terugschakelen, druk dan eerst op Esc.",
+  "kernpunt": "Geef pas akkoord op een plan als elke stap klopt. Wat eruit moet, haal je eruit vóór het bouwen.",
+  "toepassing": "Zet vandaag bij een kleine klus in Claude Code /plan voor je opdracht. Lees het plan en stuur één stap bij met No, keep planning of Ctrl+G, voordat je akkoord geeft.",
+  "bron": {
+    "titel": "Choose a permission mode: Plan mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  }
+}
