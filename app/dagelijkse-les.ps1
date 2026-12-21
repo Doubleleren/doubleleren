@@ -87,8 +87,8 @@ try {
     $uitstelTot = if ($status -and $status.datum -eq $vandaag) { [string]$status.uitstelTot } else { '' }
     $script:uitstelGebruikt = ($uitstelSlot -eq $slot)
     if (-not $Test -and -not $Snapshot) {
-        # In het weekend geen lessen; wel nog niet verstuurde resultaten versturen (zie verderop)
-        $script:weekend = $(if ($Datum) { [datetime]$Datum } else { Get-Date }).DayOfWeek -in 'Saturday', 'Sunday'
+        # In het weekend en op 25 december en 1 januari geen lessen; wel nog niet verstuurde resultaten versturen (zie verderop)
+        $script:weekend = -not (Test-DlWerkdag $(if ($Datum) { [datetime]$Datum } else { Get-Date }))
         if ($script:weekend -and -not (Test-Path (Join-Path $WachtMap '*.dpapi'))) { exit }
         if ($script:aantal -ge $maxNu) { exit }
         if ($script:uitstelGebruikt -and $uitstelTot -and (Get-Date) -lt [datetime]$uitstelTot) { exit }

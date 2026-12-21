@@ -117,7 +117,8 @@ function New-DlSleutelbron($O, $Vertrouwd, [string]$EigenId, $EigenPrive) {
 
 # --- Scorebord: per maand aantal goed en reeks; zelfde rekenregels als maandStand()/reeks() in docs/app.js ---
 function Get-DlLogDagen($Logs) { @($Logs | ForEach-Object { "$($_.datum)" } | Where-Object { $_.Length -ge 10 } | ForEach-Object { $_.Substring(0, 10) } | Sort-Object -Unique) }
-function Test-DlWerkdag([datetime]$D) { $D.DayOfWeek -ne 'Saturday' -and $D.DayOfWeek -ne 'Sunday' }
+# Eerste kerstdag en nieuwjaarsdag tellen elk jaar als weekend (geen les, geen punten, reeks loopt door); zelfde lijst in docs/app.js
+function Test-DlWerkdag([datetime]$D) { $D.DayOfWeek -ne 'Saturday' -and $D.DayOfWeek -ne 'Sunday' -and $D.ToString('MM-dd') -notin '12-25', '01-01' }
 # Eigen werkdagen (profiel.werkdagen): standaard @(1..5) (1 = maandag), per ISO-week aan te passen: weken.'2026-W45' = @(1,3);
 # eerder = oude standaarden (@{ tot = '2026-W45'; dagen = ... }, geldt voor weken t/m tot), zodat een nieuwe standaard nooit terugwerkt.
 # Een werkdag zonder les breekt de reeks; een vrije doordeweekse dag niet (een les telt dan wel mee); weekend telt nooit.

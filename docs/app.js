@@ -442,8 +442,8 @@ function schoonWerkdagen(w) {
 }
 const dagenVoorWeek = (wd, k) => wd?.weken?.[k] || (wd?.eerder || []).find((e) => k <= e.tot)?.dagen || wd?.standaard || STD_WERK;
 function isMijnWerkdag(wd, d) {
-  const w = d.getDay(); if (w === 0 || w === 6) return false;
-  return dagenVoorWeek(wd, weekSleutel(d)).includes(w);
+  if (!isWerkdag(d)) return false;
+  return dagenVoorWeek(wd, weekSleutel(d)).includes(d.getDay());
 }
 // Een week ligt vast vanaf zaterdag 00:00 de week ervoor: tot en met vrijdag pas je volgende week nog aan
 function eersteVrijeWeek(d = nu()) { const m = maandagVan(d); m.setDate(m.getDate() + (d.getDay() === 6 || d.getDay() === 0 ? 14 : 7)); return m; }
@@ -451,8 +451,7 @@ function reeks(logs, wd) {
   const dagen = new Set(logs.map((l) => l.datum.slice(0, 10))); const d = nu(); let n = 0;
   if (!dagen.has(dagKey(d))) d.setDate(d.getDate() - 1);
   for (let i = 0; i < 3650; i++) {
-    const w = d.getDay();
-    if (w === 0 || w === 6) { /* weekend */ } else if (dagen.has(dagKey(d))) n++; else if (isMijnWerkdag(wd, d)) break;
+    if (!isWerkdag(d)) { /* weekend of feestdag */ } else if (dagen.has(dagKey(d))) n++; else if (isMijnWerkdag(wd, d)) break;
     d.setDate(d.getDate() - 1);
   }
   return n;
@@ -1120,7 +1119,8 @@ const SB = { cache: new Map(), zichtbaar: true };
 const sbPad = (maand, id) => `scorebord/${maand}/${id}.json`;
 const sbPaden = () => (S.data.paden || []).filter((p) => SB_PAD.test(p));
 const telBaar = (x, max) => Number.isInteger(x) && x >= 0 && x <= max;
-const isWerkdag = (d) => d.getDay() !== 0 && d.getDay() !== 6;
+// Eerste kerstdag en nieuwjaarsdag tellen elk jaar als weekend (geen les, geen punten, reeks loopt door); zelfde lijst in app/lib/lid.ps1
+function isWerkdag(d) { return d.getDay() !== 0 && d.getDay() !== 6 && !((d.getMonth() === 11 && d.getDate() === 25) || (d.getMonth() === 0 && d.getDate() === 1)); }
 // Goed en langste reeks binnen één maand (zelfde regels als reeks()); reeksAanEind = de reeks op de laatste dag
 function maandStand(logs, maand, wd) {
   const inM = logs.filter((l) => l.datum.startsWith(maand)), dagen = new Set(inM.map((l) => l.datum.slice(0, 10)));
@@ -1519,9 +1519,9 @@ function toonLesStatus() {
     $('les-knoppen').innerHTML = '<button type="button" class="knop zwart" data-sub-naar="leren">Naar Wat ik leer</button>';
     $('snel-hint').hidden = true; return;
   }
-  const morgenVrij = !isWerkdag(new Date(nu().getTime() + 864e5)), morgen = morgenVrij ? 'Maandag' : 'Morgen';
-  const kop = st.weekend ? 'Weekend: geen les' : st.volgende ? 'Les klaar: je tweede les staat klaar' : st.later ? 'Je ochtendles is klaar' : st.klaar ? 'Je lessen van vandaag zijn klaar' : 'Er staat nu geen nieuwe les klaar';
-  const tekst = st.weekend ? 'In het weekend zijn er geen lessen, en je reeks loopt gewoon door. Maandag staat je les weer klaar.'
+  const morgenVrij = !isWerkdag(new Date(nu().getTime() + 864e5)), morgen = morgenVrij ? 'Op de volgende werkdag' : 'Morgen';
+  const kop = st.weekend ? 'Vandaag geen les' : st.volgende ? 'Les klaar: je tweede les staat klaar' : st.later ? 'Je ochtendles is klaar' : st.klaar ? 'Je lessen van vandaag zijn klaar' : 'Er staat nu geen nieuwe les klaar';
+  const tekst = st.weekend ? 'In het weekend en op 25 december en 1 januari zijn er geen lessen, en je reeks loopt gewoon door. Op de volgende werkdag staat je les weer klaar.'
     : st.volgende ? 'Goed bezig. Je kunt meteen door met je tweede les van vandaag.'
     : st.later ? `Goed bezig. Om ${MIDDAG}, na de lunch, staat je tweede les van vandaag klaar.`
     : st.klaar ? `Goed bezig: twee lessen vandaag. ${morgen} staan er weer twee voor je klaar.`
