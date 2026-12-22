@@ -1,0 +1,41 @@
+{
+  "id": "20261222-logbestand-meegeven-niet-beschrijven",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een precieze opdracht: geef mee wat je al hebt",
+  "matrix": ["coderen-met-ai:6.1.2", "coderen-met-ai:3.1.2"],
+  "cel": "leadgen",
+  "titel": "Het contactformulier faalt soms, en het log telt 3.000 regels",
+  "intro": "Het contactformulier van een installatiebedrijf geeft sinds gisteren af en toe een fout. In de map logs staat formulier.log, met ruim 3.000 regels van de afgelopen dagen. Je wilt Claude Code laten uitzoeken wat er misgaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe geef je Claude het best wat hij nodig heeft?",
+    "opties": [
+      "In je eigen woorden beschrijven welke fouten je in het log zag, zodat Claude niet door 3.000 regels hoeft.",
+      "Het bestand meegeven met @logs/formulier.log en zeggen wat je ziet, zodat Claude zelf de echte meldingen leest.",
+      "Claude vragen of het formulier goed werkt, zodat hij zelf bedenkt waar hij moet zoeken en welke bestanden erbij horen.",
+      "Claude vragen het formulier opnieuw te bouwen, zodat de fout uit het log vanzelf verdwijnt zonder te zoeken."
+    ],
+    "juist": 1
+  },
+  "kern": "Heb je al wat Claude nodig heeft, geef het dan mee in plaats van het te beschrijven. Met @ en een pad komt het bestand in je bericht.",
+  "afleiders": [
+    "**Zelf beschrijven:** dat voelt behulpzaam. Maar je samenvatting laat details weg, zoals de precieze melding en het tijdstip. Juist die heeft Claude nodig.",
+    "",
+    "**Vragen of het werkt:** zo'n open vraag is prima als je wat rondkijkt. Bij een bekende fout kost het extra rondes, omdat Claude eerst moet raden waar het probleem zit.",
+    "**Opnieuw bouwen:** zonder oorzaak los je niets op. Zit de fout bijvoorbeeld in de server, dan komt hij in het nieuwe formulier gewoon terug."
+  ],
+  "kort": "Vergelijk het met een monteur die je auto moet repareren. Je kunt het rare geluid aan de telefoon nadoen. Of je brengt de auto langs. Wie de auto zelf hoort, vindt het probleem sneller. Een logbestand meegeven is de auto langsbrengen.",
+  "begrippen": [
+    { "term": "Logbestand", "uitleg": "een bestand waarin een programma bijhoudt wat het deed, met tijden en eventuele fouten." },
+    { "term": "@-verwijzing", "uitleg": "typ @ en het pad van een bestand in je bericht. Claude Code zet de inhoud van dat bestand dan in je bericht." }
+  ],
+  "uitleg": "**Wat de documentatie aanraadt:** een specifieke opdracht geeft Claude informatie die hij nog niet heeft. Noem het bestand, beschrijf het symptoom en zeg hoe 'opgelost' eruitziet. Heb je het al, geef het dan mee:\n- een bestand: typ @ en het pad;\n- een afbeelding: plak de screenshot;\n- de uitvoer van een commando: stuur die door, zoals cat error.log | claude -p 'wat gebeurt hier'.\n\n**Een goede opdracht hier:** '@logs/formulier.log: sinds gisteren mislukt soms een aanvraag. Zoek welke fout erbij hoort, schrijf een test die hem nadoet en los hem dan op.'\n\n**Let op:** een log kan namen of e-mailadressen van aanvragers bevatten. Haal die er eerst uit, of geef alleen de foutregels mee.",
+  "kernpunt": "Beschrijf niet wat je al hebt: geef het bestand mee en zeg erbij wat je ziet en wanneer het klaar is.",
+  "toepassing": "Gebruik vandaag bij je volgende vraag aan Claude Code een @-verwijzing naar het bestand waar het om gaat, in plaats van het in je eigen woorden te beschrijven.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

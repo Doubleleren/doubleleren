@@ -1,0 +1,44 @@
+{
+  "id": "20261222-ratelimit-429-googlebot-productpaginas",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Statuscode 429 voor Googlebot: wat een te strenge rate limit doet met crawlen en de index",
+  "matrix": ["1.1.5", "1.5.4"],
+  "cel": "ecom",
+  "titel": "De hoster zette een rate limit aan: Googlebot krijgt nu vaak 429",
+  "intro": "Een webshop met 18.000 producten stapte over naar een nieuwe hoster. Die zette standaard een rate limit aan. Sinds drie weken krijgt Googlebot op ongeveer 40% van zijn verzoeken statuscode 429 (Too Many Requests). Bezoekers merken er niets van. De klant vraagt wat dit doet met zijn productpagina's in Google.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doet Google met die 429-antwoorden?",
+    "opties": [
+      "Google leest 429 als een gewone 4xx-fout, dus de geraakte productpagina's gaan meteen uit de index, net als bij een 404.",
+      "Google leest 429 als een tijdelijke melding zonder gevolgen, dus crawltempo en index blijven gelijk zolang de rest 200 geeft.",
+      "Google leest 429 als een verzoek om het later te proberen, dus het crawlt die URL's juist vaker, net zolang tot er 200 komt.",
+      "Google leest 429 als een teken van overbelasting, dus het crawlt trager en laat pagina's pas vallen als de fouten aanhouden."
+    ],
+    "juist": 3,
+    "hint": "Kijk naar het woord in de naam van de code: wat zegt de server eigenlijk tegen de crawler?"
+  },
+  "kern": "Google behandelt 429 als een serverfout: het crawlt tijdelijk trager, en geïndexeerde URL's blijven eerst staan maar vallen er bij aanhoudende fouten uiteindelijk uit.",
+  "afleiders": [
+    "**Gewone 4xx-fout:** 429 begint met een 4, dus het lijkt een 404. Maar Google schrijft dat alle 4xx-codes gelijk worden behandeld, behalve 429.",
+    "**Zonder gevolgen:** het lijkt een kleine, tijdelijke melding. Maar Google laat zijn crawlers bij 429 juist vertragen, en blijft het duren, dan verdwijnen URL's uit de index.",
+    "**Vaker proberen:** 'probeer het later' klinkt als 'kom snel terug'. Maar Google doet het omgekeerde: bij 5xx en 429 gaat het crawltempo tijdelijk omlaag.",
+    ""
+  ],
+  "kort": "Hangt er bij een winkel een bordje 'te druk, kom later terug', dan kom je een tijd minder vaak langs. Blijft dat bordje wekenlang hangen, dan ga je ervan uit dat de winkel niet meer echt open is. Googlebot reageert op 429 net zo. Daarom is een rate limit die Googlebot raakt geen klein detail, maar een sluipend risico voor de index.",
+  "begrippen": [
+    { "term": "Statuscode", "uitleg": "een getal dat de server bij elk verzoek terugstuurt. 200 betekent 'gelukt', 404 'niet gevonden'." },
+    { "term": "429 (Too Many Requests)", "uitleg": "de server zegt: je stuurt te veel verzoeken, probeer het later." },
+    { "term": "Rate limit", "uitleg": "een instelling die het aantal verzoeken per bezoeker of bot per tijdseenheid beperkt." },
+    { "term": "Crawltempo", "uitleg": "hoeveel verzoeken Googlebot per tijdseenheid naar je site stuurt." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nOp de pagina over HTTP-statuscodes en netwerkfouten:\n- Google ziet 429 als signaal dat de server overbelast is; het telt als serverfout.\n- Bij 5xx en 429 vertragen de crawlers tijdelijk. Geeft de server weer 2xx, dan gaat het crawltempo geleidelijk omhoog.\n- Al geïndexeerde URL's blijven bewaard, maar vallen er uiteindelijk uit als de fouten aanhouden. Een termijn noemt Google niet.\n- Alle 4xx-codes behalve 429 worden gelijk behandeld: Google indexeert die URL's niet, en ze hebben geen invloed op het crawltempo.\n\n**Wat dat hier betekent**\n- Nieuwe producten en prijswijzigingen komen trager in Google, omdat er minder gecrawld wordt.\n- Hoe langer het duurt, hoe groter de kans dat productpagina's uit de index vallen.\n\n**Wat je doet (in de praktijk)**\n- Vraag de hoster de rate limit zo in te stellen dat geverifieerde Googlebot-verzoeken niet geblokkeerd worden.\n- Controleer daarna in de serverlogs of het aandeel 429-reacties aan Googlebot daalt.",
+  "kernpunt": "Krijgt Googlebot 429 terwijl bezoekers niets merken, behandel het dan als een serverstoring: laat de rate limit aanpassen voordat pagina's uit de index vallen.",
+  "toepassing": "Vraag vandaag bij één webshopklant de serverlogs op en kijk of Googlebot de afgelopen weken 429- of 5xx-reacties kreeg.",
+  "bron": {
+    "titel": "HTTP status codes, network and DNS errors and Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors"
+  }
+}

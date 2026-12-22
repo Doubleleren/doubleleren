@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sea-pmax-url-regel-stuurt-alleen-bij",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Controle houden over Performance Max: 'URL bevat'-regels en URL-uitsluitingen bij uitbreiding van de eind-URL",
+  "matrix": ["sea:9.1.1", "sea:1.3.5"],
+  "cel": "ecom",
+  "titel": "Regel op /fietsonderdelen, toch klikken op de blog: hoe kan dat?",
+  "intro": "Een webshop in fietsonderdelen draait Performance Max met de uitbreiding van de eind-URL aan. De klant wil die aan houden voor extra zoekopdrachten. Een collega voegde een regel 'URL bevat /fietsonderdelen' toe. Toch komen er nog steeds klikken binnen op blogartikelen onder /blog.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je zet de uitbreiding uit, want alleen met de uitbreiding uit kun je pagina's onder /blog met een URL-uitsluiting tegenhouden.",
+      "Je laat de uitbreiding aan en sluit /blog uit, want met de uitbreiding aan stuurt de regel alleen bij en beperkt hij niets.",
+      "Je voegt een regel 'URL bevat /blog' toe, want een tweede regel van die soort vertelt Google welke pagina's hij moet mijden.",
+      "Je zet de blogartikelen in een paginafeed, want pagina's uit een feed gebruikt Performance Max niet meer als landingspagina."
+    ],
+    "juist": 1
+  },
+  "kern": "Met de uitbreiding aan is 'URL bevat' een hint, geen grens. Wat je echt niet wilt, houd je tegen met een URL-uitsluiting.",
+  "afleiders": [
+    "**Uitbreiding uit:** het is andersom. Volgens Google gebruik je URL-uitsluitingen juist met de uitbreiding aan. En de klant wil hem juist aan houden.",
+    "",
+    "**Regel 'URL bevat /blog':** zo'n regel wijst Google juist op pagina's die ertoe doen. Uitsluiten doe je met een URL-uitsluiting, niet met een regel die pagina's insluit.",
+    "**Paginafeed:** met een paginafeed geef je Google juist pagina's om te gebruiken. Uitsluiten via een feed kan alleen met een label dat je bij de URL-uitsluitingen opgeeft."
+  ],
+  "kort": "Denk aan een taxichauffeur die je vraagt om 'liefst via de snelweg' te rijden. Dat is een wens: staat er file, dan kiest hij toch een andere weg. Zeg je 'niet door het centrum', dan is dat een verbod waar hij zich aan houdt. In Performance Max is de insluitregel de wens en de uitsluiting het verbod.",
+  "begrippen": [
+    { "term": "Uitbreiding van de eind-URL", "uitleg": "een instelling waarmee Google zelf een passendere pagina van je site kiest dan de landingspagina die je opgaf." },
+    { "term": "URL-uitsluiting", "uitleg": "een regel waarmee je pagina's van je site uitsluit als landingspagina van je advertenties." },
+    { "term": "Paginafeed", "uitleg": "een lijst met pagina's van je site die je aan een campagne geeft, eventueel met labels." }
+  ],
+  "uitleg": "Volgens de Google Ads-hulp over Performance Max:\n- Met de uitbreiding **aan** helpen 'URL bevat'-regels Google te begrijpen welke categorieën belangrijk zijn, maar ze beperken het matchen niet.\n- Met de uitbreiding **uit** beperken diezelfde regels het matchen tot pagina's binnen die categorieën.\n- Wil je meer zoekopdrachten, maar pagina's als vacatures of veelgestelde vragen weren, laat dan de uitbreiding aan en gebruik URL-uitsluitingen of regels voor URL-parameters.\n\nVolgens de hulppagina over URL-uitsluitingen kun je losse URL's uitsluiten, met regels hele delen van je site uitsluiten, en labels uit een paginafeed gebruiken. Google raadt aan te volgen hoe uitsluitingen je bereik en resultaten beïnvloeden.",
+  "kernpunt": "Zie een insluitregel als een hint en een uitsluiting als een grens: wat nooit mag, zet je in de uitsluitingen.",
+  "toepassing": "Bekijk vandaag bij één webshopklant met Performance Max op welke landingspagina's de klikken van de laatste 30 dagen binnenkwamen, en noteer welke je wilt uitsluiten.",
+  "bron": {
+    "titel": "Multiply conversions with Performance Max - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/11189316?hl=en"
+  }
+}

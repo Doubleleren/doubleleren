@@ -1,0 +1,43 @@
+{
+  "id": "20261222-codex-collega-deny-regel-env",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code en Codex in één repository: instellingen gelden per agent",
+  "matrix": ["coderen-met-ai:1.1.5", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "De deny-regel voor .env staat erin. Geldt hij ook voor Codex?",
+  "intro": "Het aanvragenscript van een loodgietersbedrijf zet elke ochtend nieuwe offerteaanvragen in het CRM. De API-sleutel staat in .env. In de gedeelde .claude/settings.json van de repository staat een deny-regel: Read(./.env). Een collega die met Codex werkt, gaat volgende week in dezelfde repository verder aan het script.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Is .env daarmee ook afgeschermd in de sessies van je collega?",
+    "opties": [
+      "Ja, want .claude/settings.json is gecommit, dus elke agent die de repository opent, neemt de regels erin over.",
+      "Ja, als .env ook in .gitignore staat, want dan kan geen enkele agent dat bestand in de projectmap nog openen.",
+      "Nee, want die regel leest alleen Claude Code, en Codex haalt zijn instellingen uit een eigen config.toml.",
+      "Ja, als je collega Codex in de projectmap start, want de regels gelden voor elke agent die daar draait."
+    ],
+    "juist": 2
+  },
+  "kern": "Een deny-regel is een instelling van Claude Code zelf. Codex gebruikt eigen instellingsbestanden, dus je regelt de bescherming per agent.",
+  "afleiders": [
+    "**Gecommit, dus voor iedereen:** gecommit betekent dat elke collega het bestand krijgt. Maar het zijn instellingen voor Claude Code. Codex haalt zijn instellingen volgens zijn eigen documentatie uit config.toml.",
+    "**.gitignore:** dat houdt .env uit de repository op GitHub. Maar het bestand staat nog gewoon in de map op je schijf, en daar kan een agent het lezen.",
+    "",
+    "**Elke agent in die map:** de settingspagina zegt dat het bestand geldt voor iedereen die in die map werkt. Bedoeld is: met Claude Code. Codex start je ook in die map, maar het leest zijn eigen instellingen."
+  ],
+  "kort": "Vergelijk het met huisregels die op een briefje bij één receptie hangen. Gasten die via die receptie binnenkomen, lezen ze. Wie via de achteringang binnenkomt, krijgt een ander briefje. Claude Code en Codex zijn twee ingangen naar dezelfde map. Elke ingang heeft zijn eigen briefje met regels.",
+  "begrippen": [
+    { "term": "Deny-regel", "uitleg": "een instelling die Claude Code verbiedt iets te doen, zoals een bestand lezen. Claude Code dwingt hem zelf af." },
+    { "term": "Codex", "uitleg": "de codeeragent van OpenAI. Net als Claude Code werkt hij in je projectmap." },
+    { "term": "config.toml", "uitleg": "het instellingenbestand van Codex: voor jezelf in ~/.codex/config.toml, per project in .codex/config.toml." },
+    { "term": ".env-bestand", "uitleg": "een bestand met geheime instellingen, zoals API-sleutels, dat niet in de repository hoort." }
+  ],
+  "uitleg": "**Wat hetzelfde blijft:** de code, de commits en de bestanden horen bij het project. Elke agent kan ze lezen.\n\n**Wat per agent verschilt:** de instellingen. Volgens de settingspagina van Claude Code bepalen settings hoe Claude Code zich gedraagt, bijvoorbeeld welke bestanden het niet mag lezen. Volgens de configuratiedocumentatie van Codex staan de instellingen van Codex in ~/.codex/config.toml en per project in .codex/config.toml. Die projectinstellingen laadt Codex alleen als je het project vertrouwt. Daar stel je onder meer in wanneer Codex om akkoord vraagt (approval_policy) en wat het mag aanraken (sandbox_mode).\n\n**In de praktijk:**\n- Spreek in het team af welke regels voor elke agent moeten gelden.\n- Leg ze per tool vast en test ze: vraag elke agent wat er in .env staat.\n- Houd .env ook in .gitignore: dat beschermt de repository, niet de map.",
+  "kernpunt": "Werkt het team met meer agents, regel dan elke veiligheidsregel per agent en test hem in elke tool.",
+  "toepassing": "Kijk vandaag in een gedeelde repository welke deny-regels in .claude/settings.json staan. Vraag collega's die een andere agent gebruiken hoe zij hetzelfde hebben afgeschermd.",
+  "bron": {
+    "titel": "Settings files and precedence | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/settings"
+  }
+}

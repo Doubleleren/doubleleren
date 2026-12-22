@@ -1,0 +1,44 @@
+{
+  "id": "20261222-sql-unieke-aanvragers-per-dienstpagina",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "SQL: COUNT(*), COUNT(kolom) en COUNT(DISTINCT kolom) bij het tellen van aanvragen",
+  "matrix": ["5.3.1"],
+  "cel": "leadgen",
+  "titel": "1.240 aanvragen, maar hoeveel mensen waren het echt?",
+  "intro": "Een rijschool zet alle formulieren in een BigQuery-tabel 'aanvragen', één rij per ingestuurd formulier, met de kolommen datum, landingspagina en email. Sommige mensen vulden het formulier twee keer in. De klant wil per dienstpagina weten hoeveel verschillende mensen een aanvraag deden. Je query: SELECT landingspagina, ___ AS aanvragers FROM aanvragen GROUP BY landingspagina.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je op de plek van ___, zodat iemand die twee keer invulde maar één keer telt?",
+    "opties": [
+      "COUNT(*), want die telt per dienstpagina elke persoon één keer, ook als die het formulier twee keer instuurde.",
+      "COUNT(email), want die telt per dienstpagina elk e-mailadres één keer, ook als het twee keer in de tabel staat.",
+      "COUNT(DISTINCT email), want die telt per dienstpagina elk e-mailadres één keer, ook als het dubbel voorkomt.",
+      "COUNTIF(email), want die telt per dienstpagina een e-mailadres alleen mee als het niet eerder voorkwam."
+    ],
+    "juist": 2,
+    "hint": "Elke functie telt iets anders: alle rijen, ingevulde waarden, of verschillende waarden."
+  },
+  "kern": "Met DISTINCT telt SQL elke verschillende waarde maar één keer, dus twee formulieren met hetzelfde e-mailadres worden één aanvrager.",
+  "afleiders": [
+    "**COUNT(*):** het sterretje lijkt 'alles netjes tellen'. Maar COUNT(*) telt alle rijen. Twee formulieren van één persoon zijn twee rijen, dus die persoon telt dubbel.",
+    "**COUNT(email):** een kolomnaam lijkt per persoon te tellen. Maar COUNT(kolom) telt alle rijen waarin die kolom gevuld is. Dubbele e-mailadressen tellen dus ook dubbel.",
+    "",
+    "**COUNTIF(email):** de naam klinkt als 'tel als nieuw'. Maar COUNTIF telt hoe vaak een ja/nee-voorwaarde waar is, zoals datum > '2026-11-01'. Een e-mailadres is geen ja/nee-waarde."
+  ],
+  "kort": "Denk aan een gastenboek op een feest. Telt je alle regels, dan tel je iemand die twee keer tekende dubbel. Wil je weten hoeveel mensen er waren, dan streep je dubbele namen eerst weg. DISTINCT doet dat wegstrepen voor je, en COUNT telt daarna wat overblijft.",
+  "begrippen": [
+    { "term": "SQL", "uitleg": "de taal waarmee je vragen stelt aan een tabel met gegevens, bijvoorbeeld in BigQuery." },
+    { "term": "BigQuery", "uitleg": "de database van Google Cloud, waarin je grote tabellen met SQL doorzoekt." },
+    { "term": "GROUP BY", "uitleg": "deelt de rijen op in groepjes, hier één per landingspagina, zodat je per groepje kunt tellen." },
+    { "term": "DISTINCT", "uitleg": "betekent 'verschillend': elke waarde telt maar één keer, hoe vaak hij ook voorkomt." }
+  ],
+  "uitleg": "**Drie manieren van tellen**\nVolgens de BigQuery-documentatie:\n- **COUNT(*)** telt alle rijen.\n- **COUNT(kolom)** telt de rijen waarin de kolom een waarde heeft die niet NULL (leeg) is.\n- **COUNT(DISTINCT kolom)** telt het aantal verschillende waarden. In het voorbeeld van Google geeft de lijst 1, 4, 4, 5 met COUNT(*) 4 en met COUNT(DISTINCT x) 3.\n\n**COUNTIF**\nCOUNTIF telt hoe vaak een voorwaarde waar is (een ja/nee-waarde). Handig voor 'hoeveel aanvragen kwamen na 1 november binnen', niet voor unieke mensen.\n\n**In de praktijk**\n- Rapporteer allebei: COUNT(*) voor het aantal formulieren, COUNT(DISTINCT email) voor het aantal mensen. Het verschil laat zien hoe vaak mensen dubbel invullen.\n- Eigen advies: let op de schrijfwijze. 'Jan@mail.nl' en 'jan@mail.nl' zijn voor SQL twee verschillende waarden. Maak ze eerst gelijk, bijvoorbeeld met LOWER(email).",
+  "kernpunt": "Vraagt een klant naar 'hoeveel mensen', tel dan unieke waarden met COUNT(DISTINCT); vraagt hij naar 'hoeveel formulieren', tel dan rijen met COUNT(*).",
+  "toepassing": "Zet vandaag in één leadrapport van een klant COUNT(*) en COUNT(DISTINCT email) naast elkaar voor vorige maand, en noteer hoeveel procent van de formulieren dubbel was.",
+  "bron": {
+    "titel": "Aggregate functions | BigQuery | Google Cloud Documentation",
+    "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions"
+  }
+}

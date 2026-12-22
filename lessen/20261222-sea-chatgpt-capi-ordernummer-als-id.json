@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sea-chatgpt-capi-ordernummer-als-id",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: de Conversions API dedupliceren met de pixel via hetzelfde event-id",
+  "matrix": ["sea:3.4.2"],
+  "cel": "ecom",
+  "titel": "Sinds de serverkoppeling telt ChatGPT Ads twee keer zoveel aankopen",
+  "intro": "Een webshop in koffiebonen meet aankopen voor ChatGPT Ads met de OpenAI-pixel én met de Conversions API. De pixel stuurt order_created met het ordernummer als event_id. De server stuurt dezelfde aankoop ook als order_created, met een id die de server per call aanmaakt. Sinds die serverkoppeling ziet de klant twee keer zoveel aankopen als de webshop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe los je het dubbel tellen op?",
+    "opties": [
+      "Je gebruikt in de servercall het ordernummer als id, want OpenAI ontdubbelt op pixel-ID, eventnaam en dezelfde id-waarde.",
+      "Je geeft het serverevent de naam order_created_server, want dan houdt OpenAI de twee bronnen uit elkaar en ontdubbelt hij ze.",
+      "Je laat het id in de servercall leeg, want dan koppelt OpenAI het serverevent zelf aan het pixelevent van dezelfde aankoop.",
+      "Je stuurt het serverevent pas een dag later, want OpenAI telt alleen het laatste event dat binnenkomt voor dezelfde aankoop."
+    ],
+    "juist": 0
+  },
+  "kern": "Pixel en server moeten dezelfde aankoop met dezelfde sleutel sturen: pixel-ID, eventnaam en id. Het ordernummer is daar een vaste, unieke waarde voor.",
+  "afleiders": [
+    "",
+    "**Eigen naam voor de server:** de eventnaam hoort juist bij de sleutel. Met een andere naam ziet OpenAI twee verschillende events en telt hij ze allebei.",
+    "**Id leeg laten:** in de Conversions API is id verplicht: een tekst die niet leeg mag zijn. OpenAI zoekt de koppeling niet zelf.",
+    "**Een dag later sturen:** OpenAI houdt juist het eerste event met dezelfde sleutel en negeert latere. En met verschillende id's helpt wachten niet: dan blijven het twee events."
+  ],
+  "kort": "Denk aan een pakket dat via twee bezorgers bij hetzelfde magazijn aankomt. Staat op beide hetzelfde zendingsnummer, dan ziet het magazijn één pakket en legt het de tweede opzij. Heeft elke bezorger een eigen nummer geplakt, dan boekt het magazijn er twee in. OpenAI werkt net zo: alleen bij gelijke nummers ziet hij één aankoop.",
+  "begrippen": [
+    { "term": "Conversions API", "uitleg": "een koppeling waarmee de server van de webshop conversies rechtstreeks naar OpenAI stuurt, naast de pixel in de browser." },
+    { "term": "Ontdubbelen", "uitleg": "dezelfde conversie die via twee wegen binnenkomt maar één keer tellen." },
+    { "term": "Event-id", "uitleg": "een eigen code per conversie, bijvoorbeeld het ordernummer. In de pixel heet het veld event_id, in de API id." }
+  ],
+  "uitleg": "Volgens de documentatie van de Conversions API:\n- OpenAI ontdubbelt op **pixel-ID, event_name en id**. Het eerste event met die sleutel telt; latere duplicaten worden genegeerd.\n- Het veld heet **event_id** in de pixel en **id** in de API. Gebruik dezelfde waarde.\n- Bij eigen events moet ook **custom_event_name** aan beide kanten gelijk zijn.\n- Gebruik **hetzelfde id** bij een nieuwe poging, of als je dezelfde conversie via een andere koppeling stuurt.\n- De tijdstempel van een serverevent mag hooguit **7 dagen** oud zijn.\n- Faalt één event in een batch, dan faalt de hele batch.\n\nIn de praktijk: een ordernummer is een goede id, omdat de pixel en de server het allebei kennen.",
+  "kernpunt": "Stuur pixel en server altijd met hetzelfde id per conversie; een nieuw id per call betekent dubbel tellen.",
+  "toepassing": "Vergelijk vandaag bij één klant met pixel en Conversions API de aankopen van gisteren in Ads Manager met het aantal orders in de webshop.",
+  "bron": {
+    "titel": "Conversions API - OpenAI Ads",
+    "url": "https://developers.openai.com/ads/conversions-api"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261222-fewer-permission-prompts-manual",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Minder toestemmingsvragen in Manual, zonder je overzicht kwijt te raken",
+  "matrix": ["coderen-met-ai:3.2.4", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "In Manual vraagt Claude ook bij elk cijfer uit GA4 om akkoord",
+  "intro": "Voor een installatiebedrijf werk je in de stand Manual, omdat je elke wijziging aan de offertepagina wilt zien voordat hij gebeurt. Maar Claude vraagt ook steeds om akkoord als hij via de GA4-koppeling cijfers ophaalt of met een commando de logbestanden doorzoekt. Na een uur klik je bijna blind op 'ja'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Overstappen op auto mode, zodat een classifier de routinevragen afhandelt en jij de wijzigingen nog ziet.",
+      "Overstappen op bypassPermissions, zodat alleen je eigen deny-regels nog gelden en je minder hoeft te klikken.",
+      "In de opdracht zetten dat Claude voor lezen niet hoeft te vragen, zodat hij alleen bij wijzigingen stoort.",
+      "/fewer-permission-prompts draaien, zodat vaste leesacties vooraf zijn toegestaan en jij wijzigingen nog ziet."
+    ],
+    "juist": 3
+  },
+  "kern": "Dit commando zoekt in je recente sessies naar leesacties die steeds terugkomen en zet die op een allowlijst. Wijzigingen blijven om akkoord vragen.",
+  "afleiders": [
+    "**Auto mode:** dan stoppen de routinevragen, dat klopt. Maar dan vraagt Claude ook bij wijzigingen niet meer om akkoord. Je wilde elke wijziging juist vooraf zien.",
+    "**bypassPermissions:** dan keurt Claude Code alles goed wat niet onder je deny- of ask-regels valt. Volgens de documentatie hoort die stand alleen in een wegwerpcontainer.",
+    "**Een zin in de opdracht:** wat zonder vragen mag, regelt Claude Code zelf, niet het model. Een zin in je prompt verandert de vragen niet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een nieuwe collega die voor elke kop koffie toestemming vraagt. Je wilt hem niet overal vrij laten, maar koffie halen mag gewoon. Dus zeg je één keer: koffie en de printer zijn prima, voor de rest overleg je. Dit commando maakt zo'n lijstje van wat je toch altijd goedkeurt.",
+  "begrippen": [
+    { "term": "Manual", "uitleg": "de stand waarin je elke wijziging en elk commando dat meer doet dan lezen zelf goedkeurt." },
+    { "term": "Allowlijst", "uitleg": "een lijst acties die Claude Code vooraf goedkeurt, zodat het er niet meer om vraagt." },
+    { "term": "Leesactie", "uitleg": "een actie die iets bekijkt maar niets verandert, zoals cijfers ophalen of een bestand doorzoeken." },
+    { "term": "MCP-koppeling", "uitleg": "een verbinding tussen Claude Code en een andere dienst, zoals GA4." }
+  ],
+  "uitleg": "**Het risico van veel vragen:** volgens de best practices ga je in Manual na de tiende vraag goedkeuren zonder te lezen. Dan beschermt de vraag je niet meer.\n\n**Wat het commando doet:** /fewer-permission-prompts zoekt in je recente gesprekken naar veelvoorkomende alleen-lezen-aanroepen, via de terminal en via MCP. Die zet het op een allowlijst in .claude/settings.json.\n\n**Let op:** .claude/settings.json is het gedeelde projectbestand. Commit je het, dan gelden die allow-regels ook voor collega's, zodra zij de map vertrouwen. Kijk dus wat erbij kwam.\n\n**De andere standen:**\n- Auto mode: Claude werkt door zonder vragen voor routinewerk. Een classifier controleert de acties.\n- bypassPermissions: alleen zinvol in een wegwerpcontainer.",
+  "kernpunt": "Te veel vragen? Laat de vaste leesacties vooraf toe en houd het akkoord voor wijzigingen.",
+  "toepassing": "Draai vandaag /fewer-permission-prompts in een project waar je in Manual werkt. Lees in .claude/settings.json welke regels erbij kwamen en schrap wat je niet wilt.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

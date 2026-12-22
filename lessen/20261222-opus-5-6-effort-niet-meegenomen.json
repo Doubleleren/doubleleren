@@ -1,0 +1,43 @@
+{
+  "id": "20261222-opus-5-6-effort-niet-meegenomen",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code 2.1.354: Opus 5.6 en Sonnet 5.6 standaard, opgeslagen effort gaat niet mee",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:1.1.3"],
+  "cel": "alle",
+  "titel": "Sinds de update antwoordt Claude sneller, maar minder grondig",
+  "intro": "Je werkt met Claude Code aan een rapportagescript. Voor Opus 5.5 had je /effort high en /autocompact 1M opgeslagen. Sinds de update naar versie 2.1.354 van 21 december draait je sessie op Opus 5.6. Claude antwoordt sneller maar minder grondig, en je gesprek wordt weer veel eerder samengevat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er gebeurd, en wat doe je?",
+    "opties": [
+      "Opus 5.6 kent geen hoge effort en geen venster van 1M, dus je zet de sessie met /model claude-opus-5-5 terug.",
+      "Wat je voor Opus 5.5 opsloeg, gaat niet mee naar 5.6, dus je zet het opnieuw met /effort en /autocompact.",
+      "De update heeft al je instellingen gewist, dus je zet ook je permissies en je CLAUDE.md opnieuw neer.",
+      "Het samenvatten hangt nu van effort af, dus met alleen /effort high komt ook je venster van 1M terug."
+    ],
+    "juist": 1
+  },
+  "kern": "Claude Code bewaart je effort per model. Op Opus 5.6 begint effort op medium, en ook je samenvatgrens voor 5.5 gaat niet mee.",
+  "afleiders": [
+    "**Terug naar Opus 5.5:** dat lijkt de snelste weg terug. Maar Opus 5.6 heeft ook een venster van 1M tokens en kent de niveaus high, xhigh en max. Alleen je eigen instellingen ontbreken voor dit model.",
+    "",
+    "**Alles opnieuw instellen:** de changelog noemt alleen je opgeslagen effort en samenvatgrens voor 5.5. Je permissies en CLAUDE.md staan in bestanden die niet veranderen door een ander model.",
+    "**Alleen /effort high:** effort en samenvatten zijn twee aparte instellingen. Effort stuurt hoe grondig Claude nadenkt, /autocompact wanneer het gesprek wordt samengevat. Je zet ze allebei opnieuw."
+  ],
+  "kort": "Vergelijk het met een nieuwe auto van de zaak. In de oude stonden je stoel en spiegels precies goed. In de nieuwe staat alles weer op de fabrieksstand, ook al is het hetzelfde merk. Claude Code onthoudt jouw instellingen per model. Een nieuw model is zo'n nieuwe auto: je stelt hem één keer opnieuw af.",
+  "begrippen": [
+    { "term": "Effort", "uitleg": "hoeveel Claude per stap nadenkt. Hoger is grondiger, maar trager en duurder." },
+    { "term": "/autocompact", "uitleg": "stelt in bij welke gespreksgrootte Claude Code het gesprek automatisch samenvat." },
+    { "term": "Opus 5.6", "uitleg": "het nieuwste Opus-model van Claude. Sinds 21 december de standaard in Claude Code op de meeste abonnementen." },
+    { "term": "Token", "uitleg": "een stukje tekst, vaak korter dan een woord. Zo meet Claude hoe vol het gesprek is." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.354 (21 december 2026) zijn Opus 5.6 en Sonnet 5.6 nu de standaardmodellen op de meeste abonnementen, met een venster van 1M tokens. Opus 5.5 en Sonnet 5.5 die je in je account had gekozen, schuiven door naar 5.6. Effort begint op 5.6 op medium. Een niveau of samenvatgrens die je voor 5.5 opsloeg, gaat niet mee.\n\n**Waarom:** volgens de pagina over modelinstellingen bewaart Claude Code effort per model, zodat elk model zijn eigen niveau houdt.\n\n**Wat je doet:**\n- Typ /effort high. Een niveau dat je na /effort typt, wordt je standaard voor dit model.\n- Zet de samenvatgrens opnieuw met /autocompact.\n- Wil je toch terug naar 5.5, gebruik dan /model claude-opus-5-5.\n\n**Let op:** op Enterprise blijft de standaard voorlopig Opus 5.5. Daar zet een beheerder 5.6 aan.",
+  "kernpunt": "Na een modelwissel: kijk met /effort en /autocompact of je eigen instellingen nog gelden.",
+  "toepassing": "Open vandaag een Claude Code-sessie en typ /effort. Staat het op medium terwijl je meer gewend was, kies dan opnieuw je niveau.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}

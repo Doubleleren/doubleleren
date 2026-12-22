@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-21T05:18:40",
+    "bijgewerkt":  "2026-12-22T05:32:31",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -3711,7 +3711,7 @@
                                       "7.2.2",
                                       "7.2.1"
                                   ],
-                       "kernpunt":  "Wordt het effect van een A/B-test elke dag kleiner, denk dan aan een nieuwigheidseffect. Laat de test langer lopen en vergelijk nieuwe met terugkerende bezoekers voordat je uitrolt.",
+                       "kernpunt":  "Zakt een testeffect dag na dag, beslis dan pas als de lijn vlak is.",
                        "bron":  {
                                     "titel":  "External Validity of Online Experiments: Can We Predict the Future? - Microsoft Research",
                                     "url":  "https://www.microsoft.com/en-us/research/articles/external-validity-of-online-experiments-can-we-predict-the-future/"
@@ -3719,7 +3719,8 @@
                        "video":  null,
                        "soort":  "open",
                        "herkomst":  "generator",
-                       "cel":  "ecom"
+                       "cel":  "ecom",
+                       "herzien":  "2026-12-22"
                    },
                    {
                        "id":  "20261104-perplexity-bots-robots-txt",
@@ -14457,6 +14458,421 @@
                        "bron":  {
                                     "titel":  "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-bare-nachtscript-claude-md-overgeslagen",
+                       "titel":  "Sinds --bare in het nachtscript staat, klopt de merknaam niet meer",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude zonder venster in een script: wat --bare overslaat",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.2",
+                                      "coderen-met-ai:4.1.2"
+                                  ],
+                       "kernpunt":  "Zet je --bare in een script, geef dan zelf mee wat de run moet weten. CLAUDE.md leest hij niet.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-codex-collega-deny-regel-env",
+                       "titel":  "De deny-regel voor .env staat erin. Geldt hij ook voor Codex?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code en Codex in één repository: instellingen gelden per agent",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.5",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Werkt het team met meer agents, regel dan elke veiligheidsregel per agent en test hem in elke tool.",
+                       "bron":  {
+                                    "titel":  "Settings files and precedence | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/settings"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-fewer-permission-prompts-manual",
+                       "titel":  "In Manual vraagt Claude ook bij elk cijfer uit GA4 om akkoord",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Minder toestemmingsvragen in Manual, zonder je overzicht kwijt te raken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.4",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Te veel vragen? Laat de vaste leesacties vooraf toe en houd het akkoord voor wijzigingen.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-googsrc-ai-uk-segment-leads",
+                       "titel":  "Een GA4-segment op googsrc=ai-uk: wat laat het zien?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "AI-verkeer meten met de parameter googsrc=ai-uk: wat het wel en niet laat zien",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "3.1.3"
+                                  ],
+                       "kernpunt":  "Gebruik googsrc=ai-uk als steekproef voor Britse AI-klikken en haal het totaal uit Search Console.",
+                       "bron":  {
+                                    "titel":  "Identify Google Search traffic | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-logbestand-meegeven-niet-beschrijven",
+                       "titel":  "Het contactformulier faalt soms, en het log telt 3.000 regels",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een precieze opdracht: geef mee wat je al hebt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.1.2",
+                                      "coderen-met-ai:3.1.2"
+                                  ],
+                       "kernpunt":  "Beschrijf niet wat je al hebt: geef het bestand mee en zeg erbij wat je ziet en wanneer het klaar is.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-markdown-voor-ai-crawlers-google-search",
+                       "titel":  "Markdown-versies voor AI-crawlers: nodig voor AI Overviews?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Markdown-versies en llms.txt voor AI-crawlers: wat Google Search ermee doet (Google Cloud-blog teruggetrokken, december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "12.1.4"
+                                  ],
+                       "kernpunt":  "Wil een klant iets speciaals bouwen \u0027voor de AI van Google\u0027, controleer dan eerst of de gewone pagina\u0027s indexeerbaar zijn en een snippet mogen tonen.",
+                       "bron":  {
+                                    "titel":  "Google\u0027s Guide to Optimizing for Generative AI Features on Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261222-memory-md-boven-laadgrens",
+                       "titel":  "260 regels feedafspraken in MEMORY.md, en een waarschuwing bij de start",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Auto memory: MEMORY.md is een index met een laadgrens",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.1.2",
+                                      "coderen-met-ai:1.1.3"
+                                  ],
+                       "kernpunt":  "Houd MEMORY.md een inhoudsopgave: één regel per afspraak, de details in losse bestanden.",
+                       "bron":  {
+                                    "titel":  "How Claude remembers your project | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/memory"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-ontslagblogs-linken-niet-naar-dienstpagina",
+                       "titel":  "Veertien drukbezochte blogs, en geen enkele linkt naar de dienstpagina",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Interne linkstructuur: blogs met bezoekers laten doorverwijzen naar de dienstpagina, in de context",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.2.6",
+                                      "2.1.15"
+                                  ],
+                       "kernpunt":  "Krijgt een dienstpagina weinig interne links, zoek dan eerst de pagina\u0027s met bezoekers en link vanuit de alinea waar de lezer verder wil.",
+                       "bron":  {
+                                    "titel":  "Link best practices for Google | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261222-opus-5-6-effort-niet-meegenomen",
+                       "titel":  "Sinds de update antwoordt Claude sneller, maar minder grondig",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code 2.1.354: Opus 5.6 en Sonnet 5.6 standaard, opgeslagen effort gaat niet mee",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:1.1.3"
+                                  ],
+                       "kernpunt":  "Na een modelwissel: kijk met /effort en /autocompact of je eigen instellingen nog gelden.",
+                       "bron":  {
+                                    "titel":  "Changelog | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/changelog"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261222-orderexport-koppeling-eerste-bestand",
+                       "titel":  "Vanochtend gaf je akkoord. Nu wil je de orderexport erachteraan",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Bestanden naar een koppeling sturen: één akkoord per koppeling",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.2"
+                                  ],
+                       "kernpunt":  "Eén akkoord voor een koppeling is geen akkoord voor elk bestand. Haal persoonsgegevens eruit voordat je iets stuurt.",
+                       "bron":  {
+                                    "titel":  "Changelog | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/changelog"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-ratelimit-429-googlebot-productpaginas",
+                       "titel":  "De hoster zette een rate limit aan: Googlebot krijgt nu vaak 429",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Statuscode 429 voor Googlebot: wat een te strenge rate limit doet met crawlen en de index",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.1.5",
+                                      "1.5.4"
+                                  ],
+                       "kernpunt":  "Krijgt Googlebot 429 terwijl bezoekers niets merken, behandel het dan als een serverstoring: laat de rate limit aanpassen voordat pagina\u0027s uit de index vallen.",
+                       "bron":  {
+                                    "titel":  "HTTP status codes, network and DNS errors and Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/http-network-errors"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-sea-chatgpt-beleid-gevoelig-ook-algemeen",
+                       "titel":  "Nieuw ChatGPT-advertentiebeleid: naast welk gesprek mag je advertentie nog?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads-beleid v1.8 (21 december 2026): geen advertenties bij gevoelige onderwerpen over gezondheid, recht en geld, ook als die algemeen besproken worden",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.5.5",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Reken bij ChatGPT Ads niet op vertoningen naast gesprekken over geldnood, juridische problemen of zware gezondheidszorgen, ook niet als die algemeen gesteld zijn.",
+                       "bron":  {
+                                    "titel":  "Ad policies | OpenAI",
+                                    "url":  "https://openai.com/policies/ad-policies/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261222-sea-chatgpt-capi-ordernummer-als-id",
+                       "titel":  "Sinds de serverkoppeling telt ChatGPT Ads twee keer zoveel aankopen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: de Conversions API dedupliceren met de pixel via hetzelfde event-id",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.4.2"
+                                  ],
+                       "kernpunt":  "Stuur pixel en server altijd met hetzelfde id per conversie; een nieuw id per call betekent dubbel tellen.",
+                       "bron":  {
+                                    "titel":  "Conversions API - OpenAI Ads",
+                                    "url":  "https://developers.openai.com/ads/conversions-api"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-sea-consentoverzicht-meta-openai-pixel",
+                       "titel":  "Meta- en OpenAI-pixel op \u0027Not Configured\u0027: wat stel je in?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Consent controleren voor platformtags van buiten Google (Meta en OpenAI) in het consentoverzicht van GTM",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.2.5"
+                                  ],
+                       "kernpunt":  "Kijk bij elke nieuwe advertentiepixel in het consentoverzicht; heeft hij geen ingebouwde controle, maak ad_storage dan verplicht.",
+                       "bron":  {
+                                    "titel":  "Tag Manager consent mode support - Tag Manager Help",
+                                    "url":  "https://support.google.com/tagmanager/answer/10718549"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-sea-leerperiode-roas-na-negen-dagen",
+                       "titel":  "Status Leren is weg, de ROAS is lager: terug naar de oude strategie?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Verwachtingen managen na een overstap naar Smart Bidding: leerperiode en beoordelingstermijn",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:8.1.3",
+                                      "sea:1.6.4"
+                                  ],
+                       "kernpunt":  "Spreek vóór een overstap af wanneer je oordeelt: na één à twee conversiecycli, en dan over minstens twee cycli of twee weken.",
+                       "bron":  {
+                                    "titel":  "About Smart Bidding learning - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13020501?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-sea-microsoft-google-telmethode-vergelijken",
+                       "titel":  "\u0027Microsoft converteert half zo goed, stop ermee\u0027: klopt dat wel?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Microsoft Ads en Google Ads eerlijk vergelijken: telmethode en conversievenster gelijktrekken",
+                       "type":  "basis",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:2.5.2"
+                                  ],
+                       "kernpunt":  "Vergelijk platformen pas als telmethode en venster gelijk staan, en leg de cijfers altijd naast het CRM.",
+                       "bron":  {
+                                    "titel":  "About conversion counting options - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/3438531"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-sea-pmax-url-regel-stuurt-alleen-bij",
+                       "titel":  "Regel op /fietsonderdelen, toch klikken op de blog: hoe kan dat?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Controle houden over Performance Max: \u0027URL bevat\u0027-regels en URL-uitsluitingen bij uitbreiding van de eind-URL",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:9.1.1",
+                                      "sea:1.3.5"
+                                  ],
+                       "kernpunt":  "Zie een insluitregel als een hint en een uitsluiting als een grens: wat nooit mag, zet je in de uitsluitingen.",
+                       "bron":  {
+                                    "titel":  "Multiply conversions with Performance Max - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/11189316?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-sql-unieke-aanvragers-per-dienstpagina",
+                       "titel":  "1.240 aanvragen, maar hoeveel mensen waren het echt?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "SQL: COUNT(*), COUNT(kolom) en COUNT(DISTINCT kolom) bij het tellen van aanvragen",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.3.1"
+                                  ],
+                       "kernpunt":  "Vraagt een klant naar \u0027hoeveel mensen\u0027, tel dan unieke waarden met COUNT(DISTINCT); vraagt hij naar \u0027hoeveel formulieren\u0027, tel dan rijen met COUNT(*).",
+                       "bron":  {
+                                    "titel":  "Aggregate functions | BigQuery | Google Cloud Documentation",
+                                    "url":  "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261222-stop-hook-feedcheck-afdwingen",
+                       "titel":  "Twee keer \u0027klaar\u0027, terwijl de feedcheck nog fouten gaf",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een controle afdwingen voordat Claude klaar mag zijn",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.3.3",
+                                      "coderen-met-ai:4.5.1"
+                                  ],
+                       "kernpunt":  "Moet een check altijd slagen voordat Claude stopt, zet hem dan in een Stop-hook en niet in een verzoek.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261222-webfetch-deny-curl-sandbox",
+                       "titel":  "Het CRM-adres staat op deny, en toch roept curl het aan",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een domein blokkeren: WebFetch-regel en sandbox",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Een regel voor een webtool geldt niet voor de terminal. Moet een adres echt dicht, zet dan ook de sandbox aan.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",
