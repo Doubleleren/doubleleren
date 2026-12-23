@@ -1,5 +1,5 @@
 ﻿# Wie mag wie zien, volgens organisatie.json. Dezelfde regels staan in docs/app.js.
-#   lid zelf · projectleider van het project · celleider van de cel · head van het vak van het lid · generator
+#   lid zelf · projectleider van het project · celleider van de cel · head van het vak (en van elk ook-vak) van het lid · generator
 # Vak: leden.<id>.vak (zonder = het standaardvak, instellingen.vakgebied); head van het standaardvak = head,
 # heads van andere vakken staan in heads.<vak>.
 # Beheerders zien NIET automatisch iedereen in het dashboard; zij beheren alleen sleutels.
@@ -18,6 +18,8 @@ function Get-DlProjectVanLid($Org, [string]$Id) {
     $null
 }
 function Get-DlVakVanLid($Org, [string]$Id) { $v = $Org.leden.$Id.vak; if ($v) { [string]$v } else { [string]$Org.vakgebied } }
+# Ook-vakken: leden.<id>.ookVakken, vakken waarin iemand daarnaast meedraait (de head daarvan kijkt ook mee)
+function Get-DlOokVakken($Org, [string]$Id) { @($Org.leden.$Id.ookVakken | Where-Object { $_ -is [string] -and $_ }) }
 function Get-DlHeadVanVak($Org, [string]$Vak) {
     if ($Org.heads -and $Org.heads.$Vak) { return [string]$Org.heads.$Vak }
     if ($Vak -eq $Org.vakgebied) { return $Org.head }
@@ -74,6 +76,7 @@ function Get-DlKijkers($Org, [string]$Id) {
     $p = Get-DlProjectVanLid $Org $Id; if ($p) { & $voeg $p.leider }
     $c = Get-DlCelVanLid $Org $Id; if ($c) { & $voeg $c.leider }
     & $voeg (Get-DlHeadVanVak $Org (Get-DlVakVanLid $Org $Id))
+    foreach ($ov in (Get-DlOokVakken $Org $Id)) { & $voeg (Get-DlHeadVanVak $Org $ov) }
     & $voeg 'generator'
     $k.ToArray()   # bewust zonder komma: losse strings, aanroepers gebruiken @(...)
 }

@@ -508,6 +508,12 @@ $uitM = BeheerCloud -Goedkeuren $ids.Mike -Controlewoorden $res.Mike.controlewoo
 Controleer ($script:codeCloud -ne 0 -and -not (Test-Path "$D\beheer\toegang\$($ids.Mike).json")) 'Ook rechtstreeks keurt de cloud geen head goed'
 Beheer -Goedkeuren $ids.Mike | Out-Null
 Controleer (Test-Path "$D\beheer\toegang\$($ids.Mike).json") 'De beheerder keurt de head zelf goed op de laptop, zonder controlewoorden'
+# Ook-vak: Golf (SEO) draait ook mee in CRO, dan kijkt head CRO (Mike) mee; 'geen' haalt dat weer weg
+Controleer (-not (KanOpenen 'Mike' 'Golf')) 'Head CRO ziet een SEO-lid zonder ook-vak niet'
+Beheer -Verplaats $ids.Golf -OokVak cro | Out-Null
+Controleer ((KanOpenen 'Mike' 'Golf') -and (KanOpenen 'Golf' 'Golf') -and (KanOpenen 'Delta' 'Golf')) 'Met ook-vak CRO ziet head CRO Golf, naast Golf zelf en de projectleider'
+Beheer -Verplaats $ids.Golf -OokVak geen | Out-Null
+Controleer (-not (KanOpenen 'Mike' 'Golf') -and (KanOpenen 'Golf' 'Golf')) 'Ook-vak weg: head CRO ziet Golf niet meer'
 # Herstel (code kwijt) blijft handwerk
 $hL = Installeer $ids.Lima 'Lima-2' @('-Herstel')
 BeheerCloud -AutoGoedkeuren | Out-Null

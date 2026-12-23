@@ -271,7 +271,8 @@ const eigenVak = (id) => { const v = S.org?.leden?.[id]?.vak; return typeof v ==
 const headVanVak = (v) => S.org?.heads?.[v] || (v === S.inst.vakgebied ? S.org?.head : null) || null;
 const headVakken = (id) => S.vakken.map((x) => x.id).filter((v) => headVanVak(v) === id);
 const schoonVakken = (p) => Object.fromEntries(Object.entries(p && typeof p === 'object' ? p : {}).filter(([k, v]) => S.vakken.some((x) => x.id === k) && [1, 2, 3].includes(v)));
-function gekozenVakken(lid) { const k = schoonVakken(lid?.vakken); if (Object.keys(k).length) return k; const e = eigenVak(lid?.id); return S.vakken.some((x) => x.id === e) ? { [e]: 1 } : {}; }
+// Niets gekozen: het eigen vak plus de ook-vakken uit het organogram, alle met prioriteit 1
+function gekozenVakken(lid) { const k = schoonVakken(lid?.vakken); if (Object.keys(k).length) return k; return Object.fromEntries([eigenVak(lid?.id), ...R.ookVakken(S.org, lid?.id)].filter((v) => S.vakken.some((x) => x.id === v)).map((v) => [v, 1])); }
 const vakkenVan = (lid) => Object.entries(gekozenVakken(lid)).sort((a, b) => a[1] - b[1]).map(([v]) => v);
 const itemsVan = (lid, vak) => { const vk = vak ? [vak] : vakkenVan(lid); return [...S.sjabloon.values()].filter((it) => vk.includes(it.vak)); };
 const hgNaam = (it) => (meerVakken() ? `${vakNaam(it.vak)} · ${it.hoofdgebied}` : it.hoofdgebied);
