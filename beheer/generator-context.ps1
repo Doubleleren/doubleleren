@@ -62,7 +62,7 @@ foreach ($id in @($org.leden.PSObject.Properties.Name)) {
     $eigenVak = Get-DlVakVanLid $org $id
     $vakken = [ordered]@{}
     if ($matrix -and $matrix.obj.vakken) { foreach ($p in $matrix.obj.vakken.PSObject.Properties) { if ($vakIds -contains $p.Name -and @(1, 2, 3) -contains [int]$p.Value) { $vakken[$p.Name] = [int]$p.Value } } }
-    if (-not $vakken.Count -and $vakIds -contains $eigenVak) { $vakken[$eigenVak] = 1 }   # eigen vak zonder skilllijst: (nog) geen lessen
+    if (-not $vakken.Count) { foreach ($ov in @($eigenVak) + @(Get-DlOokVakken $org $id)) { if ($vakIds -contains $ov) { $vakken[$ov] = 1 } } }   # eigen vak + ook-vakken; zonder skilllijst: (nog) geen lessen
     if ($script:lidOngeldig) { $script:lidOvergeslagen++; continue }
     $leden[$id] = [ordered]@{
         project = $org.leden.$id.project; cel = $(Get-DlCelVanLid $org $id).id; vak = $eigenVak; vakken = $vakken

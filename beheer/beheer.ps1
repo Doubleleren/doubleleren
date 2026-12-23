@@ -7,6 +7,7 @@
 #   beheer.ps1 -Goedkeuren lid-xxxxxx [-Controlewoorden "a b c d e f"]   woorden verplicht bij herstel (code kwijt)
 #   beheer.ps1 -AutoGoedkeuren                                   nieuwe aanmeldingen van gewone leden (heads, leiders en herstel niet)
 #   beheer.ps1 -Verplaats lid-xxxxxx -Project ecom-nationaal     (of -Cel leadgen, en/of -Vak cro) en toegang meteen bijwerken
+#   beheer.ps1 -Verplaats lid-xxxxxx -OokVak cro                 ook meedraaien in cro (komma's voor meer; 'geen' = weghalen); die head kijkt mee
 #   beheer.ps1 -Head lid-xxxxxx -Vak cro                         head van een vak maken (ziet de voortgang van dat vak)
 #   beheer.ps1 -Wijzig lid-xxxxxx -Leren verplicht|optioneel
 #   beheer.ps1 -Verwijder lid-xxxxxx                             iemand die nooit meedeed eruit halen (bijv. vertrokken)
@@ -23,7 +24,7 @@
 # Exitcode: 0 = klaar, 2 = er wacht iets op de beheerder (herstel, head/leider, sleutelwissel, vreemde aanvraag), 1 = fout.
 param(
     [switch]$Init, [switch]$Uitnodigen, [switch]$Aanvragen, [switch]$AutoGoedkeuren, [string]$Goedkeuren, [switch]$Bijwerken, [switch]$Controleer,
-    [string]$Wijzig, [string]$Verplaats, [string]$Head, [string]$Vak, [switch]$Migreer, [string]$VanMap, [switch]$NieuweGeneratorsleutel,
+    [string]$Wijzig, [string]$Verplaats, [string]$Head, [string]$Vak, [string]$OokVak, [switch]$Migreer, [string]$VanMap, [switch]$NieuweGeneratorsleutel,
     [string]$Naam, [ValidateSet('lid', 'projectleider', 'celleider', 'head')][string]$Rol = 'lid', [string]$Project, [string]$Cel,
     [string]$Controlewoorden, [switch]$Optioneel, [switch]$Beheerder,
     [ValidateSet('', 'verplicht', 'optioneel')][string]$Leren = '',
@@ -280,6 +281,18 @@ function Set-LidVak($l, [string]$welkVak) {
     if (-not $welkVak) { return }
     if ($welkVak -eq $org.vakgebied) { $l.PSObject.Properties.Remove('vak') } else { $l | Add-Member -NotePropertyName vak -NotePropertyValue $welkVak -Force }
 }
+# Ook-vakken: echte vakken (geen groep), niet het eigen vak; 'geen' haalt ze weg
+function Set-LidOokVakken($l, [string]$lijst) {
+    if ($lijst -eq 'geen') { $l.PSObject.Properties.Remove('ookVakken'); return }
+    $eigen = if ($l.vak) { [string]$l.vak } else { [string]$org.vakgebied }
+    $ook = @($lijst -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ -and $_ -ne $eigen } | Select-Object -Unique)
+    foreach ($ov in $ook) {
+        $def = @($inst.vakken | Where-Object id -eq $ov)[0]
+        if (-not $def) { throw "Onbekend vak '$ov' ($(@($inst.vakken.id) -join ', '))" }
+        if ($def.soort -eq 'groep') { throw "'$ov' is een groep, geen vak om in mee te draaien" }
+    }
+    if ($ook.Count) { $l | Add-Member -NotePropertyName ookVakken -NotePropertyValue $ook -Force } else { $l.PSObject.Properties.Remove('ookVakken') }
+}
 
 function Save-Org {
     $script:orgVersie = [Math]::Max($script:orgVersie, $script:hoogste) + 1
@@ -506,10 +519,12 @@ elseif ($Verplaats) {
     } elseif ($Cel) {
         if (-not @($org.cellen | Where-Object id -eq $Cel).Count) { throw "Onbekende cel '$Cel'" }
         $l | Add-Member -NotePropertyName cel -NotePropertyValue $Cel -Force; $l.PSObject.Properties.Remove('project')
-    } elseif (-not $Vak) { throw 'Geef -Project, -Cel en/of -Vak' }
+    } elseif (-not $Vak -and -not $OokVak) { throw 'Geef -Project, -Cel, -Vak en/of -OokVak' }
     Set-LidVak $l $Vak
+    if ($OokVak) { Set-LidOokVakken $l $OokVak }
     Save-Org
-    Write-Host "$(Naam $Verplaats) verplaatst$(if ($Vak) { " (vak $Vak)" })."
+    $ookTekst = @(Get-DlOokVakken $org $Verplaats) -join ', '; if (-not $ookTekst) { $ookTekst = 'geen' }
+    Write-Host "$(Naam $Verplaats) verplaatst$(if ($Vak) { " (vak $Vak)" })$(if ($OokVak) { " (ook-vakken: $ookTekst)" })."
     $Bijwerken = $true
 }
 
@@ -735,7 +750,8 @@ if ($Controleer) {
         if ($l.leren -eq 'optioneel') { $rolTekst += ' (opt.)' }
         $t = Read-DlBeheer $d "toegang/$id.json" $V
         $kijkers = if ($t) { @($t.kopieen.PSObject.Properties.Name | Where-Object { $_ -ne $id }) | ForEach-Object { Naam $_ } } else { @('(nog niet goedgekeurd)') }
-        Write-Host ("{0,-30} {1,-20} {2,-12} {3,-22} {4}" -f (Naam $id), $rolTekst, (Get-DlVakVanLid $org $id), $plek, ($kijkers -join ', '))
+        $vakTekst = (@(Get-DlVakVanLid $org $id) + @(Get-DlOokVakken $org $id)) -join '+'
+        Write-Host ("{0,-30} {1,-20} {2,-12} {3,-22} {4}" -f (Naam $id), $rolTekst, $vakTekst, $plek, ($kijkers -join ', '))
     }
 }
 

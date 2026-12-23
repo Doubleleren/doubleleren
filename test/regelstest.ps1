@@ -29,7 +29,8 @@ $org = @'
     "lid-0000e2": { "naam": "LidSeaNat", "project": "ecom-nat", "vak": "sea" },
     "lid-0000e3": { "naam": "LidBase", "vak": "base" },
     "lid-0000e4": { "naam": "LidGeenPlek" },
-    "lid-0000e5": { "naam": "LidLeadgen", "cel": "leadgen" }
+    "lid-0000e5": { "naam": "LidLeadgen", "cel": "leadgen" },
+    "lid-0000e6": { "naam": "LidSeoOokSea", "project": "lg-b2c", "ookVakken": ["sea", 7, ""] }
   }
 }
 '@ | ConvertFrom-Json
@@ -54,6 +55,9 @@ Controleer ($ps.uitnodigen['lid-0000a3>lid-0000e3'] -and -not $ps.uitnodigen['li
 Controleer (-not $ps.uitnodigen['generator>lid-0000e1'] -and -not $ps.uitnodigen['lid-0000e1>lid-0000e1'] -and -not $ps.uitnodigen['lid-zzzzzz>lid-0000e1']) 'De generator, het lid zelf en een onbekend id mogen niet'
 Controleer ($ps.toevoegen['lid-0000d1>ecom-b2b||seo'] -and -not $ps.toevoegen['lid-0000d1>lg-b2c||seo']) 'Nieuw lid: projectleider alleen in het eigen project'
 Controleer ($ps.toevoegen['lid-0000a2>|ecom|sea'] -and -not $ps.toevoegen['lid-0000a2>|ecom|seo']) 'Nieuw lid: head SEA voegt een SEA-collega toe in cel Ecom, geen SEO-collega'
+
+Controleer ((@($ps.kijkers['lid-0000e6']) -join ',') -eq 'lid-0000e6,lid-0000d2,lid-0000a1,lid-0000a2,generator') 'Ook-vak SEA: naast de head SEO kijkt ook de head SEA mee (ongeldige ook-vakken genegeerd)'
+Controleer ($ps.uitnodigen['lid-0000a2>lid-0000e6'] -and $ps.uitnodigen['lid-0000a1>lid-0000e6']) 'Beide heads nodigen dat lid uit'
 
 Write-Host '2. JavaScript geeft exact hetzelfde'
 $js = & node (Join-Path $PSScriptRoot 'regelstest.mjs') $uit

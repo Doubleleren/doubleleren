@@ -1,6 +1,6 @@
 // DoubleLeren: wie mag wie zien (kijkers) en wie mag wie uitnodigen, volgens organisatie.json. Eén bron voor de site en
 // de portier; dezelfde regels staan in PowerShell in app/lib/organisatie.ps1 (test\regelstest.ps1 vergelijkt ze).
-//   kijkers van een lid: het lid zelf · projectleider van het project · celleider van de cel · head van het vak · generator
+//   kijkers van een lid: het lid zelf · projectleider van het project · celleider van de cel · head van het vak (en van elk ook-vak) · generator
 //   uitnodigen: de beheerder iedereen; een kijker (projectleider, celleider, head) alleen gewone leden die hij ziet.
 //   Een head ook de projectleiders van zijn vak (Thijs, 2026-11-27: bewuste ruil, de head ziet de code en zou zich als
 //   die projectleider kunnen aanmelden). Heads, celleiders en beheerders nodigt alleen de beheerder uit.
@@ -19,6 +19,8 @@ export function projectVanLid(org, id) {
   return null;
 }
 export const vakVanLid = (org, id) => { const v = org?.leden?.[id]?.vak; return v ? String(v) : String(org?.vakgebied ?? ''); };
+// Ook-vakken: vakken waarin iemand daarnaast meedraait (de head daarvan kijkt ook mee)
+export const ookVakken = (org, id) => lijst(org?.leden?.[id]?.ookVakken).filter((v) => typeof v === 'string' && v);
 export function headVanVak(org, vak) {
   if (org?.heads && org.heads[vak]) return String(org.heads[vak]);
   if (vak === org?.vakgebied) return org?.head || null;
@@ -46,6 +48,7 @@ export function kijkers(org, id) {
   voeg(projectVanLid(org, id)?.leider);
   voeg(celVanLid(org, id)?.leider);
   voeg(headVanVak(org, vakVanLid(org, id)));
+  for (const v of ookVakken(org, id)) voeg(headVanVak(org, v));
   voeg('generator');
   return k;
 }
