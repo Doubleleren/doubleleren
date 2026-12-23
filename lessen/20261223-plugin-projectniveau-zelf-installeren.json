@@ -1,0 +1,43 @@
+{
+  "id": "20261223-plugin-projectniveau-zelf-installeren",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een plugin die een collega op projectniveau aanzette",
+  "matrix": ["coderen-met-ai:4.5.3", "coderen-met-ai:4.2.3"],
+  "cel": "leadgen",
+  "titel": "'leadcheck staat aan, maar is niet geïnstalleerd', na je git pull",
+  "intro": "Een collega heeft de plugin 'leadcheck' uit de marketplace 'bureau' op projectniveau aangezet in de repo van een installatiebedrijf. Hij heeft .claude/settings.json gecommit. De marketplace heb jij eerder al toegevoegd. Na git pull start je Claude Code. Die meldt dat leadcheck in de projectinstellingen aanstaat, maar niet is geïnstalleerd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "/reload-plugins draaien, want na een pull laadt Claude Code nieuwe projectinstellingen pas na een herlaadbeurt.",
+      "leadcheck in .claude/settings.local.json op false zetten, want lokale instellingen gaan boven die van het project.",
+      "Je collega vragen hem op local scope te zetten, want local scope geldt voor iedereen die de repo binnenhaalt.",
+      "Eén keer claude plugin install leadcheck@bureau --scope project draaien, want de commit zet hem alleen aan."
+    ],
+    "juist": 3
+  },
+  "kern": "De commit zet de plugin aan voor iedereen in de repo, maar zet hem niet op je computer. Iedere collega installeert hem één keer per clone zelf.",
+  "afleiders": [
+    "**/reload-plugins:** je startte Claude Code pas na de pull, dus de projectinstellingen zijn al gelezen. Volgens de documentatie laadt zo'n plugin pas na installatie, op enkele uitzonderingen na.",
+    "**settings.local.json op false:** lokale instellingen gaan inderdaad voor. Maar met false zet je de plugin juist voor jezelf uit, in plaats van hem te installeren.",
+    "**Local scope:** die geldt juist alleen voor één persoon, in één repo. Je collega zou de plugin daarmee voor de rest van het team uitzetten.",
+    ""
+  ],
+  "kort": "Vergelijk het met de boodschappenlijst op kantoor. Je collega zet 'koffie' op de lijst. Daarmee staat er nog geen koffie in jouw kast: iemand moet hem ook halen. De commit in .claude/settings.json is die lijst. Installeren is het halen, en dat doet ieder op zijn eigen computer.",
+  "begrippen": [
+    { "term": "Plugin", "uitleg": "een pakket met skills, subagents, hooks of koppelingen dat Claude Code in één keer installeert." },
+    { "term": "Marketplace", "uitleg": "een catalogus van plugins, vaak een repository, waaruit je plugins installeert." },
+    { "term": "Project scope", "uitleg": "een plugin aanzetten voor iedereen die in deze repo werkt, via .claude/settings.json in de repo." },
+    { "term": "Clone", "uitleg": "je eigen kopie van een repository op je computer." }
+  ],
+  "uitleg": "**Drie bereiken, volgens de pagina over plugins installeren:**\n- **User:** voor jou, in al je projecten op deze computer (~/.claude/settings.json).\n- **Project:** voor iedereen die in de repo werkt (.claude/settings.json, die je commit).\n- **Local:** alleen voor jou, in deze repo (.claude/settings.local.json).\n\nStaat dezelfde plugin op meerdere plekken, dan gaat local voor project, en project voor user.\n\n**Waarom je toch zelf installeert:** de commit zet de plugin aan voor je collega's, maar downloadt hem niet naar hun computer. Ieder draait daarom één keer per clone claude plugin install <naam>@<marketplace> --scope project.\n\n**Voor je installeert:** een plugin kan hooks en MCP-servers draaien. Lees in de details wat hij toevoegt, zeker bij een marketplace die je niet kent.",
+  "kernpunt": "Zet een collega een plugin op projectniveau aan, installeer hem dan zelf één keer per clone.",
+  "toepassing": "Draai vandaag claude plugin list in een teamrepo. Kijk bij elke plugin naar de scope en status, en of er een aanstaat die je nooit gebruikt.",
+  "bron": {
+    "titel": "Install and manage plugins | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/discover-plugins"
+  }
+}

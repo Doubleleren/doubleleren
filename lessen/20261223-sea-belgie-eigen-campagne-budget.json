@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-belgie-eigen-campagne-budget",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Campagnes indelen naar land: een eigen budget of eigen locatie vraagt een eigen campagne",
+  "matrix": ["sea:1.2.1"],
+  "cel": "ecom",
+  "titel": "Nederland en Vlaanderen in één campagne, maar België moet minder kosten",
+  "intro": "Een webshop in fietsaccessoires verkoopt in Nederland en Vlaanderen. Alle zoekadvertenties staan in één campagne die zich op beide landen richt, met één dagbudget. Verzenden naar België kost de webshop meer. De klant wil daarom voor België een eigen, kleiner budget dat hij los kan bijstellen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe richt je dit in?",
+    "opties": [
+      "Je maakt in de campagne een aparte advertentiegroep voor België, want daar stel je een eigen locatie en een eigen budget in.",
+      "Je maakt een aparte campagne voor België, want een eigen budget of een andere locatie-instelling vraagt om een eigen campagne.",
+      "Je verlaagt het bod voor België met 30%, want een lager bod per land werkt in Google Ads als een eigen budget voor dat land.",
+      "Je zet een label 'BE' op de Belgische advertentiegroepen, want met een label verdeel je het dagbudget van de campagne over de landen."
+    ],
+    "juist": 1
+  },
+  "kern": "Budget en locatie stel je per campagne in. Wil de klant België los kunnen sturen, dan krijgt België een eigen campagne.",
+  "afleiders": [
+    "**Aparte advertentiegroep:** een advertentiegroep heeft geen eigen budget of eigen locatie. Volgens Google maak je daarvoor een aparte campagne.",
+    "",
+    "**Lager bod voor België:** een bod gaat over wat je per klik wilt betalen, niet over hoeveel er in totaal naar België gaat. Het budget blijft gedeeld.",
+    "**Label 'BE':** volgens Google zijn labels er om onderdelen te ordenen en erop te rapporteren. Een label verandert niets aan de verdeling van het budget."
+  ],
+  "kort": "Denk aan een huishouden met één bankrekening voor boodschappen en uitjes. Wil je de uitjes beperken, dan helpt een notitie op het bonnetje niet. Je opent een tweede rekening met een eigen bedrag erop. Zo werkt een campagne ook: het budget hangt aan de campagne, dus een eigen bedrag vraagt een eigen campagne.",
+  "begrippen": [
+    { "term": "Campagne-instellingen", "uitleg": "instellingen die voor een hele campagne gelden, zoals het budget, de locatie en de biedstrategie." },
+    { "term": "Dagbudget", "uitleg": "het gemiddelde bedrag dat een campagne per dag mag uitgeven." },
+    { "term": "Locatietargeting", "uitleg": "de instelling die bepaalt in welke landen of gebieden je advertenties verschijnen." }
+  ],
+  "uitleg": "Volgens de hulppagina over het indelen van je account:\n- Heb je andere **campagne-instellingen** nodig, zoals budget of locatietargeting, maak dan een aparte campagne.\n- Binnen een campagne deel je in met advertentiegroepen, elk rond een smal thema, vaak per pagina of categorie van je site.\n\n**Indelen naar land (eigen advies):**\n- Eén campagne per land geeft elk land een eigen budget, eigen locatie en een eigen biedstrategie.\n- Kopieer de campagne, zet de locatie op België en haal België uit de Nederlandse campagne. Zo overlappen ze niet.\n- Controleer of de advertenties voor België kloppen: verzendkosten, levertijd en eventueel Vlaamse woorden.\n- Zet het land in de vaste campagnenaam, zodat filteren en rapporteren makkelijk blijft.",
+  "kernpunt": "Moet een land een eigen budget of eigen instellingen krijgen, geef het dan een eigen campagne.",
+  "toepassing": "Kijk vandaag bij één webshopklant die in meer landen verkoopt welke campagnes op meerdere landen tegelijk richten, en noteer of die landen een eigen budget nodig hebben.",
+  "bron": {
+    "titel": "Organize your account with ad groups - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6372655"
+  }
+}

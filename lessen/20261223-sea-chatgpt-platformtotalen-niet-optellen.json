@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-chatgpt-platformtotalen-niet-optellen",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads naast Google Ads en Microsoft Ads leggen: waarom je platformtotalen niet optelt",
+  "matrix": ["sea:3.5.3"],
+  "cel": "leadgen",
+  "titel": "96 + 21 + 33 = 150 aanvragen, maar het CRM telt er 118",
+  "intro": "Een ingenieursbureau voor funderingsadvies adverteert op Google Ads, Microsoft Ads en ChatGPT Ads. In het maandrapport staan de conversies opgeteld: 96 + 21 + 33 = 150 aanvragen. Het CRM telt die maand 118 nieuwe aanvragen, uit alle bronnen samen. De directeur vraagt of ChatGPT Ads de cijfers opblaast en of de test moet stoppen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing aan het rapport en je advies klopt?",
+    "opties": [
+      "Je telt de platformen niet meer op, want meerdere platformen kunnen dezelfde aanvraag claimen; elk kanaal leg je apart naast het CRM.",
+      "Je trekt alleen ChatGPT Ads van het totaal af, want alleen dat kanaal claimt aanvragen die Google Ads of Microsoft Ads al hebben geteld.",
+      "Je zet bij ChatGPT Ads het view-through-venster op 0, want dan kan geen aanvraag meer door twee platformen tegelijk worden geclaimd.",
+      "Je laat eerst de pixel controleren, want een verschil met het CRM betekent dat de meting van ten minste één platform niet goed werkt."
+    ],
+    "juist": 0
+  },
+  "kern": "Elk platform kent aanvragen toe met eigen regels. Optellen kan dezelfde aanvraag dubbel tellen; vergelijk elk kanaal apart met het CRM.",
+  "afleiders": [
+    "",
+    "**Alleen ChatGPT aftrekken:** elk platform kan een aanvraag claimen die een ander ook telt. Dat geldt voor Google en Microsoft net zo goed als voor ChatGPT.",
+    "**View-through op 0:** dan telt ChatGPT Ads alleen nog conversies na een klik. Iemand die op twee platformen klikte, kan dan nog steeds op beide meetellen.",
+    "**Pixel controleren:** volgens OpenAI zijn verschillen tussen tools normaal, ook als de meting goed werkt. Een verschil alleen bewijst geen fout."
+  ],
+  "kort": "Denk aan drie verkopers die elk hun eigen klanten turven. Een klant die met twee van hen sprak, staat op twee lijstjes. Tel je de lijstjes op, dan heb je meer klanten dan er in de kassa staan. Niemand liegt; ze tellen alleen elk vanuit zichzelf. De kassa is het echte totaal.",
+  "begrippen": [
+    { "term": "Toerekening", "uitleg": "de regels waarmee een platform bepaalt welke conversie bij zijn advertentie hoort. Elk platform heeft eigen regels." },
+    { "term": "View-through-venster", "uitleg": "de periode waarin een conversie nog meetelt als iemand de advertentie alleen zag en er niet op klikte." },
+    { "term": "CRM", "uitleg": "het klantsysteem van de klant, waarin de aanvragen echt binnenkomen en worden opgevolgd." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over het vergelijken van conversietotalen:\n- Verschillen tussen tools zijn te verwachten, ook als de meting goed werkt.\n- Platformen kennen conversies verschillend toe. Meer dan één platform kan dezelfde aankoop claimen, dus optellen kan dubbel tellen.\n- Vergelijk dezelfde actie, dezelfde periode en tijdzone en vergelijkbare vensters voor klik en weergave.\n- In rapporten op campagne-, advertentiegroep- en advertentieniveau telt Conversions op de datum van de advertentie-interactie. De kolom op conversietijd telt op de datum van de conversie.\n\nVolgens dezelfde pagina kunnen conversies pas 24 tot 48 uur later in Ads Manager verschijnen.\n\n**Het kanaal plaatsen (eigen advies):**\n- Zet het CRM-totaal bovenaan als enige totaal.\n- Toon per platform de eigen cijfers, met de vensters erbij.\n- Vraag bij een aanvraag hoe iemand je vond, en leg dat naast de platformcijfers.",
+  "kernpunt": "Tel conversies van advertentieplatformen nooit bij elkaar op; leg elk kanaal apart naast het CRM.",
+  "toepassing": "Kijk vandaag in het laatste maandrapport van één klant met meerdere advertentiekanalen of er platformtotalen zijn opgeteld, en zet het CRM-cijfer als totaal bovenaan.",
+  "bron": {
+    "titel": "Comparing conversion totals in Ads Manager and other tools | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001632-comparing-conversion-totals-in-ads-manager-and-other-tools"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261223-sea-chatgpt-nieuwe-doelgroep-eigen-advertentiegroep",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: de volgende advertentietest opzetten voor een nieuwe doelgroep en de uitkomst per advertentiegroep vastleggen",
+  "matrix": ["sea:3.3.3"],
+  "cel": "leadgen",
+  "titel": "De kop over 'geen stilstand' won bij kantoren. En nu de boeren?",
+  "intro": "Een installateur van zonnepanelen op bedrijfsdaken draait ChatGPT Ads met één advertentiegroep voor kantoren en winkels. In het leerbestand staat: 'Kop over installatie zonder stilstand had een hogere CTR dan kop over terugverdientijd.' Nu wil de klant ook boeren met stallen bereiken. Voor hen komt een eigen landingspagina.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je de volgende test op?",
+    "opties": [
+      "Je zet een advertentie voor boeren in de bestaande groep naast de winnaar, want dan test je de nieuwe doelgroep tegen je beste advertentie.",
+      "Je maakt een aparte groep voor stallen met advertenties die elk een andere invalshoek hebben, want deze doelgroep vraagt een andere boodschap.",
+      "Je vervangt alle advertenties door kopieën van de winnaar die in één woord verschillen, want zo weet je precies welk woord het verschil maakt.",
+      "Je voegt 'zonnepanelen op een stal' toe als contexthint in de bestaande groep, want dan toont ChatGPT de advertenties alleen in die gesprekken."
+    ],
+    "juist": 1
+  },
+  "kern": "Een doelgroep met een andere boodschap en landingspagina krijgt een eigen advertentiegroep. Daarin test je advertenties met echt verschillende invalshoeken.",
+  "afleiders": [
+    "**In de bestaande groep:** volgens OpenAI maak je een aparte advertentiegroep als de boodschap of de landingspagina anders is. Hier zijn ze allebei anders.",
+    "",
+    "**Eén woord verschil:** OpenAI vraagt juist om varianten die elk een andere invalshoek brengen, niet om dezelfde boodschap in iets andere woorden.",
+    "**Contexthint toevoegen:** een contexthint is geen exact zoekwoord of targetingregel. Hij helpt de relevantie, maar garandeert niet in welke gesprekken je verschijnt."
+  ],
+  "kort": "Denk aan een marktkoopman met twee kramen: één voor kantoren en één voor boeren. Leg je de boerenspullen tussen de kantoorspullen, dan weet je nooit wie wat kocht. Zet je vier bordjes neer die bijna hetzelfde zeggen, dan leer je weinig. Vier echt verschillende bordjes vertellen je wat klanten aanspreekt.",
+  "begrippen": [
+    { "term": "Advertentiegroep", "uitleg": "een groep advertenties in ChatGPT Ads rond één thema, dienst of klantbehoefte, met eigen contexthints." },
+    { "term": "Contexthint", "uitleg": "een zin die beschrijft wat je aanbiedt, voor wie en wanneer. Het systeem gebruikt hem om in te schatten waar je advertentie past." },
+    { "term": "Invalshoek", "uitleg": "de reden die een advertentie naar voren haalt, zoals kosten, gemak of snelheid." },
+    { "term": "Leerbestand", "uitleg": "een vast document per klant met de tests, de uitkomsten en wat je ervan leerde." }
+  ],
+  "uitleg": "**Wat OpenAI zegt** (hulppagina's over advertentiegroepen en over advertenties):\n- Groepeer advertenties rond één product, dienst, thema of klantbehoefte. Maak een aparte groep als de boodschap of de landingspagina anders is.\n- Zet meerdere advertenties in een groep om verschillende benaderingen van hetzelfde thema te proberen.\n- Elke variant van titel en beschrijving brengt een andere invalshoek, geen herhaling. Een grote, gevarieerde set helpt het systeem meer plekken te vinden waar je advertentie past.\n- De beschrijving voegt iets toe aan de titel.\n\n**Het leerbestand (eigen advies):**\n- Noteer per test: advertentiegroep, invalshoek per advertentie, periode, uitkomst en wat je volgende keer anders doet.\n- Schrijf een uitkomst op als 'in deze groep', niet als algemene wet. Een winnaar bij kantoren is nog geen winnaar bij boeren.\n- Leg ook mislukte tests vast.",
+  "kernpunt": "Nieuwe doelgroep en nieuwe pagina: nieuwe advertentiegroep. Test daarin echte invalshoeken en schrijf per groep op wat werkte.",
+  "toepassing": "Open vandaag het leerbestand van één klant met ChatGPT Ads en zet bij elke conclusie in welke advertentiegroep die getest is.",
+  "bron": {
+    "titel": "Creating ad groups for ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001211-creating-ad-groups-for-chatgpt-ads"
+  }
+}

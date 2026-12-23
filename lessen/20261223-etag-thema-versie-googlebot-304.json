@@ -1,0 +1,43 @@
+{
+  "id": "20261223-etag-thema-versie-googlebot-304",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "HTTP-caching voor Googlebot: ETag gaat voor Last-Modified, en een ETag die niet meeverandert geeft onterecht een 304",
+  "matrix": ["1.1.3", "5.1.2"],
+  "cel": "leadgen",
+  "titel": "Nieuwe tarieven op 30 dienstpagina's, en Googlebot krijgt een 304",
+  "intro": "Een schoonmaakbedrijf voor kantoren paste vorige week op 30 dienstpagina's de tarieven aan. In de serverlogs krijgt Googlebot sindsdien op die pagina's een 304 (niet gewijzigd). De server stuurt een Last-Modified met de dag van de wijziging, in het gewone HTTP-formaat. Daarnaast stuurt hij een ETag die alleen verandert bij een nieuwe versie van het thema.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom krijgt Googlebot een 304, en wat laat je aanpassen?",
+    "opties": [
+      "Googlebot ondersteunt geen HTTP-caching, dus de 304 komt van een tussenliggende cache die je moet legen.",
+      "De datum in Last-Modified is onleesbaar voor Google, dus zet hem in een ander formaat met tijdzone erbij.",
+      "Cache-Control max-age staat te hoog, dus Googlebot mag de pagina niet ophalen tot die tijd verstreken is.",
+      "Google gebruikt de ETag als beide er zijn, dus laat de ETag veranderen zodra tekst of tarief verandert."
+    ],
+    "juist": 3
+  },
+  "kern": "Stuurt een server zowel een ETag als een Last-Modified, dan kijkt Google naar de ETag. Een ETag die niet meeverandert, meldt dus 'niets gewijzigd'.",
+  "afleiders": [
+    "**Geen HTTP-caching:** een 304 die je niet verwacht, lijkt van een tussenstation te komen. Maar Google schrijft dat Googlebot caching ondersteunt bij het opnieuw crawlen voor Search.",
+    "**Onleesbare datum:** datumproblemen komen echt voor. Maar de datum staat hier in het gewone formaat, en ook een perfecte datum helpt niet: Google kijkt eerst naar de ETag.",
+    "**Te hoge max-age:** het klinkt alsof die Googlebot tegenhoudt. Maar max-age helpt crawlers alleen kiezen wanneer ze opnieuw langskomen. Googlebot kwam hier wel, en kreeg een 304 terug.",
+    ""
+  ],
+  "kort": "Stel, je vraagt in de bibliotheek of er een nieuwe druk van een boek is. De medewerker kijkt alleen naar het versienummer op de rug, niet naar de datum voorin. Blijft dat nummer gelijk, dan hoor je 'geen nieuwe druk', ook al is de inhoud aangepast. Zo werkt de ETag: Googlebot vraagt of het nog dezelfde versie is, en de server zegt ja zolang het label gelijk blijft.",
+  "begrippen": [
+    { "term": "304 (Not Modified)", "uitleg": "het antwoord van een server dat een pagina niet veranderd is. De pagina zelf wordt dan niet opnieuw verstuurd." },
+    { "term": "ETag", "uitleg": "een label dat de server aan een versie van een pagina hangt. Verandert de pagina, dan hoort het label te veranderen." },
+    { "term": "Last-Modified", "uitleg": "de datum en tijd waarop de pagina volgens de server voor het laatst veranderd is." },
+    { "term": "Serverlogs", "uitleg": "de bestanden waarin de server elk verzoek bijhoudt, ook die van Googlebot, met het antwoord dat hij gaf." }
+  ],
+  "uitleg": "**Hoe het werkt**\nBij een nieuw bezoek stuurt Googlebot de ETag van de vorige keer mee (If-None-Match) en eventueel de datum (If-Modified-Since). Is de pagina niet veranderd, dan antwoordt de server met een 304 zonder inhoud. Volgens MDN wordt If-Modified-Since genegeerd als If-None-Match ook is meegestuurd, tenzij de server If-None-Match niet ondersteunt.\n\n**Wat Google schrijft (overzicht van Google-crawlers)**\n- Googlebot ondersteunt de paren ETag/If-None-Match en Last-Modified/If-Modified-Since.\n- Zijn beide aanwezig, dan gebruikt Google de ETag, zoals de HTTP-standaard vraagt.\n- Google raadt aan om toch allebei in te stellen, omdat ook andere systemen ze gebruiken.\n- Cache-Control max-age is optioneel en helpt crawlers kiezen wanneer ze een URL opnieuw ophalen.\n\n**Wat je laat doen (eigen advies)**\n- Laat de ETag afhangen van de inhoud van de pagina, niet van de themaversie.\n- Controleer daarna in de logs of de gewijzigde pagina's één keer een 200 krijgen.",
+  "kernpunt": "Krijgt Googlebot een 304 op een pagina die wel veranderde, kijk dan eerst naar de ETag, niet naar de datum.",
+  "toepassing": "Open vandaag de netwerktab van je browser op één dienstpagina van een klant, noteer de ETag en Last-Modified, en vraag de developer waarop de ETag gebaseerd is.",
+  "bron": {
+    "titel": "Overview of Google crawlers and fetchers (user agents) | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+  }
+}

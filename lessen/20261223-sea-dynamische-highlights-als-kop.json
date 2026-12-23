@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-dynamische-highlights-als-kop",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Dynamische highlights (dynamic callouts) kunnen nu als kop 1, 2 of 3 in een zoekadvertentie verschijnen (december 2026)",
+  "matrix": ["sea:1.5.2", "sea:9.2.2"],
+  "cel": "alle",
+  "titel": "Een zin van je website staat ineens als eerste kop in je advertentie",
+  "intro": "Een klant heeft voor zijn responsive zoekadvertenties drie zorgvuldig gekozen koppen, maar niets vastgezet. Deze week ziet hij in een voorbeeld als eerste kop 'Gratis parkeren voor de deur'. Die zin staat op zijn website, maar hij heeft hem nooit als kop ingevoerd. De automatische extra's van Google wil hij niet helemaal uitzetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je, zodat zijn eigen koppen niet meer vervangen worden?",
+    "opties": [
+      "Je past de tekst van die automatische highlight aan tot een sterkere kop, want dan gebruikt Google voortaan jouw versie op die plek.",
+      "Je zet je eigen koppen vast op positie 1, 2 en 3, want dan kan een dynamische highlight geen van die koppen meer vervangen.",
+      "Je voegt zelf een highlight met dezelfde tekst toe, want een handmatige highlight gaat altijd voor op de dynamische versie ervan.",
+      "Je zet alle dynamische highlights in het account uit, want dat is de enige manier om ze uit de koppen van je advertenties te houden."
+    ],
+    "juist": 1
+  },
+  "kern": "Volgens Google voorkomt vastzetten op positie 1, 2 en 3 dat een dynamische highlight je kop vervangt. Vastzetten kan wel invloed hebben op de prestaties.",
+  "afleiders": [
+    "**Tekst aanpassen:** een dynamische highlight kun je niet maken of bewerken. Je kunt hem alleen pauzeren of verwijderen.",
+    "",
+    "**Zelf dezelfde highlight toevoegen:** volgens Google kan een dynamische highlight naast of in plaats van je eigen highlights verschijnen. Je eigen versie gaat dus niet altijd voor.",
+    "**Alles uitzetten:** dat kan, maar Google raadt het af en het is niet de enige weg. Vastzetten houdt ze ook uit je koppen, en de klant wilde ze niet helemaal kwijt."
+  ],
+  "kort": "Denk aan een restaurant waar de ober soms zelf een dagspecial bovenaan het menu schrijft, als hij denkt dat dat beter verkoopt. Heb je de bovenste regels van het menu laten drukken, dan kan hij daar niet tussen. Zo werkt vastzetten ook: een vaste kop laat geen plek vrij voor een tekst die Google zelf van je site haalt.",
+  "begrippen": [
+    { "term": "Highlight", "uitleg": "een korte extra tekst bij een zoekadvertentie, zoals 'Gratis verzending'. In het Engels heet dit een callout." },
+    { "term": "Dynamische highlight", "uitleg": "een highlight die Google automatisch maakt, onder meer uit de tekst op je landingspagina. Je hoeft er niets voor in te stellen." },
+    { "term": "Vastzetten", "uitleg": "een kop of beschrijving vastpinnen op één positie in de advertentie, zodat Google daar niets anders neerzet." }
+  ],
+  "uitleg": "Volgens de hulppagina over dynamische highlights:\n- Dynamische highlights zijn extra tekst die Google automatisch bij je zoekadvertenties toont. Ze verschijnen alleen als Google betere prestaties verwacht, naast of in plaats van je eigen highlights.\n- Ze kunnen nu ook verschijnen als **kop 1, 2 of 3**. Google garandeert dat niet en kan de tekst ook naar het begin van je beschrijving verplaatsen.\n- Er kan maar **één uitgebreide asset tegelijk** als kop dienen, zoals een highlight, de sitenaam of de domein-URL.\n- **Vastzetten** op positie 1, 2 en 3 voorkomt dat een dynamische highlight je kop vervangt. Dat kan de prestaties beïnvloeden.\n- Een losse highlight kun je **pauzeren** (later weer aan te zetten) of **verwijderen** (komt niet meer terug). Alles uitzetten kan ook, maar Google raadt het af.\n\nVolgens PPC Land stond de passage over koppen eind september 2026 nog niet op de hulppagina; de wijziging werd in december 2026 gemeld. In de praktijk: houd de teksten op je landingspagina actueel, want daar haalt Google deze highlights uit.",
+  "kernpunt": "Moet een kop altijd blijven staan, zet hem dan vast; anders kan Google er een tekst van je site voor in de plaats zetten.",
+  "toepassing": "Bekijk vandaag bij één klant de lijst met dynamische highlights en pauzeer elke tekst die niet meer klopt of die je nooit als kop zou willen zien.",
+  "bron": {
+    "titel": "About dynamic callouts - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6292940?hl=en"
+  }
+}

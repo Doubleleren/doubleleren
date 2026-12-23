@@ -1,0 +1,41 @@
+{
+  "id": "20261223-gemiste-runs-een-inhaalrun",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wat een lokale geplande taak doet met gemiste runs",
+  "matrix": ["coderen-met-ai:7.1.2", "coderen-met-ai:5.1.1"],
+  "cel": "leadgen",
+  "titel": "Drie dagen laptop uit: krijg je drie aanvragenoverzichten?",
+  "intro": "In de desktop-app staat een lokale geplande taak. Die vat elke werkdag om 8.00 uur de aanvragen van de vorige dag samen voor een advocatenkantoor. Je was maandag tot en met woensdag op cursus, met je laptop uit. Woensdagavond om 20.00 uur zet je hem weer aan en open je de app.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doet de app met de gemiste runs van maandag, dinsdag en woensdag?",
+    "opties": [
+      "Hij draait drie inhaalruns achter elkaar, zodat je van elke gemiste dag toch een samenvatting krijgt.",
+      "Hij draait niets meer, zodat je pas donderdag om 8.00 uur weer een nieuwe samenvatting krijgt.",
+      "Hij draait één inhaalrun, voor woensdag 8.00 uur, zodat je alleen de laatst gemiste run terugkrijgt.",
+      "Hij vraagt per gemiste dag of die alsnog moet draaien, zodat jij kiest welke runs nog nodig zijn."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij het opstarten start de app precies één inhaalrun, voor het laatst gemiste tijdstip. Oudere gemiste runs vervallen.",
+  "afleiders": [
+    "**Drie inhaalruns:** dat lijkt het eerlijkst. Maar de app haalt alleen het laatst gemiste tijdstip in. Volgens de documentatie draait een dagtaak die zes dagen miste ook maar één keer.",
+    "**Niets meer:** dat zou kloppen als gemiste runs gewoon vervallen. Maar de app kijkt bij het opstarten zeven dagen terug en start dan zelf één inhaalrun.",
+    "",
+    "**Per dag vragen:** handig, maar zo werkt het niet. De app kiest zelf: één inhaalrun, met een melding dat hij start."
+  ],
+  "kort": "Vergelijk het met een bezorger die drie dagen niet bij je brievenbus kon. Hij legt niet drie oude kranten neer, maar alleen de nieuwste. Wat in de oude kranten stond, mis je, tenzij je er zelf om vraagt. Zo haalt de app ook alleen de laatste gemiste run in.",
+  "begrippen": [
+    { "term": "Lokale geplande taak", "uitleg": "een opdracht die de desktop-app van Claude Code op een vast tijdstip op je eigen computer start." },
+    { "term": "Inhaalrun", "uitleg": "een extra run die de app start als een gepland tijdstip is gemist, bijvoorbeeld omdat je computer uit stond." }
+  ],
+  "uitleg": "**Volgens de pagina over geplande taken in de desktop-app:**\n- een lokale taak draait alleen als de app open is en je computer wakker is;\n- slaapt je computer op het geplande tijdstip, dan wordt die run overgeslagen;\n- bij het opstarten of ontwaken kijkt de app zeven dagen terug. Is er een run gemist, dan start hij precies één inhaalrun, voor het laatst gemiste tijdstip. De rest vervalt.\n\n**Wat dat betekent voor je prompt:** een taak voor 8.00 uur kan zo om 20.00 uur draaien. De documentatie raadt aan om dan grenzen in de prompt zelf te zetten. In de praktijk helpt een periode die Claude zelf kan nagaan, zoals 'alle aanvragen sinds het laatste overzicht in de map rapporten', in plaats van 'gisteren'.\n\n**Moet hij elke dag draaien, ook met je laptop dicht?** Kies dan een cloudtaak.",
+  "kernpunt": "Kan een geplande taak een dag missen, laat de prompt dan zelf bepalen welke periode hij behandelt.",
+  "toepassing": "Lees vandaag de prompt van je lokale geplande taken. Staat er 'gisteren' of 'vandaag' in, maak er dan een periode van die Claude zelf kan nagaan.",
+  "bron": {
+    "titel": "Schedule recurring tasks in Claude Code Desktop | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/desktop-scheduled-tasks"
+  }
+}

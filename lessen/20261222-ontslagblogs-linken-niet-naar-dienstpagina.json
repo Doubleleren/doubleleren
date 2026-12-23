@@ -13,12 +13,12 @@
     "vraag": "Welk advies over de interne links geef je?",
     "opties": [
       "Zet onder elk blog een blok met links naar alle 25 dienstpagina's, want hoe meer interne links, hoe sterker het signaal.",
-      "Link in de blogs vanuit de alinea's over de vergoeding naar de dienstpagina, met een linktekst die zegt wat daar staat.",
+      "Link vanuit de alinea's over de vergoeding met een linktekst die de dienst noemt, want daar wil de lezer verder.",
       "Zet onder elk blog de zin 'Klik hier voor advies' met een link, want de plek van de link telt meer dan de tekst.",
       "Zet de dienstpagina ook in de footer van elke pagina, want een link op elke pagina telt als een link in de context."
     ],
     "juist": 1,
-    "hint": "Denk aan een lezer van zo'n blog: op welk moment wil die verder naar de dienstpagina?"
+    "hint": "Lees elke optie alsof je zelf het blog leest: welke link zou je echt aanklikken?"
   },
   "kern": "Google raadt aan in de tekst te linken naar pagina's die de lezer verder helpen, met een linktekst die op zichzelf duidelijk is.",
   "afleiders": [
@@ -39,5 +39,7 @@
   "bron": {
     "titel": "Link best practices for Google | Google Search Central",
     "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
-  }
+  },
+  "herzien": "2026-12-23",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

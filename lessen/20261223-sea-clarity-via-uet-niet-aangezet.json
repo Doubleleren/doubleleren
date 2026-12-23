@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-clarity-via-uet-niet-aangezet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Clarity koppelen via de UET-tag om verkeer uit Microsoft Ads te analyseren",
+  "matrix": ["sea:2.4.4"],
+  "cel": "ecom",
+  "titel": "De UET-tag draait al een jaar, maar Clarity blijft leeg",
+  "intro": "Een webshop in kinderschoenen heeft al een jaar een UET-tag van Microsoft Ads op elke pagina. Er staat geen aparte Clarity-code op de site. Een collega wil heatmaps zien van de productpagina's waar bezoekers uit Microsoft Ads op landen. Hij opent Microsoft Clarity, maar vindt voor deze site geen gegevens.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je zet bij de bestaande UET-tag 'Enable Microsoft Clarity' aan, want een UET-tag stuurt pas gegevens naar Clarity als je dat aanzet.",
+      "Je kiest bij een nieuw conversiedoel 'Install via Microsoft Clarity', want die route zet Clarity aan op elke site met een UET-tag.",
+      "Je plaatst naast de UET-tag een aparte Clarity-code op elke pagina, want een UET-tag kan zelf nooit gegevens voor Clarity versturen.",
+      "Je vraagt voor de webshop een apart Clarity-account aan, want met je inlog van Microsoft Ads kun je de gegevens in Clarity niet bekijken."
+    ],
+    "juist": 0
+  },
+  "kern": "Nieuwe UET-tags verzamelen standaard geen Clarity-gegevens. Je zet het per tag aan; daarna verschijnt er na enige tijd data in Clarity.",
+  "afleiders": [
+    "",
+    "**Install via Microsoft Clarity:** die route is voor sites waar al een Clarity-tag staat. Je koppelt de UET-tag dan aan dat bestaande Clarity-project.",
+    "**Aparte Clarity-code:** volgens Microsoft kan één UET-tag ook de gegevens voor Clarity versturen. Een tweede code is niet nodig.",
+    "**Apart account:** je logt in Clarity in met je gegevens van Microsoft Ads. De eerste keer bevestig je je account via een mail."
+  ],
+  "kort": "Denk aan een beveiligingscamera die al aan de muur hangt, maar niet opneemt. Het snoer zit erin, alleen de opnameknop staat uit. Je hoeft geen tweede camera op te hangen; je drukt op opnemen. Zo is het met de UET-tag: hij staat er al, je zet alleen Clarity aan.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Advertising op de site. Hij meet bezoeken en conversies." },
+    { "term": "Microsoft Clarity", "uitleg": "een gratis tool van Microsoft die laat zien hoe bezoekers je site gebruiken, met heatmaps en opnames van bezoeken." },
+    { "term": "Heatmap", "uitleg": "een kaart van een pagina die met kleuren laat zien waar bezoekers klikken en hoe ver ze scrollen." }
+  ],
+  "uitleg": "Volgens de Microsoft-documentatie over UET en Clarity:\n- Met de koppeling gebruik je **één UET-tag** voor heatmaps en opnames, conversiemeting, automatisch bieden en doelgroepen.\n- **Nieuwe UET-tags verzamelen standaard geen Clarity-gegevens.** Je zet het aan tijdens of na het instellen: Conversions, dan UET, tag kiezen, Edit, en 'Enable Microsoft Clarity' aanvinken.\n- Staat er al een Clarity-tag op de site, dan kun je bij het instellen van de UET-tag kiezen voor **Install via Microsoft Clarity**.\n- Nog niet iedereen heeft deze functie.\n- Je blijft zelf verantwoordelijk voor een passende privacyverklaring en voor toestemming van bezoekers.\n\nVolgens de Clarity-handleiding log je in met je Microsoft Ads-gegevens en duurt het even voor er data verschijnt. Met filters op pagina of sessie bekijk je daarna een specifieke pagina of groep bezoekers.",
+  "kernpunt": "Staat de UET-tag er al, zet Clarity dan aan in die tag; plaats geen tweede code.",
+  "toepassing": "Open vandaag bij één Microsoft Ads-klant de UET-tag en kijk of 'Enable Microsoft Clarity' aan staat.",
+  "bron": {
+    "titel": "UET and Clarity integration - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_uet_clarity"
+  }
+}

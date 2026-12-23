@@ -1,13 +1,13 @@
 {
   "id": "20261222-sea-chatgpt-beleid-gevoelig-ook-algemeen",
   "type": "nieuws",
-  "niveau": "basis",
+  "niveau": "gevorderd",
   "vakgebied": "SEA",
-  "onderwerp": "ChatGPT Ads-beleid v1.8 (21 december 2026): geen advertenties bij gevoelige onderwerpen over gezondheid, recht en geld, ook als die algemeen besproken worden",
+  "onderwerp": "ChatGPT Ads-beleid v1.8 (december 2026): geen advertenties bij gevoelige onderwerpen over gezondheid, recht en geld, ook als die algemeen besproken worden",
   "matrix": ["sea:3.5.5", "sea:9.2.2"],
   "cel": "alle",
   "titel": "Nieuw ChatGPT-advertentiebeleid: naast welk gesprek mag je advertentie nog?",
-  "intro": "Een webshop in kantoorartikelen adverteert sinds kort in ChatGPT. De klant wil weten bij welke gesprekken zijn advertentie kan verschijnen. OpenAI heeft op 21 december 2026 het advertentiebeleid bijgewerkt naar versie 1.8.",
+  "intro": "Een webshop in kantoorartikelen adverteert sinds kort in ChatGPT. De klant wil weten bij welke gesprekken zijn advertentie kan verschijnen. OpenAI heeft in december 2026 het advertentiebeleid bijgewerkt naar versie 1.8.",
   "opdracht": {
     "soort": "meerkeuze",
     "vraag": "Bij welk gesprek kan de advertentie volgens het nieuwe beleid nog verschijnen?",
@@ -31,9 +31,11 @@
     { "term": "Plaatsing", "uitleg": "de plek in een gesprek waar een advertentie kan verschijnen." },
     { "term": "Advertentiebeleid", "uitleg": "de regels van OpenAI over welke advertenties mogen en naast welke gesprekken ze mogen verschijnen." }
   ],
-  "uitleg": "Op 21 december 2026 bracht OpenAI versie 1.8 van het advertentiebeleid uit. Volgens het wijzigingslogboek is verduidelijkt hoe de regels voor plaatsingen gelden bij gevoelige onderwerpen over gezondheid, recht en geld, **ook als die in algemene termen besproken worden**.\n\nWat het beleid noemt:\n- **Gevoelig juridisch:** onder meer uitzetting, uitzetting uit het land, detentie en verlies van het gezag over een kind.\n- **Gevoelig financieel:** onder meer geen geld voor basisbehoeften, schulden niet kunnen terugbetalen, schulden bij een incassobureau en het verlies van een uitkering of financiële steun.\n- Een **routinevraag**, zoals belastingaangifte of een visum verlengen, kan wel in aanmerking komen.\n- Een **terloopse vermelding** maakt een plaatsing niet vanzelf ongeschikt. Een educatieve of fictieve insteek maakt hem niet vanzelf geschikt.\n\nHet beleid beschrijft geen instelling waarmee je zelf onderwerpen kiest: OpenAI beoordeelt elke plaatsing zelf. In de praktijk: praat je doelgroep vaak over geldzorgen, reken dan op minder vertoningen.",
+  "uitleg": "In december 2026 bracht OpenAI versie 1.8 van het advertentiebeleid uit. Volgens het wijzigingslogboek is verduidelijkt hoe de regels voor plaatsingen gelden bij gevoelige onderwerpen over gezondheid, recht en geld, **ook als die in algemene termen besproken worden**.\n\nWat het beleid noemt:\n- **Gevoelig juridisch:** onder meer uitzetting, uitzetting uit het land, detentie en verlies van het gezag over een kind.\n- **Gevoelig financieel:** onder meer geen geld voor basisbehoeften, schulden niet kunnen terugbetalen, schulden bij een incassobureau en het verlies van een uitkering of financiële steun.\n- Een **routinevraag**, zoals belastingaangifte of een visum verlengen, kan wel in aanmerking komen.\n- Een **terloopse vermelding** maakt een plaatsing niet vanzelf ongeschikt. Een educatieve of fictieve insteek maakt hem niet vanzelf geschikt.\n\nHet beleid beschrijft geen instelling waarmee je zelf onderwerpen kiest: OpenAI beoordeelt elke plaatsing zelf. In de praktijk: praat je doelgroep vaak over geldzorgen, reken dan op minder vertoningen.",
   "kernpunt": "Reken bij ChatGPT Ads niet op vertoningen naast gesprekken over geldnood, juridische problemen of zware gezondheidszorgen, ook niet als die algemeen gesteld zijn.",
   "toepassing": "Noteer vandaag bij één klant met ChatGPT Ads welke gespreksonderwerpen van zijn doelgroep raken aan geldnood of juridische problemen.",
+  "herzien": "2026-12-23",
+  "wijziging": "Na een lage score opnieuw gecontroleerd tegen het advertentiebeleid van OpenAI: vraag, antwoord en voorbeelden kloppen. De afweging tussen routinevraag en gevoelig onderwerp is lastig, daarom is het niveau naar gevorderd gezet.",
   "bron": {
     "titel": "Ad policies | OpenAI",
     "url": "https://openai.com/policies/ad-policies/"

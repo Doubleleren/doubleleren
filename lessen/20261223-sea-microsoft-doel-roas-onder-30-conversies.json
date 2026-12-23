@@ -1,0 +1,43 @@
+{
+  "id": "20261223-sea-microsoft-doel-roas-onder-30-conversies",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "De biedstrategie kiezen in Microsoft Ads: de grens van 30 conversies in 30 dagen voor doelstrategieën",
+  "matrix": ["sea:2.5.1"],
+  "cel": "ecom",
+  "titel": "22 aankopen per maand op Microsoft, en de klant wil doel-ROAS 500%",
+  "intro": "Een webshop in espressobonen adverteert op Microsoft Ads met één zoekcampagne. De UET-tag meet aankopen met omzet. De laatste 30 dagen waren er 22 aankopen; de maanden daarvoor steeds tussen de 15 en 25. De klant wil dat de campagne voortaan stuurt op een doel-ROAS van 500%.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke biedstrategie adviseer je nu voor deze campagne?",
+    "opties": [
+      "Doel-ROAS, want met een UET-tag die omzet meet, mag het aantal aankopen per maand laag zijn zolang de omzet maar niet nul is.",
+      "Doel-CPA, want die strategie heeft minder aankopen nodig dan doel-ROAS en stuurt via de kosten per aankoop toch op rendement.",
+      "Maximaliseer conversies met een max CPC, want met die limiet blijft hij ook onder 30 conversies per maand gewoon optimaliseren.",
+      "Enhanced CPC, want onder 30 conversies in 30 dagen stoppen doel-ROAS, doel-CPA en Maximaliseer conversies met optimaliseren."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij Microsoft stoppen doel-ROAS, doel-CPA en Maximaliseer conversies met optimaliseren onder 30 conversies in 30 dagen. Met 15 tot 25 per maand past Enhanced CPC.",
+  "afleiders": [
+    "**Doel-ROAS met omzet:** omzet meten is nodig, maar niet genoeg. Ook doel-ROAS stopt met optimaliseren onder 30 conversies in 30 dagen.",
+    "**Doel-CPA heeft er minder nodig:** voor doel-CPA geldt precies dezelfde grens van 30 conversies in 30 dagen.",
+    "**Max CPC als redding:** een max CPC begrenst alleen de prijs per klik. De grens van 30 conversies blijft gewoon gelden.",
+    ""
+  ],
+  "kort": "Denk aan een weerman die maar een handvol metingen heeft. Daarmee kan hij geen betrouwbare voorspelling maken. Een slimme biedstrategie leert op dezelfde manier van aankopen. Zijn er te weinig, dan heeft hij niets om op te bouwen en houdt hij op. Dan zet jij de biedingen, en past Microsoft ze per veiling een beetje aan.",
+  "begrippen": [
+    { "term": "Enhanced CPC", "uitleg": "jij zet de biedingen, en Microsoft verhoogt of verlaagt ze per veiling naar de kans op een conversie." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie die probeert een gekozen omzet per uitgegeven euro te halen, gemeten over 30 dagen." },
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Advertising op de site. Hij meet bezoeken en conversies, en eventueel de omzet." },
+    { "term": "Max CPC", "uitleg": "het hoogste bedrag dat je voor één klik wilt betalen." }
+  ],
+  "uitleg": "Volgens de Microsoft Advertising-documentatie over budget en biedstrategieën:\n- **Maximaliseer conversies, doel-CPA en doel-ROAS** vragen conversiemeting met een UET-tag en een conversiedoel. Offline conversies tellen ook mee.\n- Zakt een campagne in een periode van 30 dagen onder de **30 conversies**, dan stoppen deze strategieën met optimaliseren. Gebeurt dat vaak, dan raadt Microsoft een andere strategie aan.\n- **Doel-ROAS** vraagt bovendien omzetmeting, met omzet boven nul in de laatste 30 dagen.\n- **Enhanced CPC:** jij zet de biedingen en Microsoft past ze per veiling aan. Over langere tijd probeert Microsoft je gemiddelde CPC niet boven je bod te laten komen.\n- **Handmatig CPC** kan niet meer voor zoekcampagnes; Microsoft zet het dan om naar Enhanced CPC.\n\nIn de praktijk: spreek met de klant af bij welk aantal aankopen je opnieuw naar doel-ROAS kijkt.",
+  "kernpunt": "Kijk vóór een doelstrategie op Microsoft eerst naar het volume: onder 30 conversies per 30 dagen houdt hij op met optimaliseren.",
+  "toepassing": "Kijk vandaag bij één Microsoft Ads-klant hoeveel conversies elke campagne met een doelstrategie de laatste 30 dagen had, en noteer welke onder de 30 zitten.",
+  "bron": {
+    "titel": "Budget and Bid Strategies - Microsoft Advertising API | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/guides/budget-bid-strategies"
+  }
+}
