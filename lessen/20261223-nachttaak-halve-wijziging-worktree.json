@@ -1,0 +1,42 @@
+{
+  "id": "20261223-nachttaak-halve-wijziging-worktree",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een lokale geplande taak los houden van je onaf werk",
+  "matrix": ["coderen-met-ai:5.1.1", "coderen-met-ai:7.1.2"],
+  "cel": "ecom",
+  "titel": "Het nachtrapport crashte op de aanpassing die je gisteren liet liggen",
+  "intro": "In de desktop-app draait elke nacht om 2.00 uur een lokale geplande taak. Die draait het feedscript van een webshop en zet een rapport klaar. Gisteren stopte je om 18.00 uur halverwege een aanpassing aan dat script, nog niet gecommit. Vanochtend is het rapport onbruikbaar: het script crashte op jouw halve wijziging. Overdag wil je in die map gewoon verder kunnen werken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe voorkom je dat de nachtrun nog eens op half werk draait?",
+    "opties": [
+      "Worktree aanzetten in het Edit-formulier, zodat elke run een eigen Git-kopie krijgt zonder je losse wijzigingen.",
+      "De permissiestand op Plan zetten, zodat Claude 's nachts niets meer aan de bestanden in de map kan veranderen.",
+      "De taak naar 4.00 uur verplaatsen, zodat al je wijzigingen tegen die tijd zeker op de schijf zijn opgeslagen.",
+      "De taak omzetten naar /loop in een open sessie, zodat hij steeds je nieuwste versie van het script gebruikt."
+    ],
+    "juist": 0
+  },
+  "kern": "Standaard draait een lokale taak op je map zoals die op dat moment is, ook met wat je nog niet commitde. Met Worktree krijgt elke run een eigen kopie, gemaakt vanaf een commit.",
+  "afleiders": [
+    "",
+    "**Plan:** dan wijzigt Claude niets, dat klopt. Maar het script leest nog steeds jouw halve versie. Het probleem zit in wat er gelezen wordt, niet in wat er verandert.",
+    "**Later plannen:** opgeslagen is niet hetzelfde als af. Je halve wijziging staat om 4.00 uur net zo goed in de map als om 2.00 uur.",
+    "**/loop:** je nieuwste versie is hier juist het probleem. En /loop werkt alleen zolang die sessie openstaat."
+  ],
+  "kort": "Vergelijk het met een kok die 's nachts soep maakt in jouw keuken. Laat je een halve saus op het aanrecht staan, dan gebruikt hij die gewoon. Geef je hem een eigen keuken met alleen afgemaakte recepten, dan maakt jouw rommel niet uit. Worktree is die eigen keuken. Een commit is het afgemaakte recept.",
+  "begrippen": [
+    { "term": "Lokale geplande taak", "uitleg": "een opdracht die de desktop-app van Claude Code op een vast tijdstip op je eigen computer start." },
+    { "term": "Commit", "uitleg": "een vastgelegde versie van je bestanden in Git, met een korte beschrijving van wat er veranderde." },
+    { "term": "Worktree", "uitleg": "een tweede werkmap van dezelfde repo, op een eigen branch. Wat je in de ene map verandert, ziet de andere niet." }
+  ],
+  "uitleg": "**Volgens de pagina over geplande taken in de desktop-app:**\n- een lokale taak draait op je eigen computer, met toegang tot je bestanden;\n- standaard draait hij op je werkmap zoals die op dat moment is, ook met wijzigingen die je nog niet commitde;\n- met **Worktree** in het Edit-formulier krijgt elke run een eigen, afgezonderde Git-worktree. Dat vakje verschijnt alleen als de map van de taak een Git-repository is.\n\n**Wat een worktree is:** volgens de pagina met veelgebruikte werkwijzen is elke worktree een aparte kopie op een eigen branch, gemaakt vanaf een bestaande commit. Wat alleen los in jouw map staat, gaat dus niet mee.\n\n**Gevolg:** wat de nachtrun moet gebruiken, moet gecommit zijn. Wil je een verbetering vannacht al meenemen, commit hem dan eerst.",
+  "kernpunt": "Werk je overdag in dezelfde map als een geplande taak, zet dan Worktree aan en commit wat de taak moet gebruiken.",
+  "toepassing": "Open vandaag in de desktop-app je geplande taken. Kijk bij elke lokale taak in een Git-map of Worktree aanstaat.",
+  "bron": {
+    "titel": "Schedule recurring tasks in Claude Code Desktop | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/desktop-scheduled-tasks"
+  }
+}

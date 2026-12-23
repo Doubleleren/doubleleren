@@ -1,0 +1,43 @@
+{
+  "id": "20261223-sea-chatgpt-ga4-utm-id-productfeed",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads en GA4: utm_id om GA4-conversies aan campagnes te koppelen, ook bij accounts met een productfeed",
+  "matrix": ["sea:3.4.5"],
+  "cel": "ecom",
+  "titel": "GA4 is gekoppeld aan Ads Manager, maar per campagne blijft alles leeg",
+  "intro": "Een webshop in outdoorkleding adverteert in ChatGPT Ads met een productfeed. Vorige week is GA4 aan Ads Manager gekoppeld en de eerste import is gelukt. Toch blijft de kolom GA4 Conversions per campagne leeg. De advertentielinks bevatten utm_source=chatgpt en utm_medium=cpc.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak, en wat doe je?",
+    "opties": [
+      "De koppeling vraagt Editor-rechten in GA4, dus je geeft het Google-account dat de koppeling maakte meer rechten op de property.",
+      "Ads Manager koppelt GA4 via utm_id en zet die bij accounts met een productfeed soms niet zelf, dus je voegt utm_id={campaign_id} toe.",
+      "De gegevens uit GA4 komen pas na 30 dagen per campagne binnen, dus je wacht tot de eerste maand van de koppeling voorbij is.",
+      "Een productfeed vraagt een tweede GA4-koppeling voor de producten, dus je koppelt de property van de webshop daarna nog een keer."
+    ],
+    "juist": 1
+  },
+  "kern": "Ads Manager koppelt GA4-conversies via utm_id aan campagnes. Bij accounts met een productfeed zet hij die mogelijk niet zelf; ontbreekt hij, voeg hem dan toe.",
+  "afleiders": [
+    "**Meer rechten:** de koppeling leest alleen. Rechten als Viewer op de GA4-property zijn genoeg.",
+    "",
+    "**30 dagen wachten:** de eerste import haalt juist de afgelopen 30 dagen op, en daarna ververst hij elke dag. Wachten lost een ontbrekende utm_id niet op.",
+    "**Tweede koppeling:** een advertiseraccount heeft één GA4-koppeling met één property. Een productfeed verandert dat niet."
+  ],
+  "kort": "Denk aan pakketjes in een sorteercentrum. Op elk pakket staat de afzender, maar geen ordernummer. Dan weet niemand bij welke bestelling het hoort. utm_source zegt alleen 'van ChatGPT'. utm_id is het ordernummer: daarmee hangt Ads Manager elke conversie aan de juiste campagne.",
+  "begrippen": [
+    { "term": "UTM-parameter", "uitleg": "een stukje tekst achter een link, zoals utm_source=chatgpt, waarmee analysetools zien waar een bezoek vandaan kwam." },
+    { "term": "utm_id", "uitleg": "een UTM-parameter met een id van de campagne. Ads Manager gebruikt hem om GA4-conversies aan de juiste campagne te koppelen." },
+    { "term": "Trackingparameters", "uitleg": "de instelling van een campagne in Ads Manager waarmee je extra parameters aan alle advertentielinks toevoegt." },
+    { "term": "Property", "uitleg": "één meetomgeving in GA4, meestal voor één website of app." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over GA4 koppelen:\n- De koppeling geeft OpenAI **alleen-lezen** toegang tot de GA4-property die je kiest. Viewer-rechten zijn genoeg. Per advertiseraccount is er één koppeling met één property.\n- De eerste import dekt de **afgelopen 30 volledige dagen**; daarna ververst hij **één keer per dag**.\n- Ads Manager gebruikt **utm_id** om GA4-conversies aan campagnes te koppelen. Na een gelukte import voegt hij die automatisch toe bij geschikte accounts **zonder productfeed**. Ontbreekt hij, zet dan utm_id={campaign_id} in de trackingparameters van de campagne.\n- De geïmporteerde totalen gaan over al het verkeer van de property, niet alleen over ChatGPT Ads. Het zijn geen campagneconversies en geen ROAS.\n- De functie is in bèta.\n\nIn de praktijk: houd utm_source en utm_medium ook aan, dan herken je het verkeer in GA4 zelf.",
+  "kernpunt": "Zie je in Ads Manager geen GA4-conversies per campagne, kijk dan eerst of elke advertentielink een utm_id meestuurt.",
+  "toepassing": "Open vandaag bij één klant met ChatGPT Ads de trackingparameters van een campagne en controleer of utm_id={campaign_id} erin staat.",
+  "bron": {
+    "titel": "Connecting Google Analytics 4 to Ads Manager | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001562-connecting-google-analytics-4-to-ads-manager"
+  }
+}

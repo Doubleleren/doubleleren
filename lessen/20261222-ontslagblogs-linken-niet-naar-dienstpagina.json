@@ -1,0 +1,45 @@
+{
+  "id": "20261222-ontslagblogs-linken-niet-naar-dienstpagina",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Interne linkstructuur: blogs met bezoekers laten doorverwijzen naar de dienstpagina, in de context",
+  "matrix": ["1.2.6", "2.1.15"],
+  "cel": "leadgen",
+  "titel": "Veertien drukbezochte blogs, en geen enkele linkt naar de dienstpagina",
+  "intro": "Een advocatenkantoor heeft een dienstpagina 'Ontslagvergoeding laten berekenen', met een aanvraagformulier. Volgens de crawl krijgt die pagina één interne link: uit het hoofdmenu. Veertien blogs over ontslag trekken samen het meeste verkeer uit Google, maar linken er nergens naartoe. De klant vraagt wat hij moet aanpassen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies over de interne links geef je?",
+    "opties": [
+      "Zet onder elk blog een blok met links naar alle 25 dienstpagina's, want hoe meer interne links, hoe sterker het signaal.",
+      "Link vanuit de alinea's over de vergoeding met een linktekst die de dienst noemt, want daar wil de lezer verder.",
+      "Zet onder elk blog de zin 'Klik hier voor advies' met een link, want de plek van de link telt meer dan de tekst.",
+      "Zet de dienstpagina ook in de footer van elke pagina, want een link op elke pagina telt als een link in de context."
+    ],
+    "juist": 1,
+    "hint": "Lees elke optie alsof je zelf het blog leest: welke link zou je echt aanklikken?"
+  },
+  "kern": "Google raadt aan in de tekst te linken naar pagina's die de lezer verder helpen, met een linktekst die op zichzelf duidelijk is.",
+  "afleiders": [
+    "**Blok met 25 links:** meer links lijkt meer kracht. Maar Google schrijft dat er geen magisch ideaal aantal links is, en dat links direct naast elkaar voor lezers lastig uit elkaar te houden zijn.",
+    "",
+    "**'Klik hier':** een duidelijke knop onderaan lijkt genoeg. Maar Google noemt 'klik hier' te algemeen: de linktekst moet beschrijven waar de link heen gaat.",
+    "**Footerlink:** een link op elke pagina voelt als veel aandacht. Maar Google schrijft dat de woorden vóór en na een link ertoe doen, en een footerlink heeft geen lopende tekst om zich heen."
+  ],
+  "kort": "Een wegwijzer helpt het meest op de kruising waar je moet kiezen, niet op elke lantaarnpaal in de stad. Een link werkt net zo. Staat hij midden in de alinea waar de lezer zich afvraagt wat hij kan krijgen, dan klikt die door. En de woorden rond de link geven bezoeker en Google context over wat erachter zit.",
+  "begrippen": [
+    { "term": "Interne link", "uitleg": "een link van de ene pagina naar een andere pagina op dezelfde website." },
+    { "term": "Linktekst (ankertekst)", "uitleg": "de klikbare woorden van een link. Ze vertellen bezoeker en Google wat ze achter de link vinden." },
+    { "term": "Dienstpagina", "uitleg": "de pagina waarop een bedrijf één dienst uitlegt en waar je die kunt aanvragen." }
+  ],
+  "uitleg": "**Wat Google aanraadt**\nIn de pagina 'Link best practices for Google':\n- Elke pagina die je belangrijk vindt, krijgt een link van minstens één andere pagina op je site.\n- Bedenk welke andere pagina's de lezer helpen een pagina te begrijpen, en link daar 'in context' naartoe.\n- De woorden vóór en na een link doen ertoe.\n- Goede linktekst is beschrijvend, redelijk kort en relevant. Test: lees alleen de linktekst. Snap je waar hij heen gaat?\n- Er is geen ideaal aantal links. Lijkt het je te veel, dan is het dat waarschijnlijk ook.\n\n**Zo pak je het aan**\n- Zoek in elk blog de alinea waar de lezer de volgende stap wil zetten (hier: hoeveel krijg ik?).\n- Zet daar één link met een tekst als 'je ontslagvergoeding laten berekenen'.\n- Varieer de linktekst per blog: Google waarschuwt tegen het volproppen van linkteksten met zoekwoorden.\n- Gebruik een gewone link (een a-element met href). Volgens Google kan het een link in het algemeen alleen crawlen als het een a-element is.",
+  "kernpunt": "Krijgt een dienstpagina weinig interne links, zoek dan eerst de pagina's met bezoekers en link vanuit de alinea waar de lezer verder wil.",
+  "toepassing": "Kies vandaag bij één leadgenklant de drukst bezochte blog. Zoek de alinea die het dichtst bij een dienst komt, en noteer welke link met welke linktekst daar hoort.",
+  "bron": {
+    "titel": "Link best practices for Google | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+  },
+  "herzien": "2026-12-23",
+  "wijziging": "Opties dezelfde vorm gegeven."
+}

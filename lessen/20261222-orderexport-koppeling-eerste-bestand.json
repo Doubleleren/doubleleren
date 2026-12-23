@@ -1,0 +1,42 @@
+{
+  "id": "20261222-orderexport-koppeling-eerste-bestand",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Bestanden naar een koppeling sturen: één akkoord per koppeling",
+  "matrix": ["coderen-met-ai:6.2.2"],
+  "cel": "ecom",
+  "titel": "Vanochtend gaf je akkoord. Nu wil je de orderexport erachteraan",
+  "intro": "Sinds de update van Claude Code van 21 december kan Claude lokale bestanden naar gekoppelde diensten sturen, als die dat ondersteunen. Vanochtend stuurde Claude op jouw verzoek een productlijst naar de Notion-koppeling van het team. Je gaf daarvoor akkoord. Vanmiddag wil je ook iets met de orderexport van de webshop doen. Daar staan namen en adressen in.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar let je op voordat je Claude iets met die orderexport naar Notion laat sturen?",
+    "opties": [
+      "Claude vraagt bij elk nieuw bestand opnieuw om akkoord, dus je beslist pas bij die vraag of de export mee mag.",
+      "Claude vraagt alleen vóór het eerste bestand naar een koppeling, dus je haalt eerst zelf de persoonsgegevens eruit.",
+      "Claude stuurt geen bestanden met persoonsgegevens door, dus de koppeling weigert de orderexport vanzelf al.",
+      "Op een Team-abonnement kan Claude nooit bestanden naar koppelingen sturen, dus de vraag speelt hier niet."
+    ],
+    "juist": 1
+  },
+  "kern": "Je akkoord geldt per koppeling, niet per bestand. Wat erin staat, controleer je dus zelf voordat je iets laat sturen.",
+  "afleiders": [
+    "**Bij elk bestand een vraag:** dat zou veilig zijn. Maar volgens de changelog vraagt Claude alleen vóór het eerste bestand naar elke koppeling. Die vraag kreeg je vanochtend al.",
+    "",
+    "**Weigert vanzelf:** de changelog noemt geen filter op persoonsgegevens. De koppeling krijgt wat je Claude laat sturen.",
+    "**Nooit op Team:** op Team en Enterprise zet een eigenaar de functie File transfers aan. Daarna kan het dus wel. Vanochtend werkte het ook."
+  ],
+  "kort": "Vergelijk het met een nieuw adres in je mailprogramma. De eerste keer controleer je of het adres klopt. Daarna vult het programma het vanzelf in en verstuurt het elke bijlage die je toevoegt. Of die bijlage naar buiten mag, controleert dan niemand meer behalve jij.",
+  "begrippen": [
+    { "term": "Koppeling (connector)", "uitleg": "een verbinding tussen Claude en een andere dienst, zoals Notion, waarmee Claude daar iets kan lezen of neerzetten." },
+    { "term": "Persoonsgegevens", "uitleg": "gegevens over een herkenbaar persoon, zoals naam, adres, telefoonnummer of e-mail." },
+    { "term": "Orderexport", "uitleg": "een bestand met de bestellingen uit een webshop, vaak met klantgegevens per order." }
+  ],
+  "uitleg": "**Wat er veranderde:** volgens de changelog van Claude Code 2.1.354 (21 december 2026) kan Claude lokale bestanden sturen naar koppelingen die dat ondersteunen. Dat werkt in de terminal, VS Code en de desktop-app, niet in claude -p. Claude vraagt vóór het eerste bestand naar elke koppeling. Op Team en Enterprise zet een eigenaar File transfers aan.\n\n**Wat dat betekent:** de changelog noemt één vraag per koppeling, geen vraag per bestand. Na je eerste akkoord ben jij dus het filter.\n\n**In de praktijk:**\n- Laat Claude eerst een kopie maken zonder namen, adressen en e-mail.\n- Kijk of er nog persoonsgegevens in vrije tekstvelden staan, zoals opmerkingen bij een order.\n- Stuur alleen die kopie, en noem in je opdracht precies welk bestand.",
+  "kernpunt": "Eén akkoord voor een koppeling is geen akkoord voor elk bestand. Haal persoonsgegevens eruit voordat je iets stuurt.",
+  "toepassing": "Open vandaag de export die je het vaakst met Claude deelt. Zoek kolommen met namen, adressen of vrije tekst, en laat Claude een kopie zonder die kolommen maken.",
+  "bron": {
+    "titel": "Changelog | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/changelog"
+  }
+}

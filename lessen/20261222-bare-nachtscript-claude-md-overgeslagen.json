@@ -1,0 +1,42 @@
+{
+  "id": "20261222-bare-nachtscript-claude-md-overgeslagen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude zonder venster in een script: wat --bare overslaat",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:4.1.2"],
+  "cel": "ecom",
+  "titel": "Sinds --bare in het nachtscript staat, klopt de merknaam niet meer",
+  "intro": "Een nachtscript met claude -p schrijft elke nacht korte producttitels voor de feed van een fietsenwinkel. In de CLAUDE.md van het project staat: 'Merknaam altijd vooraan in de titel.' Om het script sneller te laten starten, zette een collega er gisteren --bare bij. Vanochtend staat de merknaam in de nieuwe titels achteraan, of hij ontbreekt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "Met --bare draait Claude op een kleiner en sneller model, dus de afspraak over de merknaam werd slechter gevolgd.",
+      "Met --bare leest Claude Code alleen de CLAUDE.md in je thuismap, dus de projectafspraak over de merknaam viel weg.",
+      "Met --bare geldt een strengere permissiestand, dus Claude mocht de CLAUDE.md tijdens de nachtelijke run niet openen.",
+      "Met --bare slaat Claude Code de CLAUDE.md van het project over, dus de afspraak over de merknaam kwam niet in de run."
+    ],
+    "juist": 3
+  },
+  "kern": "--bare start Claude Code zonder hooks, skills, MCP-servers en CLAUDE.md. Wat de run nodig heeft, geef je dan zelf mee.",
+  "afleiders": [
+    "**Kleiner model:** --bare gaat over wat er bij de start wordt ingeladen, niet over het model. Het model kies je apart, bijvoorbeeld met --model.",
+    "**Alleen je thuismap:** --bare slaat de CLAUDE.md uit de repository én die uit je thuismap over. Ook een persoonlijke afspraak was dus weggevallen.",
+    "**Strengere rechten:** --bare verandert niet wat Claude mag. Het laadt minder in. De afspraak stond gewoon niet in wat Claude te zien kreeg.",
+    ""
+  ],
+  "kort": "Vergelijk het met een uitzendkracht die je 's nachts laat beginnen zonder introductie. Hij is snel aan de slag, want hij hoeft niets door te lezen. Maar het huisregelboek heeft hij nooit gezien. --bare is zo'n start zonder introductie. Wil je dat één regel geldt, dan geef je die regel zelf mee.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code één opdracht laten uitvoeren zonder venster, bijvoorbeeld in een script of geplande taak." },
+    { "term": "--bare", "uitleg": "een startoptie voor scripts: Claude Code laadt dan geen hooks, skills, MCP-servers en CLAUDE.md, zodat het sneller start." },
+    { "term": "--append-system-prompt", "uitleg": "een optie om bij de start een extra instructie aan Claude mee te geven." }
+  ],
+  "uitleg": "**Wat --bare overslaat:** volgens de best practices slaat --bare je hooks, skills, MCP-servers en de CLAUDE.md-bestanden uit de repository en je thuismap over. Het gebruikt ook je claude.ai-login niet. Je hebt dan een API-sleutel nodig, een apiKeyHelper of de gegevens van je cloudprovider.\n\n**Wat je wel meegeeft:**\n- --append-system-prompt voor instructies, zoals de afspraak over de merknaam;\n- --settings voor instellingen en --mcp-config voor koppelingen.\n\n**Let op:** hooks die je met --settings meegeeft, draaien niet onder --bare. Heeft de run een hook nodig, gebruik --bare dan niet.\n\n**In de praktijk:** draai na zo'n wijziging het script eerst op drie producten en vergelijk de uitvoer met die van gisteren. Zo zie je een gemiste afspraak voordat de hele feed is herschreven.",
+  "kernpunt": "Zet je --bare in een script, geef dan zelf mee wat de run moet weten. CLAUDE.md leest hij niet.",
+  "toepassing": "Zoek vandaag in je scripts naar --bare. Is een afspraak uit CLAUDE.md nodig, zet die dan met --append-system-prompt in het commando.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

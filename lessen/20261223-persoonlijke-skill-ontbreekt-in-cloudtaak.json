@@ -1,0 +1,42 @@
+{
+  "id": "20261223-persoonlijke-skill-ontbreekt-in-cloudtaak",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een skill zo opslaan dat hij ook in cloudsessies en bij het team werkt",
+  "matrix": ["coderen-met-ai:4.2.3", "coderen-met-ai:5.1.1"],
+  "cel": "ecom",
+  "titel": "Op je laptop werkt /feedcheck, in de geplande cloudtaak niet",
+  "intro": "Je hebt een skill 'feedcheck' in ~/.claude/skills/feedcheck/ op je laptop. In de terminal werkt /feedcheck prima. Nu maak je een cloud scheduled task voor de repo van een webshop, met de prompt 'Draai /feedcheck en zet de uitkomst in een pull request'. Na de eerste run blijkt dat Claude de skill niet kende.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je, zodat de cloudtaak de skill wel kan gebruiken?",
+    "opties": [
+      "/reload-skills bovenaan de prompt zetten, want dan leest de cloudsessie alle skills opnieuw in voor hij begint.",
+      "Het pad ~/.claude/skills/feedcheck in de prompt noemen, want dan weet Claude precies waar de skill staat.",
+      "De skillmap in .claude/skills/ van de webshoprepo committen, want de cloudtaak werkt met een kopie van de repo.",
+      "De skill een duidelijkere description geven, want Claude gebruikt een skill alleen als de beschrijving past."
+    ],
+    "juist": 2
+  },
+  "kern": "Persoonlijke skills laden alleen op je eigen computer, niet in cloudsessies. Een skill in .claude/skills/ van de repo komt mee met de kopie die de cloudtaak ophaalt.",
+  "afleiders": [
+    "**/reload-skills:** dat leest de skillmappen opnieuw in. Maar je persoonlijke map staat niet op de server van de cloudtaak. Opnieuw inlezen van niets levert niets op.",
+    "**Pad in de prompt:** het lijkt een duidelijke aanwijzing. Maar ~/.claude staat op je laptop, niet op de server waar de taak draait. Daar is dat pad er niet.",
+    "",
+    "**Betere description:** die helpt Claude kiezen tussen skills die al geladen zijn. Deze skill is in de cloud helemaal niet geladen, dus er valt niets te kiezen."
+  ],
+  "kort": "Vergelijk het met je eigen sleutelbos en de sleutelkast op kantoor. Een collega die de bedrijfsauto pakt, kan niet bij de sleutels die bij jou thuis liggen. Hangt de sleutel in de gedeelde kast, dan kan iedereen hem pakken. Een cloudtaak is die collega: hij werkt met wat in de repo staat, niet met wat op je laptop ligt.",
+  "begrippen": [
+    { "term": "Skill", "uitleg": "een opgeslagen werkwijze voor Claude in een SKILL.md-bestand, die je met /naam start of die Claude zelf pakt als de taak erom vraagt." },
+    { "term": "Cloud scheduled task", "uitleg": "een opdracht voor Claude Code die op een vast tijdstip op servers in de cloud draait, ook als je computer uit staat." },
+    { "term": "~/.claude/skills", "uitleg": "je persoonlijke map met skills op je eigen computer. Die werken in al jouw projecten op die computer, maar alleen daar." }
+  ],
+  "uitleg": "**Waar een skill laadt, volgens de pagina over skills:**\n- **Persoonlijk** (~/.claude/skills/<naam>/SKILL.md): in al je projecten op deze computer, maar niet in Cowork of cloudsessies.\n- **Project** (.claude/skills/<naam>/SKILL.md): in sessies in deze repository. Commit hem, dan krijgt je team hem ook.\n- **Plugin:** overal waar de plugin aanstaat, als /pluginnaam:skillnaam.\n\n**Waarom de cloud anders is:** volgens de vergelijking op de pagina over geplande taken heeft een cloudtaak geen toegang tot lokale bestanden. Hij begint met een verse kopie van de repo.\n\n**Let op bij committen:** de skill staat daarna in de repo, dus je team krijgt hem ook. Zet er geen sleutels of klantgegevens in. Staat er op je laptop nog een persoonlijke kopie met dezelfde naam, dan gaat die bij jou voor de projectversie.",
+  "kernpunt": "Moet een skill ook in de cloud of bij collega's werken, zet hem dan in .claude/skills/ van de repo.",
+  "toepassing": "Kijk vandaag welke skills in ~/.claude/skills staan. Gebruik je er één in een cloudtaak of cloudsessie, zet hem dan in de repo van dat project.",
+  "bron": {
+    "titel": "Extend Claude with skills | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/skills"
+  }
+}

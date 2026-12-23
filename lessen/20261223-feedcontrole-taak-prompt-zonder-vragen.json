@@ -1,0 +1,42 @@
+{
+  "id": "20261223-feedcontrole-taak-prompt-zonder-vragen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De prompt voor een geplande controle: wat telt, waar het heen gaat en wat niet mag",
+  "matrix": ["coderen-met-ai:7.1.2", "coderen-met-ai:3.1.2"],
+  "cel": "ecom",
+  "titel": "Drie ochtenden, drie heel andere uitkomsten van dezelfde feedcontrole",
+  "intro": "Je hebt een cloud scheduled task voor de repo van een webshop. De prompt is: 'Controleer de productfeed op problemen.' De eerste drie ochtenden gaf hij heel verschillende uitkomsten. Eerst een lange lijst in de sessie, toen een branch met 40 herschreven producttitels, en één keer alleen 'geen grote problemen gevonden'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke nieuwe prompt geeft de meest bruikbare en voorspelbare uitkomst?",
+    "opties": [
+      "'Controleer de productfeed grondig op problemen. Is iets onduidelijk, vraag het mij dan eerst voordat je verdergaat.'",
+      "'Je bent een ervaren feedspecialist met tien jaar ervaring. Controleer de productfeed zorgvuldig op alle problemen.'",
+      "'Meld producten zonder prijs, GTIN of afbeelding, per soort gegroepeerd, in rapport/feedcheck.md. Pas de feed niet aan.'",
+      "'Controleer de productfeed op problemen en los alles wat je vindt meteen zelf op, zodat ik er niets meer aan hoef te doen.'"
+    ],
+    "juist": 2
+  },
+  "kern": "Een geplande taak kan niets aan je vragen. Zeg daarom precies wat als probleem telt, waar de uitkomst heen moet en wat hij niet mag doen.",
+  "afleiders": [
+    "**Vraag het mij eerst:** in een gewone sessie werkt dat. Maar een geplande taak draait zonder jou en kan volgens de documentatie geen vragen stellen. Hij gokt dus alsnog.",
+    "**Ervaren feedspecialist:** een rol klinkt als meer kwaliteit. Maar 'alle problemen' blijft vaag. Elke ochtend kan Claude daar iets anders onder verstaan.",
+    "",
+    "**Alles meteen oplossen:** dat scheelt jou werk. Maar wat een probleem is, staat er nog steeds niet. Zo kwamen juist die 40 herschreven titels erin."
+  ],
+  "kort": "Vergelijk het met een briefje voor een invalkracht die komt als jij er niet bent. 'Kijk even of alles goed is' levert elke dag iets anders op. 'Tel de kassa, schrijf het bedrag in het schrift en raak de etalage niet aan' gaat elke dag hetzelfde. Een geplande taak is die invalkracht: hij kan je niet bellen.",
+  "begrippen": [
+    { "term": "Cloud scheduled task", "uitleg": "een opdracht voor Claude Code die op een vast tijdstip op servers in de cloud draait, zonder dat jij erbij bent." },
+    { "term": "Productfeed", "uitleg": "het bestand met alle producten, prijzen en kenmerken dat een webshop naar bijvoorbeeld Google stuurt." },
+    { "term": "GTIN", "uitleg": "het internationale productnummer, zoals het nummer onder de streepjescode op de verpakking." }
+  ],
+  "uitleg": "**Volgens de pagina met veelgebruikte werkwijzen:** zeg in de prompt van een geplande taak duidelijk hoe succes eruitziet en wat er met de uitkomst moet gebeuren. De taak draait zelfstandig en kan dus geen verduidelijkende vragen stellen.\n\n**Een bruikbare prompt voor een geplande controle noemt:**\n- **wat telt:** een vaste lijst van problemen, geen 'alles wat opvalt';\n- **waar het heen gaat:** een vast bestand, een pull request of een melding;\n- **wat niet mag:** bijvoorbeeld de feed zelf aanpassen.\n\n**Waarom 'niet aanpassen':** volgens de vergelijking op de pagina over geplande taken draait een cloudtaak standaard in auto mode. Hij vraagt dus niet bij elke stap om akkoord. In de praktijk laat je een controle eerst een paar keer melden, voordat je hem ook laat repareren.",
+  "kernpunt": "Schrijf een geplande taak als een briefje voor een invalkracht: wat telt, waar het heen moet en wat hij niet mag aanraken.",
+  "toepassing": "Pak vandaag de prompt van één geplande taak of vaste opdracht. Zet erbij waar de uitkomst moet komen en wat Claude niet mag aanpassen.",
+  "bron": {
+    "titel": "Common workflows | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/common-workflows"
+  }
+}

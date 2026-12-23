@@ -1,0 +1,43 @@
+{
+  "id": "20261223-cls-sessievenster-oneindig-scrollen",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "CLS meten: sessievensters in plaats van alle verschuivingen van een bezoek optellen",
+  "matrix": ["5.2.6", "5.2.1"],
+  "cel": "ecom",
+  "titel": "Eigen meting zegt CLS 0,34, PageSpeed Insights zegt 0,07",
+  "intro": "Een webshop in tuinmeubelen laadt op categoriepagina's automatisch nieuwe producten bij als je scrollt. Bij elke nieuwe rij verspringt de pagina een klein beetje, ongeveer om de 8 seconden. Het eigen meetscript telt alle verschuivingen van een bezoek op en meldt een CLS van 0,34. De velddata in PageSpeed Insights geven 0,07.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar komt het verschil tussen de twee cijfers vooral vandaan?",
+    "opties": [
+      "PageSpeed Insights neemt de mediaan van alle bezoeken, want het 75e percentiel is alleen voor eigen meetscripts.",
+      "Verschuivingen tijdens het scrollen tellen niet mee, want Google ziet scrollen als een actie van de bezoeker.",
+      "Velddata nemen alleen de zwaarste reeks verschuivingen kort na elkaar, want hier zit telkens 8 seconden tussen.",
+      "De velddata meten alleen de eerste 5 seconden na het laden, want daarna geldt de pagina als klaar en stabiel."
+    ],
+    "juist": 2
+  },
+  "kern": "CLS is geen optelsom van een heel bezoek. Het is de zwaarste groep verschuivingen die vlak na elkaar vallen, en hier staat elke verschuiving apart.",
+  "afleiders": [
+    "**Mediaan:** het lijkt logisch dat Google naar een gemiddelde bezoeker kijkt. Maar volgens Googles uitleg over PageSpeed Insights meldt die voor alle metrics het 75e percentiel.",
+    "**Scrollen telt niet:** een verschuiving vlak na een klik telt inderdaad niet mee. Maar scrollen is een doorlopende beweging, en die geldt volgens web.dev niet als recente input.",
+    "",
+    "**Eerste 5 seconden:** de 5 seconden bestaan wel, maar als maximale lengte van één groep verschuivingen. CLS meet de hele tijd dat de pagina openstaat."
+  ],
+  "kort": "Een weerstation meldt de zwaarste windstoot van de dag, niet alle windvlagen bij elkaar opgeteld. Vlagen die vlak na elkaar komen, tellen samen als één stoot. CLS werkt net zo. Verschuivingen die snel op elkaar volgen, vormen één groep, en alleen de zwaarste groep telt. Daarom wordt een pagina die lang openstaat niet vanzelf slechter.",
+  "begrippen": [
+    { "term": "CLS (Cumulative Layout Shift)", "uitleg": "een cijfer voor hoeveel de inhoud van een pagina onverwacht verspringt. 0,1 of lager is goed." },
+    { "term": "Velddata", "uitleg": "metingen bij echte bezoekers van de laatste 28 dagen, in plaats van één testmeting." },
+    { "term": "75e percentiel", "uitleg": "de waarde waar 75% van de bezoeken onder of op zit. Zo telt ook de slechtere kant van de bezoeken mee." },
+    { "term": "Sessievenster", "uitleg": "een groep verschuivingen met steeds minder dan 1 seconde ertussen, en samen hooguit 5 seconden lang." }
+  ],
+  "uitleg": "**Hoe CLS wordt berekend (web.dev)**\n- Elke verschuiving krijgt een score: impact fraction maal distance fraction.\n- Verschuivingen met minder dan 1 seconde ertussen vormen een sessievenster, van hooguit 5 seconden.\n- CLS is het venster met de hoogste totaalscore, gemeten over de hele levensduur van de pagina.\n- Een verschuiving binnen 500 ms na een klik of toetsaanslag krijgt hadRecentInput en telt niet mee. Scrollen geldt niet als zo'n input.\n- Na een terugkeer uit de back/forward cache begint CLS weer bij nul.\n\n**Drempels (Googles pagina 'About PageSpeed Insights')**\nGoed tot en met 0,1, slecht boven 0,25, op het 75e percentiel van 28 dagen.\n\n**Wat je doet (eigen advies)**\n- Laat het eigen script per sessievenster meten, anders straft het lange bezoeken af en sluit het niet aan op Google.\n- Los de verschuiving daarna wel op. Een rij die verspringt, stoort ook als hij de score niet over de grens duwt.",
+  "kernpunt": "Wijkt je eigen CLS-meting af van de velddata, controleer dan eerst of het script per sessievenster meet in plaats van alles op te tellen.",
+  "toepassing": "Zoek vandaag bij één webshopklant een categoriepagina op in PageSpeed Insights en zet de CLS uit de velddata naast het cijfer uit het eigen dashboard.",
+  "bron": {
+    "titel": "Cumulative Layout Shift (CLS) | web.dev",
+    "url": "https://web.dev/articles/cls"
+  }
+}

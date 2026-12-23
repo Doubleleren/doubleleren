@@ -1,0 +1,46 @@
+{
+  "id": "20261223-core-update-herstel-geduld-dienstpaginas",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Core updates: hoe lang herstel na verbeteringen kan duren, en wat je de klant belooft",
+  "matrix": ["10.1.1", "6.2.2"],
+  "cel": "leadgen",
+  "titel": "Zes weken na het herschrijven nog geen herstel: oude teksten terug?",
+  "intro": "Een installateur van warmtepompen zakte bij een core update met zijn dienstpagina's van plek 3 naar plek 9. Jullie herschreven daarna twaalf dienstpagina's, met eigen projectfoto's, prijsindicaties en ervaringen van monteurs. Zes weken later staan de pagina's nog steeds rond plek 9. De klant wil de oude teksten terugzetten: 'het werkt niet'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Zet de oude teksten terug, want na zes weken zonder herstel staat vast dat de nieuwe teksten slechter scoren.",
+      "Laat de nieuwe teksten staan, want herstel kan maanden duren, soms zelfs tot een volgende core update.",
+      "Beloof herstel bij de januari-update, want verbeterde pagina's komen bij de volgende core update altijd terug.",
+      "Wacht en verander niets meer, want Google heeft de site bij de update gestraft tot de volgende core update."
+    ],
+    "juist": 1
+  },
+  "kern": "Google schrijft dat het maanden kan duren voordat zijn systemen verbeteringen oppikken. Zes weken is dus te vroeg om te oordelen.",
+  "afleiders": [
+    "**Oude teksten terug:** geen resultaat voelt als bewijs dat het niet werkt. Maar Google noemt een termijn van maanden. Na zes weken weet je dus nog niets.",
+    "",
+    "**Herstel beloven:** de volgende update lijkt het moment van de waarheid. Maar Google schrijft dat er geen garantie is dat wijzigingen merkbaar effect hebben in de zoekresultaten.",
+    "**Gestraft tot de volgende update:** een daling voelt als een straf. Maar volgens Google zijn core updates breed en richten ze zich niet op bepaalde sites of pagina's."
+  ],
+  "kort": "Een restaurant dat een betere kok aanneemt, zit niet de volgende dag vol. Recensenten en gasten moeten eerst merken dat het eten beter is. Google werkt ook zo: zijn systemen moeten de verbeterde pagina's eerst leren kennen. Wie na zes weken alles terugdraait, gooit die opbouw weg.",
+  "begrippen": [
+    { "term": "Core update", "uitleg": "een brede aanpassing van de manier waarop Google alle zoekresultaten rangschikt, een paar keer per jaar." },
+    { "term": "Uitrol", "uitleg": "de periode waarin Google een update invoert. Begin en einde staan op het Search Status Dashboard van Google." }
+  ],
+  "uitleg": "**Wat Google schrijft over herstel**\nIn de pagina over core updates:\n- Het kan enkele maanden duren voordat de systemen leren en bevestigen dat een site nuttige content heeft.\n- Zie je na een paar maanden nog geen effect, dan kan dat betekenen dat je moet wachten tot de volgende core update.\n- Er is geen garantie dat wijzigingen merkbaar effect hebben.\n- Core updates zijn breed en richten zich niet op specifieke sites of pagina's.\n- Bij een kleine daling, bijvoorbeeld van plek 2 naar 4, is geen drastische actie nodig.\n- Analyseer pas als een update minstens een volle week klaar is.\n\n**Zo stem je verwachtingen af (eigen advies)**\n- Spreek vooraf een meetmoment af, bijvoorbeeld een week na de volgende core update.\n- Volg tot die tijd vertoningen en aanvragen per dienstpagina, niet alleen de positie.\n- Leg vast wat je veranderd hebt en wanneer, zodat je later kunt zien wat effect had.",
+  "kernpunt": "Heb je na een core update verbeteringen doorgevoerd, spreek dan een meetmoment van maanden af en beloof geen herstel.",
+  "toepassing": "Zet vandaag voor een klant die bij een core update zakte de datum van elke grote wijziging sinds die update in één lijst, met de pagina's die het raakte.",
+  "bron": {
+    "titel": "Google Search's core updates and your website | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/core-updates"
+  },
+  "video": {
+    "titel": "Recover From ANY Google Algorithm Update",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=Qcd_2W5na60"
+  }
+}

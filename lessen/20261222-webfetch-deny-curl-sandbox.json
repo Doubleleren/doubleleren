@@ -1,0 +1,43 @@
+{
+  "id": "20261222-webfetch-deny-curl-sandbox",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een domein blokkeren: WebFetch-regel en sandbox",
+  "matrix": ["coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "Het CRM-adres staat op deny, en toch roept curl het aan",
+  "intro": "Je bouwt met Claude Code een script voor de aanvragen van een schoonmaakbedrijf. Claude mag de live CRM-API van de klant niet aanroepen: dat maakt echte afspraken aan. Je zette daarom de deny-regel WebFetch(domain:api.crm-klant.nl) in de instellingen. Toch zie je in de sessie een curl-commando naar dat adres langskomen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je erbij, zodat de regel voor dat adres ook geldt voor terminalcommando's als curl?",
+    "opties": [
+      "Een zin in CLAUDE.md dat het CRM nooit aangeroepen mag worden, zodat Claude ook bij curl aan de afspraak denkt.",
+      "De sandbox aanzetten met /sandbox, zodat de domeinregel ook geldt voor wat terminalcommando's als curl aanroepen.",
+      "Dezelfde regel ook als WebSearch(domain:api.crm-klant.nl) toevoegen, zodat geen webtool het adres nog bereikt.",
+      "Auto mode aanzetten, zodat de classifier zo'n aanroep naar een extern adres zelf herkent en voortaan tegenhoudt."
+    ],
+    "juist": 1
+  },
+  "kern": "Een WebFetch-regel geldt voor de webtool van Claude Code, niet voor curl in de terminal. De sandbox neemt die domeinregel over voor terminalcommando's.",
+  "afleiders": [
+    "**Zin in CLAUDE.md:** Claude volgt hem bijna altijd. Maar het blijft een verzoek dat Claude zelf afweegt. Een regel zonder uitzonderingen hoort volgens de documentatie in een deny-regel, een hook of een managed setting.",
+    "",
+    "**WebSearch-regel erbij:** curl is geen webtool van Claude Code maar een terminalcommando. Een extra webtoolregel raakt curl niet. Alleen de sandbox neemt een WebFetch-domeinregel over voor de terminal.",
+    "**Auto mode:** de classifier let wel op gegevens die naar buiten gaan. Maar het blijft het oordeel van een model, en dat kan fout zijn. 'Nooit'-regels horen volgens de documentatie in deny-regels of hooks."
+  ],
+  "kort": "Vergelijk het met een portier die alleen de voordeur bewaakt. Je zegt: laat niemand naar kamer 12. Wie via de trap aan de zijkant gaat, ziet hij niet. De WebFetch-regel is die portier bij de voordeur. De sandbox sluit ook de zijtrap af: de terminal.",
+  "begrippen": [
+    { "term": "WebFetch", "uitleg": "de ingebouwde tool waarmee Claude Code een webpagina of adres ophaalt." },
+    { "term": "curl", "uitleg": "een terminalcommando dat een adres op internet aanroept, buiten de webtool van Claude Code om." },
+    { "term": "Sandbox", "uitleg": "grenzen die je besturingssysteem oplegt aan de terminalcommando's van Claude, bijvoorbeeld welke sites ze mogen bereiken." },
+    { "term": "Deny-regel", "uitleg": "een instelling die Claude Code verbiedt iets te doen. Claude Code dwingt hem zelf af." }
+  ],
+  "uitleg": "**Regels raken tool-aanroepen, geen bedoelingen.** Volgens de best practices van Claude Code doet een WebFetch-deny voor een domein niets tegen curl naar datzelfde domein, tenzij de sandbox aanstaat. De sandbox neemt je Read-deny-regels en WebFetch(domain:...)-regels over.\n\n**Zo zet je hem aan:** typ /sandbox in de sessie en kies een stand. De sandbox werkt op macOS, Linux en WSL2. Op Linux en WSL2 installeer je eerst twee pakketten.\n\n**Grenzen:**\n- Claude kan vragen een geblokkeerd commando buiten de sandbox opnieuw te draaien. In auto mode kan dat zonder vraag worden goedgekeurd. De strikte sandboxstand zet die herkansing uit.\n- Volgens de sandboxpagina is de sandbox geen echte beveiligingsgrens. Voor harde scheiding gebruik je een container of virtuele machine.\n\n**In de praktijk:** geef het script tijdens het bouwen een testadres of nepsleutel. Dan kan er ook per ongeluk niets live gaan.",
+  "kernpunt": "Een regel voor een webtool geldt niet voor de terminal. Moet een adres echt dicht, zet dan ook de sandbox aan.",
+  "toepassing": "Zet vandaag in een testproject WebFetch(domain:example.com) op deny. Vraag Claude example.com met curl op te halen, eerst zonder en dan met /sandbox, en vergelijk wat er gebeurt.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

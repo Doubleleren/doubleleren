@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sea-leerperiode-roas-na-negen-dagen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Verwachtingen managen na een overstap naar Smart Bidding: leerperiode en beoordelingstermijn",
+  "matrix": ["sea:8.1.3", "sea:1.6.4"],
+  "cel": "ecom",
+  "titel": "Status Leren is weg, de ROAS is lager: terug naar de oude strategie?",
+  "intro": "Een webshop in kinderfietsen is negen dagen geleden overgestapt op Maximaliseer conversiewaarde met een doel-ROAS. Tussen klik en aankoop zitten gemiddeld tien dagen. De status Leren is verdwenen, maar de ROAS ligt 20% lager dan vóór de overstap. De klant belt: 'Moeten we terug?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Je beoordeelt het nu al, want zodra de status Leren weg is, heeft het systeem de nieuwe strategie volledig onder de knie.",
+      "Je verlaagt het ROAS-doel tijdelijk, want een nieuw doel start het leren opnieuw en geeft de strategie een frisse start.",
+      "Je voegt de andere fietscampagnes aan de strategie toe, want meer campagnes geven meer data en dat start geen nieuw leren.",
+      "Je vraagt om geduld en oordeelt nu nog niet, want het systeem heeft eerst één à twee aankoopcycli nodig om bij te draaien."
+    ],
+    "juist": 3
+  },
+  "kern": "Na een nieuwe biedstrategie heeft Smart Bidding één à twee conversiecycli nodig. Daarna beoordeel je over twee cycli of twee weken, wat het langst is.",
+  "afleiders": [
+    "**Status weg, dus klaar:** de status duurt hooguit 7 dagen, maar het bijdraaien duurt één à twee aankoopcycli. Na negen dagen is nog niet eens één cyclus van tien dagen rond.",
+    "**Doel tijdelijk verlagen:** een nieuw doel zet de status Leren volgens Google niet aan. En steeds bijstellen maakt de periode die je kunt beoordelen alleen korter.",
+    "**Campagnes toevoegen:** campagnes toevoegen aan een strategie is een wijziging in de samenstelling. Volgens Google start juist dat de status Leren opnieuw.",
+    ""
+  ],
+  "kort": "Denk aan een nieuwe bezorger op een vaste route. De eerste ritten kent hij de weg nog niet en rijdt hij soms om. Na een paar volle rondes weet hij waar het druk is. Hem na een halve ronde beoordelen, zegt niets over hoe goed hij rijdt. Een biedstrategie leert ook pas van aankopen die helemaal binnen zijn.",
+  "begrippen": [
+    { "term": "Doel-ROAS", "uitleg": "de opbrengst per euro advertentiekosten die je de biedstrategie als doel meegeeft." },
+    { "term": "Conversiecyclus", "uitleg": "de tijd tussen een klik en de aankoop die daaruit volgt." },
+    { "term": "Status Leren", "uitleg": "een label in Google Ads na grote wijzigingen aan een biedstrategie. Het duurt hooguit 7 dagen." }
+  ],
+  "uitleg": "Volgens de Google Ads-hulppagina over Smart Bidding learning:\n- De status **Leren** verschijnt bij een nieuwe of opnieuw ingeschakelde strategie, bij een wijziging in de samenstelling (campagnes, advertentiegroepen of zoekwoorden erbij of eraf) en bij een flinke wijziging in de conversiedoelen. Hij duurt **nooit langer dan 7 dagen**.\n- Wijzigingen in **budget, doel, advertenties of targeting** zetten de status niet aan en wissen de historische data niet.\n- De prestaties komen meestal binnen **1 à 2 conversiecycli** op het nieuwe doel uit.\n- Beoordeel daarna over **2 conversiecycli of 2 weken**, wat het langst is, en houd rekening met conversievertraging.\n\nHier betekent dat: eerst tien tot twintig dagen bijdraaien, daarna twintig dagen meten. In de praktijk: spreek dat ritme vóór een overstap af met de klant, dan voorkom je dit telefoontje.",
+  "kernpunt": "Spreek vóór een overstap af wanneer je oordeelt: na één à twee conversiecycli, en dan over minstens twee cycli of twee weken.",
+  "toepassing": "Zoek vandaag bij één klant met Smart Bidding de gemiddelde tijd tussen klik en aankoop op en noteer welke beoordelingstermijn daarbij hoort.",
+  "bron": {
+    "titel": "About Smart Bidding learning - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13020501?hl=en"
+  }
+}

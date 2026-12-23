@@ -1,0 +1,42 @@
+{
+  "id": "20261223-ranktracker-lokale-positie-vestigingen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Rank tracker: lokale posities meten vanaf de plek van de vestiging",
+  "matrix": ["4.1.4", "4.1.1"],
+  "cel": "leadgen",
+  "titel": "Plek 9 in de rank tracker, plek 2 als de eigenaar zelf zoekt",
+  "intro": "Een loodgietersbedrijf met vestigingen in Utrecht en Amersfoort volgt 'loodgieter spoed' in een rank tracker. Die meet vanuit Amsterdam en toont het bedrijf in het lokale kaartblok op plek 9. De eigenaar zoekt zelf vanuit de vestiging in Utrecht en ziet zijn bedrijf op plek 2. Hij vraagt of de tool wel klopt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de beste verklaring, en wat pas je aan?",
+    "opties": [
+      "Lokale resultaten hangen af van de afstand tot de zoeker, dus laat de tracker per vestigingsplaats meten.",
+      "Het bedrijf betaalt voor een hogere lokale plek rond Utrecht, dus laat de tracker alleen daar meten.",
+      "Lokale posities zijn voor elke zoeker in Nederland gelijk, dus de tracker meet fout en kan beter weg.",
+      "Het profiel is te weinig relevant voor 'spoed', dus voeg categorieën toe tot het ook in Amsterdam stijgt."
+    ],
+    "juist": 0
+  },
+  "kern": "Google kijkt bij lokale resultaten naar hoe ver het bedrijf van de zoeker is. Een meting vanuit Amsterdam zegt weinig over klanten in Utrecht.",
+  "afleiders": [
+    "",
+    "**Betaalde plek:** een hoge plek bij de eigen zoekopdracht kan op een advertentie lijken. Maar Google schrijft dat je op geen enkele manier kunt betalen voor een betere lokale positie.",
+    "**Overal gelijk:** het lijkt logisch dat één zoekopdracht één uitslag geeft. Maar afstand tot de zoeker is een van de drie dingen waarop Google lokale resultaten kiest. De tool meet goed, alleen vanaf de verkeerde plek.",
+    "**Te weinig relevant:** meer categorieën klinkt als een snelle winst. Maar in Utrecht staat het bedrijf op plek 2, dus de relevantie is niet het probleem. Het verschil zit in de afstand."
+  ],
+  "kort": "Vraag je in Utrecht naar de dichtstbijzijnde bakker, dan krijg je een ander antwoord dan in Amsterdam. De bakker is niet slechter geworden, je staat alleen ergens anders. Google doet hetzelfde bij lokale resultaten. Een tracker die vanuit Amsterdam zoekt, staat dus op de verkeerde plek voor een bedrijf in Utrecht.",
+  "begrippen": [
+    { "term": "Rank tracker", "uitleg": "een tool die elke dag voor vaste zoekwoorden opzoekt op welke plek een site in Google staat." },
+    { "term": "Lokaal kaartblok", "uitleg": "het blok met een kaart en een paar bedrijven dat Google toont bij zoekopdrachten met een lokale bedoeling." },
+    { "term": "Bedrijfsprofiel", "uitleg": "de vermelding van een bedrijf in Google Maps en het kaartblok, met adres, openingstijden en reviews." }
+  ],
+  "uitleg": "**Hoe Google lokale resultaten kiest**\nVolgens de hulppagina van Google Bedrijfsprofiel draait het om drie dingen:\n- **Relevantie:** hoe goed het profiel past bij wat iemand zoekt.\n- **Afstand:** hoe ver het bedrijf is van de zoeker. Deelt de zoeker zijn locatie niet, dan gebruikt Google wat het over die locatie weet.\n- **Bekendheid:** hoe bekend het bedrijf is, onder meer door links naar de site en het aantal reviews.\nJe kunt niet betalen voor een betere lokale positie.\n\n**Wat dat betekent voor je rapportage (eigen advies)**\n- Stel in de tracker per vestiging een eigen meetlocatie in, bijvoorbeeld de stad of postcode van die vestiging.\n- Rapporteer lokale posities per vestiging, niet als één landelijk cijfer.\n- Leg de klant uit dat zijn eigen zoekopdracht één meetpunt is: vanaf zijn vestiging, op zijn toestel.",
+  "kernpunt": "Volg je lokale zoekwoorden, meet dan vanaf de plekken waar de klant klanten zoekt, niet vanaf één stad.",
+  "toepassing": "Kijk vandaag bij één leadgenklant met vestigingen vanaf welke locatie de rank tracker meet, en noteer per vestiging welke meetlocatie erbij hoort.",
+  "bron": {
+    "titel": "Tips to improve your local ranking on Google - Google Business Profile Help",
+    "url": "https://support.google.com/business/answer/7091"
+  }
+}

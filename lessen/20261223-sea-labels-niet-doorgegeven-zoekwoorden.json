@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-labels-niet-doorgegeven-zoekwoorden",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Naamgevingsconventie en labels combineren: labels worden niet doorgegeven aan advertentiegroepen en zoekwoorden",
+  "matrix": ["sea:1.2.4"],
+  "cel": "leadgen",
+  "titel": "Filter op label 'Leiden': nul zoekwoorden, terwijl er tientallen zijn",
+  "intro": "Een rijschool met vestigingen in Den Haag, Leiden en Delft heeft een vaste naamgeving: 'Search | Leiden | Autorijles | tCPA'. Een collega heeft daarnaast de drie Leidse campagnes het label 'Leiden' gegeven. Voor de maandelijkse controle filtert hij de lijst met zoekwoorden op dat label. De lijst is leeg, terwijl die campagnes tientallen zoekwoorden hebben.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak, en hoe pak je het op?",
+    "opties": [
+      "Labels gaan niet over van een campagne naar haar zoekwoorden, dus je filtert op de vestiging in de campagnenaam of labelt de zoekwoorden zelf.",
+      "Labels kun je alleen in de vooraf gedefinieerde rapporten gebruiken, dus je draait voor de zoekwoorden een labelrapport op 'Leiden'.",
+      "Een campagnelabel geldt pas voor zoekwoorden als ook de advertentiegroepen het label hebben, dus je labelt die advertentiegroepen er nog bij.",
+      "Labels werken in een account pas als ze in het managersaccount zijn gemaakt, dus je maakt het label 'Leiden' opnieuw aan in de MCC."
+    ],
+    "juist": 0
+  },
+  "kern": "Labels worden niet doorgegeven: een label op een campagne staat niet vanzelf op de advertentiegroepen, advertenties of zoekwoorden erin.",
+  "afleiders": [
+    "",
+    "**Alleen in rapporten:** je kunt een lijst met zoekwoorden gewoon op label filteren. Een labelrapport voor zoekwoorden blijft hier ook leeg, want de zoekwoorden hebben geen label.",
+    "**Eerst de advertentiegroepen:** labels worden op geen enkel niveau doorgegeven. Ook een label op de advertentiegroep komt niet bij de zoekwoorden terecht.",
+    "**Opnieuw in de MCC:** het label staat al op de campagnes, dus het werkt in dit account. Het probleem is dat zoekwoorden het label van hun campagne niet overnemen."
+  ],
+  "kort": "Denk aan een verhuisdoos met de sticker 'keuken'. De pannen in die doos hebben zelf geen sticker. Haal je ze eruit en zoek je op 'keuken', dan vind je ze niet. Labels werken net zo: ze plakken alleen op het onderdeel waar je ze zelf op zet. Een vaste campagnenaam reist wel mee, want bij elk zoekwoord zie je in welke campagne het staat.",
+  "begrippen": [
+    { "term": "Label", "uitleg": "een zelfgekozen etiket in Google Ads om campagnes, advertentiegroepen, advertenties of zoekwoorden te groeperen en erop te filteren." },
+    { "term": "Naamgevingsconventie", "uitleg": "een vaste afspraak over hoe je campagnes noemt, met vaste onderdelen in een vaste volgorde." },
+    { "term": "Doorgeven (overerven)", "uitleg": "dat een instelling op een hoger niveau vanzelf ook geldt voor alles daaronder. Bij labels gebeurt dat niet." }
+  ],
+  "uitleg": "Volgens de hulppagina over labels:\n- Labels zet je op campagnes, advertentiegroepen, advertenties en zoekwoorden.\n- Labels worden **niet doorgegeven**: een label op een campagne geldt niet vanzelf voor de advertentiegroepen of zoekwoorden erin. Elk onderdeel label je apart.\n- Je kunt een lijst op label filteren. In de vooraf gedefinieerde rapporten bundel je prestaties per label, met een eigen labelrapport per soort onderdeel.\n- Vanuit een managersaccount kun je labels ook in onderliggende accounts zetten.\n\n**Naam en label samen (eigen advies):**\n- Wat vast is, zoals vestiging, dienst en kanaal, zet je in de naam. Die zie je overal terug, ook in exports.\n- Wat tijdelijk is of dwars door campagnes loopt, zoals een test of een actie, zet je in een label. Zet het op het niveau waarop je wilt filteren.\n- Leg in het klantdossier vast op welk niveau labels horen.",
+  "kernpunt": "Zet een label op het niveau waarop je wilt filteren; wat voor elk zoekwoord moet gelden, hoort in de vaste campagnenaam.",
+  "toepassing": "Kijk vandaag bij één leadgenklant welke labels er zijn en op welk niveau ze staan, en noteer welke filters daardoor leeg blijven.",
+  "bron": {
+    "titel": "About ads labels - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/2475865"
+  }
+}

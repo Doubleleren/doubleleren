@@ -1,0 +1,44 @@
+{
+  "id": "20261222-markdown-voor-ai-crawlers-google-search",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Markdown-versies en llms.txt voor AI-crawlers: wat Google Search ermee doet (Google Cloud-blog teruggetrokken, december 2026)",
+  "matrix": ["12.1.6", "12.1.4"],
+  "cel": "alle",
+  "titel": "Markdown-versies voor AI-crawlers: nodig voor AI Overviews?",
+  "intro": "Een klant las op 15 december een blog op de site van Google Cloud: geef AI-crawlers van elke pagina een kale Markdown-versie, en publiceer een llms.txt. Hij wil de developer nu 200 pagina's laten omzetten, 'zodat we in AI Overviews en AI Mode van Google komen'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je, als het doel zichtbaarheid in Google Search is (ook in AI Overviews en AI Mode)?",
+    "opties": [
+      "Wel bouwen, want Google Search heeft een Markdown-versie nodig om een pagina in AI Overviews op te nemen.",
+      "Wel bouwen, mits er een llms.txt bij komt, want dat bestand telt bij Google mee voor de ranking in AI Mode.",
+      "Niet bouwen, want Google straft Markdown-versies en een llms.txt sinds december af als een vorm van cloaking.",
+      "Niet bouwen voor Google, want Google Search gebruikt geen Markdown-versies: de gewone pagina blijft de basis."
+    ],
+    "juist": 3,
+    "hint": "Kijk niet naar wie het blog schreef, maar naar wat Google Search zelf over AI-functies zegt."
+  },
+  "kern": "Google Search gebruikt zulke Markdown-versies en AI-bestanden niet; voor AI Overviews moet een pagina gewoon geïndexeerd zijn en met een snippet kunnen verschijnen.",
+  "afleiders": [
+    "**Markdown nodig:** het klinkt logisch dat een AI een kale tekstversie wil. Maar Google schrijft dat je geen Markdown of AI-tekstbestanden hoeft te maken, omdat Google Search ze zelf niet gebruikt.",
+    "**llms.txt telt mee:** het bestand wordt vaak met een sitemap vergeleken. Maar volgens Google helpt of schaadt een llms.txt je zichtbaarheid en rankings in Google Search niet.",
+    "**Afgestraft als cloaking:** omdat Google de blog weghaalde, lijkt het verboden. Maar Google noemt een llms.txt maken 'prima'; het is alleen zinloos voor Google Search, niet strafbaar.",
+    ""
+  ],
+  "kort": "Stel dat je een brief naar een bedrijf stuurt, en de postbode leest alleen wat in de gewone brievenbus valt. Dan heeft een tweede kopie in een apart vakje geen zin. Zo werkt het ook bij Google Search: de AI-functies halen hun informatie uit dezelfde pagina's die Google gewoon crawlt en indexeert. Een aparte versie voor AI voegt daar niets aan toe.",
+  "begrippen": [
+    { "term": "Markdown", "uitleg": "een eenvoudig tekstformaat zonder opmaakcode, waarin je koppen en lijstjes met tekens als # en - aangeeft." },
+    { "term": "llms.txt", "uitleg": "een tekstbestand in de hoofdmap van een site dat AI-systemen moet wijzen op de belangrijkste pagina's. Er is geen vaste standaard voor." },
+    { "term": "AI Overviews", "uitleg": "de AI-samenvatting die Google bovenaan sommige zoekresultaten toont, met links naar bronnen." },
+    { "term": "Cloaking", "uitleg": "zoekmachines bewust andere inhoud laten zien dan bezoekers." }
+  ],
+  "uitleg": "**Wat er gebeurde**\nOp 15 december 2026 publiceerden twee medewerkers van Google Cloud een blog: serveer AI-crawlers een vooraf gemaakte Markdown-versie van je pagina's en publiceer een llms.txt. Volgens Search Engine Journal haalde Google de post op 20 december weg. Tegen TechCrunch zei Google dat het stuk was geschreven voor Cloud-klanten met specifieke behoeften rond AI-agents, maar 'te breed geformuleerd' was en niet strookte met de richtlijnen van Google Search.\n\n**Wat Google Search zelf zegt**\nIn de gids over optimaliseren voor generatieve AI-functies staat:\n- Je hoeft geen machineleesbare bestanden, AI-tekstbestanden, markup of Markdown te maken; Google Search gebruikt ze niet.\n- Een llms.txt maken mag, maar helpt of schaadt je zichtbaarheid en rankings in Google Search niet.\n- Om in AI-functies te verschijnen moet een pagina geïndexeerd zijn en met een snippet in Google kunnen verschijnen.\n- Google kan content in JavaScript verwerken, zolang die niet geblokkeerd is.\n\n**Andere AI-diensten**\nOver ChatGPT, Perplexity en andere AI-crawlers zegt deze gids niets. Wil een klant daar iets voor bouwen, maak dat dan een aparte afweging.",
+  "kernpunt": "Wil een klant iets speciaals bouwen 'voor de AI van Google', controleer dan eerst of de gewone pagina's indexeerbaar zijn en een snippet mogen tonen.",
+  "toepassing": "Zoek vandaag bij één klant in je mail of tickets naar 'Markdown' of 'llms.txt'. Staat er een verzoek open voor Google, stuur dan de link naar de gids van Google mee.",
+  "bron": {
+    "titel": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sea-consentoverzicht-meta-openai-pixel",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Consent controleren voor platformtags van buiten Google (Meta en OpenAI) in het consentoverzicht van GTM",
+  "matrix": ["sea:5.2.5"],
+  "cel": "leadgen",
+  "titel": "Meta- en OpenAI-pixel op 'Not Configured': wat stel je in?",
+  "intro": "Een installateur van warmtepompen meet aanvragen met Google Ads, Microsoft UET, de Meta-pixel en de OpenAI-pixel, allemaal via Google Tag Manager. De cookiebanner geeft de keuzes van bezoekers door via consent mode. In het consentoverzicht van GTM staan de Meta- en de OpenAI-pixel, allebei een tag met Aangepaste HTML, bij 'Consent Not Configured'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Een bezoeker weigert marketingcookies. Wat stel je in voor de Meta- en de OpenAI-pixel?",
+    "opties": [
+      "Niets, want de cookiebanner zet ad_storage op denied en daar houden alle tags in de container zich vanzelf aan.",
+      "'No additional consent required', want dan gebruikt elke tag zijn eigen ingebouwde controle op de toestemming.",
+      "'Require additional consent' met ad_storage, want dan vuren ze alleen als die toestemming op granted staat.",
+      "'Require additional consent' met analytics_storage, want deze pixels meten alleen bezoeken en geen advertenties."
+    ],
+    "juist": 2
+  },
+  "kern": "Een tag zonder ingebouwde consentcontrole houd je tegen met een extra consentcheck op ad_storage. Pas als die toestemming op granted staat, vuurt hij.",
+  "afleiders": [
+    "**Niets doen:** 'Not set' betekent volgens Google dat de tag geen extra controle doet. Ingebouwde controles noemt Google bij zijn eigen tags, zoals Google Ads en Analytics, niet bij een pixel in Aangepaste HTML.",
+    "**No additional consent required:** daarmee leg je juist vast dat de tag geen extra toestemming nodig heeft om te vuren. Een pixel zonder ingebouwde controle vuurt dan gewoon.",
+    "",
+    "**analytics_storage:** beide pixels meten conversies voor advertentiecampagnes. Volgens Google gaat ad_storage over opslag voor advertenties, analytics_storage over analyse."
+  ],
+  "kort": "Denk aan een portier bij een feest met een gastenlijst. Gasten van het huis kennen de huisregels en houden zich eraan. Gasten van buiten lopen gewoon door, tenzij de portier aan de deur hun naam controleert. In GTM ben jij die portier: voor tags van buiten Google zet je die controle zelf aan.",
+  "begrippen": [
+    { "term": "Consent mode", "uitleg": "de manier waarop de cookiebanner aan tags doorgeeft wat een bezoeker toestaat, bijvoorbeeld ad_storage granted of denied." },
+    { "term": "ad_storage", "uitleg": "het toestemmingssignaal voor cookies en opslag voor advertenties." },
+    { "term": "Aangepaste HTML", "uitleg": "een tag in GTM waarin je zelf een stukje code plakt, zoals een pixel van Meta of OpenAI." }
+  ],
+  "uitleg": "**Drie standen per tag** (volgens de hulppagina van Tag Manager over consent mode):\n- *Not set*: de tag doet geen extra controle.\n- *No additional consent required*: je legt vast dat de tag geen extra toestemming nodig heeft.\n- *Require additional consent for tag to fire*: de tag vuurt alleen als alle gekozen toestemmingen op granted staan.\n\nHet **consentoverzicht** laat per tag zien of consent is ingesteld, en je kunt er tags in bulk aanpassen. Publiceer daarna de container.\n\n**Let op de timing.** In de praktijk: test in de voorbeeldmodus of de pixels ook vuren als de toestemming pas na het laden van de pagina komt.\n\n**Microsoft UET** gebruikt volgens Analytics Mania één signaal, ad_storage. De UET-template in GTM luistert standaard naar updates van de toestemming.\n\nIn de praktijk: loop het consentoverzicht na bij elke nieuwe pixel van een advertentieplatform.",
+  "kernpunt": "Kijk bij elke nieuwe advertentiepixel in het consentoverzicht; heeft hij geen ingebouwde controle, maak ad_storage dan verplicht.",
+  "toepassing": "Open vandaag bij één leadgenklant het consentoverzicht in GTM en noteer welke advertentiepixels nog bij 'Consent Not Configured' staan.",
+  "bron": {
+    "titel": "Tag Manager consent mode support - Tag Manager Help",
+    "url": "https://support.google.com/tagmanager/answer/10718549"
+  }
+}

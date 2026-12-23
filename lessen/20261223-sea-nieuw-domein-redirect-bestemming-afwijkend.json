@@ -1,0 +1,42 @@
+{
+  "id": "20261223-sea-nieuw-domein-redirect-bestemming-afwijkend",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Afkeuring 'Destination mismatch' na een domeinwissel: eind-URL's die naar een ander domein doorsturen",
+  "matrix": ["sea:1.10.2"],
+  "cel": "ecom",
+  "titel": "Nieuw domein, nette redirects, toch tientallen advertenties afgekeurd",
+  "intro": "Een webshop in badkamermeubels heeft een nieuwe naam en een nieuw domein gekregen. Het oude domein stuurt alle bezoekers met een 301-redirect door naar dezelfde pagina op het nieuwe domein. In Google Ads staan nog alle oude eind-URL's. Sinds vanochtend zijn tientallen advertenties afgekeurd met de melding 'Destination mismatch'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je dient een bezwaar in, want een 301-redirect naar dezelfde pagina is voor Google Ads gewoon toegestaan, net als voor SEO.",
+      "Je zet de eind-URL's om naar het nieuwe domein, want een eind-URL die naar een ander domein doorstuurt, telt als afwijkend.",
+      "Je pauzeert meteen alle campagnes, want bij deze afkeuring wordt het hele account zonder waarschuwing direct opgeschort.",
+      "Je past de paden van de weergave-URL aan naar de nieuwe naam, want Google controleert alleen of die paden bij de pagina passen."
+    ],
+    "juist": 1
+  },
+  "kern": "Een eind-URL die naar een ander domein doorstuurt, is volgens Google een afwijkende bestemming. De eind-URL moet zelf op het nieuwe domein staan.",
+  "afleiders": [
+    "**Bezwaar maken:** volgens het beleid is een doorverwijzing vanaf de eind-URL naar een ander domein juist een voorbeeld van een afwijkende bestemming. Voor SEO gelden andere regels.",
+    "",
+    "**Alles pauzeren:** volgens Google leidt een overtreding van dit beleid niet tot directe opschorting zonder waarschuwing. Google waarschuwt minstens 7 dagen vooraf.",
+    "**Paden aanpassen:** het gaat om het domein, niet om de paden. Het domein in de weergave-URL moet passen bij het domein van de eind-URL."
+  ],
+  "kort": "Denk aan een folder met het adres van je oude winkel. Op de deur hangt een briefje: 'Wij zitten nu om de hoek.' Klanten vinden je wel, maar de folder klopt niet meer met waar ze uitkomen. Google wil dat het adres in de advertentie en de plek waar je echt landt hetzelfde zijn.",
+  "begrippen": [
+    { "term": "Eind-URL", "uitleg": "het adres van de pagina waar iemand terechtkomt na een klik op je advertentie." },
+    { "term": "Weergave-URL", "uitleg": "het webadres dat in de advertentie zelf staat. Het domein komt uit de eind-URL; de paden erachter kies je zelf." },
+    { "term": "301-redirect", "uitleg": "een blijvende doorverwijzing: wie het oude adres opent, komt vanzelf op het nieuwe adres uit." }
+  ],
+  "uitleg": "Volgens de beleidspagina over bestemmingsvereisten:\n- **Afwijkende bestemming** (destination mismatch): de advertentie moet goed laten zien waar de bezoeker uitkomt. Voorbeelden: een domein in de weergave-URL dat niet past bij de eind-URL, een doorverwijzing vanaf de eind-URL naar een ander domein, of een trackingsjabloon dat niet naar dezelfde inhoud leidt als de eind-URL.\n- Andere afkeuringen onder dit beleid zijn onder meer een bestemming die niet werkt, niet te crawlen is of niet bereikbaar is in het land waarop je richt.\n- Een overtreding leidt tot afkeuring, niet tot directe opschorting. Google waarschuwt minstens 7 dagen voordat het een account opschort.\n\nIn de praktijk bij een domeinwissel:\n- Vervang de eind-URL's in bulk, bijvoorbeeld met Google Ads Editor.\n- Vergeet sitelinks en andere assets met een eigen URL niet.\n- Laat de redirects staan voor bezoekers en zoekmachines.",
+  "kernpunt": "Verhuist een webshop naar een nieuw domein, zet dan alle eind-URL's om; een redirect is voor bezoekers, niet voor je advertenties.",
+  "toepassing": "Open vandaag bij één webshopklant vijf eind-URL's uit Google Ads en controleer of ze zonder doorverwijzing naar een ander domein openen.",
+  "bron": {
+    "titel": "Destination requirements - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6368661"
+  }
+}

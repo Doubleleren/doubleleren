@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sea-microsoft-google-telmethode-vergelijken",
+  "type": "basis",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Ads en Google Ads eerlijk vergelijken: telmethode en conversievenster gelijktrekken",
+  "matrix": ["sea:2.5.2"],
+  "cel": "leadgen",
+  "titel": "'Microsoft converteert half zo goed, stop ermee': klopt dat wel?",
+  "intro": "Een IT-dienstverlener voor het mkb adverteert op Google en Microsoft. Over 90 dagen: Google heeft een CPC van €4,20, een conversieratio van 7,8% en 312 aanvragen. Microsoft heeft een CPC van €2,60, een conversieratio van 3,9% en 41 aanvragen. In het CRM staan 150 aanvragen uit Google en 38 uit Microsoft. De klant wil met Microsoft stoppen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "Je schuift de helft van het Microsoft-budget naar Google, want bij een half zo hoge conversieratio betaal je per aanvraag het dubbele.",
+      "Je vergelijkt voortaan alleen de CPC per zoekwoord, want een klikprijs meet je op beide platformen op dezelfde manier.",
+      "Je rapporteert in Microsoft de kolom All conversions, want die telt op dezelfde manier als de kolom Conversies in Google.",
+      "Je legt eerst telmethode en venster van beide aanvraagdoelen naast elkaar, want Google telt ruim twee keer zoveel als het CRM."
+    ],
+    "juist": 3
+  },
+  "kern": "Vergelijk pas als beide aanvraagdoelen op dezelfde manier tellen: één conversie per klik en hetzelfde venster. Het verschil met het CRM wijst erop dat Google aanvragen dubbel telt.",
+  "afleiders": [
+    "**Budget naar Google:** de kosten per aanvraag zijn de CPC gedeeld door de conversieratio. Dat is bij Microsoft ongeveer €67 en bij Google €54, geen verdubbeling. En de telling van Google klopt nog niet.",
+    "**Alleen CPC:** een goedkope klik zegt niets over hoeveel aanvragen hij oplevert. De klant vraagt naar resultaat, niet naar de klikprijs.",
+    "**All conversions:** volgens Microsoft telt die kolom ook doelen die je bewust buiten 'Conversions' en het bieden houdt. Dan vergelijk je nog minder gelijk met gelijk.",
+    ""
+  ],
+  "kort": "Denk aan twee winkels die bezoekers tellen. De ene telt elke keer dat iemand door de deur loopt. De andere telt elke klant één keer. Wie terugloopt voor zijn vergeten paraplu, telt bij de eerste winkel dubbel. Die lijkt dan drukker, terwijl er niet meer klanten kwamen.",
+  "begrippen": [
+    { "term": "Telmethode", "uitleg": "of een platform elke conversie na een klik telt (Every of All) of maar één per klik (One of Unique)." },
+    { "term": "Conversievenster", "uitleg": "hoeveel dagen na een klik een conversie nog meetelt voor die klik." },
+    { "term": "CRM", "uitleg": "het klantsysteem van de klant, waarin de echte aanvragen staan." }
+  ],
+  "uitleg": "**Telmethode.** Google Ads kent *Every* (elke conversie na een klik) en *One* (één per klik). Volgens Google past One bij leads. In de documentatie van Microsoft Advertising heet dit *All* en *Unique*. Zonder instelling is All de standaard; Unique noemt Microsoft een goede keuze voor leads.\n\n**Venster.** In Microsoft kies je een conversievenster van maximaal 90 dagen. Een wijziging geldt alleen voor nieuwe conversies.\n\n**Conversions of All conversions.** Een Microsoft-doel dat je buiten 'Conversions' houdt, telt wel mee in All conversions, maar niet in automatisch bieden.\n\n**Rekenvoorbeeld met het CRM** (eigen berekening): Google heeft ongeveer 4.000 klikken × €4,20 ≈ €16.800 voor 150 aanvragen, ruim €110 per aanvraag. Microsoft heeft ongeveer 1.050 klikken × €2,60 ≈ €2.730 voor 38 aanvragen, ruim €70 per aanvraag. Gelijk geteld draait het beeld om. Weeg daarna ook het volume mee: Microsoft levert hier veel minder aanvragen.",
+  "kernpunt": "Vergelijk platformen pas als telmethode en venster gelijk staan, en leg de cijfers altijd naast het CRM.",
+  "toepassing": "Open vandaag bij één klant met Google en Microsoft Ads het aanvraagdoel op beide platformen en noteer de telmethode en het conversievenster.",
+  "bron": {
+    "titel": "About conversion counting options - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/3438531"
+  }
+}

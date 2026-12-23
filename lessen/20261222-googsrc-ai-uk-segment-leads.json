@@ -1,0 +1,43 @@
+{
+  "id": "20261222-googsrc-ai-uk-segment-leads",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "AI-verkeer meten met de parameter googsrc=ai-uk: wat het wel en niet laat zien",
+  "matrix": ["12.1.6", "3.1.3"],
+  "cel": "leadgen",
+  "titel": "Een GA4-segment op googsrc=ai-uk: wat laat het zien?",
+  "intro": "Een Nederlandse IT-dienstverlener heeft een Nederlandse site en een Engelstalige site voor Britse bedrijven. De klant wil weten hoeveel aanvragen uit de AI-functies van Google komen. Een collega stelt voor: maak in GA4 een segment op landingspagina's met googsrc=ai-uk in de URL, voor beide sites.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat meet dat segment?",
+    "opties": [
+      "Britse klikken op AI-links, en dat is het totaal: Search Console telt precies dezelfde klikken uit de AI-functies.",
+      "Britse klikken op organische AI-links, en dat is een deel: alle klikken uit de AI-functies zie je in Search Console.",
+      "Britse klikken op AI-links, ook op advertenties: Google zet de tag op elke link in een AI-antwoord, betaald of niet.",
+      "Britse klikken op AI-links, en de tag laat Google zien welke pagina's in AI-antwoorden werken, zodat die stijgen."
+    ],
+    "juist": 1,
+    "hint": "Let op drie dingen: welke links de tag krijgen, wat hij met ranking doet, en of het segment een totaal is."
+  },
+  "kern": "Google voegt googsrc=ai-uk alleen toe aan organische links in zijn AI-functies voor gebruikers in het Verenigd Koninkrijk; het is dus een deelmeting.",
+  "afleiders": [
+    "**Het totaal:** een tag van Google zelf lijkt volledig. Maar hij geldt alleen voor Britse gebruikers, en Google schrijft dat Analytics-cijfers vaak niet één op één met Search Console overeenkomen.",
+    "",
+    "**Ook advertenties:** 'elke link in een AI-antwoord' klinkt logisch. Maar Google schrijft dat de tag niet aan links van Google Ads wordt toegevoegd.",
+    "**Hoger geplaatst:** een tag van Google lijkt iets met ranking te doen. Maar volgens Google heeft hij geen invloed op crawlen, indexeren of ranking."
+  ],
+  "kort": "Vergelijk het met een stempel die alleen de grenspost bij Dover zet. Tel je de stempels in paspoorten, dan weet je hoeveel mensen via Dover kwamen, niet hoeveel reizigers er in totaal waren. Zo werkt deze tag ook: hij markeert alleen een deel van de klikken. Voor het totaal heb je een andere bron nodig.",
+  "begrippen": [
+    { "term": "Parameter", "uitleg": "een toevoeging achter het vraagteken in een URL, zoals ?googsrc=ai-uk. De pagina blijft dezelfde, maar je kunt de toevoeging meten." },
+    { "term": "Segment (GA4)", "uitleg": "een filter waarmee je in GA4 alleen een deel van je bezoekers bekijkt." },
+    { "term": "AI-functies van Google", "uitleg": "onderdelen van Google waarin een AI het antwoord schrijft, zoals AI Overviews en AI Mode." }
+  ],
+  "uitleg": "**Wat Google over de tag zegt**\nIn de gids over het herkennen van verkeer uit Google Search:\n- Google voegt googsrc=ai-uk toe aan organische links in de generatieve AI-functies van Search, alleen voor gebruikers in het Verenigd Koninkrijk.\n- De tag komt niet op links van Google Ads.\n- Hij heeft geen invloed op crawlen, indexeren of ranking.\n- Om hem te meten maak je een filter, segment of aangepaste dimensie op de landingspagina-URL met googsrc = ai-uk. Zorg dat redirects de parameter niet weghalen.\n- Omdat hij alleen voor Britse gebruikers geldt, meet hij maar een deel van het verkeer uit AI-functies.\n\n**Het totaal**\nVoor al het verkeer uit de AI-functies verwijst Google naar het rapport over generatieve AI-prestaties in Search Console. Analytics-data op basis van de verwijzer komt volgens Google vaak niet één op één overeen met de klikken in Search Console.\n\n**Hier**\nIn de praktijk blijft het segment op de Nederlandse site naar verwachting bijna leeg, omdat daar weinig Britse zoekers komen. Op de Britse site is het een bruikbare steekproef, mits redirects de parameter niet wissen.",
+  "kernpunt": "Gebruik googsrc=ai-uk als steekproef voor Britse AI-klikken en haal het totaal uit Search Console.",
+  "toepassing": "Open vandaag bij een klant met Britse bezoekers een landingspagina met ?googsrc=ai-uk erachter, en kijk of de parameter na eventuele redirects nog in de adresbalk staat.",
+  "bron": {
+    "titel": "Identify Google Search traffic | Google Search Central",
+    "url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261222-memory-md-boven-laadgrens",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Auto memory: MEMORY.md is een index met een laadgrens",
+  "matrix": ["coderen-met-ai:4.1.2", "coderen-met-ai:1.1.3"],
+  "cel": "ecom",
+  "titel": "260 regels feedafspraken in MEMORY.md, en een waarschuwing bij de start",
+  "intro": "Bij het opstarten van Claude Code zie je sinds deze week een waarschuwing: de MEMORY.md van het feedproject van een webshop is te groot. Het bestand telt 260 regels en 31KB. Een collega plakte er een lange lijst feedafspraken per leverancier in. Je wilt dat Claude al die afspraken kan blijven gebruiken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe los je dit op zonder afspraken kwijt te raken?",
+    "opties": [
+      "De bovenste regels wissen, zodat de nieuwste afspraken onderaan weer binnen de grens van 200 regels vallen.",
+      "Alle afspraken op een paar lange regels zetten, zodat het bestand ruim onder de grens van 200 regels blijft.",
+      "De afspraken per leverancier in losse bestanden zetten, zodat MEMORY.md per bestand één korte regel houdt.",
+      "De laadgrens in je instellingen verhogen, zodat Claude Code bij de start weer het hele bestand inleest."
+    ],
+    "juist": 2
+  },
+  "kern": "MEMORY.md is een inhoudsopgave waarvan Claude Code alleen het begin laadt. De details horen in losse bestanden, die Claude leest als hij ze nodig heeft.",
+  "afleiders": [
+    "**Bovenste regels wissen:** dan past het wel. Maar dan ben je die afspraken kwijt, en dat wilde je juist voorkomen.",
+    "**Op lange regels:** dan zakt het aantal regels. Maar de grens is 200 regels of 25KB, wat het eerst komt. Met 31KB blijft het bestand te groot, en wat na de grens staat, valt weg.",
+    "",
+    "**Grens verhogen:** dat lijkt het snelst. Maar de geheugenpagina noemt een vaste grens en geen instelling om die op te rekken. De oplossing die ze noemt, is de index kort houden."
+  ],
+  "kort": "Vergelijk het met de inhoudsopgave van een dik handboek. Niemand leest bij binnenkomst het hele boek. Je kijkt in de inhoudsopgave en slaat het hoofdstuk open dat je nodig hebt. Wordt de inhoudsopgave zelf zo dik als een hoofdstuk, dan leest niemand het eind nog. MEMORY.md is die inhoudsopgave.",
+  "begrippen": [
+    { "term": "Auto memory", "uitleg": "notities die Claude per project zelf bijhoudt, op basis van je correcties en voorkeuren." },
+    { "term": "MEMORY.md", "uitleg": "het overzichtsbestand van auto memory. Claude Code laadt het begin ervan bij de start van elke sessie." },
+    { "term": "Topicbestand", "uitleg": "een los notitiebestand in de geheugenmap. Claude leest het pas als hij die informatie nodig heeft." },
+    { "term": "KB", "uitleg": "kilobyte, een maat voor de grootte van een bestand. 25KB is ongeveer 25.000 tekens." }
+  ],
+  "uitleg": "**De grens:** volgens de geheugenpagina van Claude Code laden bij de start de eerste 200 regels of 25KB van MEMORY.md, wat het eerst komt. Alles daarna valt bij het volgende laden weg. Sinds versie 2.1.354 (21 december 2026) waarschuwt Claude Code bij het opstarten en in /status als MEMORY.md over die grens gaat.\n\n**Hoe het bedoeld is:** de geheugenmap staat in ~/.claude/projects/<project>/memory/. MEMORY.md is de index, met één regel per herinnering. De details staan in losse bestanden. Die laadt Claude Code niet bij de start: Claude leest ze als hij ze nodig heeft.\n\n**Zo pak je het aan:** open de map via /memory, of vraag Claude de index te herschrijven: één regel per afspraak, details naar losse bestanden, oude afspraken samenvoegen of schrappen.\n\nDeze grens geldt alleen voor MEMORY.md. Voor CLAUDE.md raadt dezelfde pagina aan onder de 200 regels te blijven.",
+  "kernpunt": "Houd MEMORY.md een inhoudsopgave: één regel per afspraak, de details in losse bestanden.",
+  "toepassing": "Typ vandaag /memory in een project waar je veel met Claude werkt en open MEMORY.md. Staat er een lange alinea in, vraag Claude die naar een los bestand te verplaatsen.",
+  "bron": {
+    "titel": "How Claude remembers your project | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/memory"
+  }
+}

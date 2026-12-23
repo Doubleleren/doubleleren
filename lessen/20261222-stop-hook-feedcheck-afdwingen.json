@@ -1,0 +1,43 @@
+{
+  "id": "20261222-stop-hook-feedcheck-afdwingen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een controle afdwingen voordat Claude klaar mag zijn",
+  "matrix": ["coderen-met-ai:3.3.3", "coderen-met-ai:4.5.1"],
+  "cel": "ecom",
+  "titel": "Twee keer 'klaar', terwijl de feedcheck nog fouten gaf",
+  "intro": "Voor een webshop laat je Claude 's avonds op de achtergrond productdata in de feed bijwerken. Het controlescript check_feed.py meldt of de feed nog geldig is. Twee keer meldde Claude 'klaar' terwijl het script nog fouten gaf. Je wilt dat dit niet meer kan gebeuren, ook niet als Claude denkt dat het werk af is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet dwingt Claude Code zelf af, zonder dat een model hoeft te beoordelen of het werk klaar is?",
+    "opties": [
+      "Een /goal dat check_feed.py moet slagen, zodat na elke beurt wordt gecontroleerd of dat doel al gehaald is.",
+      "Een regel in CLAUDE.md dat check_feed.py moet slagen, zodat Claude het script vóór elke klaarmelding draait.",
+      "Een Stop-hook die check_feed.py draait, zodat Claude Code Claude bij een fout met de melding terugstuurt.",
+      "Een subagent die het werk achteraf nakijkt, zodat een frisse blik de fouten in de feed opspoort voor jij kijkt."
+    ],
+    "juist": 2
+  },
+  "kern": "Een Stop-hook draait je script elke keer dat Claude wil stoppen. Faalt het script, dan moet Claude verder, met de foutmelding erbij.",
+  "afleiders": [
+    "**Een /goal:** dat helpt bij lange runs op de achtergrond. Maar daar beoordeelt een apart model aan de hand van het gesprek of het doel gehaald is. Het draait je script niet zelf.",
+    "**Regel in CLAUDE.md:** Claude volgt die bijna altijd. Maar of hij het op een avond doet, blijft zijn eigen keuze. Dat ging al twee keer mis.",
+    "",
+    "**Subagent die nakijkt:** een frisse blik vindt vaak meer. Maar ook daar oordeelt een model, en het gebeurt pas achteraf."
+  ],
+  "kort": "Vergelijk het met de uitgang van een parkeergarage. Je kunt een bordje ophangen: 'Eerst betalen.' Of je zet er een slagboom die pas opengaat als het kaartje betaald is. Bij het bordje betalen de meeste mensen. Langs de slagboom komt niemand zonder te betalen. Een Stop-hook is die slagboom.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "een eigen commando dat Claude Code op een vast moment zelf uitvoert, wat Claude ook besluit." },
+    { "term": "Stop-hook", "uitleg": "een hook die draait zodra Claude zijn beurt wil afsluiten." },
+    { "term": "Exitcode", "uitleg": "het getal waarmee een script laat weten hoe het afliep. Bij een Stop-hook betekent 2: niet stoppen, verder werken." },
+    { "term": "/goal", "uitleg": "een doel voor de sessie. Een apart model controleert na elke beurt of het gehaald is." }
+  ],
+  "uitleg": "**Zo werkt het:** volgens de best practices draait een Stop-hook je script als Claude zijn beurt wil afsluiten. Eindigt het script met exitcode 2, dan stuurt Claude Code Claude terug aan het werk. Wat het script naar stderr schrijft, krijgt Claude te zien als reden.\n\n**Voorbeeld:** in .claude/settings.json een Stop-hook met als commando python check_feed.py 1>&2 || exit 2.\n\n**Grenzen:**\n- Blokkeert de hook acht keer achter elkaar zonder dat Claude tussendoor een tool gebruikt, dan laat Claude Code de volgende stop toch door.\n- De hook dwingt alleen af wat het script controleert. Een zwak script geeft schijnzekerheid.\n\n**Wie beslist:** bij /goal, /code-review en een verzoek in je opdracht beslist een model. Tests, een Stop-hook en CI worden afgedwongen, wat het model ook denkt.",
+  "kernpunt": "Moet een check altijd slagen voordat Claude stopt, zet hem dan in een Stop-hook en niet in een verzoek.",
+  "toepassing": "Kies vandaag één project met een controlescript. Laat Claude er een Stop-hook voor maken en test hem door bewust een fout in de testdata te zetten.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}
