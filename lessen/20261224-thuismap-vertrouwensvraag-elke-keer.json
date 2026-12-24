@@ -1,0 +1,42 @@
+{
+  "id": "20261224-thuismap-vertrouwensvraag-elke-keer",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "In de terminal naar je projectmap gaan voordat je Claude Code start",
+  "matrix": ["coderen-met-ai:2.1.1", "coderen-met-ai:1.2.2"],
+  "cel": "alle",
+  "titel": "Elke ochtend weer: 'Vertrouw je de bestanden in deze map?'",
+  "intro": "Je werkt sinds een week met Claude Code. Elke ochtend open je PowerShell en typ je meteen claude. Elke keer vraagt Claude Code opnieuw of je de bestanden in deze map vertrouwt, ook al koos je gisteren ja. Je exports en scripts staan in de map Documenten\\gsc-rapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom komt de vraag steeds terug, en wat doe je?",
+    "opties": [
+      "Claude Code bewaart die keuze nooit, dus de vraag komt bij elke start terug en je klikt hem gewoon steeds weg.",
+      "Je start in je thuismap, en daar onthoudt Claude Code de keuze niet, dus ga eerst met cd naar je projectmap.",
+      "Het bewaren van keuzes staat uit, dus zet in settings.json dat Claude Code je thuismap voortaan altijd vertrouwt.",
+      "De installatie is half gelukt, dus installeer Claude Code opnieuw, want dan bewaart hij je keuze voortaan wel."
+    ],
+    "juist": 1
+  },
+  "kern": "In je thuismap geldt je ja alleen voor die ene sessie. Start je in een projectmap, dan bewaart Claude Code je keuze voor die map.",
+  "afleiders": [
+    "**Nooit bewaard:** dat lijkt zo als je altijd op dezelfde plek start. Maar in een projectmap bewaart Claude Code je akkoord wel, per map. Alleen in je thuismap niet.",
+    "",
+    "**Een instelling in settings.json:** het klinkt als iets wat je kunt aanzetten. Maar volgens de documentatie bestaat er geen instelling om het akkoord voor je thuismap te bewaren.",
+    "**Opnieuw installeren:** steeds dezelfde vraag voelt als een storing. Maar Claude Code doet precies wat het hoort te doen. Een nieuwe installatie verandert daar niets aan."
+  ],
+  "kort": "Vergelijk het met een groot kantoorgebouw. Bij de hoofdingang meld je je elke dag opnieuw bij de receptie. Op je eigen afdeling heb je een pasje en loop je gewoon door. Je thuismap is die hoofdingang: daar onthoudt Claude Code je ja niet. In een projectmap wel, want daar krijg je per map je pasje.",
+  "begrippen": [
+    { "term": "Thuismap", "uitleg": "de map met jouw gebruikersnaam, bijvoorbeeld C:\\Users\\JouwNaam." },
+    { "term": "cd", "uitleg": "het commando om in de terminal naar een andere map te gaan, bijvoorbeeld cd Documenten\\gsc-rapport." },
+    { "term": "Vertrouwensvraag", "uitleg": "de vraag van Claude Code of je de bestanden in een map vertrouwt, als je start in een map die je nog niet vertrouwde." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Start je Claude Code direct in je thuismap, dan geldt je akkoord op de vertrouwensvraag alleen voor die sessie. Het wordt niet opgeslagen, dus de vraag komt bij elke start terug. Er is geen instelling om dat te veranderen. Start daarom in een projectmap: daar wordt je akkoord per map bewaard.\n\n**Zo zie je waar je bent.** In de praktijk zie je in PowerShell vooraan de regel in welke map je staat. Staat daar iets als PS C:\\Users\\JouwNaam>, dan zit je in je thuismap.\n\n**Zo start je goed:**\n- typ cd Documenten\\gsc-rapport en druk op Enter;\n- kijk of de regel nu op die map eindigt;\n- typ claude.\n\n**Nog een voordeel.** In Manual mode vraagt Claude Code toestemming voordat het buiten de startmap leest of schrijft. Start je in je thuismap, dan valt alles daaronder binnen die grens.",
+  "kernpunt": "Ga eerst met cd naar je projectmap en start Claude Code pas daar.",
+  "toepassing": "Open vandaag je terminal en kijk vóór je claude typt in welke map de regel staat. Sta je in je thuismap, ga dan met cd naar de map van je project.",
+  "bron": {
+    "titel": "Security | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/security"
+  }
+}

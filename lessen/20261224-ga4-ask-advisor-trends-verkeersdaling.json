@@ -1,0 +1,43 @@
+{
+  "id": "20261224-ga4-ask-advisor-trends-verkeersdaling",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "Analytics",
+  "onderwerp": "Ask Advisor in Google Analytics haalt Google Trends-data op (21 december 2026): verkeersdaling of marktdaling?",
+  "matrix": ["4.1.3", "3.1.3"],
+  "cel": "alle",
+  "titel": "Organisch verkeer −18%, en de zoekinteresse daalt mee: wat zeg je?",
+  "intro": "Het organische verkeer van een klant daalde in november 18% ten opzichte van vorig jaar. De klant vraagt of het aan de SEO ligt. Je opent Ask Advisor, de AI-assistent in Google Analytics. Sinds 21 december 2026 kan die gegevens uit Google Trends in het gesprek halen. Het antwoord: de zoekinteresse in de categorie van de klant daalde in dezelfde periode ongeveer even hard.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitspraak naar de klant klopt?",
+    "opties": [
+      "De zoekinteresse daalde even hard, dus er zochten precies 18% minder mensen op Google naar deze producten.",
+      "Trends gaat alleen over zoekopdrachten met advertenties, dus voor organisch verkeer zegt deze vergelijking niets.",
+      "Het lijkt vooral een daling in de hele markt, dus we kijken nog of al onze pagina's even hard zakken.",
+      "Minder zoekinteresse betekent dat Google onze categorie lager rankt, dus we moeten de pagina's herschrijven."
+    ],
+    "juist": 2,
+    "hint": "Wat meet Google Trends eigenlijk: mensen, posities of iets anders?"
+  },
+  "kern": "Daalt de zoekinteresse mee, dan wijst dat op een bredere daling in de markt. Trends geeft een verhouding, geen aantal zoekers.",
+  "afleiders": [
+    "**Precies 18% minder mensen:** het getal lijkt een telling. Maar volgens de hulppagina van Trends is de data geschaald van 0 tot 100, als aandeel van alle zoekopdrachten op die plek en in die periode. Het is dus geen aantal mensen.",
+    "**Alleen advertenties:** Trends staat naast Google Ads, dus dat lijkt logisch. Maar Googles gids over verkeersdalingen beschrijft Trends als een grotendeels ongefilterde steekproef van echte zoekopdrachten, niet alleen die met advertenties.",
+    "",
+    "**Lager ranken:** minder interesse voelt als minder zichtbaarheid. Maar Trends meet hoeveel er gezocht wordt, niet waar jouw pagina staat. Posities zie je in Search Console."
+  ],
+  "kort": "Verkoopt een ijssalon in november minder, dan kijk je eerst of het overal koud is voordat je het recept aanpast. Trends is die weerkaart: hij laat zien of de hele markt minder zoekt. Maar hij geeft een verhouding tegenover alle zoekopdrachten, geen telling van klanten. Daarom zegt hij 'de markt zakt ook', niet 'precies zoveel minder klanten'.",
+  "begrippen": [
+    { "term": "Ask Advisor", "uitleg": "de AI-assistent van Google in Google Analytics. Je stelt een vraag in gewone taal en krijgt een antwoord uit je gegevens." },
+    { "term": "Google Trends", "uitleg": "een gratis tool van Google die laat zien hoe populair een zoekonderwerp is, als getal van 0 tot 100." },
+    { "term": "Zoekinteresse", "uitleg": "hoeveel er naar een onderwerp gezocht wordt, vergeleken met alle zoekopdrachten op die plek en in die periode." }
+  ],
+  "uitleg": "**Wat Google meldde**\nOp 21 december 2026 schreef Google dat Ask Advisor in Google Analytics zoekinteresse uit Google Trends in het gesprek kan halen. Voorbeeldvragen: daalde de zoekinteresse in mijn categorie terwijl mijn organische verkeer daalde? Hoe veranderde de interesse in mijn belangrijkste productcategorie tegenover vorig jaar? Het is een bèta, alleen voor properties in het Engels.\n\n**Zo lees je Trends**\nVolgens de Trends-hulp is de data genormaliseerd naar tijd en plaats en geschaald van 0 tot 100. Vergelijk dus richtingen, geen aantallen.\n\n**Waar het past**\nGoogles gids over verkeersdalingen noemt seizoenen en veranderende interesse als een van de oorzaken. Trends helpt te zien of een daling breder is dan je eigen site.\n\n**In de praktijk**\nZakken jouw pagina's harder dan de markt, of maar een paar pagina's? Kijk dan in Search Console ook naar technische problemen en updates.",
+  "kernpunt": "Vergelijk een verkeersdaling eerst met de zoekinteresse in de markt, en noem Trends-cijfers nooit aantallen zoekers.",
+  "toepassing": "Zoek vandaag in Google Trends de hoofdcategorie van één klant op en leg de lijn van de laatste twaalf maanden naast de organische klikken in Search Console.",
+  "bron": {
+    "titel": "Google: Ask Advisor in Google Analytics brings in Google Trends data",
+    "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+  }
+}

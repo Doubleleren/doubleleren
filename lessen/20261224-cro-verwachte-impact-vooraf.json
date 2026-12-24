@@ -1,0 +1,41 @@
+{
+  "id": "20261224-cro-verwachte-impact-vooraf",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Verwachte impact vooraf vastleggen",
+  "matrix": ["cro:4.2.2"],
+  "cel": "leadgen",
+  "titel": "'+3% aanvragen!' Was dat de drie dagen bouwen waard?",
+  "intro": "Een installateur van warmtepompen krijgt 200 offerteaanvragen per maand via de site. Het team heeft het formulier in een test opgesplitst in twee stappen. Een developer was er drie dagen mee bezig. Na de test meldt een collega blij: '+3% aanvragen!' De klant vraagt of het de moeite waard was.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat had je vóór de start van de test moeten vastleggen?",
+    "opties": [
+      "Dat de aanvragen stijgen, zodat je na afloop kunt controleren of de richting van het effect klopte.",
+      "Hoeveel extra aanvragen het minstens moet opleveren, zodat je de uitkomst daarnaast kunt leggen.",
+      "Niets, want een verwachting vooraf kleurt je oordeel, dus je bekijkt de uitkomst pas na de test.",
+      "Alleen de looptijd, want de grootte van het effect hangt af van de bezoekers, dus die weet je later."
+    ],
+    "juist": 1
+  },
+  "kern": "Met een vooraf vastgelegde ondergrens kun je achteraf zeggen of het resultaat de moeite waard was.",
+  "afleiders": [
+    "**Alleen de richting:** 'het gaat stijgen' klinkt als een verwachting. Maar elke stijging past erbij, ook +0,5%. Je kunt de uitkomst dus nergens aan toetsen.",
+    "",
+    "**Niets vooraf:** juist zonder verwachting kleur je je oordeel. Achteraf kun je elke uitkomst goedpraten.",
+    "**Alleen de looptijd:** die hoort er wel bij. Maar zonder verwacht effect weet je na afloop nog steeds niet of +3% genoeg is."
+  ],
+  "kort": "Stel dat je een vriend vraagt of je nieuwe fiets snel is. Hij zegt: 'Je deed er twee minuten korter over.' Of dat goed is, hangt af van wat je verwachtte. Rekende je op een kwartier winst, dan valt het tegen. Hoopte je op één minuut, dan is het top. Zonder verwachting vooraf zegt het getal niets.",
+  "begrippen": [
+    { "term": "Uplift", "uitleg": "hoeveel procent de variant beter of slechter scoort dan het origineel." },
+    { "term": "Minimum detectable effect (MDE)", "uitleg": "hier: het kleinste effect waarvoor je de wijziging zou doorvoeren." }
+  ],
+  "uitleg": "Articos raadt aan om de verwachting vast te leggen vóór de test, niet erna. Een hypothese die alleen in je hoofd zit, kun je achteraf passend maken bij elke uitkomst. Het sjabloon: 'Als we [wijziging], dan zal [primaire KPI] met minstens [X%] stijgen of dalen, omdat [onderbouwing].' Hun voorbeeld: heb je 30% nodig om de bouwkosten terug te verdienen, vier dan geen 3% als winst.\n\nLeg vast: de wijziging, het verwachte effect, de onderbouwing, de primaire KPI, het kleinste effect dat ertoe doet en de looptijd.\n\nIn de praktijk reken je het verwachte effect om naar aanvragen. Bij 200 aanvragen en 10% verwachte stijging zijn dat er 20 per maand. Met de waarde van een aanvraag zie je of dat de bouwtijd waard is. Vergelijk achteraf de uitkomst met dat getal. Zo leer je beter schatten.",
+  "kernpunt": "Schrijf vóór elke test op hoeveel extra aanvragen hij minstens moet opleveren, en leg de uitkomst daar later naast.",
+  "toepassing": "Kies vandaag één geplande test en zet in het testdocument: verwachte stijging in procenten, het aantal extra aanvragen per maand dat dat oplevert, en waarom je dat verwacht.",
+  "bron": {
+    "titel": "Articos: A/B Testing Hypothesis: How to Write One That Drives Results",
+    "url": "https://www.articos.com/blog/ab-testing-hypothesis"
+  }
+}

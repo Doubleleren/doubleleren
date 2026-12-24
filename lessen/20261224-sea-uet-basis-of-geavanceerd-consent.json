@@ -1,0 +1,43 @@
+{
+  "id": "20261224-sea-uet-basis-of-geavanceerd-consent",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "UET Consent Mode: basis- of geavanceerde opzet",
+  "matrix": ["sea:2.4.3"],
+  "cel": "leadgen",
+  "titel": "De UET-tag laadt pas na 'Accepteren': is dat de beste opzet?",
+  "intro": "Een tandartspraktijk met vier vestigingen adverteert in Microsoft Ads voor aanmeldingen van nieuwe patiënten. De developer heeft de cookiebanner zo ingesteld dat de UET-tag pas laadt nadat een bezoeker op 'Accepteren' klikt. In de UET Tag Helper zie je vóór die klik geen enkel UET-event, erna staat asc op granted. De klant vraagt of dit zo goed is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je, uitgaande van wat Microsoft aanraadt?",
+    "opties": [
+      "Zo laten, want Microsoft raadt deze opzet aan: vóór akkoord gaat er niets weg en daardoor modelleert het platform het nauwkeurigst.",
+      "De standaardwaarde op granted zetten en na weigeren omzetten, want zo telt Microsoft ook bezoekers die nog niet gekozen hebben.",
+      "Overstappen op geavanceerd, want dan laadt de tag meteen met denied en komt er ook zonder akkoord geanonimiseerde data binnen.",
+      "Zo laten en alleen bij Google geavanceerd aanzetten, want Microsoft kent geen geavanceerde variant van zijn Consent Mode."
+    ],
+    "juist": 2
+  },
+  "kern": "Microsoft raadt de geavanceerde opzet aan. Zonder akkoord komt dan alleen geanonimiseerde data binnen, en daarmee modelleert Microsoft preciezer voor deze adverteerder.",
+  "afleiders": [
+    "**Zo laten:** dit is de basisopzet. Volgens Microsoft geeft die alleen algemene modellering. De geavanceerde opzet is de aanbevolen keuze.",
+    "**Standaard granted:** Microsoft zegt dat je de standaardwaarde op denied zet. Bezoekers die nog niets kozen, hebben ook nog geen toestemming gegeven.",
+    "",
+    "**Geen geavanceerde variant:** die bestaat wel. Microsoft beschrijft zelf een basis- en een geavanceerde opzet, en raadt de geavanceerde aan."
+  ],
+  "kort": "Denk aan twee winkels met een teller bij de deur. In de ene winkel telt de teller alleen klanten die hun klantenkaart laten zien. Wie dat niet doet, bestaat voor de winkel niet. In de andere winkel telt de teller iedereen anoniem, en alleen klanten met een kaart krijgen een naam. De tweede winkel kan veel beter inschatten hoe druk het echt was.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website, die bezoeken en conversies doorgeeft." },
+    { "term": "ad_storage", "uitleg": "het toestemmingssignaal voor advertentiecookies bij Microsoft: granted is wel toestemming, denied is geen toestemming." },
+    { "term": "asc", "uitleg": "de waarde in elk UET-event die laat zien welke toestemming er was. Die zie je in de UET Tag Helper." },
+    { "term": "Modelleren", "uitleg": "het platform schat de conversies die het niet direct kan meten, op basis van wat het wel ziet." }
+  ],
+  "uitleg": "Volgens de Microsoft-pagina over UET Consent Mode zijn er twee opzetten:\n- **Basis:** de tag laadt pas na toestemming. Vóór akkoord gaat er geen data naar Microsoft. Gevolg: algemene modellering.\n- **Geavanceerd:** de tag laadt meteen met ad_storage op denied. Zonder akkoord komt alleen geanonimiseerde data binnen. Gevolg: preciezere modellering voor de adverteerder.\n\nMicrosoft raadt geavanceerd aan. Bij denied leest en schrijft UET geen eigen cookies.\n\nVoor bezoekers uit de EER, het VK en Zwitserland dwingt Microsoft Consent Mode af. Stuur je na akkoord geen granted, dan verlies je conversies.\n\nControleren: in de UET Tag Helper hoort asc vóór akkoord op denied te staan en erna op granted. In het UET-overzicht staat 'Healthy' als meer dan 75% van de events van de laatste 7 dagen een geldig signaal heeft.\n\nOf de geavanceerde opzet juridisch past, beslist de klant zelf.",
+  "kernpunt": "Laadt de UET-tag pas na akkoord, bespreek dan met de klant de geavanceerde opzet: meteen laden met denied, en na akkoord granted sturen.",
+  "toepassing": "Open vandaag de site van één leadgenklant met Microsoft Ads in de UET Tag Helper en kijk of er vóór akkoord al events met asc op denied verschijnen.",
+  "bron": {
+    "titel": "Setting up UET for Consent Mode - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_uet_consent"
+  }
+}

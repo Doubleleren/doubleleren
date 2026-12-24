@@ -1,0 +1,44 @@
+{
+  "id": "20261224-cro-ga4-conversieratio-sessies-of-gebruikers",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "GA4: conversieratio per sessie of per gebruiker",
+  "matrix": ["cro:1.1.1"],
+  "cel": "leadgen",
+  "titel": "2,4% of 3,6%: wat is de conversieratio van het kantoor?",
+  "intro": "Je maakt het maandrapport voor een advocatenkantoor. In GA4 staat 'Contactformulier verzonden' ingesteld als key event. Deze maand toont GA4 een session key event rate van 2,4% en een user key event rate van 3,6%. De klant wil één getal: 'Wat is onze conversieratio?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je in het rapport?",
+    "opties": [
+      "Het gemiddelde van beide, 3,0%, want zo valt de conversieratio niet te hoog en niet te laag uit.",
+      "Eén van de twee met de definitie erbij, want ze delen door iets anders: sessies of gebruikers.",
+      "De 2,4%, want de user key event rate telt ook mensen mee die de site nooit hebben bezocht.",
+      "De 3,6%, want een gebruiker is een echt persoon, dus dat is altijd de juiste conversieratio."
+    ],
+    "juist": 1,
+    "hint": "Kijk naar waar elk percentage door gedeeld wordt."
+  },
+  "kern": "Beide cijfers kloppen, maar ze meten iets anders. Kies er één, noem de definitie en gebruik die elke maand.",
+  "afleiders": [
+    "**Het gemiddelde:** dat voelt als een eerlijk midden. Maar je middelt twee cijfers met een andere noemer. Dan krijg je een getal dat niets meet.",
+    "",
+    "**Alleen 2,4%, want gebruikers tellen te veel mee:** dat klopt niet. GA4 telt als gebruiker alleen wie een event op de site heeft veroorzaakt, dus wie de site echt bezocht.",
+    "**Altijd 3,6%:** per persoon rekenen is een goede keuze, maar niet de enige. Per sessie rekenen is net zo juist. Het woord 'altijd' maakt deze optie fout."
+  ],
+  "kort": "Denk aan een bakker die telt hoe vaak de deur opengaat, en hoeveel verschillende klanten hij die maand zag. Komt een vaste klant drie keer, dan telt de deur drie keer en de klant één keer. Wie iets koopt, is dus een kleiner deel van de deurbezoeken dan van de klanten. Zo werkt het ook in GA4: een gebruiker komt vaak in meer dan één sessie.",
+  "begrippen": [
+    { "term": "Key event", "uitleg": "een actie die je in GA4 als belangrijk markeert, zoals een verzonden formulier." },
+    { "term": "Sessie", "uitleg": "één bezoek aan de site. Na 30 minuten zonder activiteit stopt een sessie standaard." },
+    { "term": "Session key event rate", "uitleg": "het deel van de sessies waarin een key event plaatsvond." },
+    { "term": "User key event rate", "uitleg": "het deel van de gebruikers dat een key event deed." }
+  ],
+  "uitleg": "Volgens de GA4-hulppagina over dimensies en statistieken:\n- **Session key event rate** is het aantal sessies met een key event, gedeeld door alle sessies.\n- **User key event rate** is het aantal gebruikers met een key event, gedeeld door alle gebruikers.\n- **Total users** is het aantal unieke gebruikers dat een event veroorzaakte.\n\nIn de praktijk komt een bezoeker vaak een paar keer terug voordat hij een formulier invult. Hij telt dan bij sessies vaker mee in de noemer dan bij gebruikers. Dat kan verklaren waarom de ratio per sessie hier lager uitvalt.\n\nIn de praktijk:\n- Kies één definitie en schrijf hem in het rapport.\n- Houd die keuze vast, maand na maand. Wisselen lijkt op groei of daling, terwijl alleen de noemer verandert.\n- Vergelijk geen cijfers van andere bronnen zonder te weten welke noemer ze gebruiken.",
+  "kernpunt": "Zet bij elke conversieratio in een rapport erbij waar je door deelt: sessies of gebruikers.",
+  "toepassing": "Open vandaag het laatste maandrapport van één klant. Staat er een conversieratio zonder uitleg, zet er dan in één zin bij of die per sessie of per gebruiker is.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Analytics dimensions and metrics",
+    "url": "https://support.google.com/analytics/answer/9143382"
+  }
+}

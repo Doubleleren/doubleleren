@@ -1,0 +1,43 @@
+{
+  "id": "20261224-lastmod-copyrightjaar-dienstpaginas",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "XML-sitemap: wanneer lastmod verandert, en wat Google met changefreq doet",
+  "matrix": ["1.4.1", "1.1.11"],
+  "cel": "leadgen",
+  "titel": "Nieuw jaar in de footer: krijgen alle 120 pagina's een nieuwe lastmod?",
+  "intro": "Een installatiebedrijf heeft 120 dienst- en vestigingspagina's. De developer zet een nieuwe sitemap-plugin op en vraagt hoe hij de datum per pagina moet laten bijwerken. Op 1 januari verandert het jaartal in de footer op elke pagina. In februari komen er nieuwe tarieven op de dienstpagina's voor warmtepompen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de developer over lastmod?",
+    "opties": [
+      "Zet lastmod op 1 januari op alle pagina's, want het nieuwe jaartal in de footer is een wijziging op elke pagina.",
+      "Zet lastmod bij elke keer opslaan in het CMS, want Google controleert zelf wel welke wijziging inhoudelijk was.",
+      "Laat lastmod weg en zet changefreq op 'weekly', want daarmee vertel je Google hoe vaak het moet langskomen.",
+      "Zet lastmod alleen bij een wijziging in tekst, structured data of links, want dan blijft de datum betrouwbaar."
+    ],
+    "juist": 3,
+    "hint": "Stel je voor dat je de datum naast de pagina legt: wanneer klopt hij nog?"
+  },
+  "kern": "Google gebruikt lastmod alleen als die steeds aantoonbaar klopt: hij hoort bij een belangrijke wijziging, zoals nieuwe tarieven.",
+  "afleiders": [
+    "**Jaartal in de footer:** technisch verandert de pagina. Maar Google noemt een nieuwe copyrightdatum uitdrukkelijk géén belangrijke wijziging.",
+    "**Bij elk opslaan:** het lijkt handig om Google te laten kiezen. Maar Google gebruikt lastmod alleen als die consequent en aantoonbaar klopt. Een datum die bij elk opslaan verspringt, klopt vaak niet.",
+    "**changefreq:** het klinkt als een duidelijke instructie. Maar Google schrijft dat het changefreq en priority negeert.",
+    ""
+  ],
+  "kort": "Een bord 'vers brood van vandaag' werkt alleen als het brood ook echt vers is. Zet de bakker het bord elke ochtend neer, ook bij oud brood, dan let niemand er nog op. Met lastmod gaat het net zo. Klopt de datum steeds, dan gebruikt Google hem. Verspringt hij zonder echte wijziging, dan zegt hij niets meer.",
+  "begrippen": [
+    { "term": "XML-sitemap", "uitleg": "een bestand met de adressen van je pagina's, zodat zoekmachines ze makkelijk vinden." },
+    { "term": "lastmod", "uitleg": "de datum in de sitemap waarop een pagina voor het laatst echt veranderd is." },
+    { "term": "changefreq", "uitleg": "een veld in de sitemap dat zegt hoe vaak een pagina verandert. Google negeert het." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nIn 'Build and submit a sitemap':\n- Google gebruikt lastmod als die consequent en aantoonbaar klopt, bijvoorbeeld als hij overeenkomt met de laatste wijziging van de pagina.\n- lastmod hoort de datum van de laatste belangrijke wijziging te zijn. Een wijziging in de hoofdtekst, de structured data of de links is meestal belangrijk. Een nieuwe copyrightdatum niet.\n- Google negeert priority en changefreq.\n- Een tijd mag weg. Zet je wel een tijd, voeg dan een tijdzone toe, anders is de datum ongeldig.\n\n**Zo stel je het in**\n- Laat de plugin lastmod koppelen aan wijzigingen in de inhoud van de pagina, niet aan het opslaan van een sjabloon of footer.\n- Test het: verander alleen de footer en kijk of lastmod gelijk blijft.\n- Pas de tarieven aan en kijk of alleen die pagina's een nieuwe datum krijgen.",
+  "kernpunt": "Laat lastmod alleen meebewegen met wat de bezoeker inhoudelijk anders ziet, niet met sjablonen, footers of opslaan.",
+  "toepassing": "Open vandaag de sitemap van één klant en kijk of veel pagina's dezelfde lastmod hebben. Vergelijk er twee met wat er op de pagina zelf veranderde.",
+  "bron": {
+    "titel": "Build and submit a sitemap | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+  }
+}

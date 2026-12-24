@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-dagelijks-dashboard-stopregel",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Wachten tot de test af is: vooraf vastgelegde looptijd",
+  "matrix": ["cro:6.2.1"],
+  "cel": "ecom",
+  "titel": "Elke ochtend het dashboard open, en op dag 6 staat er 'significant'",
+  "intro": "Een webshop in fietsonderdelen test een nieuwe winkelwagenpagina. Vooraf is berekend dat de test vier weken nodig heeft. De marketingmanager kijkt elke ochtend in het dashboard van de testtool. Op dag 6 staat de variant voor het eerst op 'significant'. Hij wil de test meteen stoppen en de variant uitrollen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Stoppen, want significant betekent dat toeval is uitgesloten, dus langer wachten levert niets nieuws op.",
+      "Doorgaan tot de vier weken om zijn, want wie stopt bij het eerste 'significant', houdt vaker toeval over.",
+      "Stoppen en daarna een week op 10% van het verkeer testen, want zo controleer je de winnaar alsnog.",
+      "Doorgaan tot de variant drie dagen achter elkaar significant is, want dan is het geen toevallige piek."
+    ],
+    "juist": 1
+  },
+  "kern": "Steeds kijken en stoppen bij het eerste 'significant' maakt de kans op een toevalstreffer veel groter.",
+  "afleiders": [
+    "**Stoppen, toeval uitgesloten:** zo'n uitslag is alleen betrouwbaar als je pas aan het einde kijkt. Wie elke dag kijkt en stopt zodra het meezit, maakt de significantie betekenisloos.",
+    "",
+    "**Week op 10% erachteraan:** dat lijkt een veilige controle. Maar met een tiende van het verkeer in een week heb je veel te weinig bezoekers om iets te bevestigen.",
+    "**Drie dagen op rij significant:** dat voelt strenger. Maar je blijft elke dag kijken en stopt zodra het meezit. Het probleem van tussentijds stoppen blijft."
+  ],
+  "kort": "Stel dat je met een munt wilt bewijzen dat hij vaker kop geeft. Je gooit, en na elke worp kijk je of het er al goed uitziet. Zodra je even voorstaat, stop je en roep je: bewezen! Zo vind je bijna altijd wel een moment waarop het meezit, ook bij een eerlijke munt. Daarom spreek je vooraf af hoe vaak je gooit.",
+  "begrippen": [
+    { "term": "Significant", "uitleg": "de testtool vindt het verschil groot genoeg om het niet aan toeval toe te schrijven, bij een vooraf gekozen grens." },
+    { "term": "Peeking", "uitleg": "tijdens een lopende test steeds naar de uitslag kijken en stoppen zodra die goed uitvalt." },
+    { "term": "Vals positief", "uitleg": "de test toont een winnaar, terwijl er in werkelijkheid geen verschil is." }
+  ],
+  "uitleg": "Evan Miller legt uit dat stoppen zodra een test significant lijkt, de gemelde significantie betekenisloos maakt. Dit herhaald toetsen verhoogt altijd het aantal valse positieven.\n\nZijn voorbeelden:\n- In een uiterst geval, met een wijziging zonder echt effect en stoppen bij het eerste significante moment, liep de kans op een vals positief op tot 26,1%. Dat is meer dan vijf keer wat je denkt.\n- Kijk je tien keer, dan is wat je voor 1% significantie houdt in feite 5%.\n\nZijn advies: leg de steekproefgrootte vooraf vast en wacht tot de test klaar is. Kortom: niet tussentijds kijken.\n\nIn de praktijk spreek je dat vóór de start af met de klant: de looptijd, de minimale steekproef en wanneer je de uitslag bespreekt. Wil de klant toch dagelijks meekijken, bespreek dan vooraf dat een tussenstand geen uitslag is.",
+  "kernpunt": "Leg vóór de start vast wanneer de test klaar is, en neem pas op dat moment een besluit.",
+  "toepassing": "Zet vandaag bij één lopende test in het testdocument de einddatum en de minimale steekproef. Deel dat met de klant.",
+  "bron": {
+    "titel": "Evan Miller: How Not To Run an A/B Test",
+    "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html"
+  }
+}

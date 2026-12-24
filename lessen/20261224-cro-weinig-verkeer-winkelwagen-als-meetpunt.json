@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-weinig-verkeer-winkelwagen-als-meetpunt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Testen bij weinig verkeer: een maat die vaker voorkomt",
+  "matrix": ["cro:5.3.3"],
+  "cel": "ecom",
+  "titel": "Een half jaar wachten op de uitslag van één fototest?",
+  "intro": "Een webshop in handgemaakte theepotten heeft 6.000 bezoekers per maand op de productpagina's. Daarvan legt 7% iets in de winkelwagen, en 0,8% rondt een bestelling af. Je wilt een nieuwe opzet van de productfoto's testen. Volgens de calculator duurt een test met bestellingen als maat ruim een half jaar.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe maak je deze test werkbaar?",
+    "opties": [
+      "De betrouwbaarheid verlagen naar 70%, want dat versnelt de test zonder extra kans op een toevalstreffer.",
+      "De test op de bedankpagina zetten, want daar komen alle kopers langs, dus daar meet je bestellingen.",
+      "De test na twee weken stoppen, want dan heb je alle weekdagen gehad, dus is de uitslag betrouwbaar.",
+      "Klikken op 'In winkelwagen' als hoofdmaat nemen en bestellingen volgen, want die stap komt vaker voor."
+    ],
+    "juist": 3
+  },
+  "kern": "Een stap die veel vaker voorkomt en dicht bij de wijziging ligt, geeft sneller een uitslag. Bestellingen houd je in de gaten.",
+  "afleiders": [
+    "**Betrouwbaarheid naar 70%:** de test is dan sneller klaar, maar de kans op een vals positief resultaat stijgt. Je rolt dan vaker iets uit dat niet werkt.",
+    "**Test op de bedankpagina:** daar komen alleen mensen die al gekocht hebben. Je foto's staan op de productpagina, en de bedankpagina krijgt juist weinig bezoekers.",
+    "**Stoppen na twee weken:** twee volle weken klinkt redelijk, maar dat lost het tekort aan bestellingen niet op. Na twee weken heb je er nog veel te weinig.",
+    ""
+  ],
+  "kort": "Stel je voor dat je wilt weten of een nieuw visaas beter werkt. Tel je alleen gevangen snoeken, dan zit je weken aan de waterkant voor je iets weet. Tel je hoe vaak er gebeten wordt, dan heb je na een middag al genoeg om te vergelijken. Een klik op 'In winkelwagen' is zo'n beet: hij komt veel vaker voor dan een bestelling.",
+  "begrippen": [
+    { "term": "Microconversie", "uitleg": "een kleine stap op weg naar het doel, zoals iets in de winkelwagen leggen." },
+    { "term": "Primaire maat", "uitleg": "de ene maat die bepaalt of een test gewonnen of verloren is." },
+    { "term": "Vals positief", "uitleg": "de test toont een winnaar, terwijl er in werkelijkheid geen verschil is." }
+  ],
+  "uitleg": "Optimizely geeft voor sites met weinig verkeer deze tips:\n- **Microconversies:** zoals klikken op 'Add to Cart' of het bekijken van een aantal pagina's. Bestellingen of aanmeldingen als primaire maat kunnen een test erg lang maken.\n- **Grotere wijzigingen:** kleine wijzigingen kunnen veel uitmaken, maar iets groots geeft vaak een duidelijker effect.\n- **Significantie verlagen:** dat kan in de tool, maar het verhoogt de kans op valse positieven.\n- **Test waar verkeer is:** vermijd delen van de site met weinig bezoekers.\n\nIn de praktijk let je op twee dingen. Kies een microconversie die dicht bij je wijziging ligt: foto's beïnvloeden de beslissing op de productpagina. En kijk of de bestellingen niet dalen. Stijgt de winkelwagen terwijl bestellingen zakken, dan heb je bezoekers alleen verder in de funnel gebracht, niet tot een aankoop.",
+  "kernpunt": "Is de einddoel-conversie te zeldzaam om te testen, meet dan een vaker voorkomende stap vlak bij je wijziging en houd het einddoel in de gaten.",
+  "toepassing": "Zoek vandaag in GA4 voor één webshop op hoeveel productpagina-bezoekers iets in de winkelwagen leggen en hoeveel er bestellen. Noteer hoeveel keer vaker de winkelwagenstap voorkomt.",
+  "bron": {
+    "titel": "Optimizely: Test tips for low-traffic sites",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/test-tips-for-low-traffic-sites"
+  }
+}

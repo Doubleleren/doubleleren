@@ -1,0 +1,44 @@
+{
+  "id": "20261224-inp-filterklik-scheduler-yield",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEO",
+  "onderwerp": "INP verbeteren: lange taken opknippen met scheduler.yield() en een terugval",
+  "matrix": ["5.2.5", "5.2.4"],
+  "cel": "ecom",
+  "titel": "Eén filterklik, één taak van 380 ms: hoe knip je hem op?",
+  "intro": "Op de categoriepagina's van een webshop voor tuinmeubels is de INP op mobiel 420 ms. Een klik op een filter start één taak van 380 ms. Die werkt het productraster bij, slaat de filterkeuze op in de browser en stuurt drie meetevents. Op de pagina draaien ook een chatwidget en een tagmanager. De developer vraagt hoe hij de taak het best opknipt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de developer?",
+    "opties": [
+      "Eerst het raster bijwerken en dan scheduler.yield() met een terugval op setTimeout, want het vervolg gaat dan voor andere wachtende taken.",
+      "Eerst de meetevents versturen en dan het raster bijwerken, want dan is het meten klaar voordat de bezoeker naar de producten kijkt.",
+      "Tussen elk onderdeel setTimeout gebruiken, want daarmee krijgt het vervolg voorrang op de taken van de chatwidget die al wachten.",
+      "Alleen scheduler.yield() gebruiken zonder terugval, want alle grote browsers ondersteunen het en anders slaat de browser het over."
+    ],
+    "juist": 0,
+    "hint": "Wat moet de bezoeker na zijn klik als eerste zien, en wat mag wachten?"
+  },
+  "kern": "Doe eerst wat de bezoeker ziet, en geef daarna de browser ruimte. Met scheduler.yield() komt je vervolg vóór andere wachtende taken.",
+  "afleiders": [
+    "",
+    "**Eerst meten:** dan mis je geen event, zo lijkt het. Maar web.dev raadt het omgekeerde aan: eerst het werk dat de bezoeker ziet, en opslaan en meten in een aparte taak daarna.",
+    "**Overal setTimeout:** het knipt de taak wel op. Maar volgens web.dev komt werk via setTimeout achteraan de wachtrij. Taken van de chatwidget die al wachten, gaan dan eerst.",
+    "**Zonder terugval:** het scheelt code. Maar web.dev schrijft dat scheduler.yield() nog niet in alle browsers werkt, en noemt Safari als niet ondersteund. Daarom is een terugval nodig."
+  ],
+  "kort": "Bij de kassa reken je eerst de klant af en ruim je daarna de bon op. Moet je tussendoor even een collega helpen, dan wil je daarna meteen terug naar je eigen klant. Je wilt niet achteraan een nieuwe rij aansluiten. scheduler.yield() is die korte pauze met een plek vooraan. setTimeout zet je werk achter iedereen die al wacht.",
+  "begrippen": [
+    { "term": "INP (Interaction to Next Paint)", "uitleg": "hoe lang het duurt voordat het scherm reageert na een klik, tik of toetsaanslag. 200 ms of minder is goed." },
+    { "term": "Lange taak", "uitleg": "een stuk code dat langer dan 50 ms achter elkaar draait. In die tijd kan de browser niet op de bezoeker reageren." },
+    { "term": "Yielden", "uitleg": "je code even pauzeren, zodat de browser tussendoor iets belangrijkers kan doen, zoals het scherm bijwerken." },
+    { "term": "Terugval (fallback)", "uitleg": "een tweede manier die je code gebruikt als de browser de eerste niet kent." }
+  ],
+  "uitleg": "**Wat web.dev schrijft** ('Optimize long tasks')\n- Elke taak boven 50 ms is een lange taak. Een trage reactie op een interactie geeft een slechte INP.\n- Doe het werk dat de bezoeker ziet eerst. Zet opslaan en meten in een aparte taak.\n- Met setTimeout komt het uitgestelde werk achteraan de wachtrij.\n- Met scheduler.yield() draait het vervolg van je taak vóór andere vergelijkbare taken. Scripts van derden komen er dan niet tussen.\n- scheduler.yield() werkt nog niet in alle browsers. De tabel noemt Chrome en Edge 129 en Firefox 142; Safari niet. Gebruik dus een terugval met setTimeout in een Promise.\n\n**Aanpak hier**\n1. Werk het raster bij.\n2. Yield.\n3. Sla de filterkeuze op en verstuur de events.\n\nBij een lange lus: yield pas als de lus ongeveer 50 ms bezig is, zodat elke taak kort blijft.",
+  "kernpunt": "Knip een trage klik op in 'eerst wat de bezoeker ziet, dan de rest', en yield met scheduler.yield() plus een terugval.",
+  "toepassing": "Neem vandaag bij één webshop in Chrome DevTools een filterklik op met het tabblad Performance. Noteer welke taken langer dan 50 ms duren en wat erin gebeurt.",
+  "bron": {
+    "titel": "Optimize long tasks | web.dev",
+    "url": "https://web.dev/articles/optimize-long-tasks"
+  }
+}

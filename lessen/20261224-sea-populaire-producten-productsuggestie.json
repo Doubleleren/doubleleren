@@ -1,0 +1,42 @@
+{
+  "id": "20261224-sea-populaire-producten-productsuggestie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De klant proactief adviseren over het aanbod met Populaire producten in Merchant Center",
+  "matrix": ["sea:7.1.3", "sea:7.1.2"],
+  "cel": "ecom",
+  "titel": "'Product suggestion' bij een populaire wandelschoen: wat zeg je de klant?",
+  "intro": "Een webshop in outdoorartikelen plant in januari de inkoop voor het voorjaar. Je opent in Merchant Center het tabblad Populaire producten. Daar zie je een populaire regenjas met de status 'In stock', een populaire fleecetrui met 'Out of stock' en een populaire wandelschoen met 'Product suggestion'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de klant over de wandelschoen?",
+    "opties": [
+      "Het budget voor dit model verhogen, want deze status betekent dat het model al in de feed staat maar nog te weinig vertoningen krijgt.",
+      "Een ander merk erbij zoeken, want deze status betekent dat Google een populair merk ziet dat de klant nog helemaal niet verkoopt.",
+      "Wachten met advies tot de feed klopt, want deze status betekent dat de voorraad van dit model in de feed onbekend of onjuist is.",
+      "Voorstellen om het model in te kopen, want deze status betekent dat het populair is op Google en dat de klant het merk al verkoopt."
+    ],
+    "juist": 3
+  },
+  "kern": "'Product suggestion' betekent: populair op Google, en de klant verkoopt het merk al, maar dit product nog niet. Dat is een concreet inkoopadvies.",
+  "afleiders": [
+    "**Budget verhogen:** een product dat al in de feed staat, krijgt 'In stock' of 'Out of stock'. Een suggestie staat nog niet in het aanbod, dus er valt niets op te bieden.",
+    "**Ander merk zoeken:** dat is 'Brand suggestion': een populair merk dat de klant nog niet verkoopt. Hier verkoopt de klant het merk al.",
+    "**Feed klopt niet:** de status zegt niets over een fout in de feed. 'In stock' en 'Out of stock' volgen de beschikbaarheid uit Merchant Center; een suggestie is iets wat de klant nog niet heeft.",
+    ""
+  ],
+  "kort": "Denk aan een boekhandel die hoort welke titels klanten het vaakst vragen. Van een schrijver die al in de kast staat, blijkt het nieuwste boek veel gevraagd. Dat boek ontbreekt nog. Dan ligt de volgende bestelling bij de uitgever voor de hand. Je hoeft geen nieuwe schrijver te zoeken, alleen de kast aan te vullen.",
+  "begrippen": [
+    { "term": "Merchant Center", "uitleg": "het systeem van Google waarin een webshop zijn producten aanlevert voor Shopping-advertenties en gratis vermeldingen." },
+    { "term": "Populaire producten", "uitleg": "een tabblad in Merchant Center met producten en merken die op Google populair zijn, met jouw beschikbaarheid erbij." },
+    { "term": "Feed", "uitleg": "het bestand of de koppeling met alle producten van de webshop, met prijs, voorraad en andere gegevens." }
+  ],
+  "uitleg": "Volgens de Merchant Center-hulppagina over Populaire producten:\n- De positie van een product hangt af van **hoe vaak klanten ernaar zoeken**. Een lager getal is populairder.\n- **In stock** en **Out of stock** volgen de beschikbaarheid die je in Merchant Center hebt ingesteld.\n- **Product suggestion:** populair op Google, en je verkoopt het merk al.\n- **Brand suggestion:** een populair merk dat je nog niet verkoopt.\n- Je ziet ook de prijsrange van het product op Google.\n- De data wordt wekelijks bijgewerkt. Nieuwe data kan tot twee weken later verschijnen.\n- Verkoop je alleen eigen producten, dan kunnen suggesties ontbreken.\n- De data is alleen voor intern gebruik.\n\nGoogle noemt als gebruik: kijken welke populaire producten je hebt, bepalen hoeveel je uitgeeft aan advertenties ervoor, en de vraag rond feestdagen plannen. In de praktijk: neem de prijsrange mee in je advies, zodat de klant ziet of het model in zijn prijsniveau past.",
+  "kernpunt": "Zie je 'Product suggestion', bespreek dan met de klant of hij dat model inkoopt. Het merk past al bij zijn aanbod.",
+  "toepassing": "Open vandaag bij één webshopklant het tabblad Populaire producten en noteer de drie hoogst geplaatste producten met 'Product suggestion' voor het volgende klantgesprek.",
+  "bron": {
+    "titel": "Popular products - Google Merchant Center Help",
+    "url": "https://support.google.com/merchants/answer/9488679?hl=en"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261224-cro-mobiel-app-banner-productpagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Mobiel: een app-balk die op elke pagina blijft staan",
+  "matrix": ["cro:2.2.2"],
+  "cel": "ecom",
+  "titel": "'Download onze app' bovenin, op elke pagina opnieuw",
+  "intro": "Een webshop in sportartikelen toont op mobiel bovenin een balk 'Download onze app'. Die balk blijft staan, ook als je doorklikt naar een andere pagina. Bij je mobiele scan van een productpagina vullen de app-balk en de cookiemelding samen ongeveer de helft van het scherm. Mobiel verkoopt merkbaar slechter dan desktop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je bovenaan je mobiele bevindingen?",
+    "opties": [
+      "De app-balk, want hij blijft op elke pagina en neemt ruimte van het product, dus kopen wordt lastiger.",
+      "De productfoto's, want die zijn op mobiel kleiner dan op desktop, dus bezoekers zien minder details.",
+      "De lettergrootte, want mobiel en desktop delen één stijl, dus de tekst leest op mobiel altijd slecht.",
+      "Niets apart, want mobiele bezoekers kopen nu eenmaal minder, dus dit verschil met desktop is normaal."
+    ],
+    "juist": 0
+  },
+  "kern": "Een app-balk die blijft staan, verdringt wat de bezoeker zoekt. In onderzoek leidde dat direct tot afhakers.",
+  "afleiders": [
+    "",
+    "**Productfoto's:** kleinere foto's horen bij een kleiner scherm. Niets in je scan wijst erop dat de foto's het probleem zijn. De balk die het scherm vult wel.",
+    "**Lettergrootte:** dat kun je controleren, maar je scan laat er niets over zien. En 'altijd slecht' volgt nergens uit.",
+    "**Niets apart:** een verschil met desktop is geen bewijs dat alles in orde is. Baymard zag in tests dat zulke app-balken de directe oorzaak van afhakers waren."
+  ],
+  "kort": "Stel je een winkel voor waar een medewerker bij elke deur een folder voor je neus houdt. Ook bij de kassa staat hij weer in de weg. Je komt voor een paar schoenen, niet voor de folder. Zo voelt een app-balk die op elke pagina terugkomt: op een klein scherm staat hij precies voor het product.",
+  "begrippen": [
+    { "term": "App-balk", "uitleg": "een banner op de mobiele site die vraagt om de app van de winkel te installeren." },
+    { "term": "Mobiele scan", "uitleg": "een heuristische check van een pagina op een telefoon, los van de check op desktop." }
+  ],
+  "uitleg": "Baymard testte grote webshops op mobiel. Daarin toonde 53% van de sites een 'Install App'-advertentie. Wat ze zagen:\n- Samen met privacymeldingen en andere inhoud kan de balk het zicht op de pagina met 50% of meer verkleinen.\n- In een test vond een deelnemer de knop 'In winkelwagen' pas na het sluiten van de balk.\n- Bij meerdere grote webshops was de balk de directe en enige oorzaak van afhakers.\n\nAdvies van Baymard:\n- Liefst geen app-balk. Promoot de app op de bevestigingspagina van een bestelling of in e-mails.\n- Moet hij er toch staan, haal hem dan weg zodra iemand naar een andere pagina gaat.\n- Of toon hem alleen op bepaalde pagina's, zoals de homepage.\n- Geef eventueel een reden om te installeren, zoals korting op de eerste bestelling.\n\nBaymard zag de problemen bij zowel de standaard 'Smart App Banner' als bij zelfgemaakte balken.",
+  "kernpunt": "Kijk bij een mobiele scan eerst hoeveel van het scherm overblijft voor het product, voordat je naar details kijkt.",
+  "toepassing": "Open vandaag een productpagina van één klant op je telefoon en maak een screenshot zonder te scrollen. Schat hoeveel van het scherm naar balken en meldingen gaat.",
+  "bron": {
+    "titel": "Baymard Institute: Mobile E-Commerce UX: Deemphasize 'Install App' Ads or Avoid Them Entirely",
+    "url": "https://baymard.com/research-articles/deemphasize-install-app-ads"
+  }
+}

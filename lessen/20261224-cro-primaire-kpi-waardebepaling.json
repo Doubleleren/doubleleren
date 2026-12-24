@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-primaire-kpi-waardebepaling",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Eén primaire KPI kiezen voor een formuliertest",
+  "matrix": ["cro:4.2.1"],
+  "cel": "leadgen",
+  "titel": "Vier maten die de makelaar belangrijk vindt: welke beslist?",
+  "intro": "Een makelaar laat bezoekers online een gratis waardebepaling aanvragen. Je test de tweede stap van dat formulier: in de variant hoeft niemand meer zelf het bouwjaar in te vullen. De klant noemt vier maten die hij belangrijk vindt en vraagt welke de test moet beslissen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke maat kies je als primaire KPI?",
+    "opties": [
+      "De bouncerate van de homepage, want daar beginnen de meeste bezoekers, dus daar zie je het snelst verschil.",
+      "De tijd op de formulierpagina, want langer blijven betekent meer interesse, dus op termijn meer aanvragen.",
+      "Het aantal verstuurde aanvragen, want dat is waar het formulier voor is, dus die maat beslist de test.",
+      "De inschrijvingen op de nieuwsbrief, want die komen vaker voor, dus de test heeft sneller een uitslag."
+    ],
+    "juist": 2
+  },
+  "kern": "De primaire KPI hoort bij het doel van de wijziging en ligt er dichtbij: hier het versturen van het formulier.",
+  "afleiders": [
+    "**Bouncerate homepage:** de wijziging zit niet op de homepage. Een verschil daar kan dus niet door je variant komen.",
+    "**Tijd op de pagina:** langer blijven kan ook betekenen dat iemand vastloopt. Bij een korter formulier wil je juist dat het sneller gaat.",
+    "",
+    "**Nieuwsbriefinschrijvingen:** een maat die vaak voorkomt helpt, maar alleen als hij in hetzelfde pad ligt, zoals de volgende stap van het formulier. De nieuwsbrief is een ander doel."
+  ],
+  "kort": "Zie het als een voetbalwedstrijd. Balbezit, hoekschoppen en schoten op doel zeggen allemaal iets. Maar wie wint, beslist alleen de stand. Je spreekt vooraf af wat de stand is. De andere cijfers helpen je daarna begrijpen waarom het zo liep.",
+  "begrippen": [
+    { "term": "Primaire KPI", "uitleg": "de ene maat die vooraf bepaalt of een test gewonnen of verloren is." },
+    { "term": "Secundaire maat", "uitleg": "een extra maat die helpt begrijpen wat er gebeurde, maar de test niet beslist." },
+    { "term": "Bouncerate", "uitleg": "in GA4: het percentage sessies dat geen engaged session was." }
+  ],
+  "uitleg": "Optimizely zet per test één primaire maat die het succes bepaalt. Hun advies: kies een primaire maat op dezelfde pagina als je wijziging.\n\nDaarnaast kun je volgen:\n- **Secundaire maten** voor inzicht op langere termijn. Optimizely laat er tot vier toe.\n- **Bewakingsdoelen:** een waarschuwing als je een andere bron van omzet of leads schaadt.\n\nTwee dingen om te weten:\n- Maten met een lage conversie hebben meer bezoekers nodig om significant te worden.\n- Hoe meer secundaire maten, hoe langer het kan duren voor elk ervan significant is.\n\nIn de praktijk kies je hier verstuurde aanvragen als primaire KPI. Het starten van stap 3 kan een goede secundaire maat zijn. Telefoontjes naar het kantoor kun je als bewaking volgen, zodat je ziet of mensen uitwijken naar de telefoon.",
+  "kernpunt": "Kies per test vooraf één primaire KPI die direct bij je wijziging hoort. De rest is ondersteuning.",
+  "toepassing": "Kijk vandaag bij één lopende of geplande test welke primaire KPI er staat. Staan er meerdere, kies dan de maat die het dichtst bij de wijziging ligt.",
+  "bron": {
+    "titel": "Optimizely: Primary metrics, secondary metrics, and monitoring goals",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/primary-metrics-secondary-metrics-and-monitoring-goals"
+  }
+}

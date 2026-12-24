@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-testticket-acceptatiecriteria",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Samenwerken met development: een testticket dat in één keer goed is",
+  "matrix": ["cro:3.4.1"],
+  "cel": "leadgen",
+  "titel": "'Maak variant B, zie screenshot': en dan komt hij half terug",
+  "intro": "Je wilt op de dienstpagina van een schoonmaakbedrijf een test met een andere tekst op de offerteknop en het telefoonnummer ernaast. Je ticket voor de developer luidt: 'Maak variant B van de dienstpagina, zie screenshot.' Twee dagen later komt de variant terug. Hij werkt alleen op desktop, en klikken op het telefoonnummer worden niet gemeten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat had in het ticket moeten staan om dit te voorkomen?",
+    "opties": [
+      "Een hogere prioriteit, zodat de developer er meer tijd voor neemt en zelf aan mobiel en meting denkt.",
+      "Een groter screenshot met pijlen, zodat de developer precies ziet welke knop en tekst anders moeten.",
+      "Acceptatiecriteria, zodat vooraf vaststaat wanneer het af is, bijvoorbeeld welke apparaten en meting.",
+      "Niets extra, zodat de developer vrij blijft, en daarna een gesprek over wat je eigenlijk bedoelde."
+    ],
+    "juist": 2
+  },
+  "kern": "Acceptatiecriteria leggen vooraf vast wanneer het werk klaar is. Dan kan de developer het zelf controleren.",
+  "afleiders": [
+    "**Hogere prioriteit:** meer haast of aandacht maakt niet duidelijk wat je wilt. Wat niet in het ticket staat, kan de developer niet raden.",
+    "**Groter screenshot:** een plaatje laat zien hoe het eruitziet, maar niet hoe het op mobiel moet werken of wat er gemeten wordt.",
+    "",
+    "**Niets extra en achteraf praten:** dan herhaal je het probleem. Het werk wordt twee keer gedaan, en de test start later."
+  ],
+  "kort": "Denk aan een verbouwing waarbij je de aannemer alleen een foto van een mooie keuken geeft. Hij bouwt wat hij ziet. Pas later merk je dat je een vaatwasser wilde, en daar is geen aansluiting voor. Met een lijstje 'het is klaar als…' had hij het in één keer goed gedaan. Een ticket werkt net zo.",
+  "begrippen": [
+    { "term": "Ticket", "uitleg": "een taak voor een developer in een systeem zoals Jira, met uitleg over wat er moet gebeuren." },
+    { "term": "Acceptatiecriteria", "uitleg": "een lijst voorwaarden waaraan het werk moet voldoen voordat het af is." },
+    { "term": "User story", "uitleg": "een korte beschrijving van een wens vanuit de gebruiker: wie, wat en waarom." }
+  ],
+  "uitleg": "Atlassian beschrijft het belang zo: acceptatiecriteria helpen het team te begrijpen hoe succes eruitziet, en maken het werk testbaar. Ze bepalen wanneer een story af is.\n\nEen user story volgt vaak dit sjabloon: 'Als [gebruiker] wil ik [doel], zodat [reden].' Na het lezen weet het team waarom ze iets bouwen, wat ze bouwen en welke waarde het heeft.\n\nIn de praktijk zet je in een testticket voor CRO in elk geval:\n- het doel van de test en de hypothese in één zin;\n- de URL's en de doelgroep (desktop, mobiel of allebei);\n- wat er per variant anders is;\n- welke events gemeten moeten worden, met hun naam;\n- de acceptatiecriteria als lijst die de developer zelf kan afvinken.\n\nBespreek het ticket kort met de developer voordat hij begint. Zo hoor je meteen of iets technisch lastig is.",
+  "kernpunt": "Schrijf in elk testticket een lijstje 'af als…' met apparaten, varianten en metingen.",
+  "toepassing": "Pak vandaag één open ticket van een test en voeg drie acceptatiecriteria toe: welke apparaten, wat er per variant anders is en welk event gemeten wordt.",
+  "bron": {
+    "titel": "Atlassian: User stories with examples and a template",
+    "url": "https://www.atlassian.com/agile/project-management/user-stories"
+  }
+}

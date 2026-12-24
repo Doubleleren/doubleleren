@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-meta-analyse-testarchief",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Meta-analyse: patronen uit het testarchief gebruiken",
+  "matrix": ["cro:6.3.3"],
+  "cel": "ecom",
+  "titel": "Reviews winnen vaak in ons archief: voortaan overal live?",
+  "intro": "Je team heeft voor vijf webshops samen 40 afgeronde tests in het archief. Bij het doorlezen valt op dat tests met reviews of een label 'Populair' op productpagina's vaak winnen. Een collega stelt voor om dat voortaan bij elke nieuwe webshop meteen live te zetten, zonder test.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met dit patroon?",
+    "opties": [
+      "Overnemen als vaste regel, want 40 tests bij vijf webshops is genoeg, dus een nieuwe test voegt niets toe.",
+      "Negeren, want elke webshop is anders, dus een patroon uit andere tests zegt niets over een nieuwe klant.",
+      "Alleen de winnende tests meetellen, want gelijkspel en verlies vertroebelen het patroon, dus die gaan eruit.",
+      "Gebruiken als sterke hypothese, want het geeft een kans en geen garantie, dus je toetst het bij elke klant."
+    ],
+    "juist": 3
+  },
+  "kern": "Een patroon over tests heen vertelt wat waarschijnlijk werkt. Bij een nieuwe klant blijft het een hypothese die je test.",
+  "afleiders": [
+    "**Vaste regel:** 40 tests klinkt als veel bewijs. Maar elke site heeft een ander publiek en een andere situatie. Wat bij vijf webshops werkte, is bij de zesde niet zeker.",
+    "**Negeren:** dan gooi je waardevolle kennis weg. Een patroon helpt je kiezen wat je eerst test, ook al is het geen garantie.",
+    "**Alleen winnaars:** dan krijg je een vertekend beeld. Juist de tests zonder winst laten zien wanneer iets niet werkt.",
+    ""
+  ],
+  "kort": "Denk aan een kok die merkt dat gasten in vijf restaurants dol zijn op zijn truffelsaus. In een zesde restaurant, in een andere stad, zet hij hem eerst als dagschotel op de kaart. Hij kijkt hoe het valt, voordat hij de hele kaart omgooit. De eerdere successen geven hem een goed idee, geen zekerheid.",
+  "begrippen": [
+    { "term": "Meta-analyse", "uitleg": "de uitkomsten van veel tests samen bekijken om te zien wat vaker werkt." },
+    { "term": "Social proof", "uitleg": "laten zien dat anderen iets kiezen of goed vinden, zoals reviews of 'Populair'." },
+    { "term": "Hypothese", "uitleg": "een onderbouwde verwachting die je nog moet toetsen." }
+  ],
+  "uitleg": "Convert beschrijft meta-analyse als het samenvoegen van uitkomsten van meerdere tests om te zien of een effect echt is en hoe groot. Het helpt om patronen te zien en sneller betere hypotheses te maken.\n\nDe beperkingen die Convert noemt:\n- **Rommel erin, rommel eruit:** had een test fouten, zoals te weinig bezoekers of te vroeg kijken, dan neemt de meta-analyse die fout over.\n- **Verschillende context:** elke website heeft een ander publiek en andere omstandigheden.\n- **Selectie:** wie alleen significante uitkomsten bewaart, krijgt een te rooskleurig beeld. Uitkomsten zonder effect of met verlies zijn juist waardevol.\n\nLeg per test meer vast dan een label: waarom je testte, waar het idee vandaan kwam en waar het element in de funnel zit. Een patroon geeft een kans, geen garantie. Toets het op de eigen site voordat je erop bouwt.",
+  "kernpunt": "Gebruik patronen uit je archief om te kiezen wat je eerst test, niet om het testen over te slaan.",
+  "toepassing": "Open vandaag het testarchief van je team en kies één thema, zoals reviews. Tel hoeveel tests er wonnen, verloren en niets lieten zien.",
+  "bron": {
+    "titel": "Convert: Meta-Analysis in A/B Testing: A Look at its Power and Limitations",
+    "url": "https://www.convert.com/blog/a-b-testing/what-is-meta-analysis-in-ab-testing/"
+  }
+}

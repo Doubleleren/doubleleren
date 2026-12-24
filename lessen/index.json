@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-23T05:34:03",
+    "bijgewerkt":  "2026-12-24T05:31:52",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -15254,6 +15254,476 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-aanvraag-met-verborgen-opdracht",
+                       "titel":  "In een offerteaanvraag staat een opdracht voor Claude",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Prompt injection: tekst van buitenstaanders via een MCP-koppeling",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.4.1",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Leest Claude tekst die anderen schreven, geef hem dan alleen de rechten die de klus echt nodig heeft.",
+                       "bron":  {
+                                    "titel":  "Security | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/security"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-alt-tekst-zoekwoorden-dakkapellen",
+                       "titel":  "Elke projectfoto heeft dezelfde alt-tekst vol zoekwoorden",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Afbeeldingsoptimalisatie: alt-tekst zonder opgestapelde zoekwoorden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.14"
+                                  ],
+                       "kernpunt":  "Schrijf een alt-tekst alsof je de foto beschrijft aan iemand die hem niet ziet, niet als lijstje zoekwoorden.",
+                       "bron":  {
+                                    "titel":  "Google image SEO best practices | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/google-images"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-audittool-kopvolgorde-prioriteit",
+                       "titel":  "46 \u0027fouten\u0027 in de koppen, en de developer heeft acht uur",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Koppen en paginastructuur: hoe zwaar weegt de volgorde van koppen voor Google?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.10",
+                                      "2.1.12"
+                                  ],
+                       "kernpunt":  "Behandel een melding uit een audittool als vraag, niet als opdracht: check eerst wat Google er zelf over zegt.",
+                       "bron":  {
+                                    "titel":  "SEO Starter Guide: The Basics | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-dagelijks-dashboard-stopregel",
+                       "titel":  "Elke ochtend het dashboard open, en op dag 6 staat er \u0027significant\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Wachten tot de test af is: vooraf vastgelegde looptijd",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.2.1"
+                                  ],
+                       "kernpunt":  "Leg vóór de start vast wanneer de test klaar is, en neem pas op dat moment een besluit.",
+                       "bron":  {
+                                    "titel":  "Evan Miller: How Not To Run an A/B Test",
+                                    "url":  "https://www.evanmiller.org/how-not-to-run-an-ab-test.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-cro-ga4-conversieratio-sessies-of-gebruikers",
+                       "titel":  "2,4% of 3,6%: wat is de conversieratio van het kantoor?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "GA4: conversieratio per sessie of per gebruiker",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.1.1"
+                                  ],
+                       "kernpunt":  "Zet bij elke conversieratio in een rapport erbij waar je door deelt: sessies of gebruikers.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Analytics dimensions and metrics",
+                                    "url":  "https://support.google.com/analytics/answer/9143382"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-meta-analyse-testarchief",
+                       "titel":  "Reviews winnen vaak in ons archief: voortaan overal live?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Meta-analyse: patronen uit het testarchief gebruiken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.3.3"
+                                  ],
+                       "kernpunt":  "Gebruik patronen uit je archief om te kiezen wat je eerst test, niet om het testen over te slaan.",
+                       "bron":  {
+                                    "titel":  "Convert: Meta-Analysis in A/B Testing: A Look at its Power and Limitations",
+                                    "url":  "https://www.convert.com/blog/a-b-testing/what-is-meta-analysis-in-ab-testing/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-cro-mobiel-app-banner-productpagina",
+                       "titel":  "\u0027Download onze app\u0027 bovenin, op elke pagina opnieuw",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Mobiel: een app-balk die op elke pagina blijft staan",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.2.2"
+                                  ],
+                       "kernpunt":  "Kijk bij een mobiele scan eerst hoeveel van het scherm overblijft voor het product, voordat je naar details kijkt.",
+                       "bron":  {
+                                    "titel":  "Baymard Institute: Mobile E-Commerce UX: Deemphasize \u0027Install App\u0027 Ads or Avoid Them Entirely",
+                                    "url":  "https://baymard.com/research-articles/deemphasize-install-app-ads"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-cro-mobiel-privacyvinkje-label",
+                       "titel":  "Iedereen tikt naast het akkoordvakje op mobiel",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Mobiel: het akkoordvakje in een afspraakformulier",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.2.2"
+                                  ],
+                       "kernpunt":  "Tik bij elke mobiele scan op de tekst naast vakjes en keuzerondjes. Reageert het vakje niet, dan is dat een bevinding.",
+                       "bron":  {
+                                    "titel":  "MDN Web Docs: \u003clabel\u003e: The Label element",
+                                    "url":  "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-primaire-kpi-waardebepaling",
+                       "titel":  "Vier maten die de makelaar belangrijk vindt: welke beslist?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Eén primaire KPI kiezen voor een formuliertest",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:4.2.1"
+                                  ],
+                       "kernpunt":  "Kies per test vooraf één primaire KPI die direct bij je wijziging hoort. De rest is ondersteuning.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Primary metrics, secondary metrics, and monitoring goals",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/primary-metrics-secondary-metrics-and-monitoring-goals"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-testkalender-twee-tests-formulier",
+                       "titel":  "Twee tests in hetzelfde aanvraagformulier, allebei in januari",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Testkalender: twee tests in hetzelfde formulier",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.4.1"
+                                  ],
+                       "kernpunt":  "Raken twee tests dezelfde flow en dezelfde maat, plan ze dan na elkaar of sluit ze van elkaar uit.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Mutual exclusion overview",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/mutual-exclusion-overview"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-testticket-acceptatiecriteria",
+                       "titel":  "\u0027Maak variant B, zie screenshot\u0027: en dan komt hij half terug",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Samenwerken met development: een testticket dat in één keer goed is",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.4.1"
+                                  ],
+                       "kernpunt":  "Schrijf in elk testticket een lijstje \u0027af als…\u0027 met apparaten, varianten en metingen.",
+                       "bron":  {
+                                    "titel":  "Atlassian: User stories with examples and a template",
+                                    "url":  "https://www.atlassian.com/agile/project-management/user-stories"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-verwachte-impact-vooraf",
+                       "titel":  "\u0027+3% aanvragen!\u0027 Was dat de drie dagen bouwen waard?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Verwachte impact vooraf vastleggen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:4.2.2"
+                                  ],
+                       "kernpunt":  "Schrijf vóór elke test op hoeveel extra aanvragen hij minstens moet opleveren, en leg de uitkomst daar later naast.",
+                       "bron":  {
+                                    "titel":  "Articos: A/B Testing Hypothesis: How to Write One That Drives Results",
+                                    "url":  "https://www.articos.com/blog/ab-testing-hypothesis"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-cro-weinig-verkeer-winkelwagen-als-meetpunt",
+                       "titel":  "Een half jaar wachten op de uitslag van één fototest?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Testen bij weinig verkeer: een maat die vaker voorkomt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.3.3"
+                                  ],
+                       "kernpunt":  "Is de einddoel-conversie te zeldzaam om te testen, meet dan een vaker voorkomende stap vlak bij je wijziging en houd het einddoel in de gaten.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Test tips for low-traffic sites",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/test-tips-for-low-traffic-sites"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-ga4-ask-advisor-trends-verkeersdaling",
+                       "titel":  "Organisch verkeer −18%, en de zoekinteresse daalt mee: wat zeg je?",
+                       "vakgebied":  "Analytics",
+                       "onderwerp":  "Ask Advisor in Google Analytics haalt Google Trends-data op (21 december 2026): verkeersdaling of marktdaling?",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "4.1.3",
+                                      "3.1.3"
+                                  ],
+                       "kernpunt":  "Vergelijk een verkeersdaling eerst met de zoekinteresse in de markt, en noem Trends-cijfers nooit aantallen zoekers.",
+                       "bron":  {
+                                    "titel":  "Google: Ask Advisor in Google Analytics brings in Google Trends data",
+                                    "url":  "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261224-handmatige-acties-geen-melding",
+                       "titel":  "\u0027We hebben een Google-straf, dien maar een verzoek in\u0027",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Handmatige acties in Search Console: wanneer een heroverwegingsverzoek kan, en wanneer niet",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "10.1.1",
+                                      "1.5.1"
+                                  ],
+                       "kernpunt":  "Is het rapport Handmatige acties leeg, stop dan met \u0027straf\u0027 zeggen en zoek de oorzaak in updates, techniek of seizoen.",
+                       "bron":  {
+                                    "titel":  "Manual actions report - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/9044175"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-inp-filterklik-scheduler-yield",
+                       "titel":  "Eén filterklik, één taak van 380 ms: hoe knip je hem op?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "INP verbeteren: lange taken opknippen met scheduler.yield() en een terugval",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "5.2.5",
+                                      "5.2.4"
+                                  ],
+                       "kernpunt":  "Knip een trage klik op in \u0027eerst wat de bezoeker ziet, dan de rest\u0027, en yield met scheduler.yield() plus een terugval.",
+                       "bron":  {
+                                    "titel":  "Optimize long tasks | web.dev",
+                                    "url":  "https://web.dev/articles/optimize-long-tasks"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-lastmod-copyrightjaar-dienstpaginas",
+                       "titel":  "Nieuw jaar in de footer: krijgen alle 120 pagina\u0027s een nieuwe lastmod?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "XML-sitemap: wanneer lastmod verandert, en wat Google met changefreq doet",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.4.1",
+                                      "1.1.11"
+                                  ],
+                       "kernpunt":  "Laat lastmod alleen meebewegen met wat de bezoeker inhoudelijk anders ziet, niet met sjablonen, footers of opslaan.",
+                       "bron":  {
+                                    "titel":  "Build and submit a sitemap | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-sea-geannuleerd-account-niet-altijd-terug",
+                       "titel":  "De klant stopt een jaar met adverteren: account annuleren of niet?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads belooft niet meer dat je een geannuleerd account altijd kunt heractiveren (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.2",
+                                      "sea:8.1.2"
+                                  ],
+                       "kernpunt":  "Stopt een klant tijdelijk, pauzeer dan de campagnes en annuleer het account niet. Houd bij wanneer de 15 maanden zonder uitgaven om zijn.",
+                       "bron":  {
+                                    "titel":  "Manage a canceled Google Ads account - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7619129?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261224-sea-microsoft-pmax-nieuwe-klanten-waarde",
+                       "titel":  "Meer nieuwe koffieklanten via Microsoft, maar vaste klanten blijven welkom",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Doel voor nieuwe klanten in Performance Max op Microsoft",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.3.3"
+                                  ],
+                       "kernpunt":  "Wil de klant nieuwe klanten erbij zonder vaste klanten kwijt te raken, kies dan hoger bieden in plaats van alleen nieuwe klanten, en houd de klantenlijst vers.",
+                       "bron":  {
+                                    "titel":  "Performance Max updates and other product news for January 2026 - Microsoft Advertising",
+                                    "url":  "https://about.ads.microsoft.com/en/blog/post/january-2026/performance-max-updates-and-other-product-news-for-january-2026"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-sea-populaire-producten-productsuggestie",
+                       "titel":  "\u0027Product suggestion\u0027 bij een populaire wandelschoen: wat zeg je de klant?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De klant proactief adviseren over het aanbod met Populaire producten in Merchant Center",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.1.3",
+                                      "sea:7.1.2"
+                                  ],
+                       "kernpunt":  "Zie je \u0027Product suggestion\u0027, bespreek dan met de klant of hij dat model inkoopt. Het merk past al bij zijn aanbod.",
+                       "bron":  {
+                                    "titel":  "Popular products - Google Merchant Center Help",
+                                    "url":  "https://support.google.com/merchants/answer/9488679?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-sea-specifieke-advertentie-lagere-ctr",
+                       "titel":  "Specifiekere advertentie, CTR van 9% naar 7%: terug naar de oude?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Search inrichten op zoekintentie: specifieke advertentie, lagere CTR",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.3.1",
+                                      "sea:1.5.5"
+                                  ],
+                       "kernpunt":  "Daalt de CTR na een specifiekere advertentie, kijk dan eerst naar bestellingen en kosten per bestelling voordat je iets terugdraait.",
+                       "bron":  {
+                                    "titel":  "5 ways to use Quality Score to improve your performance - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6167130?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261224-sea-uet-basis-of-geavanceerd-consent",
+                       "titel":  "De UET-tag laadt pas na \u0027Accepteren\u0027: is dat de beste opzet?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "UET Consent Mode: basis- of geavanceerde opzet",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.4.3"
+                                  ],
+                       "kernpunt":  "Laadt de UET-tag pas na akkoord, bespreek dan met de klant de geavanceerde opzet: meteen laden met denied, en na akkoord granted sturen.",
+                       "bron":  {
+                                    "titel":  "Setting up UET for Consent Mode - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_uet_consent"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261224-thuismap-vertrouwensvraag-elke-keer",
+                       "titel":  "Elke ochtend weer: \u0027Vertrouw je de bestanden in deze map?\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "In de terminal naar je projectmap gaan voordat je Claude Code start",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.1.1",
+                                      "coderen-met-ai:1.2.2"
+                                  ],
+                       "kernpunt":  "Ga eerst met cd naar je projectmap en start Claude Code pas daar.",
+                       "bron":  {
+                                    "titel":  "Security | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/security"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
                    }
                ]
 }

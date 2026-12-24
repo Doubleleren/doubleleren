@@ -1,0 +1,43 @@
+{
+  "id": "20261224-audittool-kopvolgorde-prioriteit",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Koppen en paginastructuur: hoe zwaar weegt de volgorde van koppen voor Google?",
+  "matrix": ["2.1.10", "2.1.12"],
+  "cel": "leadgen",
+  "titel": "46 'fouten' in de koppen, en de developer heeft acht uur",
+  "intro": "Een audittool meldt bij een installatiebedrijf 46 fouten in de koppen. Op veel dienstpagina's springt de structuur van een H2 meteen naar een H4. Op een paar pagina's staan twee H1's. De developer heeft deze maand acht uur voor SEO. De klant vraagt of deze meldingen voorrang moeten krijgen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je over deze meldingen?",
+    "opties": [
+      "Eerst alle koppen in volgorde zetten, want Google rankt een pagina lager als er een kopniveau wordt overgeslagen.",
+      "Op elke dienstpagina precies drie H2's zetten, want Google noemt een vast aantal koppen per pagina het ideaal.",
+      "Lage prioriteit geven, want voor Google Search maakt de volgorde van koppen niet uit, wel voor schermlezers.",
+      "In elke kop het belangrijkste zoekwoord herhalen, want dan ziet Google bij elke kop meteen waar de pagina over gaat."
+    ],
+    "juist": 2,
+    "hint": "Een audittool telt alles als fout. Wat zegt Google zelf over koppen?"
+  },
+  "kern": "Volgens Google maakt de volgorde van koppen voor Search niet uit. Voor schermlezers helpt een nette volgorde wel.",
+  "afleiders": [
+    "**Lager ranken:** een tool die 'fout' zegt, klinkt als een probleem voor Google. Maar de SEO-startersgids zegt dat het voor Google Search niet uitmaakt als koppen niet op volgorde staan.",
+    "**Vast aantal:** een vaste regel lijkt overzichtelijk. Maar Google schrijft dat er geen magisch ideaal aantal koppen per pagina is.",
+    "",
+    "**Zoekwoord in elke kop:** het lijkt duidelijk voor Google. Maar de startersgids noemt het steeds herhalen van dezelfde woorden, ook in varianten, vermoeiend voor lezers."
+  ],
+  "kort": "Een inhoudsopgave met hoofdstuk 1, dan meteen paragraaf 1.1.1, is slordig. Maar je vindt het hoofdstuk nog prima. Voor iemand die de opgave laat voorlezen, is een nette volgorde wel prettig. Google leest net als jij: het snapt de tekst ook als de nummering hapert. Daarom gaat je beperkte tijd eerst naar wat wél invloed heeft.",
+  "begrippen": [
+    { "term": "Kop (H1, H2, H3...)", "uitleg": "een titel boven een stuk tekst. H1 is de hoofdtitel, H2 een tussenkop, H3 een kop daaronder." },
+    { "term": "Schermlezer", "uitleg": "software die een webpagina voorleest voor mensen die slecht of niet zien. Die gebruikt de koppen om door de pagina te springen." },
+    { "term": "Audittool", "uitleg": "een programma dat een site doorloopt en mogelijke problemen meldt, zoals Screaming Frog of Semrush." }
+  ],
+  "uitleg": "**Wat Google schrijft** (SEO-startersgids, deel 'dingen om niet op te focussen')\n- Koppen in semantische volgorde zijn heel goed voor schermlezers. Voor Google Search maakt het niet uit als je ze niet op volgorde gebruikt.\n- Het web is meestal geen geldige HTML, dus Google kan zelden op de betekenis uit de HTML-specificatie rekenen.\n- Er is geen magisch ideaal aantal koppen. Lijkt het je te veel, dan is het dat waarschijnlijk ook.\n- Lengte alleen telt niet voor ranking. Er is geen ideaal aantal woorden.\n\n**Zo verdeel je de acht uur**\nIn de praktijk kijk je eerst naar wat wel invloed heeft: kunnen pagina's gecrawld en geïndexeerd worden, en beschrijven de title en de koppen goed wat er op de pagina staat? De kopvolgorde zet je op de lijst voor toegankelijkheid, als er tijd over is.",
+  "kernpunt": "Behandel een melding uit een audittool als vraag, niet als opdracht: check eerst wat Google er zelf over zegt.",
+  "toepassing": "Open vandaag het laatste auditrapport van één klant en zet bij de vijf grootste meldingen of Google er zelf iets over zegt en wat.",
+  "bron": {
+    "titel": "SEO Starter Guide: The Basics | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  }
+}

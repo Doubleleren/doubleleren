@@ -1,0 +1,42 @@
+{
+  "id": "20261224-sea-specifieke-advertentie-lagere-ctr",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Search inrichten op zoekintentie: specifieke advertentie, lagere CTR",
+  "matrix": ["sea:1.3.1", "sea:1.5.5"],
+  "cel": "ecom",
+  "titel": "Specifiekere advertentie, CTR van 9% naar 7%: terug naar de oude?",
+  "intro": "Een matrassenwebshop adverteert op het zoekwoord 'pocketvering matras 160x200'. Eerst stond er een algemene advertentie: 'Matrassen voor elk budget'. Twee weken geleden kwam er een specifieke: 'Pocketvering matras 160x200, 100 nachten proberen'. De CTR zakte van 9% naar 7%. Het aantal bestellingen uit deze advertentiegroep steeg van 18 naar 23. De klant schrikt van de lagere CTR.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe leg je de cijfers uit aan de klant?",
+    "opties": [
+      "De lagere CTR laat zien dat de advertentie minder goed past bij de zoekopdracht, dus de algemene tekst sluit beter aan bij de zoeker.",
+      "De CTR moet terug naar 9%, want de verwachte CTR is volgens Google het enige onderdeel dat telt voor de kwaliteit van een advertentie.",
+      "De specifieke tekst trekt minder klikken, maar wel klikken die vaker kopen, dus je beoordeelt hem op bestellingen en niet op CTR.",
+      "Er klopt iets niet in de cijfers, want volgens Google geeft een specifiekere advertentie altijd én een hogere CTR én meer verkopen."
+    ],
+    "juist": 2
+  },
+  "kern": "Google zegt zelf dat een specifiekere advertentie soms een lagere CTR geeft, maar een hogere conversieratio. Voor de klant tellen de bestellingen.",
+  "afleiders": [
+    "**Past minder goed:** Google raadt juist aan om de details in je advertentie te laten aansluiten op de intentie van het zoekwoord. De nieuwe tekst doet dat beter.",
+    "**Alleen CTR telt:** Google noemt drie onderdelen: verwachte CTR, advertentierelevantie en ervaring met de landingspagina.",
+    "",
+    "**Altijd beide hoger:** Google waarschuwt dat een specifiekere advertentie soms juist een lagere CTR geeft, met een hogere conversieratio."
+  ],
+  "kort": "Denk aan een etalage met alleen 'Alles voor uw slaapkamer'. Veel mensen lopen even naar binnen, kijken rond en gaan weer. Staat er 'Pocketvering 160x200, 100 nachten proberen', dan lopen er minder mensen binnen. Maar wie binnenkomt, zoekt precies dat en koopt vaker. Minder bezoek betekent hier dus niet minder verkoop.",
+  "begrippen": [
+    { "term": "CTR", "uitleg": "het deel van de mensen dat op je advertentie klikt nadat ze hem zagen." },
+    { "term": "Conversieratio", "uitleg": "het deel van de klikken dat uitloopt op een bestelling of een ander doel." },
+    { "term": "Zoekintentie", "uitleg": "wat iemand met een zoekopdracht wil bereiken, bijvoorbeeld een bepaald product kopen of iets leren." }
+  ],
+  "uitleg": "Volgens de Google Ads-hulppagina over het gebruik van de kwaliteitsscore:\n- Laat de details in je advertentie aansluiten op de **intentie van je zoekwoorden**, en wees specifiek in je tekst.\n- Een specifiekere advertentie kan soms een **lagere CTR** geven, maar een **hogere conversieratio**.\n- Houd de boodschap gelijk van advertentie tot landingspagina, en zorg dat de pagina het aanbod uit de advertentie waarmaakt.\n- Advertentiegroepen met veel uiteenlopende zoekwoorden die je niet met één advertentie bedient, splits je op in thema's.\n\nIn de praktijk: zet bij zo'n wijziging altijd kosten per bestelling of opbrengst naast de CTR. Rapporteer de CTR niet los. Zonder conversiecijfers lijkt een betere advertentie dan al snel een slechtere.",
+  "kernpunt": "Daalt de CTR na een specifiekere advertentie, kijk dan eerst naar bestellingen en kosten per bestelling voordat je iets terugdraait.",
+  "toepassing": "Zoek vandaag bij één webshopklant de advertentiegroep met de hoogste CTR en kijk of daar ook de kosten per bestelling het laagst zijn.",
+  "bron": {
+    "titel": "5 ways to use Quality Score to improve your performance - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6167130?hl=en"
+  }
+}

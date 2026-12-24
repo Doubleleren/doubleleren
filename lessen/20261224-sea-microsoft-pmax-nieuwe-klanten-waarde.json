@@ -1,0 +1,42 @@
+{
+  "id": "20261224-sea-microsoft-pmax-nieuwe-klanten-waarde",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Doel voor nieuwe klanten in Performance Max op Microsoft",
+  "matrix": ["sea:2.3.3"],
+  "cel": "ecom",
+  "titel": "Meer nieuwe koffieklanten via Microsoft, maar vaste klanten blijven welkom",
+  "intro": "Een webshop in koffiebonen draait Performance Max in Microsoft Ads, met Aankoop als conversiedoel. Een gemiddelde bestelling is €60. De klant wil meer nieuwe klanten, maar vaste klanten mogen de advertenties ook blijven zien. De klantenlijst is in maart één keer geüpload en sindsdien niet meer bijgewerkt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe richt je het doel voor nieuwe klanten in?",
+    "opties": [
+      "Alleen nieuwe klanten targeten en de lijst van maart laten staan, want een oudere lijst houdt juist meer vaste klanten buiten beeld.",
+      "Hoger bieden voor nieuwe klanten met zo'n €18 extra waarde, want vaste klanten blijven zo welkom, en de lijst vaak vernieuwen.",
+      "Het doel voor nieuwe klanten koppelen aan nieuwsbriefaanmeldingen, want een aanmelding laat beter zien wie er nieuw is dan een aankoop.",
+      "Alleen nieuwe klanten targeten, want hoger bieden voor nieuwe klanten kan wel in Google Ads, maar niet in Microsoft Ads."
+    ],
+    "juist": 1
+  },
+  "kern": "Hoger bieden houdt vaste klanten in beeld. Microsoft adviseert een extra waarde van minstens 30% van een gewone bestelling, en een lijst die dagelijks of wekelijks wordt bijgewerkt.",
+  "afleiders": [
+    "**Oude lijst laten staan:** wie sinds maart voor het eerst kocht, staat er niet op en telt dus nog als nieuw. En alleen nieuwe klanten targeten past niet bij de wens van de klant.",
+    "",
+    "**Nieuwsbriefaanmeldingen:** Microsoft biedt het doel voor nieuwe klanten aan voor adverteerders met aankoopdoelen, niet voor aanmeldingen.",
+    "**Kan niet in Microsoft:** Microsoft biedt allebei: hoger bieden voor nieuwe klanten, of alleen nieuwe klanten targeten."
+  ],
+  "kort": "Denk aan een bakker die nieuwe klanten een gratis koekje geeft. Vaste klanten blijven gewoon welkom, ze krijgen alleen geen koekje. Maar dan moet de bakker wel weten wie er al vaker kwam. Met een lijst van maart geeft hij ook koekjes aan mensen die al maanden elke week komen.",
+  "begrippen": [
+    { "term": "Performance Max", "uitleg": "een campagnetype waarin het platform zelf kiest waar en voor wie je advertentie verschijnt, op basis van je doel." },
+    { "term": "Klantenlijst", "uitleg": "een lijst met bestaande klanten die je uploadt, zodat het platform weet wie al eerder kocht." },
+    { "term": "Conversiewaarde", "uitleg": "het bedrag dat je aan een conversie hangt. Het platform biedt meer op conversies met een hogere waarde." }
+  ],
+  "uitleg": "Volgens de productupdate van Microsoft Advertising van januari 2026 kun je in Performance Max nieuwe klanten apart behandelen. Dat was toen een open bèta voor adverteerders met aankoopdoelen. Er zijn twee opties:\n- **Hoger bieden** voor nieuwe klanten. Vaste klanten kunnen de advertentie nog steeds zien.\n- **Alleen nieuwe klanten** werven.\n\nMicrosoft adviseert:\n- Geef nieuwe klanten een extra conversiewaarde van **bij voorkeur minstens 30%** van de gemiddelde opbrengst van een gewone verkoop. Hier is dat €18 of meer.\n- Upload en vernieuw je doelgroeplijsten **zo vaak mogelijk**, dagelijks of wekelijks.\n\nIn de praktijk: vraag de klant hoeveel een nieuwe klant over een jaar oplevert. Is dat veel meer dan één bestelling, dan kan de extra waarde hoger. Kijk in het account of de functie voor jou beschikbaar is.",
+  "kernpunt": "Wil de klant nieuwe klanten erbij zonder vaste klanten kwijt te raken, kies dan hoger bieden in plaats van alleen nieuwe klanten, en houd de klantenlijst vers.",
+  "toepassing": "Kijk vandaag bij één webshopklant met Microsoft Ads wanneer de klantenlijst voor het laatst is bijgewerkt, en spreek af wie hem voortaan wekelijks ververst.",
+  "bron": {
+    "titel": "Performance Max updates and other product news for January 2026 - Microsoft Advertising",
+    "url": "https://about.ads.microsoft.com/en/blog/post/january-2026/performance-max-updates-and-other-product-news-for-january-2026"
+  }
+}

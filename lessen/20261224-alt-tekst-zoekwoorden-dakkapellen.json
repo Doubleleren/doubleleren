@@ -1,0 +1,43 @@
+{
+  "id": "20261224-alt-tekst-zoekwoorden-dakkapellen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Afbeeldingsoptimalisatie: alt-tekst zonder opgestapelde zoekwoorden",
+  "matrix": ["2.1.14"],
+  "cel": "leadgen",
+  "titel": "Elke projectfoto heeft dezelfde alt-tekst vol zoekwoorden",
+  "intro": "Een bedrijf dat dakkapellen plaatst, heeft op zijn dienstpagina twintig projectfoto's. Een freelancer gaf ze allemaal dezelfde alt-tekst: 'dakkapel dakkapel plaatsen dakkapel prijs dakkapel Utrecht goedkoop dakkapel'. De klant vraagt jou of dat goed is, want hij wil beter gevonden worden in Google Afbeeldingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de klant?",
+    "opties": [
+      "Laten staan, want hoe vaker het zoekwoord in de alt-tekst staat, hoe beter Google de foto aan die zoekopdracht koppelt.",
+      "Per foto beschrijven wat erop staat, zoals een kunststof dakkapel op een jaren-30-woning, want dat vindt Google het nuttigst.",
+      "De alt-tekst leeg laten en het zoekwoord in de bestandsnaam zetten, want Google haalt het onderwerp vooral uit de bestandsnaam.",
+      "De foto's naar een aparte galerij zonder tekst verplaatsen, want dan concurreren ze niet met de tekst van de dienstpagina."
+    ],
+    "juist": 1,
+    "hint": "Stel je voor dat iemand de foto niet kan zien. Welke tekst helpt die persoon?"
+  },
+  "kern": "Google wil een alt-tekst die echt beschrijft wat er op de foto staat, en raadt af om hem te vullen met zoekwoorden.",
+  "afleiders": [
+    "**Vaker het zoekwoord:** meer herhaling lijkt een sterker signaal. Maar Google schrijft letterlijk dat je alt-teksten niet moet volproppen met zoekwoorden.",
+    "",
+    "**Alleen de bestandsnaam:** een goede bestandsnaam helpt wel. Maar Google noemt de bestandsnaam maar een 'heel lichte' aanwijzing, en de alt-tekst het belangrijkste kenmerk van een afbeelding.",
+    "**Aparte galerij:** losse foto's lijken overzichtelijk. Maar Google raadt aan afbeeldingen dicht bij relevante tekst te zetten, omdat het onderwerp van een foto ook uit de pagina wordt gehaald."
+  ],
+  "kort": "Vraag je in een winkel waar de jassen hangen en zegt de verkoper vijf keer 'jas jas jas', dan weet je nog niets. Zegt hij 'blauwe regenjassen, achterin links', dan loop je meteen goed. Een alt-tekst werkt net zo. Hij moet vertellen wat er op de foto te zien is, voor iemand die hem niet kan zien en voor Google.",
+  "begrippen": [
+    { "term": "Alt-tekst", "uitleg": "een korte beschrijving van een afbeelding in de code. Schermlezers lezen hem voor, en Google gebruikt hem om de foto te begrijpen." },
+    { "term": "Zoekwoorden volproppen (keyword stuffing)", "uitleg": "hetzelfde zoekwoord steeds herhalen om hoger te komen. Google raadt het af." },
+    { "term": "Google Afbeeldingen", "uitleg": "het deel van Google waar je zoekt naar foto's in plaats van webpagina's." }
+  ],
+  "uitleg": "**Wat Google schrijft** ('Image SEO best practices')\n- De alt-tekst is het belangrijkste kenmerk om meer informatie over een afbeelding te geven.\n- Schrijf nuttige, informatieve tekst die zoekwoorden passend gebruikt. Prop alt-teksten niet vol met zoekwoorden.\n- Google geeft een voorbeeld: 'puppy' is beter dan geen alt, maar 'Dalmatian puppy playing fetch' is het best.\n- De bestandsnaam geeft maar heel lichte aanwijzingen. Kort en beschrijvend is beter dan IMG00023.JPG.\n- Zet afbeeldingen dicht bij relevante tekst. Google haalt het onderwerp van een foto ook uit de inhoud van de pagina.\n\n**Zo pak je het aan**\n- Beschrijf per foto wat je ziet: soort dakkapel, materiaal, type woning.\n- Noem de plaats alleen als die echt bij het project hoort.\n- Geef de bestanden een korte, beschrijvende naam.",
+  "kernpunt": "Schrijf een alt-tekst alsof je de foto beschrijft aan iemand die hem niet ziet, niet als lijstje zoekwoorden.",
+  "toepassing": "Kies vandaag bij één leadgenklant de belangrijkste dienstpagina. Lees de alt-teksten van de foto's in de broncode of met een browserextensie en noteer welke alleen zoekwoorden bevatten.",
+  "bron": {
+    "titel": "Google image SEO best practices | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/google-images"
+  }
+}

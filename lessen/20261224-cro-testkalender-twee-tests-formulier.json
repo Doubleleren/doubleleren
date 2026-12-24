@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-testkalender-twee-tests-formulier",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Testkalender: twee tests in hetzelfde formulier",
+  "matrix": ["cro:5.4.1"],
+  "cel": "leadgen",
+  "titel": "Twee tests in hetzelfde aanvraagformulier, allebei in januari",
+  "intro": "Voor een hypotheekadviseur staan twee tests klaar voor januari. Test 1 verandert de eerste stap van het aanvraagformulier, test 2 de laatste stap. Beide meten verstuurde aanvragen. De klant wil ze tegelijk starten en allebei op al het verkeer laten draaien, om tijd te winnen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je in de testkalender?",
+    "opties": [
+      "Na elkaar, of tegelijk met elke bezoeker in één test, want ze delen het formulier en de maat.",
+      "Beide tegelijk op al het verkeer, want de tool verdeelt bezoekers per test willekeurig, dus het middelt uit.",
+      "Beide tegelijk, maar om de dag een andere test, want zo zie je per dag welke test het verschil maakte.",
+      "Alleen test 2, want de laatste stap ligt het dichtst bij de aanvraag, dus test 1 levert toch weinig op."
+    ],
+    "juist": 0
+  },
+  "kern": "Twee tests in dezelfde stappen met dezelfde maat kunnen elkaar beïnvloeden. Dan weet je niet welke test het effect gaf.",
+  "afleiders": [
+    "",
+    "**Tegelijk op al het verkeer:** veel tests mogen best overlappen. Maar hier zitten ze in dezelfde funnel met dezelfde maat. Dan is de kans groot dat de ene test de uitkomst van de andere kleurt.",
+    "**Om de dag wisselen:** dan verdeel je niet per bezoeker maar per dag. Maandag en zaterdag zijn verschillende dagen met ander bezoek, dus de dag verstoort je uitkomst.",
+    "**Alleen test 2:** daar is geen reden voor. Ook de eerste stap kan veel afhakers hebben. De kalender lost het probleem op, schrappen niet."
+  ],
+  "kort": "Stel dat twee koks tegelijk aan dezelfde soep werken. De een doet er zout bij, de ander peper. Proeven de gasten dat het lekkerder is, dan weet niemand door wie. Laat je ze na elkaar koken, of krijgt elke gast de soep van maar één kok, dan weet je wie de verbetering deed.",
+  "begrippen": [
+    { "term": "Interactie-effect", "uitleg": "twee tests beïnvloeden elkaar, waardoor de uitkomst van de ene afhangt van de andere." },
+    { "term": "Wederzijdse uitsluiting", "uitleg": "een instelling in de testtool waarmee elke bezoeker maar in één van de tests terechtkomt." },
+    { "term": "Testkalender", "uitleg": "een planning van welke tests wanneer en op welke pagina's draaien." }
+  ],
+  "uitleg": "Volgens Optimizely zie je interactie-effecten vaker als tests:\n- hetzelfde deel van de site of pagina raken;\n- in dezelfde flow zitten, zoals een checkout of een formulier met meerdere stappen;\n- dezelfde conversiemaat delen.\n\nWederzijdse uitsluiting zorgt dat één bezoeker niet tegelijk in meerdere tests zit. Maar Optimizely raadt aan dat alleen te doen als het nodig is, omdat elke test dan minder verkeer krijgt.\n\nDe keuzes:\n- **Tegelijk overlappen** als tests elkaar waarschijnlijk niet raken.\n- **Na elkaar** testen: de volgende start als de vorige klaar is.\n- **Uitsluiten:** elke bezoeker komt in maar één van de tests.\n- Bij elementen op dezelfde pagina met hetzelfde doel kun je ook **één multivariate test** overwegen.\n\nIn de praktijk kost uitsluiten looptijd: elke test krijgt maar een deel van het verkeer. Bij weinig aanvragen is na elkaar testen vaak sneller.",
+  "kernpunt": "Raken twee tests dezelfde flow en dezelfde maat, plan ze dan na elkaar of sluit ze van elkaar uit.",
+  "toepassing": "Zet vandaag alle lopende en geplande tests van één klant naast elkaar. Markeer de tests die dezelfde flow en dezelfde maat delen.",
+  "bron": {
+    "titel": "Optimizely: Mutual exclusion overview",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/mutual-exclusion-overview"
+  }
+}

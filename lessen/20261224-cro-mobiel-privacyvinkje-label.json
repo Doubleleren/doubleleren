@@ -1,0 +1,42 @@
+{
+  "id": "20261224-cro-mobiel-privacyvinkje-label",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Mobiel: het akkoordvakje in een afspraakformulier",
+  "matrix": ["cro:2.2.2"],
+  "cel": "leadgen",
+  "titel": "Iedereen tikt naast het akkoordvakje op mobiel",
+  "intro": "Een fysiotherapiepraktijk laat patiënten online een afspraak aanvragen. Op mobiel haakt een groot deel af bij de laatste stap, op desktop veel minder. In sessie-opnames zie je mobiele bezoekers een paar keer tikken rond de regel 'Ik ga akkoord met de privacyverklaring', met een klein vakje ervoor. Daarna verlaten velen de pagina.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing zet je bovenaan je advies?",
+    "opties": [
+      "Het vakje een opvallende kleur geven, zodat bezoekers op mobiel beter zien waar ze moeten tikken.",
+      "Een duidelijke foutmelding tonen bij versturen, zodat bezoekers weten dat het vakje nog leeg is.",
+      "De tekst als label aan het vakje koppelen, zodat een tik op de tekst het vakje ook aanvinkt.",
+      "Het akkoord naar een aparte laatste stap verplaatsen, zodat het formulier op mobiel korter oogt."
+    ],
+    "juist": 2
+  },
+  "kern": "Bezoekers zien het vakje wel, maar raken het niet. Een gekoppeld label maakt de hele tekst tikbaar.",
+  "afleiders": [
+    "**Opvallende kleur:** opvallen is hier niet het probleem. De opnames laten zien dat mensen het vakje vinden, maar het met hun vinger missen.",
+    "**Foutmelding bij versturen:** die vertelt achteraf wat er misging. Het mikken blijft even lastig, dus de frustratie blijft.",
+    "",
+    "**Aparte stap:** het formulier lijkt korter, maar er komt een stap bij. En het kleine vakje is in die stap net zo moeilijk te raken."
+  ],
+  "kort": "Vergelijk het met een deurbel ter grootte van een knoopje, terwijl er een groot naambordje naast hangt. Bezoekers drukken op het bordje en er gebeurt niets. Koppel je de bel aan het bordje, dan werkt het hele bordje als bel. Op een telefoon is je vinger breed, dus elk groter tikvlak helpt.",
+  "begrippen": [
+    { "term": "Label", "uitleg": "de tekst bij een formulierveld. In de code kun je die aan het veld koppelen, zodat ze bij elkaar horen." },
+    { "term": "Tikvlak", "uitleg": "het stukje scherm waarop een tik iets doet." },
+    { "term": "Sessie-opname", "uitleg": "een video van wat een bezoeker op de site doet, zoals in Clarity of Hotjar." }
+  ],
+  "uitleg": "MDN Web Docs beschrijft het zo: tikt of klikt iemand op een label, dan geeft de browser de focus door aan het gekoppelde veld, en het event komt ook bij dat veld aan. Dat grotere tikvlak helpt iedereen, ook mensen op een touchscreen.\n\nZo koppel je een label:\n- **Expliciet:** geef het vakje een `id` en het label een `for` met dezelfde waarde.\n- **Impliciet:** zet het vakje binnen het label.\n\nMDN raadt de expliciete manier aan, omdat die beter werkt met hulpmiddelen zoals schermlezers. Beide tegelijk mag ook.\n\nIn de praktijk test je dit snel zelf: tik op je telefoon op de tekst naast een vakje. Gebeurt er niets, dan is het label niet gekoppeld. Neem dat als aparte mobiele bevinding op in je scan, met een screenshot.",
+  "kernpunt": "Tik bij elke mobiele scan op de tekst naast vakjes en keuzerondjes. Reageert het vakje niet, dan is dat een bevinding.",
+  "toepassing": "Open vandaag het contact- of offerteformulier van één klant op je telefoon. Tik op de tekst naast elk vakje en noteer welke niet reageren.",
+  "bron": {
+    "titel": "MDN Web Docs: <label>: The Label element",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label"
+  }
+}

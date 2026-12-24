@@ -1,0 +1,42 @@
+{
+  "id": "20261224-sea-geannuleerd-account-niet-altijd-terug",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads belooft niet meer dat je een geannuleerd account altijd kunt heractiveren (december 2026)",
+  "matrix": ["sea:9.2.2", "sea:8.1.2"],
+  "cel": "alle",
+  "titel": "De klant stopt een jaar met adverteren: account annuleren of niet?",
+  "intro": "Een klant stopt per 1 januari met Google Ads en wil over ongeveer een jaar weer beginnen. Het account heeft een paar remarketinglijsten die al jaren gevuld worden. Een collega stelt voor om het account vandaag te annuleren, 'dan is het netjes opgeruimd'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Annuleren, want volgens Google kun je een geannuleerd account altijd heractiveren, en dan staan de lijsten nog klaar.",
+      "Pauzeren, want na annuleren lopen de remarketinglijsten na ongeveer een maand leeg en is heractiveren niet zeker.",
+      "Annuleren, want bij heractiveren gaan alle campagnes vanzelf weer draaien, ook die je vooraf had gepauzeerd.",
+      "Een minimaal dagbudget laten lopen, want een account zonder uitgaven wordt na drie maanden vanzelf geannuleerd."
+    ],
+    "juist": 1
+  },
+  "kern": "Na annuleren worden de lijsten gesloten en na ongeveer een maand geleegd. En Google zegt nu dat heractiveren na lange tijd misschien niet meer kan.",
+  "afleiders": [
+    "**Altijd heractiveren:** die belofte staat niet meer op de hulppagina van Google. Bovendien zijn de lijsten na ongeveer een maand al leeg.",
+    "",
+    "**Alles gaat vanzelf weer aan:** alleen campagnes die actief waren, gaan weer draaien. Wat je had gepauzeerd, blijft gepauzeerd tot je het zelf aanzet.",
+    "**Minimaal budget:** de automatische annulering komt pas na meer dan 15 maanden zonder uitgaven. De termijn van drie maanden geldt alleen voor een account dat al eens is geheractiveerd."
+  ],
+  "kort": "Denk aan een opslagbox die je een jaar niet nodig hebt. Laat je hem dicht maar houd je het huurcontract, dan staat alles er straks nog. Zeg je hem op, dan wordt hij na een tijdje leeggeruimd. En of je dezelfde box ooit terugkrijgt, belooft de verhuurder niet meer. Pauzeren is de box houden, annuleren is opzeggen.",
+  "begrippen": [
+    { "term": "Annuleren", "uitleg": "het account stopzetten. Advertenties stoppen en de lijsten van het account worden gesloten." },
+    { "term": "Heractiveren", "uitleg": "een geannuleerd account weer aanzetten. Dat kan alleen een gebruiker met beheerderstoegang." },
+    { "term": "Remarketinglijst", "uitleg": "een lijst met eerdere bezoekers van de site, zodat je hen later opnieuw een advertentie kunt tonen." }
+  ],
+  "uitleg": "Volgens PPC Land stond op de hulppagina over een geannuleerd account op 18 november 2026 nog dat je zo'n account altijd kunt heractiveren. Nu staat er: blijft een account lang geannuleerd, dan heb je die optie misschien niet meer. Google zegt niet hoe lang 'lang' is.\n\nWat er bij annuleren gebeurt, volgens dezelfde pagina:\n- Lijsten van het account worden gesloten en na ongeveer een maand geleegd.\n- Lijsten die met andere accounts gedeeld zijn, werken daar ook niet meer.\n- Een geannuleerd account is niet bereikbaar via de API.\n- Een geheractiveerd account zonder activiteit en zonder vertoonde advertenties wordt na 3 maanden weer geannuleerd.\n\nVolgens de pagina over heractiveren wordt een account na meer dan 15 maanden zonder uitgaven vanzelf geannuleerd. In de praktijk: pauzeren werkt voor een jaar, maar zet een herinnering vóór die 15 maanden om zijn.",
+  "kernpunt": "Stopt een klant tijdelijk, pauzeer dan de campagnes en annuleer het account niet. Houd bij wanneer de 15 maanden zonder uitgaven om zijn.",
+  "toepassing": "Kijk vandaag in je managersaccount welke klantaccounts al maanden niets uitgeven, en noteer bij elk wanneer de 15 maanden om zijn.",
+  "bron": {
+    "titel": "Manage a canceled Google Ads account - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7619129?hl=en"
+  }
+}

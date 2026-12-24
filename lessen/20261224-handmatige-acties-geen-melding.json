@@ -1,0 +1,43 @@
+{
+  "id": "20261224-handmatige-acties-geen-melding",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Handmatige acties in Search Console: wanneer een heroverwegingsverzoek kan, en wanneer niet",
+  "matrix": ["10.1.1", "1.5.1"],
+  "cel": "ecom",
+  "titel": "'We hebben een Google-straf, dien maar een verzoek in'",
+  "intro": "Een webshop in fietsonderdelen verloor in december 40% van zijn klikken uit Google. De klant las over 'Google-straffen' en wil dat je meteen een verzoek indient om de site opnieuw te laten beoordelen. Je opent in Search Console het rapport Handmatige acties. Daar staat: geen problemen gevonden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Toch een verzoek indienen, want Google zet ook dalingen door een update in dit rapport, alleen een paar weken later.",
+      "Het rapport negeren, want een handmatige actie zie je alleen in het berichtencentrum en niet in dit rapport zelf.",
+      "Geen verzoek indienen en de daling verder onderzoeken, want je vraagt een herbeoordeling aan vanuit een melding hier.",
+      "Een verzoek indienen met alle verbeteringen, want dan laat Google ook zonder melding een medewerker naar de site kijken."
+    ],
+    "juist": 2,
+    "hint": "Wie neemt een handmatige actie, en waar kun je daarop reageren?"
+  },
+  "kern": "Een herbeoordeling vraag je aan bij een handmatige actie in dat rapport. Staat er niets, dan zoek je de oorzaak ergens anders.",
+  "afleiders": [
+    "**Update later in het rapport:** elke daling voelt als een straf. Maar Google noemt iets een handmatige actie als een medewerker heeft vastgesteld dat pagina's het spambeleid overtreden. Een update is geen beoordeling door een mens.",
+    "**Alleen berichtencentrum:** je krijgt daar inderdaad een bericht. Maar volgens Google staat het aantal handmatige acties ook bovenaan het rapport zelf.",
+    "",
+    "**Verzoek zonder melding:** een nette lijst lijkt overtuigend. Maar Google beschrijft het verzoek als een stap ná het oplossen van de problemen die in het rapport staan. Zonder melding is er niets om te beoordelen."
+  ],
+  "kort": "Een boete op je deurmat betekent: een agent heeft je auto gezien en je kunt bezwaar maken. Rijdt het verkeer ineens anders om, dan kun je bij niemand bezwaar maken. Je kijkt dan waarom de route veranderde. Een handmatige actie is die boete. Een daling zonder boete vraagt om onderzoek, niet om een bezwaarschrift.",
+  "begrippen": [
+    { "term": "Handmatige actie", "uitleg": "een maatregel tegen een site nadat een medewerker van Google zag dat pagina's het spambeleid overtreden." },
+    { "term": "Heroverwegingsverzoek", "uitleg": "een verzoek aan Google om de site opnieuw te bekijken nadat je de problemen van een handmatige actie hebt opgelost." },
+    { "term": "Core update", "uitleg": "een aanpassing van de algoritmes waarmee Google zoekresultaten rangschikt. Dat is geen handmatige actie door een medewerker." }
+  ],
+  "uitleg": "**Wat Google schrijft** (hulp 'Manual actions report')\n- Een handmatige actie volgt als een medewerker van Google vaststelt dat pagina's niet voldoen aan het spambeleid.\n- Je ziet het aantal bovenaan het rapport. Google meldt het ook in het berichtencentrum.\n- Los eerst alle genoemde problemen op alle getroffen pagina's op. Kies dan 'Request Review' in het rapport en beschrijf je oplossingen.\n- Een herbeoordeling kan even duren.\n\n**Geen melding? Zoek verder**\nGoogles gids over verkeersdalingen noemt meer oorzaken: een algoritme-update, technische problemen, beveiligingsproblemen, spam, seizoenen en veranderende interesse, en verhuizingen van de site.\n\n**Zo pak je het aan**\n- Kijk of de daling samenvalt met een update op het Search Status Dashboard.\n- Kijk in Search Console welke pagina's en zoekopdrachten het meest zakten.\n- Controleer Beveiligingsproblemen en Pagina-indexering.",
+  "kernpunt": "Is het rapport Handmatige acties leeg, stop dan met 'straf' zeggen en zoek de oorzaak in updates, techniek of seizoen.",
+  "toepassing": "Open vandaag bij één klant in Search Console de rapporten Handmatige acties en Beveiligingsproblemen, zodat je bij een daling meteen weet of er iets staat.",
+  "bron": {
+    "titel": "Manual actions report - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/9044175"
+  }
+}
