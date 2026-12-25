@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-verklaringen-doel-roas-remt-uitgaven",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Een daling in uitgaven herleiden met Verklaringen: budget, doel-ROAS, concurrentie of conversievertraging",
+  "matrix": ["sea:1.9.5", "sea:1.9.1"],
+  "cel": "ecom",
+  "titel": "Uitgaven −45%, maar het budget wordt maar half gebruikt",
+  "intro": "De uitgaven van een webshop in fietsaccessoires daalden vorige week met 45% ten opzichte van de week ervoor. De campagne stuurt met een doel-ROAS en gebruikt nu maar 55% van het dagbudget. Er zijn geen afkeuringen. Twee weken geleden verhoogde een collega het doel-ROAS van 400% naar 650%. Verklaringen in Google Ads noemt die wijziging als belangrijkste oorzaak.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke conclusie trek je over de daling?",
+    "opties": [
+      "Het budget is de rem, want een campagne met doel-ROAS geeft nooit meer uit dan een vast deel van het dagbudget, dus het budget moet omhoog.",
+      "De concurrentie is gestegen, want als de uitgaven zo sterk dalen zonder afkeuringen, kan alleen de veiling duurder geworden zijn.",
+      "De aankopen komen later binnen, want bij een daling binnen een week ligt de oorzaak altijd bij aankopen die nog bij de klikdatum komen.",
+      "Het hogere doel is de rem, want met een strenger doel doet de campagne in minder veilingen mee, dus blijft een deel van het budget liggen."
+    ],
+    "juist": 3
+  },
+  "kern": "Een hoger doel-ROAS maakt de campagne kieskeuriger: ze doet in minder veilingen mee en geeft minder uit. Het onbenutte budget past daarbij.",
+  "afleiders": [
+    "**Budget is de rem:** de campagne gebruikt maar 55% van haar budget. Meer budget geven aan een campagne die het niet opmaakt, verandert niets.",
+    "**Duurdere veiling:** concurrentie kan een oorzaak zijn, maar 'alleen' klopt niet. Verklaringen wijst hier de doelwijziging aan, en dat past bij het budget dat blijft liggen.",
+    "**Aankopen komen later:** conversievertraging kan meespelen, maar 'altijd' klopt niet. Bovendien gaat het hier om de uitgaven, niet om de aankopen.",
+    ""
+  ],
+  "kort": "Denk aan iemand die alleen nog een huis koopt als het 30% onder de vraagprijs zit. Hij doet bijna nergens meer een bod. Zijn spaargeld blijft op de bank staan, niet omdat er te weinig geld is, maar omdat hij te streng is. Meer geld geven helpt hem dan niet. Zijn eis bijstellen wel.",
+  "begrippen": [
+    { "term": "Doel-ROAS", "uitleg": "de opbrengst die je per uitgegeven euro wilt halen. Bij 650% wil je voor elke euro advertentiekosten €6,50 omzet." },
+    { "term": "Verklaringen", "uitleg": "een functie in Google Ads die mogelijke oorzaken toont van een grote verandering in je resultaten." },
+    { "term": "Conversievertraging", "uitleg": "de tijd tussen een klik op je advertentie en de aankoop die daarop volgt." }
+  ],
+  "uitleg": "Volgens de hulppagina over doel-ROAS:\n- Een te hoog doel kan het verkeer van je advertenties beperken, en daarmee ook de totale conversiewaarde.\n- Wil je meer volume, verlaag het doel dan geleidelijk. De strategie doet dan in meer veilingen mee.\n- Na een wijziging reageert de bieder meteen, maar hij heeft tijd nodig om het nieuwe doel te halen. Google raadt aan één à twee conversiecycli te wachten voor je oordeelt.\n\nVolgens de hulppagina over Verklaringen vergelijk je twee even lange periodes binnen de laatste 90 dagen, zonder vandaag. Oorzaken die Google kan tonen zijn onder meer wijzigingen in bod, doel en budget, conversievertraging, de leerfase van Smart Bidding, en concurrentie en zoekinteresse.\n\nMeerdere routes: bespreek met de klant waarom het doel omhoog ging. In de praktijk: bereken de break-even ROAS, zodat je weet hoe ver het doel omlaag kan zonder verlies.",
+  "kernpunt": "Geeft een campagne haar budget niet uit, zoek de oorzaak dan bij het doel en niet bij het budget.",
+  "toepassing": "Kijk vandaag bij één webshopklant welke campagnes met een doel-ROAS hun dagbudget niet opmaken, en open daar de Verklaringen.",
+  "bron": {
+    "titel": "About Target ROAS bidding - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6268637?hl=en"
+  }
+}

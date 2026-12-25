@@ -1,0 +1,41 @@
+{
+  "id": "20261225-sea-halve-aanvraag-uitleggen-klant",
+  "type": "herhaling",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Decimalen in conversies (verdeelde eer bij datagestuurde attributie) zonder jargon uitleggen aan de klant",
+  "matrix": ["sea:8.1.1"],
+  "cel": "leadgen",
+  "titel": "'Hoe kan iemand nou een halve aanvraag doen?'",
+  "intro": "Een loodgietersbedrijf krijgt elke maand een kort rapport. Deze maand staat er bij de campagne 'Lekkage' 23,5 aanvragen en bij de campagne 'Verstopping' 11,5. De eigenaar belt: 'Hoe kan iemand nou een halve aanvraag doen? Klopt jullie telling wel?' Het account gebruikt het standaard attributiemodel.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke uitleg geef je de eigenaar?",
+    "opties": [
+      "Google telt een aanvraag pas helemaal mee als de klant ook betaalt, dus de halve aanvragen zijn mensen die nog geen offerte tekenden.",
+      "Het rapport rondt af op halve aanvragen, dus 23,5 betekent dat er tussen de 23 en 24 aanvragen waren en het precieze getal volgt later.",
+      "Mensen klikken soms op twee advertenties voor ze een aanvraag doen, en Google verdeelt de eer voor die ene aanvraag, dus elk krijgt een deel.",
+      "Iemand die het formulier twee keer invult, telt Google als twee halve aanvragen, dus het echte aantal mensen ligt lager dan in het rapport."
+    ],
+    "juist": 2
+  },
+  "kern": "Eén aanvraag kan bij meer klikken horen. Google verdeelt de eer dan over die klikken, en zo krijgt een campagne een stukje van een aanvraag.",
+  "afleiders": [
+    "**Pas mee bij betaling:** de decimalen hebben niets met betalen te maken. Ze ontstaan doordat Google de eer voor één aanvraag verdeelt over de klikken die eraan bijdroegen.",
+    "**Afronding:** het rapport rondt niet af op halven. Google toont conversies altijd met twee decimalen; een getal als 0,33 of 0,50 ontstaat doordat de eer verdeeld wordt.",
+    "",
+    "**Formulier twee keer ingevuld:** een aanvraag wordt niet in twee halven gesplitst omdat iemand twee keer invult. De halve komt van de verdeling over klikken."
+  ],
+  "kort": "Denk aan een doelpunt bij voetbal. De spits schiet hem erin, maar de middenvelder gaf de pass. Een eerlijke trainer geeft allebei een deel van de eer. Google doet dat ook met aanvragen: hielpen twee advertenties, dan krijgen ze allebei een stukje. Opgeteld blijft het precies één aanvraag.",
+  "begrippen": [
+    { "term": "Attributiemodel", "uitleg": "de regel die bepaalt welke klik of klikken de eer krijgen voor een aanvraag." },
+    { "term": "Datagestuurde attributie", "uitleg": "het standaardmodel in Google Ads. Google kijkt naar de eigen gegevens van je account en verdeelt de eer over de klikken die hielpen." }
+  ],
+  "uitleg": "Volgens de hulppagina over conversiegegevens staan de aantallen in de kolommen Conversies en Alle conversies met twee decimalen. Bij datagestuurde attributie verdeelt Google de eer voor één conversie over meerdere klikken. Dat zie je als getallen zoals 0,33 of 0,50.\n\nVolgens de hulppagina over attributiemodellen is datagestuurd het standaardmodel voor de meeste conversieacties. Daarnaast bestaat alleen nog laatste klik. Eerste klik, lineair, tijdsverval en positiegebaseerd worden niet meer ondersteund.\n\nZo leg je het uit zonder jargon:\n- Begin bij wat de klant kent: 'Veel mensen zoeken twee keer voor ze een aanvraag doen.'\n- Geef het beeld: één aanvraag, eerlijk verdeeld.\n- Sluit af met wat hij kan controleren: het totaal over alle campagnes.\n\nIn de praktijk: leg het één keer goed uit en zet er in het maandrapport een vaste voetnoot onder.",
+  "kernpunt": "Leg een cijfer uit vanuit wat de klant zelf herkent, en gebruik een vakwoord als 'attributie' pas als hij erom vraagt.",
+  "toepassing": "Kijk vandaag in het rapport van één leadgenklant of er aanvragen met decimalen staan, en schrijf er één zin uitleg bij die de klant zonder vakwoorden snapt.",
+  "bron": {
+    "titel": "Understand your conversion tracking data - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6270625?hl=en"
+  }
+}

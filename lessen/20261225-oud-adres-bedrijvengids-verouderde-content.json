@@ -1,0 +1,43 @@
+{
+  "id": "20261225-oud-adres-bedrijvengids-verouderde-content",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "De tool Verouderde content vernieuwen (Refresh Outdated Content): oude gegevens op sites die je niet beheert",
+  "matrix": ["1.5.2"],
+  "cel": "leadgen",
+  "titel": "Verhuisd, maar twee bedrijvengidsen tonen in Google nog het oude adres",
+  "intro": "Een installatiebedrijf is verhuisd en heeft een nieuw telefoonnummer. In Google staan nog twee bedrijvengidsen met het oude adres en nummer in de snippet. Op gids A is de vermelding inmiddels aangepast: daar staat nu het nieuwe adres. Op gids B staat het oude adres nog gewoon op de pagina. Geen van beide sites is van de klant.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Voor welke gids kun je de tool van Google voor verouderde content gebruiken?",
+    "opties": [
+      "Voor gids B, want daar staat het oude adres nog op de pagina, en precies daarvoor is deze tool van Google bedoeld.",
+      "Voor gids A, want daar is de tekst al aangepast, en de tool laat Google het oude zoekresultaat dan bijwerken.",
+      "Voor geen van beide, want de tool werkt alleen voor pagina's die de klant zelf in Search Console beheert.",
+      "Voor allebei, want de tool haalt de pagina van de gids van het web, ook als het oude adres er nog op staat."
+    ],
+    "juist": 1,
+    "hint": "Wat kan Google aanpassen in een zoekresultaat als de pagina zelf nog niets veranderd heeft?"
+  },
+  "kern": "De tool werkt voor pagina's die je niet beheert en die weg zijn of flink veranderd. Staat de oude informatie nog op de pagina, dan helpt hij niet.",
+  "afleiders": [
+    "**Gids B:** daar staat het oude adres nog, dus daar lijkt de nood het grootst. Maar Google schrijft: bestaat de pagina nog en staat de informatie er nog, dan is deze tool niet voor jou.",
+    "",
+    "**Geen van beide:** veel tools van Google zijn alleen voor site-eigenaren. Deze juist niet: hij is bedoeld voor pagina's die je níet beheert.",
+    "**Allebei:** 'verwijderen' klinkt alsof de pagina verdwijnt. Maar de tool werkt alleen het zoekresultaat van Google bij. De pagina zelf blijft op het web staan."
+  ],
+  "kort": "Denk aan een oud telefoonboek in de bibliotheek. Heeft de uitgever een nieuwe druk gemaakt, dan kun je de bibliotheek vragen het oude exemplaar te vervangen. Staat het oude nummer ook in de nieuwe druk, dan heeft vervangen geen zin. Google werkt zo: het kan een zoekresultaat alleen bijwerken naar wat er nu op de pagina staat.",
+  "begrippen": [
+    { "term": "Snippet", "uitleg": "het stukje tekst onder de titel van een zoekresultaat in Google." },
+    { "term": "Verouderde content vernieuwen", "uitleg": "een openbare tool van Google om een zoekresultaat te laten bijwerken als de pagina weg is of flink is veranderd." },
+    { "term": "Verwijderingen", "uitleg": "een tool in Search Console voor geverifieerde eigenaren, voor verwijderverzoeken voor pagina's van hun eigen site." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nOp de hulppagina van Search Console over de tool staat:\n- Gebruik de tool voor verouderde content als je de pagina niet beheert en die niet meer bestaat of flink is veranderd.\n- De tool werkt alleen het zoekresultaat van Google bij; hij haalt geen pagina van het web.\n- Bestaat de pagina nog en staat de informatie er nog op, dan is deze tool niet voor jou.\n\nVolgens dezelfde pagina is de tool ook bedoeld voor pagina's waarvan belangrijke content is verwijderd. Je vult de URL in en dient het verzoek in.\n\n**En gids B?**\nGoogle zegt hier niet dat je de gids moet benaderen. In de praktijk vraag je de gids zelf om de vermelding aan te passen. Daarna kun je, als Google het nog niet bijwerkte, alsnog de tool gebruiken.\n\n**Eigen site**\nIs de klant geverifieerd eigenaar van de site in Search Console, dan verwijst Google naar Verwijderingen in plaats van deze tool.",
+  "kernpunt": "Staat oude informatie op een site van een ander, laat die eerst aanpassen. Pas daarna kan de tool voor verouderde content het zoekresultaat bijwerken.",
+  "toepassing": "Zoek vandaag op de bedrijfsnaam van één klant met vestigingen plus 'adres'. Noteer welke sites van anderen nog een oud adres of nummer tonen.",
+  "bron": {
+    "titel": "Refresh Outdated Content tool - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/7041154"
+  }
+}

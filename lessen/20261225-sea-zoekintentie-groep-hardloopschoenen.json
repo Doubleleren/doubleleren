@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-zoekintentie-groep-hardloopschoenen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Zoekintentie koppelen aan advertentiegroep en landingspagina bij een webshop",
+  "matrix": ["sea:1.4.4"],
+  "cel": "ecom",
+  "titel": "Trail, dames maat 39 en sale: allemaal naar dezelfde 600 schoenen",
+  "intro": "Een sportwebshop heeft één advertentiegroep 'Hardloopschoenen'. Daarin staan zoekwoorden als 'trailschoenen heren', 'hardloopschoenen dames maat 39' en 'hardloopschoenen sale'. Alle advertenties gaan naar de algemene categoriepagina met 600 schoenen. Er komen genoeg klikken binnen, maar weinig bestellingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pak je als eerste aan?",
+    "opties": [
+      "Je verhoogt het bod op de hele groep, want met een hogere positie vinden bezoekers sneller het juiste model op de categoriepagina.",
+      "Je stuurt alle advertenties naar de homepage, want daar kiezen bezoekers zelf tussen trail, dames en sale, en is de navigatie het duidelijkst.",
+      "Je splitst de zoekwoorden in groepen per thema, zoals trail, dames en sale, want dan krijgt elke groep een eigen advertentie en pagina.",
+      "Je voegt meer zoekwoorden toe aan dezelfde groep, want hoe meer varianten in één groep staan, hoe beter Google de zoekintentie herkent."
+    ],
+    "juist": 2
+  },
+  "kern": "Wie 'hardloopschoenen sale' zoekt, wil iets anders dan wie 'trailschoenen heren' zoekt. Een groep per thema laat advertentie en pagina passen bij die ene vraag.",
+  "afleiders": [
+    "**Hoger bod:** een hogere positie verandert niets aan de pagina. De bezoeker landt nog steeds tussen 600 schoenen en moet zelf zoeken.",
+    "**Naar de homepage:** die pagina staat nog verder af van de zoekopdracht. Google raadt een pagina aan die nauw aansluit op je advertentie en zoekwoorden.",
+    "",
+    "**Meer zoekwoorden in één groep:** Google raadt juist aan zoekwoorden per thema of product te groeperen, en ze niet allemaal in dezelfde advertentiegroep te zetten."
+  ],
+  "kort": "Denk aan een schoenenwinkel waar elke klant bij dezelfde muur met 600 dozen wordt gezet. Wie trailschoenen zoekt, moet daar zelf tussen graven. In een goede winkel loopt de verkoper meteen naar het juiste rek. Een aparte advertentiegroep per thema is dat juiste rek: de bezoeker landt waar zijn vraag beantwoord wordt.",
+  "begrippen": [
+    { "term": "Advertentiegroep", "uitleg": "een bakje binnen een campagne met zoekwoorden en advertenties die bij elkaar horen." },
+    { "term": "Zoekintentie", "uitleg": "wat iemand echt wil als hij iets zoekt, bijvoorbeeld kopen in de uitverkoop of een bepaald type schoen vinden." },
+    { "term": "Landingspagina", "uitleg": "de pagina waar iemand terechtkomt na een klik op je advertentie." }
+  ],
+  "uitleg": "Volgens de hulppagina over het verbeteren van advertenties en landingspagina's:\n- Groepeer zoekwoorden per thema of product, in plaats van alle zoekwoorden in dezelfde advertentiegroep.\n- Kies een landingspagina die nauw aansluit op je advertentie en zoekwoorden. Google geeft het voorbeeld van 'discount shoes': belooft je advertentie 20% korting, dan moeten klanten schoenen met die korting op de pagina kunnen vinden en kopen.\n- Laat de pagina de call-to-action uit je advertentie herhalen.\n- Maak het snel en makkelijk om de gewenste actie te doen.\n- Geef nuttige, eigen informatie over wat je adverteert.\n\nIn de praktijk voor een webshop: stuur 'trailschoenen heren' naar een categorie of filter met alleen trailschoenen voor heren, en 'sale' naar de afgeprijsde hardloopschoenen. Zoekwoorden met een maat werken vaak goed op een gefilterde pagina, als die filterpagina een vaste URL heeft.",
+  "kernpunt": "Kan één landingspagina niet alle zoekwoorden in een groep goed beantwoorden, dan is de groep te breed.",
+  "toepassing": "Kies vandaag bij één webshopklant de advertentiegroep met de meeste zoekwoorden, en noteer welke zoekwoorden een andere pagina verdienen.",
+  "bron": {
+    "titel": "Optimize your ads and landing pages - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6238826?hl=en"
+  }
+}

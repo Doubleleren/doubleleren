@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-24T05:31:52",
+    "bijgewerkt":  "2026-12-25T05:33:26",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -15724,6 +15724,431 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261225-bijsturen-terwijl-claude-werkt",
+                       "titel":  "Claude is bij tekst 9 van 40, en elke tekst begint met \u0027Ontdek\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "De agentische lus: bijsturen terwijl Claude werkt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.1.2"
+                                  ],
+                       "kernpunt":  "Zie je Claude de verkeerde kant op gaan, grijp dan meteen in: typ je correctie, of druk op Esc als het echt moet stoppen.",
+                       "bron":  {
+                                    "titel":  "How Claude Code works | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/how-claude-code-works"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-chatgpt-search-eigen-check-personalisatie",
+                       "titel":  "In ChatGPT staat de klant bovenaan, bij je collega niet. Wie heeft gelijk?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "OpenAI legt uit hoe ChatGPT Search webresultaten rangschikt en wat personalisatie doet (hulppagina, december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.3",
+                                      "12.1.6"
+                                  ],
+                       "kernpunt":  "Toets zichtbaarheid in ChatGPT nooit vanuit één persoonlijk account. Gebruik een tijdelijke chat zonder personalisatie en vaste vragen.",
+                       "bron":  {
+                                    "titel":  "ChatGPT search: recommendation, ranking and personalization | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261225-clone-https-wachtwoord-token",
+                       "titel":  "Git vraagt je wachtwoord, en weigert het: \u0027Authentication failed\u0027",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een privérepository clonen via HTTPS: inloggen zonder wachtwoord",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.3.1"
+                                  ],
+                       "kernpunt":  "Weigert Git je wachtwoord bij GitHub, zoek dan geen fout in je wachtwoord: gebruik een token, een credential helper of SSH.",
+                       "bron":  {
+                                    "titel":  "About remote repositories | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/get-started/git-basics/about-remote-repositories"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-cro-directie-formulieranalyse-in-euros",
+                       "titel":  "Tien minuten in het directieoverleg: hoe breng je je analyse?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Een analyse vertalen naar de directie: van afhakers naar euro\u0027s",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.4.2"
+                                  ],
+                       "kernpunt":  "Breng een analyse naar de directie als schatting in euro\u0027s naast de kosten, met je aannames zichtbaar en een besluit als vraag.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Calculating ROI for Design Projects",
+                                    "url":  "https://www.nngroup.com/articles/calculating-roi-design-projects/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-cro-flikkering-script-via-tag-manager",
+                       "titel":  "Eerst de oude productpagina, dan springt hij om naar de variant",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Flikkering bij een client-side test: waar het testscript hoort",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.3.3"
+                                  ],
+                       "kernpunt":  "Ziet iemand eerst de oude versie van een testpagina, kijk dan eerst waar en hoe het testscript geladen wordt.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Use a tag manager with Optimizely snippet",
+                                    "url":  "https://docs.optimizely.com/web-experimentation/docs/implement-the-snippet-with-a-tag-manager"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-cro-ga4-trechter-instap-winkelwagen",
+                       "titel":  "Vaste klanten via \u0027Bestel opnieuw\u0027 ontbreken in je trechter",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "GA4-trechterverkenning: bezoekers die halverwege instappen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.2.1"
+                                  ],
+                       "kernpunt":  "Begint een deel van je bezoekers halverwege de funnel, kijk dan of je trechter open of gesloten is voordat je de uitval per stap beoordeelt.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Funnel exploration",
+                                    "url":  "https://support.google.com/analytics/answer/9327974"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-cro-hypothese-zonder-probleem",
+                       "titel":  "\u0027Maak de bestelknop groen, dan stijgen de bestellingen\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Hypothese opstellen: eerst het probleem van de bezoeker",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:4.1.1"
+                                  ],
+                       "kernpunt":  "Schrijf bij elke hypothese eerst het probleem op dat je in de data zag. Kun je dat niet, dan ben je nog niet klaar om te testen.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Design an effective hypothesis",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-cro-onbesliste-test-offertepagina",
+                       "titel":  "+2% aanvragen, maar de tool zegt \u0027niet significant\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Winst, verlies of geen verschil: een onbesliste test eerlijk melden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.1.2"
+                                  ],
+                       "kernpunt":  "Loopt het interval over nul, meld de test dan als onbeslist: geen winst, geen verlies en geen bewijs dat het niets uitmaakt.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Take action based on the results of an experiment",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/take-action-based-on-the-results-of-an-experiment"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-cro-testplan-sales-en-it-vooraf",
+                       "titel":  "Twee tests op de demo-aanvraag gesneuveld. Hoe red je de derde?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Stakeholders meekrijgen: voorkomen dat een test halverwege sneuvelt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.4.3"
+                                  ],
+                       "kernpunt":  "Laat sales, marketing en IT het testplan vóór de start goedkeuren, inclusief looptijd en wanneer je stopt.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Create a basic experiment plan",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/create-a-basic-experiment-plan"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-grote-export-script-niet-at",
+                       "titel":  "38 MB aan zoekopdrachten met @ meegegeven: klopt het totaal?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een grote export samenvatten: script in plaats van @-verwijzing",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:7.1.1"
+                                  ],
+                       "kernpunt":  "Gaat het om totalen uit een grote export, laat Claude dan rekenen met een script en controleer hoeveel rijen het inlas.",
+                       "bron":  {
+                                    "titel":  "Common workflows | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/common-workflows"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-klant-at-claude-zonder-schrijfrechten",
+                       "titel":  "De klant typt \u0027@claude voeg vestiging Zwolle toe\u0027, en de run mislukt",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wie de @claude-workflow op GitHub mag starten",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:5.1.3"
+                                  ],
+                       "kernpunt":  "Mislukt een @claude van iemand buiten het team, kijk dan eerst naar diens rechten op de repository, niet naar de workflow.",
+                       "bron":  {
+                                    "titel":  "Claude Code GitHub Actions | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/github-actions"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-oud-adres-bedrijvengids-verouderde-content",
+                       "titel":  "Verhuisd, maar twee bedrijvengidsen tonen in Google nog het oude adres",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "De tool Verouderde content vernieuwen (Refresh Outdated Content): oude gegevens op sites die je niet beheert",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.5.2"
+                                  ],
+                       "kernpunt":  "Staat oude informatie op een site van een ander, laat die eerst aanpassen. Pas daarna kan de tool voor verouderde content het zoekresultaat bijwerken.",
+                       "bron":  {
+                                    "titel":  "Refresh Outdated Content tool - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/7041154"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-robots-nofollow-dienstpaginas-subpaginas",
+                       "titel":  "nofollow in de robots-tag van elke dienstpagina, \u0027voor de linkwaarde\u0027",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Robots-metatag: wat nofollow op paginaniveau doet met de links op een pagina",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.3.2",
+                                      "1.2.6"
+                                  ],
+                       "kernpunt":  "Zie je nofollow in een robots-tag, kijk dan welke pagina\u0027s alleen via die pagina bereikbaar zijn. Die lopen het meeste risico.",
+                       "bron":  {
+                                    "titel":  "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-sea-halve-aanvraag-uitleggen-klant",
+                       "titel":  "\u0027Hoe kan iemand nou een halve aanvraag doen?\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Decimalen in conversies (verdeelde eer bij datagestuurde attributie) zonder jargon uitleggen aan de klant",
+                       "type":  "herhaling",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.1.1"
+                                  ],
+                       "kernpunt":  "Leg een cijfer uit vanuit wat de klant zelf herkent, en gebruik een vakwoord als \u0027attributie\u0027 pas als hij erom vraagt.",
+                       "bron":  {
+                                    "titel":  "Understand your conversion tracking data - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6270625?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261225-sea-linkedin-profiel-zakelijke-webshop",
+                       "titel":  "Kantoorstoelen alleen voor inkopers: wat doet LinkedIn-targeting in Search?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "LinkedIn-profieltargeting in Microsoft Search: altijd een bodaanpassing (Bid only), geen filter op het publiek",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.2.3"
+                                  ],
+                       "kernpunt":  "Zie LinkedIn-profieltargeting in Microsoft Search als een extra bod, niet als een deur die dichtgaat.",
+                       "bron":  {
+                                    "titel":  "Can I use \u0027Target \u0026 Bid\u0027 for LinkedIn demographic targeting instead of Audiences in search ads? - Microsoft Q\u0026A",
+                                    "url":  "https://learn.microsoft.com/en-us/answers/questions/2288719/can-i-use-target-bid-for-linkedin-demographic-targ"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-sea-paginatest-hypothese-advertentievariatie",
+                       "titel":  "Smaak bovenaan de koffiepagina: welk testvoorstel klopt?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een test op een landingspagina voorstellen met een hypothese en opzetten met een advertentievariatie (URL\u0027s bijwerken)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.2.4"
+                                  ],
+                       "kernpunt":  "Beoordeel een paginatest op wat er ná de klik gebeurt, en schrijf vóór de start op wat je verwacht.",
+                       "bron":  {
+                                    "titel":  "Set up an ad variation - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7439892?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-sea-smart-campagne-naar-performance-max",
+                       "titel":  "\u0027Smart-campagnes zijn geüpgraded\u0027: moet de klant nu iets doen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google verwijst nieuwe adverteerders van Smart-campagnes naar Performance Max; bestaande Smart-campagnes blijven beheerbaar (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:9.2.2",
+                                      "sea:1.3.3"
+                                  ],
+                       "kernpunt":  "Een melding zonder einddatum vraagt om voorbereiden, niet om haast: eerst de meting op orde, dan pas overstappen.",
+                       "bron":  {
+                                    "titel":  "About Smart campaigns benefits and features - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7457632?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261225-sea-uet-omzet-steeds-standaardwaarde",
+                       "titel":  "Elke aankoop in Microsoft Ads is precies €45 waard",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "UET-meting controleren: wordt bij een aankoop de omzet uit de dataLayer meegestuurd (UET Tag Helper)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:2.4.2",
+                                      "sea:2.4.1"
+                                  ],
+                       "kernpunt":  "Klopt een bedrag in een advertentieplatform niet, controleer dan eerst wat de tag verstuurt en pas daarna de instellingen in het platform.",
+                       "bron":  {
+                                    "titel":  "Microsoft Ads (Bing Ads) Conversion Tracking with Google Tag Manager - Analytics Mania",
+                                    "url":  "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-sea-verklaringen-doel-roas-remt-uitgaven",
+                       "titel":  "Uitgaven −45%, maar het budget wordt maar half gebruikt",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Een daling in uitgaven herleiden met Verklaringen: budget, doel-ROAS, concurrentie of conversievertraging",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:1.9.5",
+                                      "sea:1.9.1"
+                                  ],
+                       "kernpunt":  "Geeft een campagne haar budget niet uit, zoek de oorzaak dan bij het doel en niet bij het budget.",
+                       "bron":  {
+                                    "titel":  "About Target ROAS bidding - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6268637?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-sea-weekrapport-laatste-dagen-onvolledig",
+                       "titel":  "ROAS van 450% naar 280% in drie dagen: wat zet je in het weekrapport?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Per onderwerp in een rapport uitleggen wat we zien en wat we gaan doen: conversies op klikdatum en onvolledige laatste dagen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:5.4.3"
+                                  ],
+                       "kernpunt":  "Zet bij elk onderwerp in een rapport wat je ziet, wat het betekent en wat je gaat doen, en stuur niet bij op dagen die nog niet af zijn.",
+                       "bron":  {
+                                    "titel":  "Understand your conversion tracking data - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6270625?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261225-sea-zoekintentie-groep-hardloopschoenen",
+                       "titel":  "Trail, dames maat 39 en sale: allemaal naar dezelfde 600 schoenen",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Zoekintentie koppelen aan advertentiegroep en landingspagina bij een webshop",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.4.4"
+                                  ],
+                       "kernpunt":  "Kan één landingspagina niet alle zoekwoorden in een groep goed beantwoorden, dan is de groep te breed.",
+                       "bron":  {
+                                    "titel":  "Optimize your ads and landing pages - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6238826?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

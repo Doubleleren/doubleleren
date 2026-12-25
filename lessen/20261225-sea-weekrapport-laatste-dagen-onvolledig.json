@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-weekrapport-laatste-dagen-onvolledig",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Per onderwerp in een rapport uitleggen wat we zien en wat we gaan doen: conversies op klikdatum en onvolledige laatste dagen",
+  "matrix": ["sea:5.4.3"],
+  "cel": "ecom",
+  "titel": "ROAS van 450% naar 280% in drie dagen: wat zet je in het weekrapport?",
+  "intro": "Je schrijft het weekrapport voor een webshop in babykleding. De ROAS van de afgelopen drie dagen is 280%, terwijl die de weken ervoor rond 450% lag. Aan het account is niets veranderd. Klanten van deze webshop kopen vaak pas een paar dagen na hun eerste klik. De eigenaar leest het rapport vanavond.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat schrijf je onder dit onderwerp in het rapport?",
+    "opties": [
+      "'De laatste dagen zijn nog niet compleet, want aankopen worden bij de klikdatum geteld; we kijken volgende week opnieuw en sturen dan bij.'",
+      "'De ROAS daalde scherp, dus we verlagen vandaag het budget, want we willen niet meer uitgeven dan de campagne op dit moment oplevert.'",
+      "'De ROAS daalde scherp door de concurrentie, want als er niets in het account veranderd is, ligt de oorzaak bij andere adverteerders.'",
+      "'De laatste dagen zijn nog niet compleet, want Google telt een aankoop pas mee als de klant zijn bestelling niet meer kan retourneren.'"
+    ],
+    "juist": 0
+  },
+  "kern": "Google Ads zet een aankoop op de dag van de klik. Aankopen die nog komen, vullen de laatste dagen later aan. Die dagen zien er nu dus slechter uit dan ze worden.",
+  "afleiders": [
+    "",
+    "**Budget verlagen:** je stuurt dan bij op cijfers die nog niet af zijn. De aankopen van deze klikken kunnen de komende dagen nog binnenkomen.",
+    "**Concurrentie:** daar is geen aanwijzing voor. Er kopen hier veel mensen pas na een paar dagen, en die aankopen worden teruggezet op de dag van de klik.",
+    "**Pas na de retourtermijn:** de laatste dagen zijn onvolledig om een andere reden. Google zet een aankoop bij de dag van de klik, en de aankopen van deze klikken komen nog binnen."
+  ],
+  "kort": "Denk aan een restaurant dat zijn omzet boekt op de dag dat gasten reserveerden, niet op de dag dat ze komen eten. Kijk je vandaag naar de reserveringen van gisteren, dan lijkt die dag karig: de meeste gasten moeten nog komen. Zo zijn de laatste dagen in Google Ads ook nog niet af.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "de omzet per uitgegeven euro aan advertenties. 450% betekent €4,50 omzet voor elke euro." },
+    { "term": "Klikdatum", "uitleg": "de dag waarop iemand op je advertentie klikte. Google Ads zet de aankoop op die dag, ook als hij later koopt." },
+    { "term": "Conversievertraging", "uitleg": "de tijd tussen de klik op een advertentie en de aankoop die daarop volgt." }
+  ],
+  "uitleg": "Volgens de hulppagina over conversiegegevens worden de primaire conversiekolommen berekend op het moment van de klik, niet van de conversie. Klikte iemand vorige week en kocht hij deze week, dan staan klik én aankoop bij vorige week.\n\nVolgens de hulppagina over Verklaringen is conversievertraging een van de mogelijke oorzaken van een verandering in je cijfers. Verklaringen werken niet voor een periode die vandaag bevat.\n\nEen onderwerp in een rapport heeft drie delen:\n- **Wat zien we:** de ROAS van de laatste dagen ligt lager.\n- **Wat betekent het:** die dagen zijn nog niet compleet, want aankopen komen later binnen.\n- **Wat gaan we doen:** volgende week opnieuw kijken, en pas bijsturen als het dan nog laag is.\n\nIn de praktijk: vergelijk in een weekrapport liever periodes die al een paar dagen achter je liggen.",
+  "kernpunt": "Zet bij elk onderwerp in een rapport wat je ziet, wat het betekent en wat je gaat doen, en stuur niet bij op dagen die nog niet af zijn.",
+  "toepassing": "Kijk vandaag in het laatste rapport van één webshopklant of er cijfers van de laatste dagen in staan, en zet erbij dat die nog kunnen stijgen.",
+  "bron": {
+    "titel": "Understand your conversion tracking data - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6270625?hl=en"
+  }
+}

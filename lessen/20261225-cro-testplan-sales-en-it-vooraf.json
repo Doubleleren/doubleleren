@@ -1,0 +1,42 @@
+{
+  "id": "20261225-cro-testplan-sales-en-it-vooraf",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Stakeholders meekrijgen: voorkomen dat een test halverwege sneuvelt",
+  "matrix": ["cro:5.4.3"],
+  "cel": "leadgen",
+  "titel": "Twee tests op de demo-aanvraag gesneuveld. Hoe red je de derde?",
+  "intro": "Bij een B2B-softwarebedrijf stopten twee tests op de pagina 'Demo aanvragen' halverwege. Sales liet de eerste stoppen, omdat ze 'andere leads' zagen binnenkomen. IT draaide de tweede terug bij een release, omdat niemand wist dat hij liep. Nu staat een nieuwe test op dezelfde pagina klaar.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je vóór de start, zodat deze test niet ook sneuvelt?",
+    "opties": [
+      "Sales en IT pas na afloop de uitslag laten zien, want dan kunnen ze de test onderweg niet meer verstoren.",
+      "Het testplan met looptijd en succesgrens vooraf met sales en IT vaststellen, zodat zij het mee dragen.",
+      "De test starten zonder IT in te lichten, want hoe minder mensen het weten, hoe kleiner de kans op ingrijpen.",
+      "Sales vooraf beloven dat de variant wint, want met die zekerheid geven ze sneller akkoord voor de test."
+    ],
+    "juist": 1
+  },
+  "kern": "Wie vooraf heeft meebeslist over looptijd en succesgrens, trekt halverwege niet zomaar de stekker eruit.",
+  "afleiders": [
+    "**Pas na afloop laten zien:** het lijkt rust te geven. Maar zo sneuvelde de tweede test juist: IT wist niet dat hij liep. Optimizely noemt een plan dat niet met de juiste mensen is gedeeld een veelgemaakte fout.",
+    "",
+    "**Starten zonder IT in te lichten:** dan herhaal je de fout van de vorige keer. Optimizely raadt aan juist het team van de live-omgeving te laten weten dat een test draait.",
+    "**Vooraf beloven dat de variant wint:** dat weet niemand vooraf, daarom test je. Verliest de variant, dan ben je je geloofwaardigheid kwijt bij de volgende test."
+  ],
+  "kort": "Denk aan een verbouwing in een gedeeld kantoor. Vertel je de buren vooraf hoe lang het duurt en waarom, dan klagen ze minder bij de eerste herrie. Begin je zonder iets te zeggen, dan staat er na een dag iemand die de boel stillegt. Een test werkt net zo: wie het plan kent en heeft goedgekeurd, laat hem uitlopen.",
+  "begrippen": [
+    { "term": "Stakeholder", "uitleg": "iemand die belang heeft bij de test of er last van kan hebben, zoals sales, marketing of IT." },
+    { "term": "Testplan", "uitleg": "een gedeeld document met de hypothese, wat er verandert, wie de test ziet, de looptijd en wanneer hij geslaagd is." },
+    { "term": "Succesgrens", "uitleg": "vooraf afgesproken uitslag waarbij je de wijziging definitief doorvoert." }
+  ],
+  "uitleg": "Optimizely raadt een testplan aan als gedeeld document dat meerdere stakeholders kunnen raadplegen. Het maakt goedkeuring buiten je eigen team makkelijker. Vóór de start: het plan met stakeholders doornemen, de scope bevestigen en het plan afronden, inclusief de grenzen voor significantie en uplift waarbij je de wijziging doorvoert.\n\nVeelgemaakte fouten volgens Optimizely:\n- geen steun van de leiding;\n- het plan is niet gedeeld met de juiste mensen;\n- bij het bouwen wordt het plan niet gevolgd.\n\nBij de start (volgens Optimizely's pagina over lanceren en monitoren): laat de stakeholders weten dat de test live is, ook QA en het team van de live-omgeving. Laat hem lopen tot de looptijd uit het plan. Pauzeren doe je als de test kapot is of klanten een onacceptabele ervaring geeft.\n\nIn de praktijk: spreek met sales ook af welke signalen een reden zijn om in te grijpen, en welke niet. 'Andere leads' wordt dan een vraag voor de evaluatie, geen reden om te stoppen.",
+  "kernpunt": "Laat sales, marketing en IT het testplan vóór de start goedkeuren, inclusief looptijd en wanneer je stopt.",
+  "toepassing": "Kies vandaag één geplande test en zet in het testplan wie van sales en IT het moet zien. Stuur het met de vraag om akkoord op looptijd en succesgrens.",
+  "bron": {
+    "titel": "Optimizely: Create a basic experiment plan",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/create-a-basic-experiment-plan"
+  }
+}

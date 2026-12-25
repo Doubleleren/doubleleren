@@ -1,0 +1,43 @@
+{
+  "id": "20261225-cro-flikkering-script-via-tag-manager",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Flikkering bij een client-side test: waar het testscript hoort",
+  "matrix": ["cro:3.3.3"],
+  "cel": "ecom",
+  "titel": "Eerst de oude productpagina, dan springt hij om naar de variant",
+  "intro": "Een webshop in sportschoenen test een nieuwe indeling van de productpagina met Optimizely Web Experimentation. Het testscript wordt geladen via Google Tag Manager, onderaan de lijst met tags. Collega's zien bij het laden kort de oude pagina, en daarna springt hij om naar de variant. De klant vraagt wat er moet gebeuren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Het script async via Tag Manager laten laden, zodat de pagina sneller verschijnt en het omspringen ophoudt.",
+      "Het script onderaan de body zetten, zodat eerst alle inhoud laadt en de variant daarna in één keer verschijnt.",
+      "De test zo laten doorlopen, want beide groepen zien het omspringen even vaak, dus de vergelijking blijft eerlijk.",
+      "Het script als eerste script bovenaan de head zetten, vóór Tag Manager, zodat het werkt voordat je iets ziet."
+    ],
+    "juist": 3
+  },
+  "kern": "Het testscript moet klaar zijn voordat de pagina in beeld komt. Daarom staat het synchroon bovenaan de head, niet in Tag Manager.",
+  "afleiders": [
+    "**Async via Tag Manager:** async voelt sneller, en dat is het ook. Maar volgens Optimizely vergroot async laden de kans op flikkeren juist sterk.",
+    "**Onderaan de body:** dan is de oude pagina al helemaal te zien voordat het script draait. Het omspringen wordt daardoor erger, niet minder.",
+    "**Zo laten doorlopen:** alleen bezoekers in de variant zien eerst de oude pagina. In het origineel verandert er niets, dus de groepen krijgen niet hetzelfde te zien.",
+    ""
+  ],
+  "kort": "Denk aan een etalage die je wilt omdecoreren. Doe je dat voordat de winkel opengaat, dan ziet niemand de oude etalage. Begin je pas als de eerste klanten al voor het raam staan, dan zien ze de oude spullen eerst en daarna het geschuif. Een testscript moet dus klaar zijn vóór de deur opengaat: bovenaan, voordat de pagina wordt getoond.",
+  "begrippen": [
+    { "term": "Flikkering (flashing)", "uitleg": "de bezoeker ziet kort de originele pagina voordat de variant verschijnt." },
+    { "term": "Client-side test", "uitleg": "een test waarbij een script in de browser de pagina aanpast nadat die is opgehaald." },
+    { "term": "Synchroon laden", "uitleg": "de browser wacht met verder bouwen van de pagina tot het script klaar is." },
+    { "term": "Head", "uitleg": "het bovenste deel van de HTML-code, dat de browser leest voordat hij de inhoud toont." }
+  ],
+  "uitleg": "Optimizely zegt over het laden van het script:\n- **Geen tag manager:** 'You should not use a tag manager to load Optimizely's snippet.' Een gevolg kan zijn dat de originele pagina kort te zien is voor de variant. Zet het script bovenaan de head en Tag Manager eronder.\n- **Synchroon helpt** (volgens de pagina over site-prestaties): synchroon installeren helpt flikkeren voorkomen. Async laden haalt vertraging weg, maar vergroot de kans op flikkeren sterk.\n- **Plaats:** als eerste script in de head, na charset, metatags en CSS (volgens de pagina over site-prestaties).\n\nIn de praktijk: flikkering is ook een meetprobleem. Bezoekers in de variant zien even beide versies, en dat kan hun gedrag beïnvloeden. Los het op vóór je de resultaten van deze test serieus neemt. Controleer na de aanpassing de pagina op mobiel met een trage verbinding: daar zie je flikkering het best.",
+  "kernpunt": "Ziet iemand eerst de oude versie van een testpagina, kijk dan eerst waar en hoe het testscript geladen wordt.",
+  "toepassing": "Open vandaag de broncode van één pagina met een lopende test. Kijk of het testscript bovenaan de head staat, of dat het via Tag Manager wordt geladen.",
+  "bron": {
+    "titel": "Optimizely: Use a tag manager with Optimizely snippet",
+    "url": "https://docs.optimizely.com/web-experimentation/docs/implement-the-snippet-with-a-tag-manager"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261225-klant-at-claude-zonder-schrijfrechten",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wie de @claude-workflow op GitHub mag starten",
+  "matrix": ["coderen-met-ai:5.1.3"],
+  "cel": "leadgen",
+  "titel": "De klant typt '@claude voeg vestiging Zwolle toe', en de run mislukt",
+  "intro": "Het team beheert voor een installatiebedrijf een repository met de teksten van alle vestigingspagina's. Een workflow met Claude reageert al weken op @claude: collega's typen het in een opmerking en Claude past de tekst aan. Nu heeft de marketeer van de klant leesrechten gekregen. Die reageert in een issue: '@claude voeg vestiging Zwolle toe.' De run mislukt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "@claude werkt alleen in opmerkingen bij een pull request, dus een opmerking in een issue start de workflow niet.",
+      "De klant heeft een eigen Claude-abonnement nodig, omdat de run betaald wordt door wie de opmerking heeft geplaatst.",
+      "Alleen wie schrijfrechten op de repository heeft, kan de workflow starten, dus met leesrechten wordt de run afgewezen.",
+      "Het verzoek moet in het Engels, omdat de workflow alleen Engelse zinnen na @claude als opdracht voor Claude herkent."
+    ],
+    "juist": 2
+  },
+  "kern": "De workflow controleert eerst wie de run start. Bij issues en pull requests moet die persoon schrijfrechten hebben, anders mislukt de run.",
+  "afleiders": [
+    "**Alleen bij pull requests:** de review-workflow draait inderdaad bij pull requests. Maar de @claude-workflow reageert volgens de documentatie ook op opmerkingen in issues. Het issue is het probleem niet.",
+    "**Eigen abonnement:** het voelt logisch dat wie vraagt, ook betaalt. Maar de workflow gebruikt de sleutel of het token uit het secret van de repository, niet een account van de schrijver.",
+    "",
+    "**Alleen Engels:** de voorbeelden in de documentatie zijn Engels. Maar de workflow let op het woord @claude, niet op de taal van de rest van de opmerking."
+  ],
+  "kort": "Vergelijk het met een printer op kantoor die alleen print als je je personeelspas ertegen houdt. Een bezoeker kan op de knop drukken, maar er komt niets uit. Dat is geen storing, maar een bewuste keuze: anders verbruikt iedereen papier en inkt. De @claude-workflow werkt net zo: wie alleen mag kijken, kan Claude niet aan het werk zetten.",
+  "begrippen": [
+    { "term": "Schrijfrechten", "uitleg": "toestemming om in een repository iets te veranderen, zoals bestanden aanpassen of een branch pushen. Met alleen leesrechten mag dat niet." },
+    { "term": "Issue", "uitleg": "een melding of taak bij een repository op GitHub, waar je met opmerkingen over praat." },
+    { "term": "Workflow", "uitleg": "een bestand in .github/workflows dat zegt wat GitHub Actions automatisch doet, en wanneer." },
+    { "term": "Secret", "uitleg": "een geheime waarde, zoals een API-sleutel, die GitHub versleuteld bewaart en alleen aan workflows geeft." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** voordat Claude begint, doet de Claude Code GitHub Action twee controles op wie de run start. Faalt er één, dan mislukt de run.\n- **Schrijfrechten:** bij gebeurtenissen in issues en pull requests moet de gebruiker schrijfrechten hebben. Wil je bepaalde mensen zonder schrijfrechten toelaten, dan zet je ze in allowed_non_write_users en geef je een eigen github_token mee.\n- **Een mens:** een bot mag de run niet starten, tenzij hij in allowed_bots staat. Zo laten bots Claude niet in een lus werken.\n\n**Waarom dit telt:** de Claude GitHub App mag bestanden in de repository aanpassen, en elke run kost GitHub Actions-minuten en tokens.\n\n**In de praktijk:** laat de klant zijn verzoek in een issue zetten, zonder @claude. Een collega met schrijfrechten leest het en typt daarna zelf @claude. Zo blijft er altijd iemand van het team tussen het verzoek en de wijziging.",
+  "kernpunt": "Mislukt een @claude van iemand buiten het team, kijk dan eerst naar diens rechten op de repository, niet naar de workflow.",
+  "toepassing": "Open vandaag een repository met een @claude-workflow. Kijk in de instellingen van de repository wie schrijfrechten heeft, en of dat precies de mensen zijn die Claude mogen laten werken.",
+  "bron": {
+    "titel": "Claude Code GitHub Actions | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/github-actions"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261225-cro-directie-formulieranalyse-in-euros",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Een analyse vertalen naar de directie: van afhakers naar euro's",
+  "matrix": ["cro:1.4.2"],
+  "cel": "leadgen",
+  "titel": "Tien minuten in het directieoverleg: hoe breng je je analyse?",
+  "intro": "Je analyse voor een installateur van zonnepanelen laat zien dat veel mobiele bezoekers afhaken op stap 2 van het offerteformulier. Een oplossing kost vijf dagen developmenttijd. Morgen krijg je tien minuten in het directieoverleg. De directeur moet daar beslissen of die vijf dagen worden vrijgemaakt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe breng je je analyse in dat overleg?",
+    "opties": [
+      "Als volledige funnel met alle segmenten en grafieken, zodat de directeur ziet hoe grondig je hebt gewerkt.",
+      "Als vaste voorspelling in euro's zonder aannames erbij, want een directeur wil zekerheid en geen voorbehoud.",
+      "Als geschatte extra omzet met je aannames erbij, naast de bouwkosten, want daar stuurt de directie op.",
+      "Als stijging van het conversiepercentage, want dat is de maat waarmee het CRO-team zijn werk altijd meet."
+    ],
+    "juist": 2
+  },
+  "kern": "Reken je bevinding om naar de maat waarop de directie beslist, en zet de kosten ernaast. Dan is het besluit een simpele afweging.",
+  "afleiders": [
+    "**Volledige funnel met alle segmenten:** grondigheid voelt overtuigend. Maar de directeur moet dan zelf uitzoeken wat het oplevert, en in tien minuten lukt dat niet.",
+    "**Vaste voorspelling zonder aannames:** zekerheid klinkt prettig, maar je hebt die niet. NN/g raadt aan het als schatting te brengen en te laten zien waar de cijfers vandaan komen.",
+    "",
+    "**Stijging van het conversiepercentage:** dat is jouw maat, niet die van de directie. NN/g raadt aan een maat te kiezen die de organisatie zelf volgt, en dat is vaak geld."
+  ],
+  "kort": "Stel dat je een aannemer vraagt of een nieuw dak de moeite waard is. Vertelt hij hoeveel dakpannen er scheef liggen, dan weet je nog niets. Zegt hij 'dit kost 8.000 euro en scheelt je zo'n 600 euro stookkosten per jaar', dan kun je kiezen. Een directeur werkt net zo: hij vergelijkt wat het kost met wat het oplevert.",
+  "begrippen": [
+    { "term": "KPI", "uitleg": "de maat waarop een organisatie stuurt, zoals omzet, marge of aantal klanten." },
+    { "term": "Conversieratio (omrekenfactor)", "uitleg": "het getal waarmee je jouw cijfer omzet naar de KPI, zoals de waarde in euro's van één extra aanvraag." }
+  ],
+  "uitleg": "NN/g beschrijft hoe je een verbetering omrekent naar geld:\n- **Meet een maat voor en na** de wijziging, bijvoorbeeld voltooide formulieren.\n- **Kies een KPI** die de organisatie al volgt. De meeste komen volgens NN/g neer op geld.\n- **Reken om met een omrekenfactor**, zoals 'units omrekenen'.\n- **Breng het als schatting**, niet als financiële prognose, en wees open over waar de cijfers vandaan komen.\n- **Zet de kosten van het project ernaast.**\n\nIn de praktijk bij leadgen: extra aanvragen × het deel dat klant wordt × de gemiddelde orderwaarde. Stel: 30 extra aanvragen per maand, 20% wordt klant, 8.000 euro per installatie. Dan is de schatting 48.000 euro extra omzet per maand, tegenover vijf dagen bouwen. Noem elke aanname, zodat de directeur een getal kan bijstellen zonder je hele verhaal weg te zetten. Eindig met de vraag die je beantwoord wilt hebben.",
+  "kernpunt": "Breng een analyse naar de directie als schatting in euro's naast de kosten, met je aannames zichtbaar en een besluit als vraag.",
+  "toepassing": "Pak vandaag één recente analyse. Schrijf er in drie regels onder: extra aanvragen per maand, het deel dat klant wordt en de orderwaarde, en reken de schatting uit.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Calculating ROI for Design Projects",
+    "url": "https://www.nngroup.com/articles/calculating-roi-design-projects/"
+  }
+}

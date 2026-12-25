@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-linkedin-profiel-zakelijke-webshop",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "LinkedIn-profieltargeting in Microsoft Search: altijd een bodaanpassing (Bid only), geen filter op het publiek",
+  "matrix": ["sea:2.2.3"],
+  "cel": "ecom",
+  "titel": "Kantoorstoelen alleen voor inkopers: wat doet LinkedIn-targeting in Search?",
+  "intro": "Een webshop in kantoorstoelen verkoopt alleen aan bedrijven. De klant wil dat zijn zoekadvertenties in Microsoft Ads vooral inkopers van bedrijven bereiken. Een collega voegt bij de zoekcampagne LinkedIn-profieltargeting toe op een paar functies, met een bodaanpassing van +30%. De klant vraagt: 'Zien particulieren onze advertentie nu niet meer?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doet deze instelling in de zoekcampagne?",
+    "opties": [
+      "Alleen mensen met een passend profiel zien de advertentie nog, want in een zoekcampagne werkt profieltargeting als filter op het publiek.",
+      "Alleen het bod voor mensen zonder passend profiel stijgt met 30%, want de aanpassing geldt voor iedereen buiten de gekozen functies.",
+      "Niemand ziet de advertentie tot je ook 'Target and bid' kiest, want profieltargeting werkt in een zoekcampagne pas met die instelling.",
+      "Iedereen kan de advertentie nog zien, want in een zoekcampagne is profieltargeting alleen een hoger bod voor mensen met een passend profiel."
+    ],
+    "juist": 3
+  },
+  "kern": "In een zoekcampagne beperkt LinkedIn-profieltargeting het publiek niet. Je biedt hoger voor wie een passend profiel heeft; ook particulieren kunnen de advertentie zien.",
+  "afleiders": [
+    "**Filter op het publiek:** in zoekcampagnes is profieltargeting volgens Microsoft altijd 'Bid only'. Het past je bod aan, maar sluit niemand uit.",
+    "**Hoger bod voor de rest:** de aanpassing geldt juist voor de mensen die bij je keuzes passen. Wie er niet bij past, krijgt je gewone bod.",
+    "**Eerst Target and bid:** die keuze bestaat niet voor zoekcampagnes. Volgens Microsoft is het daar altijd 'Bid only'; 'Target and bid' kun je kiezen bij Audience-campagnes.",
+    ""
+  ],
+  "kort": "Denk aan een marktkoopman die zijn vaste klanten herkent. Ziet hij een vaste klant, dan doet hij extra zijn best. Maar zijn kraam blijft open voor iedereen die langsloopt. Zo werkt profieltargeting in een zoekcampagne: je doet meer moeite voor de mensen die je zoekt, maar je stuurt niemand weg.",
+  "begrippen": [
+    { "term": "LinkedIn-profieltargeting", "uitleg": "in Microsoft Ads je bod aanpassen op gegevens uit LinkedIn, zoals bedrijf, branche of functie." },
+    { "term": "Bodaanpassing", "uitleg": "een percentage waarmee je je bod voor een bepaalde groep mensen verhoogt of verlaagt." },
+    { "term": "Bid only en Target and bid", "uitleg": "Bid only: iedereen kan je advertentie zien, alleen je bod verandert. Target and bid: alleen de gekozen groep ziet je advertentie." }
+  ],
+  "uitleg": "Volgens een antwoord van Microsoft Advertising Support ondersteunt Microsoft voor LinkedIn-profieltargeting in zoekadvertenties geen 'target and bid', maar alleen 'bid only'.\n\nVolgens PPC Land staat in de hulpdocumentatie van Microsoft nu:\n- Voor zoekcampagnes, campagnes met dynamische zoekadvertenties en Microsoft Shopping is profieltargeting altijd 'Bid only'.\n- Bij Audience-campagnes kies je 'Bid only' of 'Target and bid'. Met 'Target and bid' zien alleen mensen die bij je keuzes passen de advertentie.\n- Niet alle bedrijven, branches en functies zijn beschikbaar.\n\nIn de praktijk: wil de klant particulieren echt weren uit de zoekcampagne, dan doe je dat met zoekwoorden, uitsluitingen en advertentieteksten die duidelijk 'alleen zakelijk' zeggen. Profieltargeting gebruik je dan om hoger te bieden op de inkopers die je wél zoekt.",
+  "kernpunt": "Zie LinkedIn-profieltargeting in Microsoft Search als een extra bod, niet als een deur die dichtgaat.",
+  "toepassing": "Open vandaag bij één zakelijke webshopklant met Microsoft Ads de zoekcampagnes en noteer of er LinkedIn-profielen met een bodaanpassing in staan.",
+  "bron": {
+    "titel": "Can I use 'Target & Bid' for LinkedIn demographic targeting instead of Audiences in search ads? - Microsoft Q&A",
+    "url": "https://learn.microsoft.com/en-us/answers/questions/2288719/can-i-use-target-bid-for-linkedin-demographic-targ"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261225-grote-export-script-niet-at",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een grote export samenvatten: script in plaats van @-verwijzing",
+  "matrix": ["coderen-met-ai:7.1.1"],
+  "cel": "ecom",
+  "titel": "38 MB aan zoekopdrachten met @ meegegeven: klopt het totaal?",
+  "intro": "Een collega haalde Search Console-data van een webshop uit BigQuery: twaalf maanden, per dag en per zoekopdracht, 38 MB. Je typt in Claude Code: 'Vat @exports/zoekopdrachten.csv samen: totaal aantal klikken en de 20 grootste zoekopdrachten.' Claude geeft een net overzicht. De klant wil die cijfers morgen in zijn jaarrapport.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe kom je aan totalen waar je op kunt bouwen?",
+    "opties": [
+      "Claude een script laten schrijven dat alle rijen optelt en dat laten draaien, omdat een script het hele bestand doorloopt.",
+      "Het overzicht gebruiken, omdat Claude Code met een @-verwijzing het hele bestand in het gesprek zet, hoe groot het ook is.",
+      "Het bestand in tien delen van bijna 4 MB knippen en die met @ noemen, omdat Claude kleinere delen wel helemaal krijgt.",
+      "Dezelfde vraag in een nieuwe sessie stellen, omdat een volle sessie de reden is dat Claude niet het hele bestand kreeg."
+    ],
+    "juist": 0
+  },
+  "kern": "Een tekstbestand groter dan 256 KB zet Claude Code niet via @ in het gesprek. Een script leest wel alle rijen, en de uitkomst kun je narekenen.",
+  "afleiders": [
+    "",
+    "**Het overzicht gebruiken:** een @-verwijzing voelt als 'Claude heeft alles gezien'. Maar een tekstbestand boven 256 KB neemt Claude Code niet op. Je weet dan niet of wat Claude zegt op alle rijen rust.",
+    "**In delen knippen:** kleinere stukken klinken als de oplossing. Maar elk deel van bijna 4 MB is nog steeds ver boven de grens van 256 KB.",
+    "**Nieuwe sessie:** een volle sessie geeft inderdaad problemen. Maar de grens voor @ gaat over de grootte van het bestand, niet over hoe vol het gesprek is. In een lege sessie geldt hij net zo."
+  ],
+  "kort": "Vergelijk het met een doos vol kassabonnen. Je kunt iemand vragen er even doorheen te bladeren en een totaal te noemen. Of je haalt ze door een telmachine die elke bon meetelt. Voor een jaarrapport wil je de telmachine. Het script is die telmachine: het telt elke rij, en elke keer op dezelfde manier.",
+  "begrippen": [
+    { "term": "@-verwijzing", "uitleg": "typ @ en het pad van een bestand in je bericht. Claude Code zet de inhoud dan in het gesprek, als het bestand klein genoeg is." },
+    { "term": "KB en MB", "uitleg": "maten voor de grootte van een bestand. 1 MB is ruim 1.000 KB. Een export van 38 MB is dus meer dan honderd keer zo groot als 256 KB." },
+    { "term": "Script", "uitleg": "een klein programma dat vaste stappen uitvoert, bijvoorbeeld een CSV-bestand inlezen en een kolom optellen." }
+  ],
+  "uitleg": "**Wat de documentatie zegt** (pagina Common workflows): met @ zet Claude Code de inhoud van een bestand in het gesprek als die past binnen de limiet van de leestool, standaard 25.000 tokens. Een tekstbestand groter dan 256 KB wordt niet opgenomen.\n\n**Waarom een script beter werkt bij data** (in de praktijk):\n- het leest alle rijen, ook bij honderdduizenden;\n- je draait het volgende maand opnieuw op de nieuwe export;\n- je kunt de uitkomst narekenen.\n\n**Een goede opdracht:** 'Schrijf een script dat exports/zoekopdrachten.csv inleest, het totaal aantal klikken berekent en de 20 zoekopdrachten met de meeste klikken toont. Draai het en laat zien hoeveel rijen het inlas.'\n\n**Controle:** vergelijk dat aantal rijen met het aantal regels in het bestand, min de kopregel. Klopt dat, dan weet je dat alles is meegeteld.",
+  "kernpunt": "Gaat het om totalen uit een grote export, laat Claude dan rekenen met een script en controleer hoeveel rijen het inlas.",
+  "toepassing": "Kijk vandaag hoe groot de export is waar je het vaakst mee werkt. Is hij groter dan 256 KB, laat Claude Code er dan een script voor schrijven dat ook het aantal ingelezen rijen toont.",
+  "bron": {
+    "titel": "Common workflows | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/common-workflows"
+  }
+}

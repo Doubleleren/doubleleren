@@ -1,0 +1,42 @@
+{
+  "id": "20261225-cro-onbesliste-test-offertepagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Winst, verlies of geen verschil: een onbesliste test eerlijk melden",
+  "matrix": ["cro:6.1.2"],
+  "cel": "leadgen",
+  "titel": "+2% aanvragen, maar de tool zegt 'niet significant'",
+  "intro": "Een test op de offertepagina van een schoonmaakbedrijf liep de geplande vier weken, met het geplande aantal bezoekers. De variant met kortere tekst staat op +2% aanvragen. De testtool meldt: niet significant, betrouwbaarheidsinterval van −9% tot +13%. De accountmanager wil de klant mailen: 'Korte tekst werkt beter.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat meld je de klant?",
+    "opties": [
+      "Dat korte tekst beter werkt, want de variant staat na vier weken nog steeds voor, dus de richting is duidelijk.",
+      "Dat korte tekst aantoonbaar niets uitmaakt, want een niet-significante test bewijst dat er geen verschil is.",
+      "Dat de test nog vier weken moet doorlopen, want met meer tijd wordt elke test vanzelf een keer significant.",
+      "Dat de test onbeslist is, want het effect kan positief of negatief zijn, dus je kiest op andere gronden of test groter."
+    ],
+    "juist": 3
+  },
+  "kern": "Het interval loopt van min tot plus. De test laat dus geen winst en geen verlies zien, en ook geen bewijs dat er niets is.",
+  "afleiders": [
+    "**Korte tekst werkt beter:** +2% voelt als winst. Maar het interval loopt tot −9%. De variant kan dus net zo goed slechter zijn.",
+    "**Aantoonbaar geen verschil:** een onbesliste test bewijst niet dat er niets is. Je hebt alleen geen significant verschil gevonden. Een klein effect kan er nog steeds zijn.",
+    "**Nog vier weken door:** het geplande aantal bezoekers is al gehaald. Optimizely raadt dan aan de test onbeslist te verklaren als significantie niet snel in zicht komt.",
+    ""
+  ],
+  "kort": "Denk aan een weegschaal die maar op een kilo nauwkeurig is. Je weegt jezelf voor en na een week sporten, en hij zegt '200 gram lichter'. Dat kun je niet geloven, maar je kunt ook niet zeggen dat je niets bent afgevallen. De weegschaal is gewoon te grof voor zo'n klein verschil. Een onbesliste test is zo'n te grove meting.",
+  "begrippen": [
+    { "term": "Significant", "uitleg": "het verschil is zo groot dat toeval als verklaring onwaarschijnlijk is." },
+    { "term": "Betrouwbaarheidsinterval", "uitleg": "de bandbreedte waarbinnen het echte effect waarschijnlijk ligt." },
+    { "term": "Onbeslist (inconclusive)", "uitleg": "de test toont geen significant positief of negatief resultaat op je hoofdmaat." }
+  ],
+  "uitleg": "Optimizely noemt een test onbeslist als alle varianten ongeveer gelijk presteren, zonder significant positief of negatief resultaat op je primaire doel. Het betrouwbaarheidsinterval loopt dan over nul heen.\n\nWat Optimizely aanraadt:\n- **Wachten** als je het geplande aantal bezoekers nog niet hebt en het niet lang meer duurt.\n- **Onbeslist verklaren** als je het geplande aantal voorbij bent en significantie niet snel komt.\n- **Groter testen:** maak varianten duidelijk en zichtbaar anders.\n- **Segmenten bekijken**, maar alleen om te verkennen.\n\nIn de praktijk mail je de klant drie dingen: de test liet geen duidelijk verschil zien, het effect ligt ergens tussen −9% en +13%, en dit is de volgende stap. Kiezen tussen de twee teksten mag dan op andere gronden, zoals onderhoud of merkstijl. Noem dat dan ook zo, en niet 'de test wees uit'.",
+  "kernpunt": "Loopt het interval over nul, meld de test dan als onbeslist: geen winst, geen verlies en geen bewijs dat het niets uitmaakt.",
+  "toepassing": "Zoek vandaag de laatste testmail of het laatste testrapport van één klant op. Staat er 'werkt beter' bij een niet-significant resultaat, herschrijf die zin dan.",
+  "bron": {
+    "titel": "Optimizely: Take action based on the results of an experiment",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/take-action-based-on-the-results-of-an-experiment"
+  }
+}

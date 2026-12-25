@@ -1,0 +1,44 @@
+{
+  "id": "20261225-robots-nofollow-dienstpaginas-subpaginas",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Robots-metatag: wat nofollow op paginaniveau doet met de links op een pagina",
+  "matrix": ["1.3.2", "1.2.6"],
+  "cel": "leadgen",
+  "titel": "nofollow in de robots-tag van elke dienstpagina, 'voor de linkwaarde'",
+  "intro": "Een advocatenkantoor heeft 25 dienstpagina's, zoals arbeidsrecht en huurrecht. Elke dienstpagina linkt naar een paar specialisaties: samen 60 subpagina's. Die subpagina's staan niet in de sitemap en krijgen verder geen links. De developer zette in het template van de dienstpagina's: <meta name=\"robots\" content=\"index, nofollow\">. 'Dan houden de dienstpagina's hun linkwaarde,' schrijft hij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doet deze tag met de vindbaarheid van de site?",
+    "opties": [
+      "De dienstpagina's vallen uit Google, want nofollow in de robots-tag werkt op dezelfde manier als noindex.",
+      "Er verandert niets, want Google negeert de hele robots-tag zodra daar ook het woord 'index' in staat.",
+      "Alleen de links naar andere sites tellen niet meer, want de tag geldt niet voor links binnen de eigen site.",
+      "Google volgt de links op de dienstpagina's niet, dus de 60 subpagina's worden langs deze weg niet ontdekt."
+    ],
+    "juist": 3,
+    "hint": "Kijk naar het verschil tussen een regel voor de pagina zelf en een regel voor wat er op de pagina staat."
+  },
+  "kern": "nofollow in de robots-tag betekent: volg geen enkele link op deze pagina. Subpagina's die alleen via die links te vinden zijn, blijven dan buiten beeld.",
+  "afleiders": [
+    "**Werkt als noindex:** beide woorden staan in dezelfde tag, dus ze lijken familie. Maar noindex gaat over de pagina zelf, nofollow over de links erop. De dienstpagina's blijven gewoon indexeerbaar.",
+    "**'index' maakt het ongedaan:** het lijkt alsof 'index' en 'nofollow' elkaar opheffen. Maar Google noemt geen regel 'index' in zijn lijst, en bij tegenstrijdige regels geldt juist de strengste.",
+    "**Alleen externe links:** bij nofollow denk je vaak aan links naar andere sites. Maar de regel in de robots-tag geldt voor alle links op de pagina, ook die naar de eigen subpagina's.",
+    ""
+  ],
+  "kort": "Stel dat een gids in een museum bij elke zaal zegt: 'De deuren hier gaan we niet door.' Dan zie je de zalen erachter nooit, ook al zijn ze open. Googlebot ontdekt pagina's onder meer door links te volgen, zoals een bezoeker van deur naar deur loopt. Een nofollow op de hele pagina sluit al die deuren tegelijk. Wat alleen achter die deuren ligt, blijft voor Google onbekend.",
+  "begrippen": [
+    { "term": "Robots-metatag", "uitleg": "een regel in de HTML van een pagina die zoekmachines vertelt of ze de pagina mogen indexeren en de links erop mogen volgen." },
+    { "term": "nofollow", "uitleg": "een instructie om links niet te volgen. In de robots-metatag geldt hij voor alle links op de pagina; als rel-attribuut voor één link." },
+    { "term": "noindex", "uitleg": "een instructie om een pagina niet in de zoekresultaten op te nemen." },
+    { "term": "Sitemap", "uitleg": "een lijst met URL's die je aan zoekmachines geeft, zodat ze pagina's makkelijker vinden." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nIn de documentatie over de robots-metatag staat bij nofollow: volg de links op deze pagina niet. Laat je de regel weg, dan kan Google de links gebruiken om de gelinkte pagina's te ontdekken.\n\nVerder:\n- Regels kun je combineren met komma's of in losse tags zetten. Bij tegenstrijdige regels geldt de strengste.\n- De regel 'all' (geen beperkingen) is de standaard en doet niets als je hem uitschrijft. Een regel 'index' noemt Google niet.\n- Google kan de tag alleen lezen als de pagina gecrawld mag worden.\n\n**Wat je adviseert**\nIn de praktijk: haal nofollow uit het template, zodat de links weer gevolgd kunnen worden. Zet de subpagina's daarnaast in de XML-sitemap, dan heeft Google een tweede route. Het idee van 'linkwaarde vasthouden' met nofollow op je eigen interne links levert vooral op dat pagina's niet gevonden worden.",
+  "kernpunt": "Zie je nofollow in een robots-tag, kijk dan welke pagina's alleen via die pagina bereikbaar zijn. Die lopen het meeste risico.",
+  "toepassing": "Zoek vandaag in de bron van drie templates van een klant (home, dienst, blog) naar 'nofollow' in de robots-metatag.",
+  "bron": {
+    "titel": "Robots meta tag, data-nosnippet, and X-Robots-Tag specifications | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+  }
+}

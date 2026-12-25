@@ -1,0 +1,43 @@
+{
+  "id": "20261225-sea-paginatest-hypothese-advertentievariatie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een test op een landingspagina voorstellen met een hypothese en opzetten met een advertentievariatie (URL's bijwerken)",
+  "matrix": ["sea:7.2.4"],
+  "cel": "ecom",
+  "titel": "Smaak bovenaan de koffiepagina: welk testvoorstel klopt?",
+  "intro": "Een webshop in koffiebonen wil weten of een nieuwe productpagina meer verkoopt. Op de nieuwe versie staan smaak en brandniveau bovenaan in plaats van onderaan. De developer zette die versie op een eigen URL. De zoekcampagne gebruikt responsive zoekadvertenties en stuurt op conversiewaarde.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk testvoorstel leg je aan de klant voor?",
+    "opties": [
+      "Een advertentievariatie die de URL's bijwerkt naar de nieuwe pagina, en na twee weken kiezen voor de versie met de hoogste CTR, want die werkt beter.",
+      "Een advertentievariatie die de URL's bijwerkt, met als hypothese dat smaak bovenaan meer verkoopt, want je beslist vooraf op conversiewaarde.",
+      "Een aangepast experiment met een andere biedstrategie, want een nieuwe pagina test je door te kijken of Google er vanzelf hoger op gaat bieden.",
+      "De nieuwe pagina meteen in alle advertenties zetten en daarna kijken wat er gebeurt, want dan krijgt de nieuwe versie het meeste verkeer."
+    ],
+    "juist": 1
+  },
+  "kern": "Een advertentievariatie stuurt een deel van de bezoekers naar de nieuwe pagina, in dezelfde periode. De hypothese legt vooraf vast wat je verwacht en op welk cijfer je beslist.",
+  "afleiders": [
+    "**Winnaar op CTR:** de klik gebeurt voordat iemand de pagina ziet. Een andere pagina zegt dus niets over de CTR; tel wat er ná de klik gebeurt.",
+    "",
+    "**Experiment met een biedstrategie:** dan test je de manier van bieden, niet de pagina. Voor een andere eind-URL is een advertentievariatie bedoeld.",
+    "**Meteen overal live:** dan vergelijk je met een andere periode. Een advertentievariatie verdeelt bezoekers met cookies over beide versies in dezelfde periode."
+  ],
+  "kort": "Denk aan een bakker die wil weten of een nieuw bord bij de deur meer klanten trekt. Hij zet het bord in dezelfde week bij de helft van zijn winkels. En hij spreekt vooraf af wat telt: verkochte broden, niet hoeveel mensen even stilstaan. Zo werkt een goede paginatest ook: tegelijk vergelijken, en vooraf weten waarop je beslist.",
+  "begrippen": [
+    { "term": "Advertentievariatie", "uitleg": "een test in Google Ads waarbij een deel van het budget naar een aangepaste versie van je advertenties gaat." },
+    { "term": "Hypothese", "uitleg": "een vooraf opgeschreven verwachting: wat je verandert, wat er volgens jou gebeurt en waarom." },
+    { "term": "Eind-URL", "uitleg": "het adres van de pagina waar iemand na een klik op je advertentie terechtkomt." },
+    { "term": "CTR", "uitleg": "het deel van de mensen dat je advertentie ziet en erop klikt." }
+  ],
+  "uitleg": "Volgens de hulppagina over advertentievariaties zijn er drie soorten: zoeken en vervangen, tekst bijwerken en **URL's bijwerken**. Met die laatste pas je eind-URL's, weergavepaden en mobiele eind-URL's aan.\n\nZo werkt het volgens Google:\n- Je kiest welk percentage van het campagnebudget naar de variatie gaat.\n- De verdeling gaat met cookies, zodat een gebruiker mogelijk maar één versie ziet.\n- Je kiest een begin- en einddatum. Daarna kun je alleen de naam en de datums nog wijzigen.\n- Bevalt de uitkomst, dan pas je de variatie toe en maak je nieuwe advertenties.\n- De stappen op de pagina gelden voor responsive zoekadvertenties.\n\nIn de praktijk heeft een goede hypothese drie delen: wat je verandert (smaak naar boven), wat je verwacht (meer conversiewaarde) en waarom (bezoekers zoeken die informatie eerst). Schrijf ze op voordat de test start, samen met de einddatum.",
+  "kernpunt": "Beoordeel een paginatest op wat er ná de klik gebeurt, en schrijf vóór de start op wat je verwacht.",
+  "toepassing": "Schrijf vandaag voor één webshopklant in één zin een hypothese voor een paginatest: wat verander je, wat verwacht je en op welk cijfer beslis je.",
+  "bron": {
+    "titel": "Set up an ad variation - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7439892?hl=en"
+  }
+}

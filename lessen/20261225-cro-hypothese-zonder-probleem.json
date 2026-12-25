@@ -1,0 +1,42 @@
+{
+  "id": "20261225-cro-hypothese-zonder-probleem",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Hypothese opstellen: eerst het probleem van de bezoeker",
+  "matrix": ["cro:4.1.1"],
+  "cel": "ecom",
+  "titel": "'Maak de bestelknop groen, dan stijgen de bestellingen'",
+  "intro": "Een collega legt voor een webshop in tuinmeubelen deze hypothese voor: 'Als we de knop In winkelwagen groen maken, dan stijgen de bestellingen.' Je vraagt waar het idee vandaan komt. Het antwoord: 'De directeur van de webshop vindt groen mooier.' De test kan volgende week live.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst met deze hypothese?",
+    "opties": [
+      "Er een 'omdat' achter zetten met de voorkeur van de directeur, want dan voldoet de hypothese aan het format.",
+      "Er meteen twee kleuren extra als varianten bij zetten, want met vier versies vind je sneller de beste kleur.",
+      "Hem zo laten en de test starten, want de uitslag van de test laat vanzelf zien of het idee goed was of niet.",
+      "Eerst in data en onderzoek een probleem van bezoekers zoeken, want daar hoort de hypothese op te rusten."
+    ],
+    "juist": 3
+  },
+  "kern": "Een hypothese begint bij een probleem dat je in de data ziet. Zonder dat probleem test je een smaak, geen verklaring.",
+  "afleiders": [
+    "**Een 'omdat' met de voorkeur van de directeur:** dan klopt de vorm, maar niet de inhoud. Optimizely zegt: bevestig het probleem met data en vertrouw niet op een aanname.",
+    "**Twee kleuren extra:** meer varianten lossen het ontbrekende probleem niet op. Je test dan vier smaken in plaats van één, en elke variant krijgt minder verkeer.",
+    "**Zo laten en starten:** een uitslag zonder probleem vertelt je niet waarom iets werkt. Wint groen, dan weet je niet wat je bij de volgende pagina moet doen.",
+    ""
+  ],
+  "kort": "Stel dat je naar de dokter gaat en hij zonder vragen een pil voorschrijft, omdat hij die kleur mooi vindt. Misschien helpt het, maar niemand weet waartegen. Een goede dokter vraagt eerst wat er mis is. Een hypothese werkt net zo: eerst het probleem van de bezoeker, dan de oplossing, dan het verwachte effect.",
+  "begrippen": [
+    { "term": "Hypothese", "uitleg": "een voorspelling die je opschrijft vóór de test: wat je verandert, wat er gebeurt en waarom." },
+    { "term": "Kwalitatieve data", "uitleg": "gegevens over het waarom, zoals sessieopnames, enquêtes of gebruikerstests." },
+    { "term": "Kwantitatieve data", "uitleg": "cijfers, zoals uitval per stap of klikken in GA4." }
+  ],
+  "uitleg": "Optimizely gebruikt het format: 'If [oorzaak], then [effect], because [reden].' Een sterke hypothese heeft volgens hen drie delen:\n- **Het probleem:** gebruik kwalitatieve en kwantitatieve bronnen om het te bevestigen, en vertrouw niet op een aanname.\n- **De oplossing:** beschrijf de wijziging zo dat iemand hem snapt zonder screenshots.\n- **Het resultaat:** een voorspelling die aansluit op belangrijke bedrijfscijfers.\n\nHun voorbeeld: bezoekers vinden de uitgelichte producten op de homepage niet relevant. De oplossing is producten tonen uit categorieën die de bezoeker net bekeek. Het verwachte resultaat: meer klikken op die producten en vaker iets in de winkelwagen.\n\nIn de praktijk voor deze webshop: kijk in GA4 hoeveel productpagina-bezoekers op de knop klikken, en bekijk een paar sessieopnames. Valt de knop op mobiel buiten beeld, dan heb je een probleem waar een echte hypothese op kan rusten.",
+  "kernpunt": "Schrijf bij elke hypothese eerst het probleem op dat je in de data zag. Kun je dat niet, dan ben je nog niet klaar om te testen.",
+  "toepassing": "Pak vandaag de bovenste hypothese uit de backlog van één klant. Zet erachter welk cijfer of welke opname het probleem laat zien. Lukt dat niet, markeer hem dan als 'nog onderbouwen'.",
+  "bron": {
+    "titel": "Optimizely: Design an effective hypothesis",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+  }
+}

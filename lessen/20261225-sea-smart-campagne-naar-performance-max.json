@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-smart-campagne-naar-performance-max",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Google verwijst nieuwe adverteerders van Smart-campagnes naar Performance Max; bestaande Smart-campagnes blijven beheerbaar (december 2026)",
+  "matrix": ["sea:9.2.2", "sea:1.3.3"],
+  "cel": "alle",
+  "titel": "'Smart-campagnes zijn geüpgraded': moet de klant nu iets doen?",
+  "intro": "Een klant adverteert al drie jaar met een Smart-campagne en is tevreden. Hij leest op de hulppagina van Google dat Smart-campagnes 'zijn geüpgraded naar Performance Max'. Hij mailt: 'Moet ik nu iets doen? En mijn zus wil ook gaan adverteren. Kan zij ook zo'n Smart-campagne nemen?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Zijn campagne stopt op 1 januari, want Google noemt een einddatum; hij zet hem deze week om, en zijn zus begint met Performance Max.",
+      "Zijn campagne mag blijven en hij kan hem beheren, want de wijziging geldt voor nieuwe campagnes; zijn zus begint met Performance Max.",
+      "Hij hoeft niets te doen, want Google zet elke Smart-campagne vanzelf om met dezelfde instellingen; zijn zus neemt ook een Smart-campagne.",
+      "Hij stopt zijn campagne nu, want een bestaande Smart-campagne kun je sinds deze wijziging niet meer beheren; zijn zus kiest Performance Max."
+    ],
+    "juist": 1
+  },
+  "kern": "Een bestaande Smart-campagne kun je gewoon blijven beheren. Alleen voor nieuwe campagnes verwijst Google naar Performance Max, zonder einddatum voor de oude.",
+  "afleiders": [
+    "**Einddatum 1 januari:** Google noemt geen einddatum voor bestaande Smart-campagnes. Haast is dus niet nodig, een plan wel.",
+    "",
+    "**Vanzelf omgezet:** Google zegt nergens dat het bestaande campagnes automatisch omzet. En voor nieuwe campagnes verwijst de hulppagina naar Performance Max, niet naar Smart.",
+    "**Niet meer te beheren:** volgens de hulppagina kun je een bestaande Smart-campagne nog beheren met de uitleg op die pagina. Nu stoppen is dus niet nodig."
+  ],
+  "kort": "Denk aan een buslijn die vervangen wordt door een nieuwe lijn. Wie al een abonnement heeft, mag voorlopig gewoon blijven reizen. Nieuwe reizigers kunnen alleen nog de nieuwe lijn nemen. De vervoerder zegt nog niet wanneer de oude lijn stopt. Je hoeft dus niet meteen over te stappen, maar je kunt de nieuwe route wel alvast leren kennen.",
+  "begrippen": [
+    { "term": "Smart-campagne", "uitleg": "een eenvoudig campagnetype: je geeft wat bedrijfsgegevens, een advertentie, zoekwoordthema's, een gebied en een budget op." },
+    { "term": "Performance Max", "uitleg": "een geautomatiseerd campagnetype dat één budget verdeelt over de kanalen van Google." },
+    { "term": "Conversiemeting", "uitleg": "bijhouden welke klikken leiden tot een aanvraag, telefoontje of aankoop." }
+  ],
+  "uitleg": "Op de Engelse hulppagina over Smart-campagnes staat nu bovenaan: Smart-campagnes zijn geüpgraded naar Performance Max. Heb je een bestaande Smart-campagne, dan kun je die nog beheren met de uitleg op die pagina. Voor nieuwe campagnes verwijst Google naar het artikel over Performance Max maken.\n\nVolgens PPC Land stond die melding op 10 december nog niet op de pagina over het opzetten van een Smart-campagne, en op 23 december wel. Google noemt geen datum van de wijziging, geen einddatum en geen plan om bestaande campagnes om te zetten.\n\nWat de hulppagina over Performance Max zegt:\n- Google raadt conversiemeting aan. Zonder kun je de campagne wel maken, maar de uitgaven kunnen beperkt zijn.\n- Na grote wijzigingen kan de campagne tot 7 dagen de status Leren hebben.\n\nIn de praktijk: zorg dat de conversiemeting klopt voordat een klant ooit overstapt.",
+  "kernpunt": "Een melding zonder einddatum vraagt om voorbereiden, niet om haast: eerst de meting op orde, dan pas overstappen.",
+  "toepassing": "Zoek vandaag in je managersaccount welke klanten nog een Smart-campagne hebben, en noteer per klant of er conversiemeting is.",
+  "bron": {
+    "titel": "About Smart campaigns benefits and features - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7457632?hl=en"
+  }
+}

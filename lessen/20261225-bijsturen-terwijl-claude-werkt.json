@@ -1,0 +1,42 @@
+{
+  "id": "20261225-bijsturen-terwijl-claude-werkt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "De agentische lus: bijsturen terwijl Claude werkt",
+  "matrix": ["coderen-met-ai:1.1.2"],
+  "cel": "ecom",
+  "titel": "Claude is bij tekst 9 van 40, en elke tekst begint met 'Ontdek'",
+  "intro": "Je laat Claude Code de korte teksten van 40 categoriepagina's van een tuinwebshop herschrijven. Na een paar minuten zie je in de uitvoer dat elke nieuwe tekst met 'Ontdek' begint. Dat wil de klant juist niet. Claude is nog bezig met de volgende bestanden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe stuur je Claude het handigst bij?",
+    "opties": [
+      "Wachten tot alle 40 klaar zijn en dan een correctie typen, omdat Claude een bericht pas leest als de hele taak af is.",
+      "Een nieuwe sessie starten met de goede opdracht, omdat een sessie die eenmaal loopt geen nieuwe aanwijzingen opneemt.",
+      "Op Ctrl+C drukken en Claude Code afsluiten, omdat je alleen zo voorkomt dat er nog meer verkeerde teksten bijkomen.",
+      "Je correctie typen en op Enter drukken, omdat Claude die leest zodra de lopende stap af is en daarna bijstuurt."
+    ],
+    "juist": 3
+  },
+  "kern": "Je bent zelf deel van de lus. Een getypte correctie komt in de wachtrij, en Claude leest hem na de lopende stap, nog binnen dezelfde taak.",
+  "afleiders": [
+    "**Wachten tot het af is:** zo werkt een gewone chat, waar je pas na het antwoord iets zegt. Maar Claude Code leest je bericht al tussendoor. Wachten betekent hier dat Claude nog meer teksten verkeerd schrijft.",
+    "**Nieuwe sessie:** dat voelt als een schone start. Maar de lopende sessie neemt aanwijzingen gewoon op. Met een nieuwe sessie raak je alleen kwijt wat Claude al over de klus wist.",
+    "**Afsluiten:** stoppen voelt veilig. Maar met Esc stopt Claude ook meteen, zonder dat je de sessie sluit. En een getypte correctie stuurt bij zonder te stoppen. Afsluiten is dus niet de enige manier.",
+    ""
+  ],
+  "kort": "Vergelijk het met een schilder in je woonkamer. Zie je na één muur dat de kleur niet klopt, dan zeg je het meteen. Je wacht niet tot alle muren klaar zijn, en je stuurt hem ook niet naar huis. Hij maakt de streek af waar hij mee bezig is en pakt dan de goede kleur. Zo leest Claude je bericht na de stap waar hij mee bezig is.",
+  "begrippen": [
+    { "term": "Agentische lus", "uitleg": "de vaste ronde van een agent: informatie verzamelen, iets doen en controleren of het lukte. Dat herhaalt hij tot de taak af is." },
+    { "term": "Tool-aanroep", "uitleg": "één actie van Claude, zoals een bestand lezen, een bestand aanpassen of een commando draaien." },
+    { "term": "Wachtrij", "uitleg": "je bericht staat klaar en Claude leest het zodra zijn lopende acties af zijn." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** Claude werkt in drie fasen: context verzamelen, actie ondernemen en het resultaat controleren. Na elke stap kiest Claude de volgende, op basis van wat hij net leerde. Jij hoort ook bij die lus: je kunt op elk moment ingrijpen.\n\n**Twee manieren om in te grijpen:**\n- **Esc:** Claude stopt meteen. De lopende actie wordt afgebroken en Claude wacht op je volgende instructie.\n- **Typen en Enter:** Claude stopt niet. Je bericht staat in de wachtrij. Zodra de lopende acties klaar zijn, leest Claude het, nog in dezelfde beurt, en past hij zijn volgende stap aan.\n\n**In de praktijk:** gaat Claude iets doen wat niet terug kan, druk dan op Esc. Gaat het alleen de verkeerde kant op, typ dan je correctie. Vraag er meteen bij om de teksten die al klaar zijn ook aan te passen.\n\n**Volgende keer:** zet zo'n wens van de klant vooraf in je opdracht of in CLAUDE.md.",
+  "kernpunt": "Zie je Claude de verkeerde kant op gaan, grijp dan meteen in: typ je correctie, of druk op Esc als het echt moet stoppen.",
+  "toepassing": "Typ bij je eerstvolgende langere klus in Claude Code tussendoor een kleine aanwijzing. Kijk hoe Claude die na de lopende stap oppakt.",
+  "bron": {
+    "titel": "How Claude Code works | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/how-claude-code-works"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261225-sea-uet-omzet-steeds-standaardwaarde",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "UET-meting controleren: wordt bij een aankoop de omzet uit de dataLayer meegestuurd (UET Tag Helper)",
+  "matrix": ["sea:2.4.2", "sea:2.4.1"],
+  "cel": "ecom",
+  "titel": "Elke aankoop in Microsoft Ads is precies €45 waard",
+  "intro": "Een webshop in tuingereedschap meet aankopen in Microsoft Ads met de UET-tag via Google Tag Manager. Bij het aankoopdoel staat dat de waarde per conversie kan verschillen, met een standaardwaarde van €45. In Microsoft Ads heeft elke aankoop van deze week precies €45 omzet. De bestellingen in de webshop lagen tussen €12 en €380.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar kijk je als eerste?",
+    "opties": [
+      "In de UET Tag Helper op de bedankpagina, want daar zie je bij de details van het aankoopevent of er wel een bedrag wordt meegestuurd.",
+      "In Microsoft Merchant Center, want daar haalt het aankoopdoel de prijzen van de verkochte producten vandaan als omzet per aankoop.",
+      "In de doelinstellingen, want het doel moet op 'elke conversie heeft dezelfde waarde' staan om de echte bedragen per aankoop te tonen.",
+      "In het rapport van volgende week, want Microsoft vult de echte omzet pas na een paar dagen in en toont tot dan de standaardwaarde."
+    ],
+    "juist": 0
+  },
+  "kern": "Bij een wisselende omzet moet de tag het bedrag van elke aankoop meesturen. In de UET Tag Helper zie je bij de details van het event of dat echt gebeurt.",
+  "afleiders": [
+    "",
+    "**Merchant Center:** het bedrag komt niet uit je productfeed. In Tag Manager vul je bij de UET-tag zelf een variabele in die de omzet uit de dataLayer haalt.",
+    "**Dezelfde waarde voor elke conversie:** die instelling is voor acties die altijd evenveel waard zijn. Voor aankopen kies je juist dat de waarde kan verschillen.",
+    "**Wachten op volgende week:** de omzet komt mee met het event zelf. Stuurt de tag geen bedrag mee, dan verandert wachten daar niets aan."
+  ],
+  "kort": "Denk aan een kassa waar de caissière bij elke klant hetzelfde bedrag aanslaat, omdat er geen prijskaartjes op de spullen zitten. Het probleem zit dan niet in de kassa, maar in wat er bij de kassa aankomt. Krijg je in een advertentieplatform overal hetzelfde bedrag, kijk dan eerst wat de tag echt verstuurt.",
+  "begrippen": [
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website. Hij geeft bezoeken en conversies door aan Microsoft." },
+    { "term": "UET Tag Helper", "uitleg": "een hulpmiddel van Microsoft waarmee je per pagina ziet welke UET-events er verstuurd worden, met hun details." },
+    { "term": "dataLayer", "uitleg": "een lijstje gegevens op de pagina, zoals het orderbedrag, waar Tag Manager waarden uit kan lezen." }
+  ],
+  "uitleg": "Volgens Analytics Mania stel je een aankoopdoel in Microsoft Ads zo in:\n- Bij de omzet kies je 'Conversion action value may vary'. Je vult een standaardwaarde in, bijvoorbeeld het laagste of het gemiddelde orderbedrag.\n- 'Each revenue action has the same value' gebruik je voor een doel met een vaste waarde.\n- In de UET-tag in Tag Manager vul je bij 'Revenue value' een variabele in die het bedrag uit de dataLayer haalt, bijvoorbeeld ecommerce.value.\n- Bij 'Currency' zet je de valutacode, zoals EUR.\n\nControleren: open met de UET Tag Helper de bedankpagina na een testbestelling en bekijk de parameterdetails van het aankoopevent.\n\nIn de praktijk: staat bij elke aankoop precies de standaardwaarde, dan komt er meestal geen bedrag mee. Kijk dan in de voorbeeldmodus van Tag Manager of de variabele leeg is. Een verkeerd geschreven naam in de dataLayer-variabele is een veelvoorkomende oorzaak.",
+  "kernpunt": "Klopt een bedrag in een advertentieplatform niet, controleer dan eerst wat de tag verstuurt en pas daarna de instellingen in het platform.",
+  "toepassing": "Kijk vandaag bij één webshopklant met Microsoft Ads of het aankoopdoel wisselende bedragen toont, of steeds hetzelfde bedrag.",
+  "bron": {
+    "titel": "Microsoft Ads (Bing Ads) Conversion Tracking with Google Tag Manager - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261225-cro-ga4-trechter-instap-winkelwagen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "GA4-trechterverkenning: bezoekers die halverwege instappen",
+  "matrix": ["cro:1.2.1"],
+  "cel": "ecom",
+  "titel": "Vaste klanten via 'Bestel opnieuw' ontbreken in je trechter",
+  "intro": "Een webshop in kinderkleding stuurt vaste klanten een e-mail met de knop 'Bestel opnieuw'. Die opent meteen de winkelwagen. Je collega bouwde in GA4 een trechterverkenning: productpagina, winkelwagen, checkout, aankoop. Bezoekers die via de e-mail direct in de winkelwagen beginnen, komen in die trechter nergens voor.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je in de trechter aan, zodat deze klanten wel meetellen?",
+    "opties": [
+      "Alle stappen op 'direct gevolgd door' zetten, zodat GA4 de route van elke klant strakker kan volgen.",
+      "De trechter open maken, zodat een bezoeker ook bij een latere stap dan de eerste de trechter in kan.",
+      "De periode van de verkenning verlengen, zodat er genoeg e-mailklanten zijn om bij stap 1 te tellen.",
+      "De productpagina ook als laatste stap toevoegen, zodat klanten die later een product bekijken meetellen."
+    ],
+    "juist": 1
+  },
+  "kern": "In een gesloten trechter moet iedereen bij stap 1 beginnen. Een open trechter laat bezoekers instappen bij hun eerste stap die meetelt.",
+  "afleiders": [
+    "**Alles op 'direct gevolgd door':** dat maakt de trechter strenger, niet ruimer. Dan mag er tussen twee stappen niets anders gebeuren, dus tellen er nog minder bezoekers mee.",
+    "",
+    "**Periode verlengen:** meer tijd verandert de regel niet. Wie nooit een productpagina bekijkt voor de winkelwagen, begint in een gesloten trechter nooit bij stap 1.",
+    "**Productpagina als laatste stap:** de bezoeker moet in een gesloten trechter nog steeds bij de eerste stap beginnen. Een extra stap achteraan verandert de instap niet."
+  ],
+  "kort": "Denk aan een stempelkaart bij een wandeltocht. Bij een gesloten tocht krijg je alleen stempels als je bij de start begint. Wie halverwege aanhaakt, telt niet mee, ook al loopt hij tot de finish. Bij een open tocht krijg je je eerste stempel waar je instapt. Zo tellen ook de klanten mee die via de e-mail in de winkelwagen beginnen.",
+  "begrippen": [
+    { "term": "Trechterverkenning", "uitleg": "een rapport in GA4 dat per stap laat zien hoeveel gebruikers doorgaan en hoeveel afhaken." },
+    { "term": "Gesloten trechter", "uitleg": "gebruikers tellen alleen mee als ze bij de eerste stap beginnen." },
+    { "term": "Open trechter", "uitleg": "gebruikers kunnen bij elke stap de trechter in komen." }
+  ],
+  "uitleg": "Volgens de GA4-hulppagina over trechterverkenningen:\n- In een **open trechter** kunnen gebruikers bij elke stap instappen. GA4 zet ze in de trechter bij hun eerste actie die meetelt. Gaan ze daarna terug naar stap 1, dan wordt dat genegeerd.\n- In een **gesloten trechter** moeten gebruikers bij de eerste stap instappen.\n- Mist een gebruiker een stap, dan valt hij uit de trechter en telt hij bij de volgende stappen niet meer mee.\n- Per stap kies je of hij **indirect** volgt (er mag iets tussen gebeuren) of **direct** (meteen na de vorige stap).\n\nIn de praktijk: een open trechter toont meer instappers bij latere stappen. De uitval tussen productpagina en winkelwagen ziet er dan anders uit. Wil je zowel de route vanaf de productpagina als het gedrag van e-mailklanten zien, maak dan twee verkenningen naast elkaar en vermeld in je rapport welke je gebruikt.",
+  "kernpunt": "Begint een deel van je bezoekers halverwege de funnel, kijk dan of je trechter open of gesloten is voordat je de uitval per stap beoordeelt.",
+  "toepassing": "Open vandaag één trechterverkenning die je collega's gebruiken. Kijk of hij open of gesloten is, en zet dat in de titel van de verkenning.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Funnel exploration",
+    "url": "https://support.google.com/analytics/answer/9327974"
+  }
+}

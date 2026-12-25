@@ -1,0 +1,44 @@
+{
+  "id": "20261225-chatgpt-search-eigen-check-personalisatie",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "OpenAI legt uit hoe ChatGPT Search webresultaten rangschikt en wat personalisatie doet (hulppagina, december 2026)",
+  "matrix": ["12.1.3", "12.1.6"],
+  "cel": "alle",
+  "titel": "In ChatGPT staat de klant bovenaan, bij je collega niet. Wie heeft gelijk?",
+  "intro": "Een klant stelt in ChatGPT een vraag over zijn eigen vakgebied en ziet zijn site als eerste bron. Trots stuurt hij een screenshot. Je collega stelt dezelfde vraag vanuit een eigen account en ziet de site nergens bij de bronnen. De klant heeft Memory (het geheugen van ChatGPT) uit staan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is volgens de nieuwe hulppagina van OpenAI de beste verklaring, en wat doe je daarom?",
+    "opties": [
+      "ChatGPT kiest de bronnen per gesprek willekeurig, dus zichtbaarheid is niet te meten en je doet er verder niets mee.",
+      "Met Memory uit krijgt iedereen hetzelfde antwoord, dus je collega heeft de vraag vast anders getypt dan de klant.",
+      "Ook zonder Memory sturen eerdere berichten, instructies en locatie het zoeken, dus test je zonder personalisatie.",
+      "Alleen Memory bepaalt welke bronnen iemand ziet, dus je collega moet Memory uitzetten en daarna opnieuw zoeken."
+    ],
+    "juist": 2,
+    "hint": "Memory is niet het enige wat ChatGPT over iemand weet."
+  },
+  "kern": "Ook met Memory uit kunnen eerdere berichten, eigen instructies, gekoppelde apps en locatie beïnvloeden wat ChatGPT zoekt. Eén check vanuit één account zegt dus weinig.",
+  "afleiders": [
+    "**Willekeurig:** dat de bronnen verschillen, voelt als toeval. Maar OpenAI noemt drie factoren voor de volgorde: relevantie, actualiteit en wat de gebruiker wil bereiken.",
+    "**Iedereen hetzelfde:** Memory uit klinkt als 'geen personalisatie'. Maar volgens OpenAI tellen eerdere berichten, eigen instructies, gekoppelde apps en locatie dan nog steeds mee.",
+    "",
+    "**Alleen Memory:** Memory heeft wel invloed op wat ChatGPT zoekt. Maar het is niet de enige factor: de vraag zelf, de actualiteit en andere instellingen tellen ook mee."
+  ],
+  "kort": "Vraag je een vriend die je goed kent om een restaurant, dan noemt hij iets dat bij jou past. Een onbekende geeft je een algemener antwoord. ChatGPT doet iets vergelijkbaars: wat het in het gesprek en in je instellingen over je weet, kan bepalen waarop het zoekt. Daarom zien twee mensen bij dezelfde vraag niet altijd dezelfde bronnen.",
+  "begrippen": [
+    { "term": "Memory", "uitleg": "een instelling waarmee ChatGPT dingen over jou onthoudt uit eerdere gesprekken, zoals een voorkeur, en die later gebruikt." },
+    { "term": "Eigen instructies", "uitleg": "vaste aanwijzingen die je in je ChatGPT-instellingen zet, bijvoorbeeld over je werk of de stijl van antwoorden." },
+    { "term": "Tijdelijke chat (Temporary Chat)", "uitleg": "een los gesprek in ChatGPT. Met de optie 'Unpersonalized' staan daarin je eigen instructies en plugins uit; je accountinstellingen blijven gelijk." },
+    { "term": "Bronnenpaneel (Sources)", "uitleg": "het overzicht in ChatGPT met de webpagina's waarop een antwoord gebaseerd is." }
+  ],
+  "uitleg": "**Wat OpenAI schrijft**\nIn een hulppagina over ranking en personalisatie in ChatGPT Search noemt OpenAI drie factoren:\n- **Relevantie:** een pagina over hooikoorts staat hoger dan een algemene pagina over luchtwegen, als je naar hooikoorts vraagt.\n- **Actualiteit:** weegt zwaarder bij onderwerpen als treinvertragingen of verkiezingsuitslagen.\n- **Bedoeling:** vraag je hoe je een paspoort verlengt, dan komt een stappenplan eerder; vraag je waar dat online kan, dan het formulier.\n\nWerkt ChatGPT met andere zoekaanbieders, dan kunnen hun rankingsystemen de volgorde in het bronnenpaneel beïnvloeden.\n\n**Personalisatie**\nMemory kan veranderen wat ChatGPT zoekt en hoe het antwoordt. In de EER staat Memory standaard uit. Ook zonder Memory tellen eerdere berichten in het gesprek, eigen instructies, gekoppelde apps en locatie mee. Voor één gesprek zonder personalisatie: start een tijdelijke chat en kies 'Unpersonalized', als die optie verschijnt.\n\n**Wat de pagina niet zegt**\nDe pagina noemt geen signalen over kwaliteit of autoriteit van een site, en zegt niets over een gegarandeerde plek.",
+  "kernpunt": "Toets zichtbaarheid in ChatGPT nooit vanuit één persoonlijk account. Gebruik een tijdelijke chat zonder personalisatie en vaste vragen.",
+  "toepassing": "Stel vandaag voor één klant drie vragen die zijn klanten stellen in een tijdelijke chat met 'Unpersonalized' (als die optie er is). Noteer welke bronnen ChatGPT toont.",
+  "bron": {
+    "titel": "ChatGPT search: recommendation, ranking and personalization | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+  }
+}

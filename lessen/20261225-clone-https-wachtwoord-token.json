@@ -1,0 +1,42 @@
+{
+  "id": "20261225-clone-https-wachtwoord-token",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een privérepository clonen via HTTPS: inloggen zonder wachtwoord",
+  "matrix": ["coderen-met-ai:2.3.1"],
+  "cel": "ecom",
+  "titel": "Git vraagt je wachtwoord, en weigert het: 'Authentication failed'",
+  "intro": "Een collega bouwde een script dat elke ochtend de productfeed van een webshop controleert. De repository is privé en je hebt er toegang toe gekregen. Je typt git clone met de HTTPS-link van de Code-knop. Git vraagt je gebruikersnaam en wachtwoord. Je vult je gewone GitHub-wachtwoord in, en Git meldt: 'Authentication failed'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je GitHub-wachtwoord opnieuw instellen, omdat deze melding meestal komt door een verlopen of verkeerd getypt wachtwoord.",
+      "Bij de wachtwoordvraag een personal access token invullen, omdat GitHub voor Git geen gewoon wachtwoord meer aanneemt.",
+      "Je collega om een nieuwe uitnodiging vragen, omdat je met de eerste uitnodiging wel mag kijken maar nog niet mag clonen.",
+      "Het commando opnieuw draaien met sudo ervoor, omdat de terminal zonder extra rechten geen inloggegevens mag versturen."
+    ],
+    "juist": 1
+  },
+  "kern": "GitHub accepteert voor Git geen wachtwoord meer. Waar Git om je wachtwoord vraagt, vul je een token in, of je laat een hulpprogramma het inloggen regelen.",
+  "afleiders": [
+    "**Wachtwoord opnieuw instellen:** 'Authentication failed' klinkt als een fout wachtwoord. Maar ook het juiste wachtwoord werkt hier niet. GitHub heeft inloggen met een wachtwoord voor Git afgeschaft.",
+    "",
+    "**Nieuwe uitnodiging:** bij een privérepo is toegang vaak het probleem. Maar je hebt al toegang. Het gaat hier om hoe je inlogt, niet of je erin mag.",
+    "**Met sudo:** extra rechten op je laptop klinken als een oplossing voor 'mag niet'. Maar de weigering komt van GitHub, niet van je computer. Met sudo stuur je hetzelfde wachtwoord, en dat weigert GitHub weer."
+  ],
+  "kort": "Vergelijk het met een kantoor dat is overgestapt van een sleutel naar een toegangspas. Je oude sleutel is nog echt, maar past niet meer in het nieuwe slot. Opnieuw proberen of harder duwen helpt niet. Je hebt het nieuwe pasje nodig. Bij GitHub is dat pasje een token.",
+  "begrippen": [
+    { "term": "HTTPS-link", "uitleg": "het adres van een repository dat begint met https://, zoals je het via de Code-knop op GitHub kopieert." },
+    { "term": "Personal access token", "uitleg": "een lange code die je op GitHub aanmaakt en die Git gebruikt in plaats van je wachtwoord. Behandel hem als een wachtwoord." },
+    { "term": "Credential helper", "uitleg": "een hulpprogramma, zoals Git Credential Manager, dat het inloggen voor Git regelt en onthoudt." }
+  ],
+  "uitleg": "**Wat GitHub zegt** (pagina over remote repositories): inloggen met een wachtwoord is voor Git verwijderd, ten gunste van veiligere manieren. Vraagt Git bij een HTTPS-link om je wachtwoord, vul dan je personal access token in.\n\n**Drie manieren om in te loggen:**\n- **Token:** maak een personal access token aan op GitHub en plak hem bij de wachtwoordvraag.\n- **Credential helper:** een hulpprogramma zoals Git Credential Manager regelt het inloggen voor je.\n- **SSH:** maak een sleutelpaar op je computer en zet de publieke sleutel in je GitHub-account. Dan gebruik je de SSH-link in plaats van de HTTPS-link.\n\nGitHub noemt op dezelfde pagina ook de GitHub CLI, waarmee je GitHub vanuit de terminal gebruikt.\n\n**In de praktijk:** een token is een sleutel. Zet hem nooit in een script, in een bestand in de repo of in een chat met Claude.",
+  "kernpunt": "Weigert Git je wachtwoord bij GitHub, zoek dan geen fout in je wachtwoord: gebruik een token, een credential helper of SSH.",
+  "toepassing": "Clone vandaag een repository van je team met de HTTPS-link. Vraagt Git om een wachtwoord, regel dan meteen een token of een credential helper, zodat je het niet onder tijdsdruk hoeft te doen.",
+  "bron": {
+    "titel": "About remote repositories | GitHub Docs",
+    "url": "https://docs.github.com/en/get-started/git-basics/about-remote-repositories"
+  }
+}
