@@ -1,0 +1,43 @@
+{
+  "id": "20261228-gecommit-maar-collega-ziet-niets",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Commit en push: vastleggen op je laptop en versturen naar GitHub",
+  "matrix": ["coderen-met-ai:2.2.3", "coderen-met-ai:2.2.1"],
+  "cel": "ecom",
+  "titel": "Netjes gecommit, maar je collega ziet niets op GitHub",
+  "intro": "Claude Code paste het script aan dat verlopen acties uit de productfeed van een webshop haalt. Je las de wijzigingen na en liet Claude committen op je branch, met een duidelijk bericht. Een uur later belt je collega: op GitHub, op jouw branch, ziet hij de wijziging niet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er waarschijnlijk aan de hand?",
+    "opties": [
+      "GitHub toont een commit pas na een review, want een wijziging op een branch moet eerst worden goedgekeurd.",
+      "Je collega moet eerst zelf committen, want GitHub toont jouw commit pas als zijn kopie ook bijgewerkt is.",
+      "De commit is mislukt door je lange bericht, want GitHub weigert commits met meer dan één regel tekst.",
+      "De commit staat alleen op je laptop, want pas met git push gaan je commits naar de repository op GitHub."
+    ],
+    "juist": 3
+  },
+  "kern": "Committen legt de wijziging vast in de kopie op je laptop. Pas met git push gaan die commits naar GitHub, en dan ziet je collega ze.",
+  "afleiders": [
+    "**Eerst een review:** git push werkt de repository op GitHub bij met je commits. Er zit geen goedkeuring tussen je commit en je push.",
+    "**Collega moet committen:** wat je collega op zijn laptop doet, verandert niets aan wat er op GitHub staat. Jouw commit was daar nooit aangekomen.",
+    "**Te lang bericht:** GitHub beoordeelt je commit niet als je hem maakt. Een commit maak je op je laptop: GitHub komt pas bij een push in beeld.",
+    ""
+  ],
+  "kort": "Vergelijk het met een mail die je opslaat als concept. Hij staat netjes klaar, met onderwerp en al. Maar zolang je niet op Verzenden drukt, krijgt niemand hem. Een commit is dat opgeslagen concept, git push is de knop Verzenden.",
+  "begrippen": [
+    { "term": "Commit", "uitleg": "een vastgelegde momentopname van je bestanden, met een bericht over wat er veranderde." },
+    { "term": "git push", "uitleg": "het commando dat je commits van je laptop naar de repository op GitHub stuurt." },
+    { "term": "Branch", "uitleg": "een aparte lijn in je project waarop je werkt zonder main te raken." },
+    { "term": "Remote (origin)", "uitleg": "de online versie van je repository, bijvoorbeeld op GitHub. In de voorbeelden van GitHub Docs heet die origin." }
+  ],
+  "uitleg": "**Wat GitHub Docs zegt:** bij Git heeft elke ontwikkelaar een volledige kopie van het project en de geschiedenis. Een commit is een momentopname, 'zoals een foto maken'. git push werkt de remote repository bij met de commits die je lokaal op een branch maakte.\n\n**De volgorde:**\n- git commit -m \"bericht\": vastleggen op je laptop;\n- git push origin naam-van-branch: versturen naar GitHub.\n\nPush je een branch voor het eerst, gebruik dan zoals in het voorbeeld van GitHub Docs: git push --set-upstream origin naam-van-branch.\n\n**Met Claude Code:** vroeg je alleen om een commit, ga er dan in de praktijk niet van uit dat het ook op GitHub staat. Vraag Claude ook om te pushen, of kijk zelf op GitHub op je branch of de laatste commit erbij staat.",
+  "kernpunt": "Commit is vastleggen, push is versturen. Wil iemand anders je werk zien, dan is pas na de push je werk gedeeld.",
+  "toepassing": "Open vandaag een repository waar je mee werkt en vergelijk de laatste commit op je laptop (git log -1) met de laatste commit op GitHub op dezelfde branch. Zijn ze anders, push dan.",
+  "bron": {
+    "titel": "About Git | GitHub Docs",
+    "url": "https://docs.github.com/en/get-started/using-git/about-git"
+  }
+}

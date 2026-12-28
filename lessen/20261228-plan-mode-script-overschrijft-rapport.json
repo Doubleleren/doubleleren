@@ -1,0 +1,43 @@
+{
+  "id": "20261228-plan-mode-script-overschrijft-rapport",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Plan mode is geen alleen-lezenstand: een shellcommando kan bestanden wijzigen",
+  "matrix": ["coderen-met-ai:3.2.1", "coderen-met-ai:1.2.3"],
+  "cel": "leadgen",
+  "titel": "Alleen een plan gevraagd, en het rapport van vanochtend is overschreven",
+  "intro": "Je wilt het script laten ombouwen dat elke ochtend aanvragen.csv maakt voor een advocatenkantoor. Je zet Claude Code in plan mode en vraagt: 'Bekijk hoe het rapport nu gemaakt wordt.' Claude leest de code en draait het script om de uitvoer te zien, zonder iets te vragen. Het rapport van vanochtend, nog niet naar de klant, is nu overschreven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe kon dit gebeuren in plan mode?",
+    "opties": [
+      "Plan mode stopt vanzelf zodra Claude genoeg gelezen heeft, dus het script draaide al buiten plan mode.",
+      "Plan mode houdt vooral bewerkingen via Claudes bestandstools tegen, dus een script draaien kan nog wel.",
+      "Plan mode beschermt alleen bestanden die Claude eerder heeft geopend, dus het uitvoerbestand viel erbuiten.",
+      "Plan mode werkt alleen in VS Code en de desktop-app, dus in de terminal mag Claude gewoon alles doen."
+    ],
+    "juist": 1
+  },
+  "kern": "In plan mode blokkeert Claude Code vooral bewerkingen via Claudes eigen bestandstools. Een shellcommando dat tijdens het plannen draait, zoals je script, kan wel bestanden veranderen.",
+  "afleiders": [
+    "**Stopt vanzelf:** Claude stapt niet zelf uit plan mode. Plan mode eindigt als jij het plan goedkeurt, of als je zelf van stand wisselt.",
+    "",
+    "**Alleen eerder geopende bestanden:** zo'n regel bestaat niet. Het verschil zit in hoe iets verandert: via Claudes bestandstools of via een commando.",
+    "**Alleen in VS Code:** plan mode bestaat ook in de terminal. Je start hem daar met Shift+Tab of met claude --permission-mode plan."
+  ],
+  "kort": "Vergelijk het met een aannemer die alleen komt opmeten. Hij krijgt geen hamer mee, dus breken zit er niet in. Maar hij mag wel even de kraan opendraaien om de waterdruk te testen. Staat daar net iets belangrijks onder, dan heb je toch schade. In plan mode is de hamer weg, maar de kraan niet.",
+  "begrippen": [
+    { "term": "Plan mode", "uitleg": "een stand waarin Claude verkent en een plan schrijft voordat het gaat bouwen." },
+    { "term": "Shellcommando", "uitleg": "een opdracht in de terminal, zoals een script starten. Wat het script doet, gebeurt echt." },
+    { "term": "Bestandstools", "uitleg": "de eigen functies waarmee Claude bestanden aanmaakt of bewerkt, los van de terminal." },
+    { "term": "Classifier", "uitleg": "de veiligheidscontrole van auto mode: een model dat acties beoordeelt voordat ze draaien." }
+  ],
+  "uitleg": "**Wat de pagina over permissiestanden zegt:** in plan mode leest Claude bestanden, draait het shellcommando's om te verkennen en schrijft het een plan. Bewerkingen via Claudes bestandstools zijn meestal geblokkeerd tot je akkoord geeft. Maar een shellcommando tijdens het plannen kan je bestanden wel veranderen.\n\n**Waarom zonder vragen?** Is auto mode beschikbaar en staat useAutoModeDuringPlan aan (de standaard), dan beoordeelt de classifier zulke commando's in plaats van jou. Zonder auto mode vraagt Claude Code om akkoord voor commando's buiten de vaste set die alleen leest.\n\n**In de praktijk:**\n- zeg in je verzoek dat Claude geen scripts mag draaien die uitvoer wegschrijven;\n- zet bestanden die je nog nodig hebt eerst veilig;\n- wil je het plan zelf aanpassen, druk dan Ctrl+G en bewerk het in je editor.",
+  "kernpunt": "Plan mode is geen alleen-lezenstand: zet wat je niet kwijt wilt eerst veilig, ook als je alleen om een plan vraagt.",
+  "toepassing": "Zoek vandaag in een eigen project de scripts die bestanden overschrijven die je nog nodig hebt. Zet bij je volgende planverzoek erbij dat Claude die scripts niet mag draaien.",
+  "bron": {
+    "titel": "Choose a permission mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  }
+}

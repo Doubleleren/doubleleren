@@ -1,0 +1,41 @@
+{
+  "id": "20261228-cro-checkout-uitval-cijfers-en-waarom",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Kwantitatieve en kwalitatieve data combineren",
+  "matrix": ["cro:1.1.2"],
+  "cel": "ecom",
+  "titel": "60% rekent niet af. De klant wil weten wat er beter moet",
+  "intro": "Een webshop in tuingereedschap ziet in GA4 dat 60% van de bezoekers die de checkout starten, niet afrekent. De klant vraagt je wat er in de checkout beter moet. Je hebt tot nu toe alleen de GA4-cijfers bekeken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is je volgende stap?",
+    "opties": [
+      "Meer GA4-cijfers per checkoutstap verzamelen, want met genoeg cijfers zie je vanzelf het waarom.",
+      "Een paar klanten de checkout zien doorlopen, want de cijfers zeggen hoeveel er afhaken, niet waarom.",
+      "Meteen de checkout inkorten, want 60% uitval bewijst dat de checkout te lang is voor de klanten.",
+      "Een enquête naar 500 klanten sturen, want pas met honderden antwoorden is een verklaring betrouwbaar."
+    ],
+    "juist": 1
+  },
+  "kern": "Cijfers vertellen waar en hoeveel. Kijken naar echte mensen vertelt waarom. Voor een verbetering heb je allebei nodig.",
+  "afleiders": [
+    "**Meer cijfers verzamelen:** meer detail voelt grondiger. Maar volgens NN/g wijzen cijfers niet aan welk probleem mensen tegenkwamen. Ook per stap blijft het een getal zonder reden.",
+    "",
+    "**Meteen inkorten:** 60% uitval zegt niet waardoor. Misschien zijn het de bezorgkosten of een betaalmethode die ontbreekt. Dan los je met inkorten het verkeerde probleem op.",
+    "**Een enquête naar 500 klanten:** veel antwoorden voelt betrouwbaar. Maar om te zien wat mensen tegenhoudt, volstaat volgens NN/g het observeren van een paar deelnemers."
+  ],
+  "kort": "Denk aan een thermometer die 39 graden aangeeft. Je weet dan dat je koorts hebt, maar niet waarom. Een tweede thermometer helpt niet. Daarvoor moet een dokter je bekijken en vragen stellen. GA4 is de thermometer, kijken naar klanten is de dokter.",
+  "begrippen": [
+    { "term": "Kwantitatieve data", "uitleg": "cijfers over hoeveel en hoe vaak, zoals het percentage dat afhaakt." },
+    { "term": "Kwalitatieve data", "uitleg": "waarnemingen over waarom, zoals zien waar iemand vastloopt in een gebruikerstest of sessie-opname." }
+  ],
+  "uitleg": "Nielsen Norman Group zet de twee soorten onderzoek naast elkaar:\n- **Kwantitatief** beantwoordt 'hoeveel en hoe vaak'. Het meet indirect, met cijfers als slagingspercentage en taaktijd.\n- **Kwalitatief** beantwoordt 'waarom'. Het laat direct zien waar deelnemers vastlopen.\n\nCijfers alleen wijzen niet aan welk probleem mensen tegenkwamen. Een slagingspercentage van 40% vertelt je niet waarom het zo laag is. NN/g raadt daarom aan kwalitatief onderzoek te gebruiken om de cijfers aan te vullen.\n\nHun advies tijdens een herontwerp: doe een snelle kwalitatieve studie met een paar gebruikers, los de grote problemen op en test de nieuwe versie opnieuw met een paar andere gebruikers.\n\nIn de praktijk combineer je voor een checkout bijvoorbeeld GA4 per stap, sessie-opnames van afhakers en een paar gebruikerstests. Bevestigen de bronnen elkaar, dan heb je een sterke hypothese.",
+  "kernpunt": "Gebruik cijfers om te vinden waar het misgaat, en kijk naar echte mensen om te begrijpen waarom.",
+  "toepassing": "Kies vandaag de stap met de meeste uitval in de funnel van één klant. Bekijk vijf sessie-opnames van bezoekers die op die stap afhaakten en noteer wat je ziet.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Quantitative vs. Qualitative Usability Testing",
+    "url": "https://www.nngroup.com/articles/quant-vs-qual/"
+  }
+}

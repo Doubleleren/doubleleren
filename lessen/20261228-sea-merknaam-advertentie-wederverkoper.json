@@ -1,0 +1,42 @@
+{
+  "id": "20261228-sea-merknaam-advertentie-wederverkoper",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads-merkenbeleid: wanneer een wederverkoper een merknaam in de advertentietekst mag gebruiken",
+  "matrix": ["sea:1.10.1", "sea:1.10.2"],
+  "cel": "ecom",
+  "titel": "Merknaam in de advertentie beperkt na een klacht: wat moet er anders?",
+  "intro": "Een webshop verkoopt onder meer onderdelen voor espressomachines van een bekend merk. In de advertentietekst staat die merknaam. De advertentie leidt naar de homepage, waar vooral andere merken en aanbiedingen staan. Na een klacht van de merkeigenaar mag de advertentie niet meer overal vertoond worden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat moet er veranderen, zodat de merknaam in de advertentie mag blijven?",
+    "opties": [
+      "Je haalt de merknaam uit je zoekwoorden, want een klacht van een merkeigenaar gaat over het gebruik van zijn merk als zoekwoord.",
+      "Je vraagt de merkeigenaar om een dealercertificaat, want zonder certificaat mag een webshop geen merknaam in een advertentie noemen.",
+      "Je laat de advertentie naar de categorie met die onderdelen leiden, met prijzen, bestelknop en duidelijk dat je wederverkoper bent.",
+      "Je zet 'officieel dealer' in de advertentietekst, want met die vermelding mag de merknaam ook naar de homepage van de webshop leiden."
+    ],
+    "juist": 2
+  },
+  "kern": "Een wederverkoper mag de merknaam noemen als de landingspagina vooral die producten verkoopt, met prijzen en een bestelmogelijkheid, en laat zien dat je wederverkoper bent.",
+  "afleiders": [
+    "**Zoekwoorden aanpassen:** het merkenbeleid beperkt het gebruik van een merk als zoekwoord niet. De klacht gaat over de merknaam in de advertentietekst.",
+    "**Dealercertificaat:** de uitzondering voor wederverkopers noemt geen certificaat als voorwaarde. Het beleid kijkt naar de landingspagina, niet naar een papier van de merkeigenaar.",
+    "",
+    "**'Officieel dealer' toevoegen:** een extra woord maakt de homepage niet geschikt. De landingspagina moet zelf vooral die producten verkopen."
+  ],
+  "kort": "Denk aan een winkel met in de etalage een groot bord van een bekend merk. Loop je naar binnen en ligt dat merk nergens, dan voel je je misleid. Ligt het merk vooraan, met prijzen en een kassa, dan klopt het bord. Google kijkt bij een merknaam in een advertentie precies zo naar de pagina achter de klik.",
+  "begrippen": [
+    { "term": "Wederverkoper", "uitleg": "een winkel die producten van een ander merk doorverkoopt, zoals een webshop met onderdelen van verschillende merken." },
+    { "term": "Landingspagina", "uitleg": "de pagina waar je terechtkomt na een klik op de advertentie." },
+    { "term": "Merkenbeleid", "uitleg": "de regels van Google over het gebruik van merknamen van anderen in advertenties." }
+  ],
+  "uitleg": "Volgens het merkenbeleid van Google Ads:\n- Een merkeigenaar kan een klacht indienen. Google kan dan het gebruik van het merk **in de advertentietekst** beperken. Alleen op de landingspagina telt niet.\n- Het gebruik als **zoekwoord** wordt onder dit beleid niet beperkt.\n\n**Uitzondering voor wederverkopers** (ook voor onderdelen, vervangingsonderdelen en passende producten):\n- de landingspagina is vooral bedoeld om die producten te verkopen;\n- je kunt er duidelijk kopen;\n- er staat commerciële informatie, zoals prijzen;\n- advertentie en pagina maken duidelijk of je wederverkoper of een informatieve site bent.\n\nOok een pagina die vooral informeert, zoals productdetails, kan onder een uitzondering vallen.\n\nGoogle neemt alleen klachten aan in landen en branches waar de merkeigenaar zijn rechten heeft aangetoond. Een beperkte advertentie kun je via de melding aanvechten. In de praktijk: pas eerst de landingspagina aan en vraag dan een nieuwe beoordeling.",
+  "kernpunt": "Noemt de advertentie een merk van een ander, laat de klik dan landen op een pagina waar je dat merk echt kunt kopen.",
+  "toepassing": "Zoek vandaag bij één webshopklant de advertenties met een merknaam van een leverancier op en open per advertentie de landingspagina.",
+  "bron": {
+    "titel": "Trademarks - Google Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/6118?hl=en"
+  }
+}

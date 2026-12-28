@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-25T05:33:26",
+    "bijgewerkt":  "2026-12-28T05:31:34",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -425,7 +425,7 @@
                        "matrix":  [
                                       "1.1.3"
                                   ],
-                       "kernpunt":  "Server logs laten zien waar Googlebot zijn tijd écht aan besteedt. Verifieer eerst of het echt Googlebot is en zoek dan naar parameter-URL\u0027s, redirects en 404\u0027s die tijd opslokken, en naar belangrijke pagina\u0027s die niet langskomen.",
+                       "kernpunt":  "Kijk in de logs niet alleen naar wat Googlebot veel ophaalt, maar ook naar welke belangrijke pagina\u0027s hij overslaat.",
                        "bron":  {
                                     "titel":  "Optimize your crawl budget",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget"
@@ -437,7 +437,8 @@
                                  },
                        "soort":  "maak-met-claude",
                        "herkomst":  "generator",
-                       "cel":  "ecom"
+                       "cel":  "ecom",
+                       "herzien":  "2026-12-28"
                    },
                    {
                        "id":  "20261020-m-dot-site",
@@ -1981,7 +1982,7 @@
                                       "1.4.1",
                                       "1.1.11"
                                   ],
-                       "kernpunt":  "Een sitemap bevat alleen indexeerbare, canonieke URL\u0027s met status 200, en een lastmod die alleen bij echte wijzigingen verandert. priority en changefreq negeert Google.",
+                       "kernpunt":  "Los vervuiling op bij de bron: laat de sitemap alleen URL\u0027s opnemen die je zelf in Google wilt zien.",
                        "bron":  {
                                     "titel":  "Build and submit a sitemap | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
@@ -1989,7 +1990,8 @@
                        "video":  null,
                        "soort":  "open",
                        "herkomst":  "generator",
-                       "cel":  "ecom"
+                       "cel":  "ecom",
+                       "herzien":  "2026-12-28"
                    },
                    {
                        "id":  "20261027-title-link-herschreven",
@@ -16144,6 +16146,620 @@
                        "bron":  {
                                     "titel":  "Optimize your ads and landing pages - Google Ads Help",
                                     "url":  "https://support.google.com/google-ads/answer/6238826?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-auto-mode-pauzeert-na-drie-blokkades",
+                       "titel":  "Drie keer geblokkeerd, en nu vraagt Claude Code weer overal om akkoord",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Auto mode pauzeert na herhaalde blokkades: wat er gebeurt en hoe het verdergaat",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.4",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Vraagt auto mode ineens weer overal om akkoord, kijk dan eerst wat er geblokkeerd werd. Keur alleen goed wat je zelf ook zou toestaan.",
+                       "bron":  {
+                                    "titel":  "Choose a permission mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permission-modes"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-categoriepagina-html-boven-2mb",
+                       "titel":  "De categorietekst staat onderaan een HTML-bestand van 3,4 MB",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Googlebot leest de eerste 2 MB van een HTML-bestand (ongecomprimeerd)",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "5.1.2",
+                                      "1.1.6"
+                                  ],
+                       "kernpunt":  "Is een HTML-bestand groter dan 2 MB, kijk dan wat er na die grens staat. Tekst en links die tellen, horen ervoor.",
+                       "bron":  {
+                                    "titel":  "What Is Googlebot | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/googlebot"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-checkout-stappenbalk-klopt-niet",
+                       "titel":  "\u0027Stap 2 van 3\u0027, maar er komen nog drie stappen",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Frictie in de checkout: een stappenbalk die niet klopt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.2.1"
+                                  ],
+                       "kernpunt":  "Laat de stappenbalk precies de echte stappen tonen, en maak terug naar een eerdere stap altijd mogelijk.",
+                       "bron":  {
+                                    "titel":  "Baymard Institute: Progress Indicators for UI/UX",
+                                    "url":  "https://baymard.com/blog/progress-indicator-ui-ux"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-checkout-uitval-cijfers-en-waarom",
+                       "titel":  "60% rekent niet af. De klant wil weten wat er beter moet",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Kwantitatieve en kwalitatieve data combineren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.1.2"
+                                  ],
+                       "kernpunt":  "Gebruik cijfers om te vinden waar het misgaat, en kijk naar echte mensen om te begrijpen waarom.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Quantitative vs. Qualitative Usability Testing",
+                                    "url":  "https://www.nngroup.com/articles/quant-vs-qual/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-debugview-add-to-cart-voor-test",
+                       "titel":  "Morgen start de test: komt add_to_cart wel binnen?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Tracking controleren met DebugView vóór een test start",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.1.1"
+                                  ],
+                       "kernpunt":  "Controleer elk event dat je als testmaat gebruikt vóór de start in DebugView, met je eigen klik.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Monitor events in DebugView",
+                                    "url":  "https://support.google.com/analytics/answer/7201382"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-ga4-afsprakentool-als-verwijzing",
+                       "titel":  "Bijna alle afspraken komen \u0027van\u0027 de afsprakentool",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Datakwaliteit: een afsprakentool die als bron in GA4 opduikt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.3.1"
+                                  ],
+                       "kernpunt":  "Is een extern domein een stap in je eigen proces, zet het dan bij ongewenste verwijzingen voordat je over kanalen rapporteert.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Identify unwanted referrals",
+                                    "url":  "https://support.google.com/analytics/answer/10327750"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-cro-gebruikerstest-drie-rondes-van-vijf",
+                       "titel":  "Budget voor 15 gebruikerstests: alles in één week?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Gebruikersonderzoek: hoeveel deelnemers per testronde",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.3.1"
+                                  ],
+                       "kernpunt":  "Test met ongeveer vijf mensen per ronde, verbeter, en test dan opnieuw.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Why You Only Need to Test with 5 Users",
+                                    "url":  "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-cro-improvement-relatief-niet-absoluut",
+                       "titel":  "\u0027+25%! Dus voortaan koopt een kwart van de bezoekers iets?\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Resultaten aflezen: relatieve uplift in de testtool",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.1.1"
+                                  ],
+                       "kernpunt":  "Noem bij elke uplift ook de conversie vóór en na, zodat niemand een relatief percentage als totaal leest.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Confidence intervals and improvement intervals",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/confidence-intervals-and-improvement-intervals"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-nieuwe-offertepagina-redirecttest",
+                       "titel":  "De nieuwe offertepagina staat al klaar op een eigen URL",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Testontwerp kiezen: een complete nieuwe pagina op een eigen URL",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.1.2"
+                                  ],
+                       "kernpunt":  "Twee complete pagina\u0027s met eigen URL\u0027s test je met een redirecttest, niet met een voor- en nameting.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Test two URLs with a redirect experiment",
+                                    "url":  "https://docs.optimizely.com/web-experimentation/docs/DH_v-test-two-urls-with-a-redirect-experiment"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-cro-sociale-bewijskracht-lage-aantallen",
+                       "titel":  "\u00272 keer verkocht\u0027 onder elk nieuw product",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Gedragspsychologie: sociale bewijskracht met lage aantallen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.2.3"
+                                  ],
+                       "kernpunt":  "Toon aantallen alleen als ze overtuigen. Bij lage aantallen kies je een andere vorm of laat je het weg.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Social Proof in the User Experience",
+                                    "url":  "https://www.nngroup.com/articles/social-proof-ux/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-cro-verplichte-velden-sterretje",
+                       "titel":  "Drie foutmeldingen na \u0027Verstuur\u0027, en dan haken ze af",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Frictie in formulieren: verplichte velden markeren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.2.1"
+                                  ],
+                       "kernpunt":  "Markeer elk verplicht veld bij het veld zelf, en vertrouw niet op een zin bovenaan.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Marking Required Fields in Forms",
+                                    "url":  "https://www.nngroup.com/articles/required-fields/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-gecommit-maar-collega-ziet-niets",
+                       "titel":  "Netjes gecommit, maar je collega ziet niets op GitHub",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Commit en push: vastleggen op je laptop en versturen naar GitHub",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.2.3",
+                                      "coderen-met-ai:2.2.1"
+                                  ],
+                       "kernpunt":  "Commit is vastleggen, push is versturen. Wil iemand anders je werk zien, dan is pas na de push je werk gedeeld.",
+                       "bron":  {
+                                    "titel":  "About Git | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/get-started/using-git/about-git"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-gsc-property-zonder-www-na-verhuizing",
+                       "titel":  "Sinds de overstap naar www zakken de klikken in het rapport naar nul",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Search Console: domeinproperty of URL-voorvoegsel, en waarom data \u0027verdwijnt\u0027",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Daalt een rapport ineens naar nul na een wijziging in het adres, controleer dan eerst of de property dat adres nog dekt.",
+                       "bron":  {
+                                    "titel":  "Add a website or platform property to Search Console | Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/34592?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-gsc-rol-freelancer-opruimklus",
+                       "titel":  "De freelancer moet sitemaps indienen, maar geen collega\u0027s toevoegen",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Search Console: welke gebruikersrol geef je iemand die werk voor je doet",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "6.3.1",
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Geef bij uitbesteed werk de laagste rol die de klus mogelijk maakt, en haal hem weg als de klus klaar is.",
+                       "bron":  {
+                                    "titel":  "Managing owners, users, and permissions | Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/7687615?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-hoster-belooft-http2-ranking",
+                       "titel":  "\u0027Met HTTP/2 scoort je site beter in Google\u0027, zegt de nieuwe hoster",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "HTTP/1.1 en HTTP/2: hoe Googlebot crawlt en wat het (niet) oplevert",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.1.1"
+                                  ],
+                       "kernpunt":  "Belooft iemand betere posities door een techniek op de server, vraag dan waar Google dat zelf zegt.",
+                       "bron":  {
+                                    "titel":  "Overview of Google crawlers and fetchers (user agents) | Google Crawling Infrastructure",
+                                    "url":  "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-mcp-json-sleutel-in-repo",
+                       "titel":  "De CRM-koppeling staat in .mcp.json, met jouw sleutel erin",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een MCP-koppeling delen met het team zonder je eigen API-sleutel mee te delen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:4.4.2",
+                                      "coderen-met-ai:6.2.1"
+                                  ],
+                       "kernpunt":  "Deel de koppeling, niet de sleutel: in .mcp.json staat alleen ${NAAM}, de echte sleutel blijft op ieders eigen computer.",
+                       "bron":  {
+                                    "titel":  "Connect Claude Code to tools via MCP | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/mcp"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-plan-mode-script-overschrijft-rapport",
+                       "titel":  "Alleen een plan gevraagd, en het rapport van vanochtend is overschreven",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Plan mode is geen alleen-lezenstand: een shellcommando kan bestanden wijzigen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.1",
+                                      "coderen-met-ai:1.2.3"
+                                  ],
+                       "kernpunt":  "Plan mode is geen alleen-lezenstand: zet wat je niet kwijt wilt eerst veilig, ook als je alleen om een plan vraagt.",
+                       "bron":  {
+                                    "titel":  "Choose a permission mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/permission-modes"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-reviewer-subagent-start-eigen-subagents",
+                       "titel":  "Je reviewer mag niets aanpassen, maar start wel zelf subagents",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een subagent die alleen mag lezen: ook het starten van eigen subagents uitzetten",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.3.2",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Moet een subagent alleen lezen, kijk dan ook of hij Agent heeft: anders kan hij zelf weer subagents starten.",
+                       "bron":  {
+                                    "titel":  "Create custom subagents | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/sub-agents"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-robots-txt-740-kib-regel-onderaan",
+                       "titel":  "Een robots.txt van 740 KiB, en de nieuwe regel staat helemaal onderaan",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "robots.txt: de grens van 500 KiB en regels bundelen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.3.6",
+                                      "1.1.8"
+                                  ],
+                       "kernpunt":  "Laat een robots.txt nooit groeien met één regel per URL. Werk met patronen en zet de belangrijkste regels bovenaan.",
+                       "bron":  {
+                                    "titel":  "How Google interprets the robots.txt specification",
+                                    "url":  "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-chatgpt-advertentievarianten-invalshoek",
+                       "titel":  "Vier advertenties die alleen in \u0027Bestel nu\u0027 verschillen: goede test?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: advertentievarianten opzetten om te testen, met een andere invalshoek per variant",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.3.2"
+                                  ],
+                       "kernpunt":  "Test in ChatGPT Ads invalshoeken, geen synoniemen: elke variant zegt iets anders over het product.",
+                       "bron":  {
+                                    "titel":  "Creating ads in Ads Manager | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001212-creating-ads-for-chatgpt-ads"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-chatgpt-doel-wijzigen-nieuwe-campagne",
+                       "titel":  "Van klikken naar bestellingen: kun je het campagnedoel omzetten?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: wat je per campagne instelt en waarom je het doel achteraf niet kunt wijzigen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.1.2"
+                                  ],
+                       "kernpunt":  "Kies het doel van een ChatGPT-campagne bewust bij de start: later wisselen betekent een nieuwe campagne.",
+                       "bron":  {
+                                    "titel":  "Creating campaigns for ChatGPT Ads | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-chatgpt-eigen-event-naam-spatie",
+                       "titel":  "Eigen event \u0027waardevolle bezoeker\u0027 voor ChatGPT Ads: klopt de code?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: een secundaire conversie als eigen event meten met de OpenAI-pixel, en de regels voor de eventnaam",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.4.3"
+                                  ],
+                       "kernpunt":  "Geef een eigen event een naam in kleine letters met underscores, en gebruik het om te meten, niet om op te sturen.",
+                       "bron":  {
+                                    "titel":  "Measurement Pixel | OpenAI Ads",
+                                    "url":  "https://developers.openai.com/ads/measurement-pixel"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-chatgpt-productfeed-tabblad-leeg",
+                       "titel":  "Feed met 1.200 producten geüpload, maar het tabblad Products is leeg",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: een productfeedcampagne opzetten en controleren of de feed goed is binnengekomen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.3.4"
+                                  ],
+                       "kernpunt":  "Controleer een nieuwe feed in de uploadgeschiedenis, niet in het tabblad Products: dat vult zich pas na vertoningen.",
+                       "bron":  {
+                                    "titel":  "Create Campaigns from Product Feeds | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001268-create-campaigns-from-product-feeds"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-ip-adres-offline-import-gemaskeerd",
+                       "titel":  "Melding \u0027Fix IP Address Format\u0027: wat doet de developer fout?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads waarschuwt met \u0027Fix IP Address Format\u0027 bij verkeerd opgemaakte IP-adressen in offline conversie-imports (december 2026)",
+                       "type":  "nieuws",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.1.7",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Een IP-adres voor de offline import stuur je compleet, ongehasht en één per rij. Wat je eraf haalt, kan Google niet koppelen.",
+                       "bron":  {
+                                    "titel":  "About IP addresses for conversion measurement - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/18206965?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261228-sea-merknaam-advertentie-wederverkoper",
+                       "titel":  "Merknaam in de advertentie beperkt na een klacht: wat moet er anders?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads-merkenbeleid: wanneer een wederverkoper een merknaam in de advertentietekst mag gebruiken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.10.1",
+                                      "sea:1.10.2"
+                                  ],
+                       "kernpunt":  "Noemt de advertentie een merk van een ander, laat de klik dan landen op een pagina waar je dat merk echt kunt kopen.",
+                       "bron":  {
+                                    "titel":  "Trademarks - Google Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/6118?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom",
+                       "vormAfwijkend":  true
+                   },
+                   {
+                       "id":  "20261228-sea-microsoft-dynamische-remarketing-kopers",
+                       "titel":  "Kopers zien wekenlang advertenties voor de matras die ze al kochten",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Microsoft Ads: dynamische remarketinglijsten voor Audience-advertenties en de UET-parameters ecomm_prodid en ecomm_pagetype",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:2.3.4"
+                                  ],
+                       "kernpunt":  "Laat de bedankpagina altijd het gekochte product-ID meesturen: zonder kassabon blijft remarketing achter kopers aanlopen.",
+                       "bron":  {
+                                    "titel":  "Dynamic remarketing lists: Remarketing for products - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_audiences_productaudience"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-sea-onboarding-account-koppelen-mcc",
+                       "titel":  "Nieuwe webshopklant: hoe komt zijn Google Ads-account in jullie MCC?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Nieuwe klant onboarden: een bestaand Google Ads-account aan het managersaccount van het bureau koppelen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.2.4"
+                                  ],
+                       "kernpunt":  "Bij een nieuwe klant vraag je om de klant-ID: het bureau stuurt het verzoek, de beheerder van de klant accepteert.",
+                       "bron":  {
+                                    "titel":  "Link an existing Google Ads account to your manager account - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7459601?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-skillveld-met-underscore-genegeerd",
+                       "titel":  "Je schreef dat alleen jij /prijsupdate start. Claude startte hem toch",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een skill alleen zelf starten: de veldnaam moet precies kloppen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.2.2",
+                                      "coderen-met-ai:4.2.1"
+                                  ],
+                       "kernpunt":  "Werkt een instelling in een skill niet, controleer dan eerst de precieze veldnaam: Claude Code waarschuwt niet bij een tikfout.",
+                       "bron":  {
+                                    "titel":  "Extend Claude with skills | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/skills"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261228-spa-hekje-urls-dienstpaginas",
+                       "titel":  "Het menu linkt naar /#/zonnepanelen, en alleen de homepage staat in Google",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "JavaScript-sites: routing met fragmenten (#/) of met de History API",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.3.3",
+                                      "1.2.5"
+                                  ],
+                       "kernpunt":  "Ziet een dienst er in de adresbalk uit als /#/dienst, vraag dan om een gewoon pad per dienst.",
+                       "bron":  {
+                                    "titel":  "Understand the JavaScript SEO basics | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261228-vage-opdracht-mag-bij-verkennen",
+                       "titel":  "Vier klussen voor de webshop: waar volstaat één korte zin?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Wanneer een korte, open opdracht prima is en wanneer je vooraf meer zegt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:3.1.2",
+                                      "coderen-met-ai:1.2.2"
+                                  ],
+                       "kernpunt":  "Hoe vaster het eindpunt, hoe meer je vooraf zegt. Alleen bij verkennen mag de vraag open blijven.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

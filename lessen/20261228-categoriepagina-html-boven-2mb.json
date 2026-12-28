@@ -1,0 +1,43 @@
+{
+  "id": "20261228-categoriepagina-html-boven-2mb",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Googlebot leest de eerste 2 MB van een HTML-bestand (ongecomprimeerd)",
+  "matrix": ["5.1.2", "1.1.6"],
+  "cel": "ecom",
+  "titel": "De categorietekst staat onderaan een HTML-bestand van 3,4 MB",
+  "intro": "Een webshop in tuinmeubelen laadt op elke categoriepagina alle producten tegelijk. Bovenaan de HTML staat een groot blok productdata voor de filters. De categorie 'loungesets' is 3,4 MB HTML, en 410 kB als hij met gzip over de lijn gaat. De categorietekst en de links naar subcategorieën staan helemaal onderaan. Zoek je in Google op een zin uit die tekst, dan komt de pagina niet naar boven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de developer?",
+    "opties": [
+      "Niets aan doen, want Google rekent met de 410 kB die over de lijn gaat, en die blijft ruim onder de grens.",
+      "De CSS- en JavaScript-bestanden verkleinen, want die tellen samen met de HTML mee voor één grens van 2 MB.",
+      "Tekst en links vóór het datablok zetten, want Googlebot leest maar 2 MB van de HTML, ongecomprimeerd geteld.",
+      "De categorietekst inkorten tot 300 woorden, want boven 1 MB geeft Google een pagina een lagere kwaliteitsscore."
+    ],
+    "juist": 2,
+    "hint": "Denk na over wat Googlebot met een heel groot bestand doet, en wat er dan meetelt."
+  },
+  "kern": "Googlebot stopt na de eerste 2 MB van een HTML-bestand. Wat daarna komt, telt niet mee voor de indexering.",
+  "afleiders": [
+    "**Gecomprimeerd telt:** de kleine 410 kB voelt als de echte grootte. Maar Google past de grens toe op de uitgepakte data, dus op de 3,4 MB.",
+    "**CSS en JavaScript tellen mee:** het lijkt logisch dat een pagina één budget heeft. Maar Google haalt elk CSS- en JavaScript-bestand apart op, met een eigen grens.",
+    "",
+    "**Kwaliteitsscore boven 1 MB:** de pagina over Googlebot noemt geen kwaliteitsscore, alleen een grens voor het ophalen. En een kortere tekst onderaan blijft voorbij de 2 MB staan."
+  ],
+  "kort": "Stel je een notaris voor die van elk dossier alleen de eerste 200 bladzijden leest. Staat de handtekening op bladzijde 340, dan bestaat die voor hem niet. Of het dossier opgevouwen in een dunne envelop zat, maakt niet uit: hij telt de bladzijden die hij openvouwt. Googlebot doet hetzelfde met een HTML-bestand. Wat na de grens staat, leest hij niet.",
+  "begrippen": [
+    { "term": "HTML", "uitleg": "de code van een webpagina met de tekst, de links en de opbouw. Dit is het bestand dat Googlebot als eerste ophaalt." },
+    { "term": "Gzip (compressie)", "uitleg": "een manier om een bestand kleiner te maken voor het versturen. De browser pakt het daarna weer uit tot de volle grootte." },
+    { "term": "Datablok", "uitleg": "een stuk code in de pagina met gegevens voor scripts, zoals alle producten en hun filters. De bezoeker ziet het niet als tekst." }
+  ],
+  "uitleg": "**Wat Google schrijft** (pagina over Googlebot)\n- Googlebot haalt de eerste 2 MB op van een ondersteund bestandstype. Voor een pdf is dat 64 MB.\n- Is de grens bereikt, dan stopt Googlebot met ophalen. Alleen het deel dat al binnen is, gaat door voor de indexering.\n- De grens geldt voor de ongecomprimeerde data.\n- Elke bron in de HTML, zoals CSS en JavaScript, wordt apart opgehaald, met dezelfde grens per bestand.\n- Andere crawlers, zoals Googlebot Image en Googlebot Video, kunnen andere grenzen hebben.\n\n**Aanpak in de praktijk** (eigen advies)\n- Meet de ongecomprimeerde grootte, bijvoorbeeld in de netwerktab van je browser of met een crawler.\n- Zet de hoofdtekst, de kop en de belangrijke links vroeg in de HTML.\n- Haal grote datablokken uit de HTML, bijvoorbeeld in een apart JavaScript-bestand, of laad minder producten per pagina.\n- Controleer daarna opnieuw of de tekst en links binnen de eerste 2 MB staan.",
+  "kernpunt": "Is een HTML-bestand groter dan 2 MB, kijk dan wat er na die grens staat. Tekst en links die tellen, horen ervoor.",
+  "toepassing": "Open vandaag de grootste categoriepagina van één webshop. Kijk in de netwerktab van je browser hoe groot de HTML ongecomprimeerd is, en waar de categorietekst in de broncode staat.",
+  "bron": {
+    "titel": "What Is Googlebot | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/googlebot"
+  }
+}

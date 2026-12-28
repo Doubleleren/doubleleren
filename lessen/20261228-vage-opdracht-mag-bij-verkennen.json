@@ -1,0 +1,41 @@
+{
+  "id": "20261228-vage-opdracht-mag-bij-verkennen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Wanneer een korte, open opdracht prima is en wanneer je vooraf meer zegt",
+  "matrix": ["coderen-met-ai:3.1.2", "coderen-met-ai:1.2.2"],
+  "cel": "ecom",
+  "titel": "Vier klussen voor de webshop: waar volstaat één korte zin?",
+  "intro": "Er staan vandaag vier klussen op je lijst, allemaal voor dezelfde webshop. Je wilt niet bij elke klus een lange opdracht voor Claude Code schrijven als dat niet nodig is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Bij welke klus is een korte, open opdracht prima?",
+    "opties": [
+      "Het feedscript van een collega waar je nog nooit in keek: 'Wat zou jij in dit bestand verbeteren?'",
+      "De btw-fout die klanten melden bij producten in de uitverkoop: 'Fix de btw-fout in het feedscript.'",
+      "Een nachtrun die 300 producttitels herschrijft terwijl jij slaapt: 'Maak de titels wat beter.'",
+      "Een nieuwe filterpagina, waarvoor je per se geen extra bibliotheek wilt: 'Bouw een filterpagina.'"
+    ],
+    "juist": 0
+  },
+  "kern": "Bij verkennen is een open vraag prima: je weet nog niet wat je zoekt en stuurt onderweg bij. Bij een bekende fout, een run zonder jou of een eigen voorkeur geef je die informatie vooraf.",
+  "afleiders": [
+    "",
+    "**De btw-fout:** kort lijkt efficiënt. Maar jij kent het symptoom al en weet welke producten het raakt. Noem dat en zeg wanneer het opgelost is, anders kost het een extra correctieronde.",
+    "**De nachtrun:** 'beter' kan Claude op veel manieren lezen, en er is niemand om bij te sturen. Een run zonder jou moet vooraf weten wanneer het werk af is.",
+    "**De filterpagina:** Claude kan jouw voorkeur niet uit de code halen. Wil je geen nieuwe bibliotheek, zeg dat dan meteen, zoals in het voorbeeld van de documentatie."
+  ],
+  "kort": "Vergelijk het met een taxi. Wil je de stad verkennen, dan zeg je 'rij maar wat rond' en wijs je onderweg aan wat je wilt zien. Moet je om negen uur op een adres zijn, dan noem je dat adres bij het instappen. Hoe vaster het eindpunt, hoe meer je vooraf zegt.",
+  "begrippen": [
+    { "term": "Nachtrun", "uitleg": "Claude werkt zonder dat iemand meekijkt, bijvoorbeeld 's nachts in een script." },
+    { "term": "Bibliotheek", "uitleg": "kant-en-klare code van anderen die je project gebruikt, bijvoorbeeld voor filters of grafieken." }
+  ],
+  "uitleg": "**Wat de best practices zeggen:**\n- een specifieke opdracht geeft Claude informatie die het nog niet heeft. Noem het bestand, beschrijf het symptoom en zeg hoe 'opgelost' eruitziet. Dat scheelt meestal een correctieronde;\n- heb je een voorkeur tussen twee redelijke aanpakken, zeg dat dan vooraf: Claude kan die niet uit de code lezen;\n- ben je aan het verkennen, dan is een vage vraag als 'wat zou jij in dit bestand verbeteren?' prima. Je corrigeert dan wat meer onderweg;\n- laat je Claude zonder jou werken, zorg dan dat het weet wanneer het klaar is, bijvoorbeeld met een test die moet slagen.\n\n**Heb je het al?** Geef het mee in plaats van het te beschrijven: een bestand met @, een screenshot van de fout of de uitvoer van een commando.",
+  "kernpunt": "Hoe vaster het eindpunt, hoe meer je vooraf zegt. Alleen bij verkennen mag de vraag open blijven.",
+  "toepassing": "Open vandaag een bestand in een project dat je nog niet goed kent en vraag Claude: 'Wat zou jij in dit bestand verbeteren?' Kies daarna één punt uit en geef er een gerichte opdracht voor.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

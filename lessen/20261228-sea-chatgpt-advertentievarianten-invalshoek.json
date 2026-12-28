@@ -1,0 +1,41 @@
+{
+  "id": "20261228-sea-chatgpt-advertentievarianten-invalshoek",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: advertentievarianten opzetten om te testen, met een andere invalshoek per variant",
+  "matrix": ["sea:3.3.2"],
+  "cel": "ecom",
+  "titel": "Vier advertenties die alleen in 'Bestel nu' verschillen: goede test?",
+  "intro": "Een webshop in kinderfietsen start in ChatGPT Ads met een advertentiegroep voor loopfietsen. Een collega wil testen welke tekst het best werkt. Hij zet vier advertenties klaar. Titel, beschrijving en afbeelding zijn gelijk; alleen de laatste woorden verschillen: 'Bestel nu', 'Shop nu', 'Bekijk het aanbod' en 'Ontdek meer'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet past bij wat OpenAI aanraadt?",
+    "opties": [
+      "Vier advertenties die alleen in de oproep verschillen, want zo weet je zeker welk woord het verschil in klikken maakt.",
+      "Vier advertenties met elk een andere invalshoek in één advertentiegroep, want OpenAI vraagt om echt verschillende teksten.",
+      "Eén advertentie per advertentiegroep, want ChatGPT matcht op zoekwoorden en meer teksten zitten elkaar in de weg.",
+      "Eén advertentie met een pakkende slogan, want OpenAI raadt aan om je per aanbod op één sterke boodschap te richten."
+    ],
+    "juist": 1
+  },
+  "kern": "OpenAI raadt meerdere advertenties per aanbod aan, elk met een eigen invalshoek, zoals leeftijd, veiligheid of levertijd. Bijna gelijke teksten voegen weinig toe.",
+  "afleiders": [
+    "**Alleen de oproep wisselen:** het lijkt een zuivere test, maar OpenAI vraagt juist dat elke variant een andere invalshoek heeft in plaats van dezelfde boodschap te herhalen.",
+    "",
+    "**Eén per advertentiegroep:** ChatGPT koppelt advertenties niet simpelweg aan zoekopdrachten, maar weegt onder meer de bedoeling van het gesprek. OpenAI raadt juist meerdere advertenties per groep aan.",
+    "**Eén pakkende slogan:** OpenAI zegt 'build for coverage, not just one message'. Bovendien werkt een tekst die het voordeel uitlegt volgens OpenAI eerder dan een pakkende zin."
+  ],
+  "kort": "Denk aan een verkoper die vier keer dezelfde zin zegt, alleen met een ander slot. Een klant die over veiligheid twijfelt, hoort nog steeds niets over veiligheid. Zegt de verkoper telkens iets anders, dan past er vaker een zin bij de vraag van de klant. Zo werkt het in ChatGPT ook: verschillende invalshoeken geven het systeem meer gesprekken waarin je advertentie past.",
+  "begrippen": [
+    { "term": "Invalshoek", "uitleg": "het punt waarmee een advertentie overtuigt, bijvoorbeeld prijs, veiligheid, levertijd of voor wie het product is." },
+    { "term": "Advertentiegroep", "uitleg": "een groep advertenties binnen een campagne rond één thema of productcategorie." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over advertenties:\n- **Bouw voor dekking:** maak veel titel- en tekstvarianten per aanbod, zodat het systeem meer momenten vindt waarop je advertentie past.\n- **Maak elke variant anders:** elke titel en beschrijving brengt een andere invalshoek.\n- **Wees nuttig en eerlijk:** een tekst die uitlegt wat het product doet, voor wie en wanneer het helpt, past eerder dan een pakkende zin of een algemene oproep.\n- De beschrijving vult de titel aan en herhaalt hem niet.\n\nVolgens de pagina over advertentiegroepen zet je meerdere advertenties in één groep om verschillende benaderingen van hetzelfde thema te proberen. Een echt ander gebruik, met een andere boodschap of landingspagina, krijgt een eigen advertentiegroep.\n\nOpenAI beschrijft op deze pagina's niet hoe varianten rouleren of hoe je ze per advertentie vergelijkt. In de praktijk: leg vooraf vast welke invalshoek elke variant test, zodat je de uitkomst later kunt duiden.",
+  "kernpunt": "Test in ChatGPT Ads invalshoeken, geen synoniemen: elke variant zegt iets anders over het product.",
+  "toepassing": "Schrijf vandaag voor één product van een webshopklant drie advertentietitels met elk een andere invalshoek, bijvoorbeeld voor wie, wanneer en waarom.",
+  "bron": {
+    "titel": "Creating ads in Ads Manager | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001212-creating-ads-for-chatgpt-ads"
+  }
+}

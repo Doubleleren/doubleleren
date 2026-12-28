@@ -1,0 +1,43 @@
+{
+  "id": "20261228-sea-chatgpt-eigen-event-naam-spatie",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: een secundaire conversie als eigen event meten met de OpenAI-pixel, en de regels voor de eventnaam",
+  "matrix": ["sea:3.4.3"],
+  "cel": "ecom",
+  "titel": "Eigen event 'waardevolle bezoeker' voor ChatGPT Ads: klopt de code?",
+  "intro": "Een webshop in tuingereedschap krijgt nog weinig bestellingen via ChatGPT Ads. De klant wil daarom ook een tussenstap meten: een bezoeker die drie productpagina's bekijkt. De developer laat via GTM een tag met de OpenAI-pixel afgaan, met een eigen event. In de code staat als naam: 'waardevolle bezoeker'. Jij controleert de code voor hij live gaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "De naam wordt page_viewed, want een eigen event moet altijd de naam van een bestaand standaardevent krijgen.",
+      "De naam wordt Waardevolle Bezoeker, want een eigen eventnaam moet met een hoofdletter beginnen en eindigen op een letter.",
+      "De naam blijft zo, maar je zet hem in de eventdata bij type, want daar hoort de naam van een eigen event te staan.",
+      "De naam wordt waardevolle_bezoeker, want een eigen eventnaam mag alleen letters, cijfers, underscores en streepjes bevatten."
+    ],
+    "juist": 3
+  },
+  "kern": "Een spatie mag niet in de naam van een eigen event. Met een underscore ertussen voldoet de naam aan de regels van OpenAI.",
+  "afleiders": [
+    "**Naam van een standaardevent:** dat mag juist niet. Een eigen eventnaam mag niet gelijk zijn aan een standaardevent. En page_viewed telt elke paginaweergave, niet alleen waardevolle bezoekers.",
+    "**Met hoofdletters:** OpenAI raadt juist kleine letters aan. En de spatie blijft erin staan, dus de naam voldoet nog steeds niet.",
+    "**Naam bij type:** bij een eigen event staat bij type gewoon 'custom'. De eigen naam hoort in het veld custom_event_name, in het laatste deel van de aanroep.",
+    ""
+  ],
+  "kort": "Denk aan een bestandsnaam op een oude computer: een spatie of vreemd teken, en het systeem vindt het bestand niet terug. Eventnamen werken net zo. Het systeem leest ze letterlijk en accepteert alleen een vaste set tekens. Een underscore houdt de woorden leesbaar en de naam geldig.",
+  "begrippen": [
+    { "term": "Eigen event", "uitleg": "een event met een naam die je zelf kiest, voor een actie waar geen standaardnaam voor bestaat." },
+    { "term": "Standaardevent", "uitleg": "een event met een vaste naam van OpenAI, zoals page_viewed of order_created." },
+    { "term": "Secundaire conversie", "uitleg": "een tussenstap die je meet om te leren, maar waar je de campagne niet op stuurt." },
+    { "term": "GTM", "uitleg": "Google Tag Manager: een tool om meetcodes op de site te zetten zonder de code van de site zelf aan te passen." }
+  ],
+  "uitleg": "Volgens de documentatie van de OpenAI-pixel verstuur je een eigen event zo: oaiq(\"measure\", \"custom\", { type: \"custom\" }, { custom_event_name: \"waardevolle_bezoeker\" }).\n\n**Regels voor de naam:**\n- 1 tot 64 tekens.\n- Alleen letters, cijfers, underscores en streepjes.\n- Begint en eindigt met een letter of cijfer.\n- Niet gelijk aan een standaardevent. Kleine letters worden aangeraden.\n\nGebruik een eigen event alleen als geen standaardevent de actie beschrijft. Wil je dubbele events voorkomen (browser én server), geef dan beide hetzelfde event_id.\n\n**Meten, niet sturen.** Volgens de pagina over conversiegerichte campagnes kun je een eigen event nu niet kiezen als event waarop zo'n campagne stuurt. Het is dus een signaal om te leren, geen stuurdoel.\n\nDe pixeldocumentatie beschrijft geen installatie via GTM. In de praktijk: controleer de aanroep in de browserconsole met de optie debug van de pixel.",
+  "kernpunt": "Geef een eigen event een naam in kleine letters met underscores, en gebruik het om te meten, niet om op te sturen.",
+  "toepassing": "Zoek vandaag bij één klant met de OpenAI-pixel de eigen events op en controleer of een naam een spatie of hoofdletter bevat.",
+  "bron": {
+    "titel": "Measurement Pixel | OpenAI Ads",
+    "url": "https://developers.openai.com/ads/measurement-pixel"
+  }
+}

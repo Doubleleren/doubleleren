@@ -1,0 +1,41 @@
+{
+  "id": "20261228-cro-nieuwe-offertepagina-redirecttest",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Testontwerp kiezen: een complete nieuwe pagina op een eigen URL",
+  "matrix": ["cro:5.1.2"],
+  "cel": "leadgen",
+  "titel": "De nieuwe offertepagina staat al klaar op een eigen URL",
+  "intro": "Voor een verhuisbedrijf is een compleet nieuwe offertepagina gebouwd, met een andere opbouw, andere teksten en een ander formulier. Hij staat al klaar op een eigen URL. De klant wil weten of de nieuwe pagina meer aanvragen oplevert dan de huidige, voordat hij de oude vervangt. Optimizely draait al op de site.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke testopzet kies je?",
+    "opties": [
+      "Een multivariate test op de oude pagina, want dan zie je per onderdeel wat de meeste aanvragen geeft.",
+      "Een maand de nieuwe pagina live en dan vergelijken met de maand ervoor, want dat is het eerlijkst.",
+      "Een A/B-test met de nieuwe pagina nagebouwd in de editor, want een test hoort op één URL te draaien.",
+      "Een redirecttest die de helft van de bezoekers naar de nieuwe URL stuurt, want beide pagina's bestaan al."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij twee complete pagina's met elk een eigen URL test je de pagina's tegen elkaar met een redirecttest, tegelijk en met willekeurige verdeling.",
+  "afleiders": [
+    "**Een multivariate test:** die test combinaties van losse onderdelen op één pagina. Hier wil de klant weten of de hele nieuwe pagina beter is, en die bestaat al.",
+    "**Een maand na elkaar vergelijken:** dat voelt eerlijk, maar in de praktijk zijn twee maanden nooit gelijk: vakanties, campagnes en weer verschillen. Bij een test zien beide groepen tegelijk een versie.",
+    "**Nabouwen in de editor:** dat is dubbel werk, en een test hoeft niet op één URL te draaien. Optimizely heeft juist redirecttests om twee losse URL's te vergelijken.",
+    ""
+  ],
+  "kort": "Stel dat je twee recepten voor appeltaart wilt vergelijken. Je laat op hetzelfde feest de helft van de gasten taart A proeven en de andere helft taart B. Je gaat taart B niet eerst namaken met de ingrediënten van taart A. En je vergelijkt ook niet met een feest van vorige maand, want dan waren er andere gasten.",
+  "begrippen": [
+    { "term": "Redirecttest", "uitleg": "een test waarin een deel van de bezoekers automatisch naar een andere URL wordt gestuurd. Ook wel split-URL-test." },
+    { "term": "Multivariate test", "uitleg": "een test die meerdere onderdelen van één pagina tegelijk varieert, om te zien welke combinatie het best werkt." }
+  ],
+  "uitleg": "Volgens Optimizely vergelijk je met een redirecttest twee losse URL's als varianten in een A/B-test. Dat is handig bij landingspagina's of versies van een pagina met verschillende URL's.\n\nAandachtspunten uit de documentatie:\n- Richt de test op de **oorspronkelijke** URL, waar je bezoekers vandaan stuurt.\n- Zorg dat het Optimizely-script op **beide** pagina's staat.\n- Zet 'Forward all query parameters' aan, zodat bijvoorbeeld UTM-tags meegaan.\n- Een redirecttest kan een scheve verdeling van bezoekers geven. Optimizely noemt redirecttests daar een bekende oorzaak van.\n- Stuurt de redirect naar een ander domein, dan kan de meting voor die bezoekers haperen.\n- Gebruik paginaweergaven van de oorspronkelijke pagina niet als maat.\n\nIn de praktijk: meet verstuurde aanvragen, niet kliks op de knop. Beide pagina's hebben een ander formulier.",
+  "kernpunt": "Twee complete pagina's met eigen URL's test je met een redirecttest, niet met een voor- en nameting.",
+  "toepassing": "Kijk vandaag in de backlog van één klant of er een 'nieuwe pagina' staat die als voor- en nameting gepland is. Stel er een redirecttest voor in de plaats.",
+  "bron": {
+    "titel": "Optimizely: Test two URLs with a redirect experiment",
+    "url": "https://docs.optimizely.com/web-experimentation/docs/DH_v-test-two-urls-with-a-redirect-experiment"
+  }
+}

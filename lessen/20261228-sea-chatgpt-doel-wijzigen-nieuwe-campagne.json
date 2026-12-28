@@ -1,0 +1,42 @@
+{
+  "id": "20261228-sea-chatgpt-doel-wijzigen-nieuwe-campagne",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: wat je per campagne instelt en waarom je het doel achteraf niet kunt wijzigen",
+  "matrix": ["sea:3.1.2"],
+  "cel": "ecom",
+  "titel": "Van klikken naar bestellingen: kun je het campagnedoel omzetten?",
+  "intro": "Een webshop in koffiebonen draait drie weken een ChatGPT Ads-campagne met het doel Clicks. De OpenAI-pixel stuurt inmiddels bij elke bestelling het standaardevent order_created. De klant wil nu dat de campagne stuurt op bestellingen in plaats van op klikken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe regel je dat in Ads Manager?",
+    "opties": [
+      "Je maakt een nieuwe campagne met het doel Conversions, bijvoorbeeld via Clone Campaign, want het doel van een campagne ligt vast.",
+      "Je kiest in elke advertentiegroep order_created als doel, want het conversie-event stel je per advertentiegroep in, niet per campagne.",
+      "Je zet in de bestaande campagne het doel om naar Conversions, want de opgebouwde gegevens van drie weken blijven dan behouden.",
+      "Je kloont de campagne met hetzelfde doel Clicks en voegt daarna order_created toe, want een kloon neemt alle instellingen over."
+    ],
+    "juist": 0
+  },
+  "kern": "Het doel van een bestaande campagne kun je niet wijzigen. Voor sturen op bestellingen maak je een nieuwe campagne met Conversions; klonen mag daarvoor.",
+  "afleiders": [
+    "",
+    "**Per advertentiegroep:** het doel en het conversie-event horen bij de campagne, niet bij de advertentiegroep.",
+    "**Bestaande campagne omzetten:** volgens OpenAI kan dat niet. Het doel ligt vast zodra de campagne bestaat.",
+    "**Klonen met hetzelfde doel:** Clone Campaign werkt alleen om het doel of de manier van betalen te wisselen. Een kloon met hetzelfde doel kan niet."
+  ],
+  "kort": "Denk aan een treinkaartje. Je kiest de bestemming bij het kopen, en onderweg kun je die niet meer omzetten. Wil je ergens anders heen, dan koop je een nieuw kaartje. Je reisgegevens mag je wel overnemen. Het doel van een campagne werkt net zo: het bepaalt waarop het systeem stuurt en waarvoor je betaalt.",
+  "begrippen": [
+    { "term": "Doel (objective)", "uitleg": "waar de campagne op stuurt: zichtbaarheid (Views), klikken (Clicks) of conversies (Conversions)." },
+    { "term": "Conversie-event", "uitleg": "de actie op de site waarop een conversiecampagne stuurt, zoals een bestelling." },
+    { "term": "Clone Campaign", "uitleg": "een kopie van een campagne maken in Ads Manager, om een ander doel of een andere manier van betalen te kiezen." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over campagnes bestaat ChatGPT Ads uit campagnes, advertentiegroepen en advertenties.\n\n**Op campagneniveau** stel je in: titel, doel, conversie-event (alleen bij Conversions), budget, start- en einddatum, landen, en eventueel platforms en eigen doelgroepen.\n\n**Drie doelen:**\n- **Views:** je betaalt per 1.000 vertoningen.\n- **Clicks:** je betaalt per geldige klik.\n- **Conversions:** het systeem stuurt op één gekozen event. Je betaalt per klik (oCPC) of per vertoning (oCPM), niet per conversie.\n\n**Vast na het aanmaken:** het doel. En zet je een totaalbudget om naar een dagbudget, dan kun je niet meer terug.\n\n**Landen:** wil je alleen in één land adverteren, neem dat land dan uitdrukkelijk op. Andere landen uitsluiten is niet genoeg.\n\nOpenAI raadt aan om binnen een campagne meerdere advertentiegroepen te maken, elk met een eigen thema of boodschap.",
+  "kernpunt": "Kies het doel van een ChatGPT-campagne bewust bij de start: later wisselen betekent een nieuwe campagne.",
+  "toepassing": "Noteer vandaag bij één klant met ChatGPT Ads per campagne het doel, en markeer campagnes die eigenlijk op bestellingen zouden moeten sturen.",
+  "bron": {
+    "titel": "Creating campaigns for ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads"
+  }
+}

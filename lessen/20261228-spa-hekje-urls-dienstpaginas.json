@@ -1,0 +1,44 @@
+{
+  "id": "20261228-spa-hekje-urls-dienstpaginas",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "JavaScript-sites: routing met fragmenten (#/) of met de History API",
+  "matrix": ["5.3.3", "1.2.5"],
+  "cel": "leadgen",
+  "titel": "Het menu linkt naar /#/zonnepanelen, en alleen de homepage staat in Google",
+  "intro": "Een zonnepanelenbedrijf heeft een nieuwe site, gebouwd als single-page app: één pagina die met JavaScript steeds andere inhoud toont. Het menu linkt naar adressen als voorbeeld.nl/#/zonnepanelen, /#/thuisbatterij en /#/offerte. Voor bezoekers werkt alles. Twee maanden na de lancering staat alleen de homepage in Google. De developer zegt: 'Het zijn gewone <a href>-links, dus Google kan ze volgen.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de belangrijkste oorzaak?",
+    "opties": [
+      "Google toont nieuwe sites eerst alleen met hun homepage, want de andere pagina's komen pas na drie maanden in de index.",
+      "De links missen het attribuut rel=follow, want zonder dat attribuut volgt Googlebot geen links in een JavaScript-app.",
+      "Google kan JavaScript niet uitvoeren, want het leest alleen de HTML die de server stuurt en ziet daardoor alleen de homepage.",
+      "Het hekje in de adressen is het probleem, want Google pakt zulke adressen niet betrouwbaar op als aparte pagina's."
+    ],
+    "juist": 3,
+    "hint": "Vraag je af wat Google precies als één aparte pagina ziet."
+  },
+  "kern": "Inhoud achter een hekje (#) ziet Google niet betrouwbaar als een eigen pagina. Elke dienst heeft een eigen gewoon pad nodig, zoals /zonnepanelen.",
+  "afleiders": [
+    "**Eerst alleen de homepage:** zo'n wachttijd voor nieuwe sites noemt Google nergens in de uitleg over JavaScript-sites. De oorzaak zit in de adressen zelf.",
+    "**rel=follow ontbreekt:** dat klinkt als een vergeten instelling. Maar Google heeft alleen een <a>-element met een href nodig. Een rel=follow is niet nodig.",
+    "**Geen JavaScript:** dat was vroeger een zorg. Maar Google voert JavaScript wel uit bij het renderen. Het probleem is dat alle inhoud onder één adres met een hekje hangt.",
+    ""
+  ],
+  "kort": "Denk aan een flatgebouw waar alle bewoners hetzelfde huisnummer hebben, met een briefje erbij: 'vraag binnen naar kamer 3'. De postbode kent alleen het huisnummer. Alles wat achter het briefje zit, bezorgt hij op hetzelfde adres. Een hekje in een webadres werkt net zo: voor Google blijft het vaak één adres. Geef elke dienst daarom een eigen huisnummer.",
+  "begrippen": [
+    { "term": "Single-page app", "uitleg": "een website die uit één pagina bestaat en met JavaScript steeds andere inhoud laat zien, zonder een nieuwe pagina te laden." },
+    { "term": "Fragment (#)", "uitleg": "het deel van een webadres na het hekje. Het is bedoeld om naar een plek binnen een pagina te springen." },
+    { "term": "History API", "uitleg": "een functie in de browser waarmee JavaScript het adres in de adresbalk aanpast naar een gewoon pad, zoals /zonnepanelen." },
+    { "term": "Renderen", "uitleg": "de pagina opbouwen zoals een browser dat doet, inclusief het uitvoeren van JavaScript." }
+  ],
+  "uitleg": "**Wat Google schrijft** (JavaScript SEO basics)\n- Gebruik bij een single-page app met routing in de browser de History API.\n- Gebruik geen fragmenten om andere inhoud te laden, zodat Googlebot de URL's kan lezen. Adressen als #/products noemt Google een slechte gewoonte: Googlebot kan ze niet betrouwbaar herleiden.\n- Google vindt links alleen als het <a>-elementen met een href zijn.\n\n**Wat de developer doet**\n- Gewone links maken, zoals <a href=\"/zonnepanelen\">.\n- Met JavaScript de klik opvangen, de inhoud laden en het adres bijwerken via de History API.\n- Zorgen dat /zonnepanelen ook werkt als je het adres rechtstreeks opent (eigen advies: anders krijgt een bezoeker of Googlebot een fout).\n\n**Let op bij fouten**\nKan de app geen echte 404 geven, dan raadt Google aan om via JavaScript door te sturen naar een URL die wel een 404 geeft, of op de foutpagina met JavaScript een noindex toe te voegen.",
+  "kernpunt": "Ziet een dienst er in de adresbalk uit als /#/dienst, vraag dan om een gewoon pad per dienst.",
+  "toepassing": "Klik vandaag op de site van één klant door het hoofdmenu. Kijk of er ergens een # in het adres verschijnt terwijl er een andere dienst of pagina in beeld komt.",
+  "bron": {
+    "titel": "Understand the JavaScript SEO basics | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261228-cro-improvement-relatief-niet-absoluut",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Resultaten aflezen: relatieve uplift in de testtool",
+  "matrix": ["cro:6.1.1"],
+  "cel": "ecom",
+  "titel": "'+25%! Dus voortaan koopt een kwart van de bezoekers iets?'",
+  "intro": "Een A/B-test op de productpagina van een webshop in koffiebonen is klaar. Het origineel heeft een conversieratio van 2,0%, de variant van 2,5%. Optimizely toont bij Improvement: +25%. De klant leest het rapport en mailt: 'Geweldig, dus voortaan koopt 25% van de bezoekers iets?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Ja, want Improvement is het deel van alle bezoekers dat dankzij de variant extra iets koopt.",
+      "Nee, het wordt 2,5% in plaats van 2,0%, want Improvement is de stijging ten opzichte van 2,0%.",
+      "Nee, het wordt 27%, want Optimizely telt de Improvement op bij de conversie van het origineel.",
+      "Nee, het is 25 procentpunt, want bij een A/B-test toont Optimizely het absolute verschil."
+    ],
+    "juist": 1
+  },
+  "kern": "De +25% is relatief: de variant scoort een kwart beter dan het origineel. In absolute cijfers gaat de conversie van 2,0% naar 2,5%.",
+  "afleiders": [
+    "**Een kwart van de bezoekers koopt:** het percentage lijkt over alle bezoekers te gaan. Maar het vergelijkt de variant met het origineel, niet met het totaal aantal bezoekers.",
+    "",
+    "**27%:** de procenten lijken bij elkaar op te tellen. Maar 25% is een verhouding, geen extra procent bovenop 2,0%.",
+    "**25 procentpunt:** bij een A/B-test toont Optimizely juist de relatieve stijging. 25 procentpunt erbij zou betekenen dat de conversie naar 27% gaat."
+  ],
+  "kort": "Stel dat je bakker eerst 4 broden per uur verkocht en nu 5. Hij zegt trots: 'Een kwart meer!' Dat klopt, maar hij verkoopt nog steeds maar 5 broden, geen 25. Het percentage zegt hoeveel beter, niet hoeveel in totaal. Bij een testtool werkt Improvement precies zo.",
+  "begrippen": [
+    { "term": "Conversieratio", "uitleg": "het deel van de bezoekers dat een doel haalt, zoals een bestelling." },
+    { "term": "Relatieve stijging", "uitleg": "hoeveel procent beter de variant is dan het origineel: (2,5 − 2,0) / 2,0 = 25%." },
+    { "term": "Procentpunt", "uitleg": "het gewone verschil tussen twee percentages: van 2,0% naar 2,5% is 0,5 procentpunt." }
+  ],
+  "uitleg": "Volgens Optimizely toont de resultatenpagina bij een A/B-test de **relatieve** verbetering van de conversieratio ten opzichte van het origineel, als percentage. Dat geldt voor alle metrics in een A/B-test. Alleen bij multi-armed bandits, en bij tests met Stats Accelerator, toont Optimizely (ook) de absolute verbetering.\n\nOok het interval eromheen is relatief. Optimizely's voorbeeld: bij een interval van 1% tot 10% en een origineel van 25% valt de conversie van de variant naar verwachting tussen 25,25% en 27,5%.\n\nIn de praktijk:\n- Zet in een klantrapport altijd beide getallen: '+25% (van 2,0% naar 2,5%)'.\n- Reken het ook om naar bestellingen. Bij 40.000 bezoekers per maand zijn 0,5 procentpunt 200 extra bestellingen.\n- Een grote relatieve stijging op een lage conversie is in absolute aantallen vaak bescheiden. Dat voorkomt teleurstelling achteraf.",
+  "kernpunt": "Noem bij elke uplift ook de conversie vóór en na, zodat niemand een relatief percentage als totaal leest.",
+  "toepassing": "Open vandaag het laatste testrapport van één klant. Staat er alleen een percentage uplift, zet er dan de conversie van origineel en variant achter.",
+  "bron": {
+    "titel": "Optimizely: Confidence intervals and improvement intervals",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/confidence-intervals-and-improvement-intervals"
+  }
+}

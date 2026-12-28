@@ -1,0 +1,40 @@
+{
+  "id": "20261228-cro-sociale-bewijskracht-lage-aantallen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Gedragspsychologie: sociale bewijskracht met lage aantallen",
+  "matrix": ["cro:2.2.3"],
+  "cel": "ecom",
+  "titel": "'2 keer verkocht' onder elk nieuw product",
+  "intro": "Een kleine webshop in handgemaakt keramiek wil sociale bewijskracht toevoegen. Het voorstel: bij elk product prominent tonen hoe vaak het verkocht is. De meeste producten zijn nieuw en 0 tot 3 keer verkocht. Een paar klassiekers zijn honderden keren verkocht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Bij elk product het aantal tonen, want ook een laag getal bewijst dat het product echt besteld wordt.",
+      "Bij elk product het aantal tonen en lage getallen ophogen, want dan oogt elk product even populair.",
+      "Het aantal alleen tonen waar het hoog is, want een laag getal zegt juist dat weinig mensen kozen.",
+      "Nergens een aantal tonen, want sociale bewijskracht werkt alleen bij merken die iedereen al kent."
+    ],
+    "juist": 2
+  },
+  "kern": "Sociale bewijskracht werkt twee kanten op. Een hoog aantal geeft vertrouwen, een laag aantal zegt dat bijna niemand het wilde.",
+  "afleiders": [
+    "**Ook een laag getal tonen:** eerlijk zijn voelt goed. Maar NN/g noemt het grootste risico van sociale bewijskracht juist de indruk dat te weinig mensen iets goedkeuren.",
+    "**Lage getallen ophogen:** dan misleid je klanten met een getal dat niet klopt. Dat ondermijnt het vertrouwen dat je juist wilt opbouwen.",
+    "",
+    "**Alleen bij bekende merken:** het principe draait om twijfel bij de bezoeker, niet om de grootte van het merk. Ook bij een kleine webshop kan het twijfel wegnemen."
+  ],
+  "kort": "Denk aan twee restaurants naast elkaar. In het ene zitten twintig mensen, in het andere twee. De meeste voorbijgangers kiezen het volle restaurant, ook zonder de kaart te lezen. Hang je bij het lege restaurant een bord 'Vandaag 2 gasten', dan maak je het alleen erger.",
+  "begrippen": [
+    { "term": "Sociale bewijskracht", "uitleg": "mensen kijken naar wat anderen doen om te bepalen wat zij zelf doen, zoals een product kopen dat veel anderen kochten." }
+  ],
+  "uitleg": "Nielsen Norman Group beschrijft sociale bewijskracht als het verschijnsel dat mensen het gedrag van anderen gebruiken als leidraad voor hun eigen gedrag. Het helpt vooral om twijfel bij een beslissing weg te nemen. Volgens NN/g werkt het nog beter als het om mensen gaat die de bezoeker kent, zoals vrienden.\n\nRisico's volgens NN/g:\n- **Te lage aantallen:** het grootste risico is de indruk dat te weinig mensen iets goedkeuren. In een test vond een deelnemer een artikel onpopulair omdat weinig mensen het hadden gedeeld.\n- **Drukte en snelheid:** extra sociale elementen maken een pagina druk en trager, vooral op mobiel.\n- **Overdaad:** sommige sites gebruiken het zo vaak dat simpele handelingen ingewikkeld worden. Test daarom elke toepassing.\n\nIn de praktijk kies je per product een vorm die bij de aantallen past. Bij nieuwe producten kun je de teller weglaten en de klassiekers als 'veel gekocht' laten opvallen.",
+  "kernpunt": "Toon aantallen alleen als ze overtuigen. Bij lage aantallen kies je een andere vorm of laat je het weg.",
+  "toepassing": "Bekijk vandaag drie productpagina's van één webshop. Staat er ergens een teller of aantal reviews dat laag is? Noteer het als bevinding met het principe erbij.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Social Proof in the User Experience",
+    "url": "https://www.nngroup.com/articles/social-proof-ux/"
+  }
+}

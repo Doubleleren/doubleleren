@@ -1,0 +1,43 @@
+{
+  "id": "20261228-gsc-rol-freelancer-opruimklus",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Search Console: welke gebruikersrol geef je iemand die werk voor je doet",
+  "matrix": ["6.3.1", "4.1.2"],
+  "cel": "ecom",
+  "titel": "De freelancer moet sitemaps indienen, maar geen collega's toevoegen",
+  "intro": "Een webshop in fietsonderdelen huurt een freelancer in om 2.000 verouderde productpagina's op te ruimen. In Search Console moet hij sitemaps kunnen indienen, URL's kunnen inspecteren en na zijn werk op 'Oplossing valideren' kunnen klikken. Hij mag geen andere mensen toegang geven en Google Analytics niet koppelen. Jij beheert de property voor de klant.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke rol geef je de freelancer?",
+    "opties": [
+      "Gedelegeerde eigenaar, want alleen een eigenaar kan sitemaps indienen en een oplossing laten valideren.",
+      "Beperkte gebruiker, want die ziet alle rapporten en kan sitemaps indienen, maar geen mensen toevoegen.",
+      "Volledige gebruiker, want die kan sitemaps indienen en oplossingen valideren, maar geen mensen toevoegen.",
+      "Gekoppelde partner, want die kan namens de site acties doen in Search Console, zonder de data te zien."
+    ],
+    "juist": 2,
+    "hint": "Zoek de rol die net genoeg mag: alle acties voor deze klus, maar niets met gebruikers of koppelingen."
+  },
+  "kern": "Een volledige gebruiker kan sitemaps indienen, URL's inspecteren en oplossingen valideren. Gebruikers toevoegen en Analytics koppelen kan alleen een eigenaar.",
+  "afleiders": [
+    "**Gedelegeerde eigenaar:** dan kan hij het zeker allemaal. Maar een eigenaar kan ook mensen toevoegen en Analytics koppelen, en dat mocht juist niet. Bovendien kan een volledige gebruiker deze acties ook.",
+    "**Beperkte gebruiker:** de naam klinkt veilig. Maar een beperkte gebruiker kan geen sitemaps indienen en geen oplossingen valideren. URL-inspectie kan hij alleen deels.",
+    "",
+    "**Gekoppelde partner:** dat klinkt als een rol voor externe partijen. Maar een gekoppelde partner kan Search Console zelf niet openen, dus ook geen sitemap indienen of URL inspecteren."
+  ],
+  "kort": "Denk aan de sleutels van een winkel. De schoonmaker krijgt een sleutel van de voordeur en het magazijn. Hij krijgt niet de sleutel van de kluis, en hij mag geen sleutels bijmaken voor anderen. Zo werkt het ook met rollen: je geeft precies wat nodig is voor de klus, en niet meer. Dan hoef je achteraf ook minder te controleren.",
+  "begrippen": [
+    { "term": "Property", "uitleg": "een website of deel van een website dat je in Search Console beheert, met eigen rapporten en gebruikers." },
+    { "term": "Oplossing valideren", "uitleg": "een knop in Search Console waarmee je Google vraagt te controleren of een probleem op je pagina's is opgelost." },
+    { "term": "Gekoppelde partner (associate)", "uitleg": "een account of persoon die namens je site bepaalde dingen mag doen of zien, zonder Search Console te openen." }
+  ],
+  "uitleg": "**Wat de helppagina 'Managing owners, users, and permissions' zegt**\n- **Eigenaar:** volledige controle. Geverifieerde en gedelegeerde eigenaren hebben dezelfde rechten. Alleen een eigenaar kan eigenaren en gebruikers toevoegen en Google Analytics koppelen.\n- **Volledige gebruiker:** ziet alle data en kan een deel van de acties doen, zoals sitemaps indienen, URL-inspectie, URL's verwijderen, oplossingen valideren en links disavowen. Bij een adreswijziging kan hij alleen kijken.\n- **Beperkte gebruiker:** ziet de meeste data. Geen sitemaps indienen en geen oplossingen valideren, URL-inspectie alleen ophalen.\n- **Gekoppelde partner (associate):** kan namens de site bepaalde acties doen of bepaalde data krijgen, bijvoorbeeld via de Chrome Web Store, maar kan Search Console zelf niet openen.\n\n**Bij uitbesteed werk** (eigen advies)\n- Leg vooraf vast welke acties de freelancer doet, en noteer de datum.\n- Haal zijn toegang weg zodra de klus klaar is.\n- Let op: een volledige gebruiker kan ook URL's laten verwijderen en links disavowen. Spreek af dat hij dat niet doet zonder overleg.",
+  "kernpunt": "Geef bij uitbesteed werk de laagste rol die de klus mogelijk maakt, en haal hem weg als de klus klaar is.",
+  "toepassing": "Open vandaag bij één klant in Search Console Instellingen > Gebruikers en rechten. Kijk wie er eigenaar is, en of er nog iemand toegang heeft van een klus die al klaar is.",
+  "bron": {
+    "titel": "Managing owners, users, and permissions | Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/7687615?hl=en"
+  }
+}

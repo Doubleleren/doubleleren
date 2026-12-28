@@ -1,0 +1,42 @@
+{
+  "id": "20261228-skillveld-met-underscore-genegeerd",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een skill alleen zelf starten: de veldnaam moet precies kloppen",
+  "matrix": ["coderen-met-ai:4.2.2", "coderen-met-ai:4.2.1"],
+  "cel": "ecom",
+  "titel": "Je schreef dat alleen jij /prijsupdate start. Claude startte hem toch",
+  "intro": "Je skill /prijsupdate zet nieuwe prijzen in de productfeed van een webshop en uploadt de feed. Alleen jij mag hem starten. Daarom zette je in de kop van SKILL.md: disable_model_invocation: true. Je kreeg geen foutmelding. Toch startte Claude de skill vanmiddag zelf, toen je alleen vroeg of de feed klopte.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "De veldnaam moet disable-model-invocation zijn, met streepjes, want een onbekend veld slaat Claude Code zonder melding over.",
+      "De waarde moet yes zijn in plaats van true, want velden met ja of nee in een skill kennen alleen de woorden yes en no.",
+      "Het veld hoort in CLAUDE.md en niet in SKILL.md, want daar regel je welke skills Claude zelf mag starten en welke niet.",
+      "Het veld werkt alleen voor skills in ~/.claude/skills, want skills in de projectmap mag Claude altijd zelf starten."
+    ],
+    "juist": 0
+  },
+  "kern": "Claude Code kent alleen de exacte veldnaam met streepjes. Een veld dat het niet herkent, slaat het zonder foutmelding over. De skill stond dus gewoon open voor Claude.",
+  "afleiders": [
+    "",
+    "**yes in plaats van true:** sommige systemen zijn daar streng in. Maar volgens de documentatie werken true, false, yes, no, on, off, 1 en 0, in elke schrijfwijze. De waarde was het probleem niet.",
+    "**In CLAUDE.md:** daar staan afspraken voor Claude. Maar wie een skill mag starten, regel je volgens de documentatie in de kop van die skill zelf.",
+    "**Alleen in je eigen map:** de documentatie noemt zowel ~/.claude/skills als .claude/skills in de projectmap als plek voor skills, en zegt nergens dat dit veld per plek anders werkt."
+  ],
+  "kort": "Vergelijk het met een webformulier waarop je bij 'Opmerkingen' schrijft: niet bellen. Het systeem kijkt alleen naar het vakje 'Contactvoorkeur'. Je opmerking komt nergens aan, en niemand vertelt je dat. Claude Code leest alleen velden met precies de goede naam. Een veld met een tikfout is zo'n opmerking die niemand leest.",
+  "begrippen": [
+    { "term": "Skill", "uitleg": "een vaste werkwijze in een bestand SKILL.md, die je start met /naam of die Claude zelf kan kiezen." },
+    { "term": "Kop van SKILL.md", "uitleg": "het blok tussen twee regels met --- bovenaan het bestand, met instellingen zoals name en description." },
+    { "term": "disable-model-invocation", "uitleg": "een instelling in die kop. Op true kan Claude de skill niet zelf starten, alleen jij met /naam." }
+  ],
+  "uitleg": "**Wat de skillpagina zegt:** een veldnaam moet precies overeenkomen met de tabel, streepjes inbegrepen. Claude Code negeert een veld dat het niet herkent, zonder foutmelding. Is de YAML in de kop helemaal niet te lezen, dan laadt de skill nog steeds, maar zonder velden.\n\n**Wie start de skill?**\n- standaard: jij met /naam, en Claude zelf als de description past;\n- disable-model-invocation: true: alleen jij. Bedoeld voor werk met gevolgen, zoals iets versturen of publiceren. Claude Code blokkeert de aanroep als /naam niet als los woord in jouw bericht staat;\n- user-invocable: false: alleen Claude, voor achtergrondkennis.\n\n**Controleren:** met disable-model-invocation staat de description niet meer in Claudes context. In de praktijk test je het zo: vraag in een nieuwe sessie iets wat bij de skill past. Start Claude hem toch, kijk dan eerst naar de spelling van het veld.",
+  "kernpunt": "Werkt een instelling in een skill niet, controleer dan eerst de precieze veldnaam: Claude Code waarschuwt niet bij een tikfout.",
+  "toepassing": "Open vandaag de SKILL.md van een skill die iets verstuurt of uploadt. Controleer of er letterlijk disable-model-invocation: true staat, met streepjes.",
+  "bron": {
+    "titel": "Extend Claude with skills | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/skills"
+  }
+}

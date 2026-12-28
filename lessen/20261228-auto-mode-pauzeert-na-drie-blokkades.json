@@ -1,0 +1,43 @@
+{
+  "id": "20261228-auto-mode-pauzeert-na-drie-blokkades",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Auto mode pauzeert na herhaalde blokkades: wat er gebeurt en hoe het verdergaat",
+  "matrix": ["coderen-met-ai:3.2.4", "coderen-met-ai:6.2.3"],
+  "cel": "ecom",
+  "titel": "Drie keer geblokkeerd, en nu vraagt Claude Code weer overal om akkoord",
+  "intro": "Claude Code werkt in auto mode aan een script dat productfoto's van een webshop naar de testserver van de klant uploadt. Drie keer achter elkaar houdt de veiligheidscontrole de upload tegen. Daarna vraagt Claude Code ineens weer om toestemming, ook bij gewone stappen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er gebeurd, en hoe gaat auto mode weer verder?",
+    "opties": [
+      "Auto mode is voor de rest van de sessie uit, dus je start Claude Code opnieuw om weer in auto mode te werken.",
+      "De grens van drie blokkades staat te laag, dus je zet hem in je instellingen hoger om dit te voorkomen.",
+      "De veiligheidscontrole is vastgelopen, dus je schakelt over naar bypassPermissions om de klus af te maken.",
+      "Auto mode pauzeert na drie blokkades op rij, dus zodra je een gevraagde actie goedkeurt, loopt hij weer."
+    ],
+    "juist": 3
+  },
+  "kern": "Na drie blokkades op rij, of twintig in totaal, pauzeert auto mode en vraagt Claude Code weer zelf. Keur je een gevraagde actie goed, dan gaat auto mode verder.",
+  "afleiders": [
+    "**Opnieuw starten:** het voelt alsof auto mode uit staat. Maar hij pauzeert alleen. Eén goedgekeurde actie is genoeg om hem weer te laten lopen.",
+    "**Grens hoger zetten:** dat lijkt een snelle oplossing. Maar volgens de documentatie kun je de grenzen van drie op rij en twintig in totaal niet aanpassen.",
+    "**bypassPermissions:** dan vraagt Claude Code bijna niets meer. Maar die stand slaat de meeste toestemmingsvragen en veiligheidscontroles over. Dat past alleen in een afgeschermde omgeving, zoals een container of VM.",
+    ""
+  ],
+  "kort": "Vergelijk het met een parkeergarage met een automatische slagboom. Lukt het drie keer niet om je kaart te lezen, dan roept hij de portier erbij. Die kijkt even mee en laat je door. Daarna werkt de slagboom gewoon weer vanzelf. Na drie blokkades op rij ben jij die portier.",
+  "begrippen": [
+    { "term": "Auto mode", "uitleg": "een stand waarin Claude zonder vragen doorwerkt, terwijl een veiligheidscontrole riskante acties tegenhoudt." },
+    { "term": "Veiligheidscontrole (classifier)", "uitleg": "een apart model dat in auto mode acties van Claude beoordeelt voordat ze draaien. Leesacties en bewerkingen in je werkmap gaan er meestal niet langs." },
+    { "term": "/permissions", "uitleg": "een opdracht in Claude Code met je toestemmingen. Op het tabblad Recently blocked zie je wat auto mode tegenhield." },
+    { "term": "bypassPermissions", "uitleg": "een stand die de meeste toestemmingsvragen en veiligheidscontroles overslaat. Deny-regels blokkeren nog wel." }
+  ],
+  "uitleg": "**Wat de pagina over permissiestanden zegt:**\n- een geblokkeerde actie staat in /permissions onder **Recently blocked**. Daar keur je hem goed, zodat Claude het opnieuw mag proberen;\n- blokkeert de classifier 3 keer op rij of 20 keer in totaal, dan pauzeert auto mode en vraagt Claude Code weer om akkoord. Een goedgekeurde actie hervat auto mode;\n- die grenzen kun je niet veranderen;\n- zie je na drie blokkades een melding met aftellen en antwoord je niet binnen twee minuten, dan wordt de actie geblokkeerd en werkt Claude verder.\n\n**Steeds dezelfde blokkade?** Volgens de documentatie mist de classifier dan meestal context over jullie systemen. Volgens de best practices beschrijf je vertrouwde servers in autoMode in ~/.claude/settings.json. De classifier negeert autoMode in de projectinstellingen.",
+  "kernpunt": "Vraagt auto mode ineens weer overal om akkoord, kijk dan eerst wat er geblokkeerd werd. Keur alleen goed wat je zelf ook zou toestaan.",
+  "toepassing": "Typ vandaag in een Claude Code-sessie /permissions en kijk op het tabblad Recently blocked wat auto mode de laatste tijd tegenhield.",
+  "bron": {
+    "titel": "Choose a permission mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261228-cro-ga4-afsprakentool-als-verwijzing",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Datakwaliteit: een afsprakentool die als bron in GA4 opduikt",
+  "matrix": ["cro:1.3.1"],
+  "cel": "leadgen",
+  "titel": "Bijna alle afspraken komen 'van' de afsprakentool",
+  "intro": "Een tandartspraktijk laat patiënten een afspraak plannen in een externe afsprakentool, op het domein van die tool. Na het boeken komen ze terug op de bedankpagina van de praktijk, waar het key event 'afspraak_gepland' afgaat. In GA4 staat bij bijna alle afspraken het domein van de afsprakentool als bron, met medium referral.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je om de echte herkomst van nieuwe afspraken weer te zien?",
+    "opties": [
+      "Een filter op het rapport dat de tool verbergt, want dan tellen de afspraken weer bij de goede bron.",
+      "Afspraken voortaan in het CRM tellen, want GA4 kan bezoekers via een ander domein niet volgen.",
+      "Niets doen, want GA4 ziet een domein dat na de afspraak terugstuurt vanzelf als eigen verkeer.",
+      "Het domein van de tool bij ongewenste verwijzingen zetten, want dan telt GA4 het niet als bron."
+    ],
+    "juist": 3
+  },
+  "kern": "De afsprakentool is een onderdeel van het boekingsproces, geen bron van bezoekers. Daar is in GA4 een lijst met ongewenste verwijzingen voor.",
+  "afleiders": [
+    "**Een filter op het rapport:** dan zie je die rij niet meer. Maar de afspraken staan nog steeds op naam van de tool. Ze schuiven niet terug naar Google of de nieuwsbrief.",
+    "**Voortaan in het CRM tellen:** het CRM is nuttig, maar het probleem is op te lossen. GA4 heeft juist een instelling voor domeinen die je niet als bron wilt zien.",
+    "**Niets doen:** GA4 sluit vanzelf alleen je eigen domein en subdomeinen uit, en domeinen uit cross-domain meting. Een losse afsprakentool hoort daar niet bij.",
+    ""
+  ],
+  "kort": "Stel dat een winkel telt via welke deur klanten binnenkomen. Iedereen die even naar de paskamer in het pand ernaast loopt, komt via de zijdeur terug. Telt de winkel die zijdeur als ingang, dan lijkt het of de meeste klanten van de paskamer komen. Je moet de zijdeur dus niet meer als ingang tellen.",
+  "begrippen": [
+    { "term": "Verwijzing (referral)", "uitleg": "bezoek dat via een link op een andere website binnenkomt." },
+    { "term": "Key event", "uitleg": "een actie die je in GA4 als belangrijk markeert, zoals een geplande afspraak." },
+    { "term": "Ongewenste verwijzing", "uitleg": "een domein dat je in GA4 opgeeft, zodat GA4 het niet meer als bron van bezoek toont." }
+  ],
+  "uitleg": "Volgens de GA4-hulppagina over ongewenste verwijzingen voegt GA4 bij events van een opgegeven domein de parameter ignore_referrer=true toe. Dat domein wordt dan niet meer als verkeersbron getoond. Het klassieke voorbeeld op die pagina is een externe betaalomgeving waar klanten na het afrekenen terugkomen.\n\nInstellen (Engelse menunamen): Admin > Data collection and modification > Data streams > Web > je stream > Configure tag settings > Show all > List unwanted referrals.\n\nLet op:\n- Het werkt alleen vooruit. Sessies van vóór de instelling blijven aan de tool toegeschreven.\n- Je hebt de rol Editor of hoger op de property nodig.\n- Per gegevensstroom kun je hooguit 50 ongewenste verwijzingen opgeven.\n\nIn de praktijk vergelijk je de week na het instellen met de week ervoor. Daalt de tool als bron en stijgen de echte kanalen, dan werkt het.",
+  "kernpunt": "Is een extern domein een stap in je eigen proces, zet het dan bij ongewenste verwijzingen voordat je over kanalen rapporteert.",
+  "toepassing": "Open vandaag in GA4 van één klant het rapport Verkeersacquisitie en zoek bij medium referral naar boekings-, betaal- of afsprakentools.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Identify unwanted referrals",
+    "url": "https://support.google.com/analytics/answer/10327750"
+  }
+}

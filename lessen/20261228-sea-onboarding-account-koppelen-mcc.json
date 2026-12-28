@@ -1,0 +1,42 @@
+{
+  "id": "20261228-sea-onboarding-account-koppelen-mcc",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Nieuwe klant onboarden: een bestaand Google Ads-account aan het managersaccount van het bureau koppelen",
+  "matrix": ["sea:8.2.4"],
+  "cel": "ecom",
+  "titel": "Nieuwe webshopklant: hoe komt zijn Google Ads-account in jullie MCC?",
+  "intro": "Jullie bureau krijgt een nieuwe klant: een webshop in sportvoeding. De klant heeft zelf een Google Ads-account met twee jaar historie. Hij wil dat jullie het account voortaan beheren vanuit het managersaccount (MCC) van het bureau. Jij regelt de toegang in de eerste week.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe koppel je het account?",
+    "opties": [
+      "De klant stuurt vanuit zijn eigen account een verzoek naar jullie managersaccount, en jij accepteert dat in jullie managersaccount.",
+      "Jij stuurt vanuit het managersaccount een verzoek met de klant-ID, en een gebruiker met beheerderstoegang tot zijn account accepteert.",
+      "Jij stuurt vanuit het managersaccount een verzoek naar het e-mailadres van de klant, en elke gebruiker van zijn account kan accepteren.",
+      "Jij maakt vanuit het managersaccount een nieuw account aan, want een bestaand account kun je niet aan een managersaccount koppelen."
+    ],
+    "juist": 1
+  },
+  "kern": "Het verzoek komt van het managersaccount, met de klant-ID van het account. Iemand met beheerderstoegang tot dat account accepteert, en daarna is de koppeling meteen rond.",
+  "afleiders": [
+    "**Klant stuurt het verzoek:** het werkt andersom. Het managersaccount stuurt het verzoek via 'Link existing account', en het klantaccount accepteert.",
+    "",
+    "**E-mailadres en elke gebruiker:** je vult de klant-ID in, geen e-mailadres. En alleen iemand met beheerderstoegang tot het account kan accepteren.",
+    "**Nieuw account aanmaken:** een bestaand account kun je wel koppelen. Zo blijft de klant in zijn eigen account met twee jaar historie werken."
+  ],
+  "kort": "Denk aan een sleutelkastje bij een makelaar. De makelaar vraagt de sleutel van jouw huis aan. Jij, als eigenaar, geeft hem af. De makelaar kan het niet zelf regelen, en een huisgenoot zonder zeggenschap ook niet. Zo werkt het koppelen ook: het bureau vraagt, de beheerder van het account geeft akkoord.",
+  "begrippen": [
+    { "term": "Managersaccount (MCC)", "uitleg": "een Google Ads-account waarmee een bureau meerdere klantaccounts vanaf één plek beheert." },
+    { "term": "Klant-ID", "uitleg": "het nummer van een Google Ads-account, in de vorm 123-456-7890." },
+    { "term": "Beheerderstoegang", "uitleg": "het hoogste toegangsniveau tot een account. Alleen daarmee kun je onder meer een koppelverzoek accepteren." }
+  ],
+  "uitleg": "Volgens de hulppagina over het koppelen aan een managersaccount:\n- In het managersaccount ga je naar **Sub-account settings**, kies je het plusteken en dan **Link existing account**. Je vult één of meer klant-ID's in (één per regel) en stuurt het verzoek.\n- De beheerders van het klantaccount krijgen een e-mail. Accepteren kan via de link in die e-mail of in het klantaccount via **Access and security** > tabblad **Managers**.\n- Ook een gebruiker van een gekoppeld managersaccount met beheerderseigendom van het account kan accepteren.\n- Na het accepteren wordt het account automatisch gekoppeld.\n- Een verstuurd verzoek kun je intrekken via **Sent Link Requests**.\n- Accounts die je vanuit het managersaccount aanmaakt, zijn meteen gekoppeld.\n\nIn de praktijk hoort bij onboarding meer dan alleen de koppeling: zet in dezelfde week ook toegang tot de meting en (bij een webshop) Merchant Center op je lijst.",
+  "kernpunt": "Bij een nieuwe klant vraag je om de klant-ID: het bureau stuurt het verzoek, de beheerder van de klant accepteert.",
+  "toepassing": "Kijk vandaag in jullie managersaccount bij Sent Link Requests of er nog verzoeken openstaan, en stuur de klant zo nodig een herinnering.",
+  "bron": {
+    "titel": "Link an existing Google Ads account to your manager account - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7459601?hl=en"
+  }
+}

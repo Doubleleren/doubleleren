@@ -1,0 +1,43 @@
+{
+  "id": "20261228-mcp-json-sleutel-in-repo",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een MCP-koppeling delen met het team zonder je eigen API-sleutel mee te delen",
+  "matrix": ["coderen-met-ai:4.4.2", "coderen-met-ai:6.2.1"],
+  "cel": "leadgen",
+  "titel": "De CRM-koppeling staat in .mcp.json, met jouw sleutel erin",
+  "intro": "Je team werkt in één repository aan een rapport over de aanvragen van een installatiebedrijf. Je koppelde de MCP-server van hun CRM met --scope project. Claude Code zette de koppeling in .mcp.json, met je persoonlijke API-sleutel letterlijk in de headers. Je collega's moeten dezelfde koppeling krijgen, elk met een eigen sleutel.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe deel je de koppeling via de repo?",
+    "opties": [
+      "De sleutel in .mcp.json laten staan, want het bestand staat in een privérepo en alleen het team kan erbij.",
+      "In .mcp.json ${CRM_API_KEY} zetten, want dan vult Claude Code bij ieder de eigen sleutel uit diens omgeving in.",
+      "De koppeling naar user scope verplaatsen, want dan komt hij in de .mcp.json van elke repo en deelt Git hem mee.",
+      ".mcp.json in .gitignore zetten, want dan leest Claude Code de koppeling bij ieder uit diens eigen projectmap."
+    ],
+    "juist": 1
+  },
+  "kern": "Met ${CRM_API_KEY} staat in .mcp.json alleen de naam van een variabele. De koppeling deel je via Git, de sleutel zet ieder op zijn eigen computer.",
+  "afleiders": [
+    "**Sleutel laten staan:** de repo is privé, dus het voelt veilig. Maar iedereen met toegang ziet dan jouw sleutel, ook later nog in de geschiedenis van Git. En je collega's werken in het CRM onder jouw sleutel.",
+    "",
+    "**User scope:** de naam klinkt breed. Maar user scope staat in ~/.claude.json op jouw eigen computer. Daar komt niets van in de repo, dus je collega's krijgen niets.",
+    "**.mcp.json in .gitignore:** dan blijft de sleutel uit de repo. Maar dan blijft de hele koppeling ook op jouw laptop, en krijgen je collega's hem niet."
+  ],
+  "kort": "Vergelijk het met een formulier met een invulvak 'uw rekeningnummer'. Iedereen krijgt hetzelfde formulier, maar vult zijn eigen nummer in. Niemand ziet het nummer van een ander. ${CRM_API_KEY} is dat invulvak: het bestand is voor iedereen gelijk, de sleutel komt van ieders eigen computer.",
+  "begrippen": [
+    { "term": "MCP-server", "uitleg": "een koppeling waarmee Claude Code met een ander systeem kan werken, zoals een CRM." },
+    { "term": ".mcp.json", "uitleg": "een bestand in de hoofdmap van je project met de koppelingen die het team via de repo deelt." },
+    { "term": "Omgevingsvariabele", "uitleg": "een instelling met een naam en een waarde op je eigen computer, buiten je projectbestanden. Handig voor geheime sleutels." },
+    { "term": "Scope", "uitleg": "voor wie en waar een koppeling geldt: alleen jij in dit project, het hele team via de repo, of jij in al je projecten." }
+  ],
+  "uitleg": "**Drie plekken voor een koppeling** (volgens de MCP-pagina van Claude Code):\n- **local** (standaard): alleen jij, alleen dit project, opgeslagen in ~/.claude.json;\n- **project**: in .mcp.json in de hoofdmap, bedoeld om via versiebeheer met je team te delen;\n- **user**: alleen jij, in al je projecten, ook in ~/.claude.json.\n\n**Variabelen in .mcp.json:** Claude Code vult ${VAR} in met de waarde van die omgevingsvariabele. Met ${VAR:-standaard} geef je een waarde voor als hij ontbreekt. Dat werkt in command, args, env, url en headers. Ontbreekt een variabele zonder standaard, dan laadt de koppeling toch, met een waarschuwing in claude mcp list.\n\n**Veiligheid:** voor koppelingen uit .mcp.json vraagt Claude Code in een gewone sessie eerst om akkoord. Stond je sleutel al in een commit, dan is weghalen in de praktijk niet genoeg: vraag bij het CRM een nieuwe sleutel aan.",
+  "kernpunt": "Deel de koppeling, niet de sleutel: in .mcp.json staat alleen ${NAAM}, de echte sleutel blijft op ieders eigen computer.",
+  "toepassing": "Open vandaag .mcp.json in een repo waar je mee werkt. Staat er ergens een sleutel of token letterlijk in, vervang hem door ${NAAM} en zet de echte waarde in je eigen omgeving.",
+  "bron": {
+    "titel": "Connect Claude Code to tools via MCP | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/mcp"
+  }
+}

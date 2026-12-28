@@ -1,0 +1,42 @@
+{
+  "id": "20261228-sea-chatgpt-productfeed-tabblad-leeg",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: een productfeedcampagne opzetten en controleren of de feed goed is binnengekomen",
+  "matrix": ["sea:3.3.4"],
+  "cel": "ecom",
+  "titel": "Feed met 1.200 producten geüpload, maar het tabblad Products is leeg",
+  "intro": "Een webshop in campingartikelen heeft gisteren in ChatGPT Ads Manager een productfeed geüpload: 1.200 producten. De uploadgeschiedenis toont geen fouten. De productfeedcampagne is aangemaakt, maar wacht nog op review en heeft nog niets vertoond. Het tabblad Products is leeg. Een collega wil de feed opnieuw uploaden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen je collega?",
+    "opties": [
+      "Opnieuw uploaden is nodig, want een feed die zonder fouten is verwerkt, toont zijn producten meteen in het tabblad Products.",
+      "Opnieuw uploaden is nodig, want een leeg tabblad betekent dat Support de producten heeft afgekeurd op het beleid.",
+      "Opnieuw uploaden heeft geen zin, want producten uit de feed staan eerst een week in de gewone antwoorden van ChatGPT.",
+      "Opnieuw uploaden heeft geen zin, want het tabblad Products is een rapport en toont pas producten na vertoningen."
+    ],
+    "juist": 3
+  },
+  "kern": "Het tabblad Products is een rapport, geen catalogus. Er verschijnen pas producten als de campagne vertoningen heeft, en dan nog tot zeven uur later.",
+  "afleiders": [
+    "**Meteen zichtbaar:** het tabblad laat alleen producten met leveringsdata zien. Een campagne die nog niets vertoonde, kan een leeg tabblad hebben zonder dat de upload mislukt is.",
+    "**Afgekeurd door Support:** een leeg tabblad zegt niets over afkeuring. Afgekeurde items zie je in de telling bij Items, en Support beoordeelt die ook niet handmatig.",
+    "**Eerst in gewone antwoorden:** in deze bètafase worden feedproducten alleen in advertenties gebruikt. Ze verschijnen niet in gewone gesprekken in ChatGPT.",
+    ""
+  ],
+  "kort": "Denk aan de kassabon van een winkel. Daarop staat alleen wat echt over de toonbank ging, niet alles wat in de schappen ligt. Zolang er niets verkocht is, is de bon leeg, ook al is het magazijn vol. Het tabblad Products werkt net zo: het toont wat er vertoond is, niet wat je hebt geüpload.",
+  "begrippen": [
+    { "term": "Productfeed", "uitleg": "een bestand met al je producten en hun gegevens, zoals titel, prijs, afbeelding en voorraad." },
+    { "term": "Productfeedcampagne", "uitleg": "een campagnetype in ChatGPT Ads waarbij de advertenties automatisch uit je productfeed worden gemaakt." },
+    { "term": "Review", "uitleg": "de controle van OpenAI voordat een advertentie mag verschijnen." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over productfeedcampagnes:\n- Je importeert een feed via een CSV- of TXT-bestand, een vaste HTTPS-URL of SFTP.\n- Bij een bestand staat 'Keep products from expiring' standaard aan: Ads Manager verwerkt het laatste bestand dan dagelijks opnieuw. Zet je het uit, dan verlopen producten 14 dagen na de upload.\n- Controleer een upload in de **Upload History**. De tooltip bij Items toont Ingested, Processed, Not approved en Ready. Die tellen aanbiedingen, geen unieke producten.\n- Per advertentiegroep kies je met **productfilters** welke producten meedoen. Eigen labels zet je in het veld ads_metadata.\n- Nieuwe productfeedcampagnes richten zich alleen op landen.\n- OpenAI kiest zelf of een product als losse kaart of in een carrousel verschijnt.\n\nRapportage: na de eerste levering kan een product tot zeven uur nodig hebben om in Products te verschijnen. Vertoningen en klikken worden ongeveer elk kwartier bijgewerkt, uitgaven lopen 7 tot 8 uur achter.",
+  "kernpunt": "Controleer een nieuwe feed in de uploadgeschiedenis, niet in het tabblad Products: dat vult zich pas na vertoningen.",
+  "toepassing": "Kijk vandaag bij één webshopklant met een ChatGPT-feed via een bestand of 'Keep products from expiring' aanstaat, zodat de producten niet na 14 dagen verlopen.",
+  "bron": {
+    "titel": "Create Campaigns from Product Feeds | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001268-create-campaigns-from-product-feeds"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261228-cro-verplichte-velden-sterretje",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Frictie in formulieren: verplichte velden markeren",
+  "matrix": ["cro:2.2.1"],
+  "cel": "leadgen",
+  "titel": "Drie foutmeldingen na 'Verstuur', en dan haken ze af",
+  "intro": "Een installatiebedrijf heeft een offerteformulier met acht velden. Vijf zijn verplicht, drie niet. Bovenaan het formulier staat in kleine letters: 'Vul alle verplichte velden in.' Bij de velden zelf staat niets. In sessie-opnames zie je bezoekers op 'Verstuur' tikken, waarna er een paar foutmeldingen verschijnen. Daarna verlaten velen de pagina.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je als eerste aan?",
+    "opties": [
+      "Bij elk verplicht veld een sterretje of 'verplicht', want bezoekers lezen de tekst bovenaan vaak niet.",
+      "De zin bovenaan groter en vet maken, want dan lezen bezoekers eerst welke velden verplicht zijn.",
+      "Een sterretje in lichtgrijs, want een felle markering bij elk veld maakt het formulier onrustig.",
+      "Een pop-up bij openen die de verplichte velden noemt, want dan weet iedereen het vóór hij begint."
+    ],
+    "juist": 0
+  },
+  "kern": "Zet de markering bij het veld zelf. Daar kijkt de bezoeker op het moment dat hij beslist of hij iets invult.",
+  "afleiders": [
+    "",
+    "**De zin bovenaan groter maken:** het lijkt logisch dat een opvallende instructie wel gelezen wordt. Maar volgens NN/g slaan mensen instructies bovenaan een formulier juist vaak over, en wie ze leest, vergeet ze weer.",
+    "**Een lichtgrijs sterretje:** rustig oogt prettig, maar NN/g raadt bleekgrijs en weinig contrast juist af. Slechtzienden en ouderen zien het dan niet, en iedereen ziet het trager.",
+    "**Een pop-up bij openen:** dat is dezelfde instructie vooraf, alleen met een extra klik. Tegen de tijd dat iemand bij veld zes is, is hij hem vergeten."
+  ],
+  "kort": "Denk aan een parkeergarage waar bij de ingang een bord hangt: 'Rij niet in de vakken met een gele streep.' Bij de vakken zelf staat niets. Halverwege de garage weet niemand meer welke vakken het waren. Staat de markering in het vak zelf, dan zie je het precies op het moment dat het ertoe doet.",
+  "begrippen": [
+    { "term": "Frictie", "uitleg": "alles wat een bezoeker vertraagt of laat twijfelen op weg naar zijn doel, zoals een onduidelijk formulier." },
+    { "term": "Sessie-opname", "uitleg": "een video-achtige weergave van hoe een bezoeker scrolt, tikt en typt op de site." }
+  ],
+  "uitleg": "Nielsen Norman Group adviseert om alle verplichte velden te markeren, met een sterretje (rood of niet) of het woord 'verplicht'. Het sterretje neemt weinig ruimte in en wordt breed herkend.\n\nWaarom niet alleen een zin bovenaan:\n- Mensen lezen instructies bovenaan een formulier nog minder dan andere tekst.\n- Wie ze leest, vergeet ze, zeker bij lange formulieren of als hij even wordt gestoord.\n- De meeste mensen gaan niet zoeken welke velden optioneel zijn. Ze gokken, en dan volgen overgeslagen velden en foutmeldingen.\n\nOptionele velden ook markeren (bijv. 'optioneel') helpt volgens NN/g, omdat het denkwerk scheelt. Kies voor het sterretje geen bleekgrijs: rood is wat mensen op het web verwachten.\n\nEen uitzondering: bij een kort inlogformulier mag het sterretje weg. Bij een offerteformulier met acht velden niet.",
+  "kernpunt": "Markeer elk verplicht veld bij het veld zelf, en vertrouw niet op een zin bovenaan.",
+  "toepassing": "Open vandaag het belangrijkste formulier van één klant op je telefoon. Kun je bij elk veld zien of het verplicht is zonder naar boven te scrollen? Zo niet, noteer het als bevinding.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Marking Required Fields in Forms",
+    "url": "https://www.nngroup.com/articles/required-fields/"
+  }
+}

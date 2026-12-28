@@ -1,0 +1,41 @@
+{
+  "id": "20261228-cro-gebruikerstest-drie-rondes-van-vijf",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Gebruikersonderzoek: hoeveel deelnemers per testronde",
+  "matrix": ["cro:2.3.1"],
+  "cel": "leadgen",
+  "titel": "Budget voor 15 gebruikerstests: alles in één week?",
+  "intro": "Een orthodontiepraktijk wil weten waarom weinig ouders het formulier 'Gratis intakegesprek' afronden. Er is budget voor gebruikerstests met 15 deelnemers, allemaal ouders die een afspraak voor hun kind willen. De praktijkmanager wil alle 15 in één week laten testen en daarna in één keer alles verbeteren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je die 15 tests het beste in?",
+    "opties": [
+      "In één ronde met alle 15, want hoe meer mensen tegelijk testen, hoe meer problemen je vindt.",
+      "In drie rondes van 5 met verbeteringen ertussen, want na een paar mensen zie je vooral herhaling.",
+      "In vijftien rondes van 1 deelnemer, want na elke persoon kun je meteen verbeteren en verder testen.",
+      "Eerst 10 ouders, dan 5 anderen, want pas met 10 mensen in één ronde is de uitkomst significant."
+    ],
+    "juist": 1
+  },
+  "kern": "Na ongeveer vijf deelnemers zie je steeds dezelfde problemen. Verbeter dan eerst, en test de nieuwe versie met de volgende vijf.",
+  "afleiders": [
+    "**Eén ronde met 15:** meer mensen klinkt als meer inzicht. Maar elke extra deelnemer laat minder nieuws zien. Deelnemer 6 tot en met 15 tonen vooral wat je al wist.",
+    "",
+    "**Vijftien rondes van 1:** snel bijsturen klinkt slim. Maar één persoon kan zich net anders gedragen dan de rest. Pas met een paar mensen zie je wat echt een patroon is.",
+    "**Eerst 10, dan 5:** bij gebruikerstests gaat het om problemen vinden, niet om een significant getal. Tien in de eerste ronde levert vooral herhaling op."
+  ],
+  "kort": "Denk aan een nieuwe wandelroute die je laat proberen. De eerste paar wandelaars vallen allemaal over dezelfde losse steen. Laat je er nog tien over lopen, dan leer je niets nieuws. Leg je eerst de steen vast, dan ontdekken de volgende wandelaars het modderpad verderop.",
+  "begrippen": [
+    { "term": "Gebruikerstest", "uitleg": "je kijkt mee terwijl iemand uit de doelgroep een taak op de site doet, zoals een formulier invullen." },
+    { "term": "Testronde", "uitleg": "één reeks gebruikerstests, waarna je de bevindingen verwerkt voordat je verder test." }
+  ],
+  "uitleg": "Nielsen Norman Group rekent met een model waarin één gebruiker gemiddeld zo'n 31% van de problemen laat zien. Elke volgende gebruiker voegt minder nieuws toe. Na de vijfde zie je volgens NN/g vooral dezelfde bevindingen terug.\n\nHun advies bij budget voor 15 gebruikers: doe drie studies met elk 5.\n- De eerste ronde vindt ongeveer 85% van de problemen.\n- Na het herontwerp controleert ronde twee of de oplossingen werken en vindt ze wat er nog over is.\n- Ronde drie vangt de laatste restjes.\n\nUitzonderingen volgens NN/g:\n- **Duidelijk verschillende groepen** (bijv. ouders en verwijzende tandartsen): test 3 tot 4 mensen per groep.\n- **Kwantitatieve studies**, waarin je cijfers wilt meten: ongeveer 20 deelnemers.\n\nHet model geldt voor vergelijkbare gebruikers die de site op een vergelijkbare manier gebruiken.",
+  "kernpunt": "Test met ongeveer vijf mensen per ronde, verbeter, en test dan opnieuw.",
+  "toepassing": "Kijk vandaag in het onderzoeksplan van één klant hoeveel deelnemers er per ronde gepland staan. Zijn het er meer dan vijf uit één groep, stel dan voor om het in rondes te splitsen.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Why You Only Need to Test with 5 Users",
+    "url": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+  }
+}

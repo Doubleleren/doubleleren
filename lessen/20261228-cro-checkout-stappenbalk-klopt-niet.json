@@ -1,0 +1,41 @@
+{
+  "id": "20261228-cro-checkout-stappenbalk-klopt-niet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Frictie in de checkout: een stappenbalk die niet klopt",
+  "matrix": ["cro:2.2.1"],
+  "cel": "ecom",
+  "titel": "'Stap 2 van 3', maar er komen nog drie stappen",
+  "intro": "Een webshop in matrassen toont bovenaan de checkout: '1 Gegevens – 2 Betalen – 3 Klaar'. Na 'Gegevens' verschijnt onverwacht de stap 'Account aanmaken of als gast verder', en daarna nog 'Bezorgmoment kiezen'. In sessie-opnames zie je klanten op '1 Gegevens' tikken om iets te wijzigen, maar daar gebeurt niets.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je voor de stappenbalk?",
+    "opties": [
+      "De balk laten staan en stap 3 'Bijna klaar' noemen, want dan voelt de rest van de checkout korter.",
+      "Alle stappen klikbaar maken, ook latere, want dan kan de klant zelf vooruit springen naar betalen.",
+      "Alle echte stappen tonen en eerdere stappen klikbaar maken, zodat klanten weten waar ze staan.",
+      "Alleen de kleur van de huidige stap aanpassen, want kleur is het snelste signaal voor de klant."
+    ],
+    "juist": 2
+  },
+  "kern": "Een stappenbalk is een belofte over wat er nog komt. Hij moet alle echte stappen laten zien, en terug moet met één tik kunnen.",
+  "afleiders": [
+    "**Stap 3 'Bijna klaar' noemen:** het voelt sneller, maar de balk klopt dan nog steeds niet. Baymard noemt een stapaantal dat halverwege verandert juist een veelgemaakte fout.",
+    "**Ook latere stappen klikbaar maken:** vrijheid klinkt klantvriendelijk. Maar zo kan iemand verplichte gegevens overslaan. Baymard noemt dat een veelgemaakte fout.",
+    "",
+    "**Alleen de kleur aanpassen:** kleur helpt, maar Baymard waarschuwt dat het verschil tussen klaar, nu en straks nooit alleen op kleur mag rusten. En het echte probleem, de ontbrekende stappen, blijft."
+  ],
+  "kort": "Denk aan een navigatie-app die zegt: 'Nog 2 km.' Na die 2 km zegt hij ineens: 'Nog 5 km.' Dan vertrouw je hem niet meer, ook al rijd je de goede kant op. Een stappenbalk werkt net zo. Klopt hij één keer niet, dan twijfelt de klant bij elke volgende stap.",
+  "begrippen": [
+    { "term": "Stappenbalk", "uitleg": "de balk bovenaan een checkout die laat zien uit welke stappen het afrekenen bestaat en waar je nu bent." },
+    { "term": "Checkout", "uitleg": "de pagina's waar een klant zijn gegevens invult en afrekent." }
+  ],
+  "uitleg": "Baymard Institute beschrijft een stappenbalk als een belofte over wat er al gebeurd is en wat er nog komt. Hun richtlijnen:\n- De balk toont het echte aantal stappen, geen vereenvoudigde versie. Neem ook de winkelwagen, de accountkeuze en de bevestiging mee.\n- Laat geen stappen onaangekondigd verschijnen of verdwijnen.\n- Maak eerdere stappen klikbaar, en laat ze voorspelbaar naar de juiste plek teruggaan. Volgens Baymard proberen gebruikers vaak op eerdere stappen te klikken.\n- Latere stappen niet klikbaar maken als klanten daarmee verplichte gegevens kunnen overslaan.\n- Laat het verschil tussen afgerond, huidig en komend niet alleen van kleur afhangen.\n\nBaymard merkt ook op dat niet elke checkout een zichtbare stappenbalk nodig heeft. Maar staat er een, dan moet hij kloppen.",
+  "kernpunt": "Laat de stappenbalk precies de echte stappen tonen, en maak terug naar een eerdere stap altijd mogelijk.",
+  "toepassing": "Loop vandaag de checkout van één webshop door en tel de stappen. Klopt dat aantal met de stappenbalk, en kun je met één tik terug naar een eerdere stap?",
+  "bron": {
+    "titel": "Baymard Institute: Progress Indicators for UI/UX",
+    "url": "https://baymard.com/blog/progress-indicator-ui-ux"
+  }
+}

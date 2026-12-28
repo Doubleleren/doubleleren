@@ -1,0 +1,43 @@
+{
+  "id": "20261228-sea-microsoft-dynamische-remarketing-kopers",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Microsoft Ads: dynamische remarketinglijsten voor Audience-advertenties en de UET-parameters ecomm_prodid en ecomm_pagetype",
+  "matrix": ["sea:2.3.4"],
+  "cel": "ecom",
+  "titel": "Kopers zien wekenlang advertenties voor de matras die ze al kochten",
+  "intro": "Een matrassenwebshop draait in Microsoft Ads Audience-advertenties op de dynamische remarketinglijst 'Product viewers'. Klanten klagen dat ze na hun aankoop nog wekenlang advertenties zien voor precies de matras die ze kochten. Op de productpagina's stuurt de UET-tag ecomm_prodid en ecomm_pagetype 'product' mee. Op de bedankpagina staat alleen de gewone UET-tag.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat lost dit op?",
+    "opties": [
+      "Op de bedankpagina ecomm_prodid en ecomm_pagetype 'purchase' meesturen, want dan verhuist de koper naar 'Past buyers'.",
+      "De lijst vervangen door impression-based remarketing, want die lijst haalt kopers na hun bestelling er vanzelf uit.",
+      "Op de bedankpagina ecomm_pagetype 'cart' meesturen, want een afgeronde bestelling hoort bij de winkelwagenverlaters.",
+      "Op de bedankpagina alleen ecomm_pagetype 'purchase' meesturen, want het product-ID is alleen nodig op productpagina's."
+    ],
+    "juist": 0
+  },
+  "kern": "Pas als de bedankpagina het product-ID en pagetype 'purchase' meestuurt, komt de koper op 'Past buyers' en verdwijnt hij voor dat product uit de andere lijsten.",
+  "afleiders": [
+    "",
+    "**Impression-based remarketing:** die lijst bestaat uit mensen die je advertenties zagen. Kopers eruit halen beschrijft Microsoft alleen voor dynamische lijsten, via Past buyers.",
+    "**Pagetype 'cart':** 'cart' is voor mensen die iets in de winkelwagen legden en niet kochten. Een koper hoort juist op 'Past buyers'.",
+    "**Alleen pagetype:** Microsoft zegt dat product-ID én pagetype nodig zijn op elke pagina die een lijst moet bijwerken. Ontbreekt er één, dan wordt de lijst voor die pagina niet bijgewerkt."
+  ],
+  "kort": "Denk aan een winkel die klanten nabelt over producten die ze bekeken. Hoort de verkoper niet van de kassa wat er verkocht is, dan blijft hij bellen over een product dat de klant al thuis heeft. De bedankpagina is die kassa. Pas als die doorgeeft welk product verkocht is, weet het systeem dat het nabellen kan stoppen.",
+  "begrippen": [
+    { "term": "Dynamische remarketinglijst", "uitleg": "een lijst die bezoekers koppelt aan de producten die ze bekeken, zochten, in de winkelwagen legden of kochten." },
+    { "term": "UET-tag", "uitleg": "de meetcode van Microsoft Ads op de website." },
+    { "term": "ecomm_prodid", "uitleg": "het product-ID dat de UET-tag meestuurt. Het moet gelijk zijn aan het ID in de productfeed in Microsoft Merchant Center." },
+    { "term": "ecomm_pagetype", "uitleg": "het soort pagina dat de UET-tag meestuurt, zoals 'product', 'cart' of 'purchase'." }
+  ],
+  "uitleg": "Volgens de Microsoft-pagina over dynamische remarketinglijsten heb je nodig: een catalogusfeed in Microsoft Merchant Center, een JavaScript-UET-tag en de parameters ecomm_prodid en ecomm_pagetype.\n\n**Vijf lijsten en hun pagetype:**\n- General visitors: home, category of other\n- Product searchers: searchresults\n- Product viewers: product\n- Shopping cart abandoners: cart\n- Past buyers: purchase\n\nKomt iemand voor een product op Past buyers, dan verdwijnt hij voor dat product uit de andere lijsten. Daarvoor moet de bedankpagina beide parameters sturen. Bij meer producten in één bestelling stuur je een reeks product-ID's.\n\nEen nieuwe lijst heeft tot 24 uur nodig voordat de targeting werkt. Je kunt de lijsten gebruiken in Search- en Audience-campagnes. Audience-campagnes met dynamische remarketing zijn nog niet voor iedereen beschikbaar.\n\nControleer de parameters met de UET Tag Helper.",
+  "kernpunt": "Laat de bedankpagina altijd het gekochte product-ID meesturen: zonder kassabon blijft remarketing achter kopers aanlopen.",
+  "toepassing": "Open vandaag bij één webshopklant met Microsoft Ads een testbestelling met de UET Tag Helper en kijk of de bedankpagina ecomm_prodid en ecomm_pagetype 'purchase' meestuurt.",
+  "bron": {
+    "titel": "Dynamic remarketing lists: Remarketing for products - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_audiences_productaudience"
+  }
+}

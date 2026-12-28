@@ -1,0 +1,43 @@
+{
+  "id": "20261228-sea-ip-adres-offline-import-gemaskeerd",
+  "type": "nieuws",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads waarschuwt met 'Fix IP Address Format' bij verkeerd opgemaakte IP-adressen in offline conversie-imports (december 2026)",
+  "matrix": ["sea:5.1.7", "sea:9.2.2"],
+  "cel": "alle",
+  "titel": "Melding 'Fix IP Address Format': wat doet de developer fout?",
+  "intro": "Een klant importeert elke week offline verkopen in Google Ads via Data Manager. Lang niet elke rij heeft een GCLID, dus sinds kort stuurt hij ook een IP-adres mee. Voor de privacy heeft de developer het laatste deel vervangen, zoals 192.0.2.xxx. Nu staat er bij de offline conversies een melding: 'Fix IP Address Format'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je de developer aanpassen?",
+    "opties": [
+      "Het IP-adres eerst hashen met SHA-256, net als e-mailadressen, want persoonsgegevens mogen alleen gehasht naar Google.",
+      "Alle bekende IP-adressen van de klant in één cel zetten, gescheiden door komma's, want meer adressen geven een betere match.",
+      "Het volledige IP-adres van het apparaat als platte tekst sturen, want een gemaskeerd adres wordt niet geaccepteerd.",
+      "Het IP-adres van de eigen webserver sturen, want voor de koppeling telt alleen dat het adres volledig is ingevuld."
+    ],
+    "juist": 2
+  },
+  "kern": "Google wil per rij één volledig IPv4- of IPv6-adres van het apparaat van de klant, als platte tekst. Een adres met 'xxx' erin valt onder de ongeldige tekens.",
+  "afleiders": [
+    "**Hashen:** bij e-mailadressen hoort dat wel, maar een IP-adres moet volgens Google juist ongehasht zijn. Een gehasht adres is zelf een van de fouten waarvoor de melding verschijnt.",
+    "**Alles in één cel:** Google wil één adres per rij. Een lijstje in één cel is een van de vier fouten die de melding noemt.",
+    "",
+    "**Serveradres:** Google vraagt uitdrukkelijk het IP-adres van het apparaat van de klant, niet dat van je server. Een correct opgemaakt serveradres is dus nog steeds het verkeerde adres."
+  ],
+  "kort": "Denk aan een pakket met een adreslabel waarop het huisnummer is weggelakt. De bezorger komt tot in de straat, maar weet niet bij welke deur hij moet aanbellen. Google gebruikt het IP-adres om een verkoop aan de juiste klik te koppelen als de klik-ID ontbreekt. Met een half adres lukt dat niet. Daarom moet het adres compleet zijn.",
+  "begrippen": [
+    { "term": "GCLID", "uitleg": "een code die Google Ads bij een klik aan de URL hangt. Bewaar je die, dan kan Google een latere verkoop aan die klik koppelen." },
+    { "term": "Offline conversie-import", "uitleg": "verkopen of afspraken die niet op de site gebeuren (bijvoorbeeld in het CRM) achteraf naar Google Ads sturen." },
+    { "term": "Hashen", "uitleg": "een gegeven onomkeerbaar omzetten in een code. Voor e-mailadressen gebruikelijk, voor IP-adressen hier juist niet de bedoeling." },
+    { "term": "Data Manager", "uitleg": "de plek in Google Ads waar je gegevensbronnen koppelt, zoals een bestand of CRM met offline verkopen." }
+  ],
+  "uitleg": "Volgens de hulppagina over IP-adressen voor conversiemeting:\n- Een IP-adres is een **extra koppelsignaal** als de GCLID of GBRAID ontbreekt of zwak is. Een GCLID blijft wel nodig op het niveau van de conversieactie.\n- Toegestaan: een volledig **IPv4**-adres (vier getallen van 0 tot 255) of **IPv6**-adres, ongehasht, één per rij.\n- Stuur bij een IP-adres ook een **transactie-ID** mee.\n\nDe melding 'Fix IP Address Format' noemt vier fouten: gehashte adressen, meerdere adressen per rij, tekst als 'N/A' of 'US', en ongeldige tekens zoals een poortnummer, haakjes, spaties, aanhalingstekens of gemaskeerde tekens.\n\nJe ziet de melding in Data Manager bij de gegevensbron en in Google Ads bij de kaart Offline conversies op het tabblad Diagnostiek.\n\nVolgens PPC Land stond deze passage op 26 november nog niet op de pagina en op 27 december wel. Google vraagt ook toestemming van bezoekers waar de wet of het EU-toestemmingsbeleid dat eist.",
+  "kernpunt": "Een IP-adres voor de offline import stuur je compleet, ongehasht en één per rij. Wat je eraf haalt, kan Google niet koppelen.",
+  "toepassing": "Open vandaag bij één klant met offline import in Google Ads het tabblad Diagnostiek (via Doelen > Overzicht) en kijk of de kaart Offline conversies een melding over IP-adressen toont.",
+  "bron": {
+    "titel": "About IP addresses for conversion measurement - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/18206965?hl=en"
+  }
+}

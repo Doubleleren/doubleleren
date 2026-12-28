@@ -1,0 +1,42 @@
+{
+  "id": "20261228-cro-debugview-add-to-cart-voor-test",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Tracking controleren met DebugView vóór een test start",
+  "matrix": ["cro:3.1.1"],
+  "cel": "ecom",
+  "titel": "Morgen start de test: komt add_to_cart wel binnen?",
+  "intro": "Een developer heeft voor een webshop in fietsaccessoires het event add_to_cart toegevoegd via Google Tag Manager. Morgen start een test op de knop 'In winkelwagen', met dat event als belangrijkste maat. Je wilt vandaag zeker weten dat het event goed in GA4 binnenkomt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe controleer je dat vandaag nog?",
+    "opties": [
+      "Met de GTM-voorbeeldmodus op de knop klikken en DebugView openen, want daar zie je het direct.",
+      "Morgen het rapport Gebeurtenissen openen, want alleen daar zie je of GA4 het event verwerkt heeft.",
+      "DebugView openen zonder voorbeeldmodus, want DebugView toont de events van alle bezoekers live.",
+      "debug_mode op true en na afloop op false zetten, want zo zet je de foutopsporing weer netjes uit."
+    ],
+    "juist": 0
+  },
+  "kern": "DebugView laat in real time zien welke events GA4 van jouw apparaat ontvangt. Daarvoor moet debugmodus aan staan, bijvoorbeeld via de voorbeeldmodus van GTM.",
+  "afleiders": [
+    "",
+    "**Morgen het standaardrapport:** dan loopt de test al. Is het event kapot, dan meet je vanaf de eerste dag niets. DebugView laat het vandaag al zien.",
+    "**DebugView zonder voorbeeldmodus:** DebugView lijkt een live-overzicht van de hele site. Maar het toont alleen apparaten waarop debugmodus aan staat.",
+    "**debug_mode op false zetten:** dat klinkt als uitzetten, maar volgens Google schakelt false de debugmodus niet uit. Je moet de parameter weghalen."
+  ],
+  "kort": "Stel dat je een nieuwe deurbel hebt opgehangen. Je wacht niet tot er volgende week bezoek komt om te horen of hij werkt. Je drukt zelf op de knop en luistert binnen. DebugView is dat luisteren: jij drukt op de knop op de site en ziet meteen of GA4 het hoort.",
+  "begrippen": [
+    { "term": "Event", "uitleg": "een actie die GA4 meet, zoals add_to_cart als iemand iets in de winkelwagen legt." },
+    { "term": "DebugView", "uitleg": "een scherm in GA4 dat live de events toont van apparaten waarop debugmodus aan staat." },
+    { "term": "Voorbeeldmodus (GTM)", "uitleg": "een testmodus van Google Tag Manager waarin je tags op de site uitprobeert vóór je ze publiceert." }
+  ],
+  "uitleg": "Volgens de GA4-hulppagina toont DebugView in real time de events en gebruikerseigenschappen die GA4 van een gebruiker ontvangt. De tijdlijn toont de laatste 60 seconden. De tabel Top Events vat de laatste 30 minuten samen, en Current User Properties toont de laatste stand van de gebruikerseigenschappen.\n\nDebugmodus aanzetten kan op drie manieren:\n- Google Tag Assistant (tagassistant.google.com) of de voorbeeldmodus van GTM.\n- In gtag.js: 'debug_mode': true in het config-commando.\n- In GTM: debug_mode op true in de Google-tag of in een GA4-event-tag.\n\nUitzetten: haal de parameter weg. Op false zetten schakelt debugmodus niet uit.\n\nDebugView toont alleen apparaten met debugmodus aan. Staan er meer, kies dan met de apparaatkiezer het jouwe.\n\nIn de praktijk controleer je ook de parameters van het event, zoals de productnaam en de waarde. Een event dat binnenkomt zonder de juiste gegevens is voor een test net zo onbruikbaar.",
+  "kernpunt": "Controleer elk event dat je als testmaat gebruikt vóór de start in DebugView, met je eigen klik.",
+  "toepassing": "Kies vandaag de test die als volgende start. Klik in de voorbeeldmodus op het element dat je meet en kijk in DebugView of het event met de juiste parameters binnenkomt.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Monitor events in DebugView",
+    "url": "https://support.google.com/analytics/answer/7201382"
+  }
+}

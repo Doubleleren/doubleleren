@@ -1,0 +1,43 @@
+{
+  "id": "20261228-robots-txt-740-kib-regel-onderaan",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "robots.txt: de grens van 500 KiB en regels bundelen",
+  "matrix": ["1.3.6", "1.1.8"],
+  "cel": "ecom",
+  "titel": "Een robots.txt van 740 KiB, en de nieuwe regel staat helemaal onderaan",
+  "intro": "Een webshop met 60.000 producten laat de robots.txt elke nacht automatisch maken. Voor elk uitverkocht product komt er een eigen Disallow-regel bij, zoals Disallow: /p/tuinstoel-lima-grijs. Het bestand is inmiddels 740 KiB. Twee weken geleden kwam onderaan de regel Disallow: /zoeken? erbij, voor de interne zoekresultaten. In de logs haalt Googlebot nog elke dag honderden zoek-URL's op.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak, en wat adviseer je?",
+    "opties": [
+      "Wacht nog een paar weken, want Google haalt robots.txt maar één keer per maand op en kent de nieuwe regel nog niet.",
+      "Schrijf de regel als Disallow: /zoeken*, want zonder sterretje aan het eind telt hij alleen voor het exacte pad /zoeken?.",
+      "Bundel de productregels en zet /zoeken? hoger, want Google negeert alles wat na de eerste 500 KiB van het bestand staat.",
+      "Laat het bestand zo, want bij een groot bestand gebruikt Google juist de regels uit de laatste 500 KiB, dus ook /zoeken?."
+    ],
+    "juist": 2,
+    "hint": "Vergelijk wat elke optie zegt over hoe Google het bestand leest, en toets dat aan wat er in de logs gebeurt."
+  },
+  "kern": "Google leest robots.txt tot 500 KiB. De regel voor /zoeken? staat daarna en telt dus niet mee.",
+  "afleiders": [
+    "**Eén keer per maand:** wachten lijkt veilig. Maar Google bewaart robots.txt meestal hooguit 24 uur. Na twee weken had de regel allang moeten werken.",
+    "**Sterretje erachter:** het voelt preciezer met een sterretje. Maar een regel geldt al voor alles wat met /zoeken? begint, en een sterretje aan het eind negeert Google.",
+    "",
+    "**De laatste 500 KiB:** het klinkt alsof Google het nieuwste deel leest. Maar het is andersom: alles ná de eerste 500 KiB wordt genegeerd."
+  ],
+  "kort": "Denk aan een huisregelement op een deur, waarvan de portier alleen het eerste vel leest. Staat de belangrijkste regel op vel drie, dan weet hij er niets van. Hoe meer losse regels je toevoegt, hoe verder de nieuwe naar achteren schuift. Schrijf dus korter, en zet wat telt vooraan.",
+  "begrippen": [
+    { "term": "robots.txt", "uitleg": "een tekstbestand in de hoofdmap van een site dat crawlers vertelt welke adressen ze niet mogen ophalen." },
+    { "term": "Disallow", "uitleg": "een regel in robots.txt die zegt: dit pad niet ophalen." },
+    { "term": "KiB", "uitleg": "kibibyte, 1.024 bytes. 500 KiB is ongeveer een half miljoen tekens." }
+  ],
+  "uitleg": "**Wat Google schrijft** (specificatie van robots.txt)\n- Google hanteert een grens van 500 KiB. Inhoud na die grens wordt genegeerd.\n- Om het bestand kleiner te maken: voeg regels samen die anders een te groot bestand opleveren. Zet bijvoorbeeld uitgesloten materiaal in een aparte map, zodat één regel genoeg is.\n- Google bewaart robots.txt meestal hooguit 24 uur. Bij serverfouten (5xx of 429) kan dat langer zijn.\n- Een * staat voor nul of meer willekeurige tekens. Een * aan het eind wordt genegeerd: /fish* werkt hetzelfde als /fish. Een $ markeert het einde van de URL.\n\n**Aanpak voor deze webshop** (eigen advies)\n- Zet de regels die voor hele groepen URL's gelden, zoals /zoeken?, bovenaan.\n- Vervang de 60.000 losse productregels door een paar regels op patroon of map, of laat ze weg. Of je uitverkochte producten wel moet blokkeren, is een aparte vraag.\n- Laat het script waarschuwen als het bestand groter wordt dan 400 KiB.",
+  "kernpunt": "Laat een robots.txt nooit groeien met één regel per URL. Werk met patronen en zet de belangrijkste regels bovenaan.",
+  "toepassing": "Open vandaag de robots.txt van een webshop die je beheert. Kijk hoe groot het bestand is en of er regels voor losse producten in staan.",
+  "bron": {
+    "titel": "How Google interprets the robots.txt specification",
+    "url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec"
+  }
+}

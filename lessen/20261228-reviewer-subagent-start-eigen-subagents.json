@@ -1,0 +1,43 @@
+{
+  "id": "20261228-reviewer-subagent-start-eigen-subagents",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een subagent die alleen mag lezen: ook het starten van eigen subagents uitzetten",
+  "matrix": ["coderen-met-ai:4.3.2", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "Je reviewer mag niets aanpassen, maar start wel zelf subagents",
+  "intro": "Je maakte een subagent die de 40 vestigingspagina's van een schoonmaakbedrijf nakijkt op oude telefoonnummers. Hij mag alleen melden, niet aanpassen. In zijn definitie staat disallowedTools: Edit, Write. In de uitvoer zie je dat hij per vestiging een eigen subagent start om het nummer te controleren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe kan dat, en hoe houd je hem bij alleen lezen?",
+    "opties": [
+      "Alleen een fork kan dat, want die erft je hele gesprek, dus je zet fork mode uit in je instellingen.",
+      "Zijn description bevat de woorden 'use proactively', want die zetten nesten aan, dus je haalt ze weg.",
+      "Subagents mogen standaard zelf subagents starten, tot drie lagen diep, dus je haalt Agent uit zijn tools.",
+      "Hij draait op hetzelfde model als jij, want alleen dan mag hij delegeren, dus je kiest model: haiku."
+    ],
+    "juist": 2
+  },
+  "kern": "Een subagent mag standaard zelf subagents starten, tot drie lagen onder je gesprek. Voor een reviewer die alleen mag lezen, haal je volgens de documentatie ook de tool Agent weg.",
+  "afleiders": [
+    "**Fork mode uit:** een fork erft inderdaad je gesprek. Maar volgens de documentatie mag elke subagent standaard zelf subagents starten, niet alleen een fork.",
+    "**'Use proactively' weghalen:** die woorden sturen of jouw hoofdsessie werk aan deze subagent geeft. Ze bepalen niet of hij zelf verder mag delegeren.",
+    "",
+    "**model: haiku:** een kleiner model maakt hem goedkoper. Maar het model bepaalt niet of hij mag delegeren. Dat hangt af van de tool Agent en van de maximale diepte."
+  ],
+  "kort": "Vergelijk het met een stagiair die alleen mag kijken en niets mag aanraken. Je neemt zijn gereedschap af. Maar hij mag nog wel hulpjes inschakelen, en daar heb je geen afspraken mee gemaakt. Wil je zeker weten dat alleen hij kijkt, dan neem je ook het recht weg om hulp te vragen. Bij een subagent is dat recht de tool Agent.",
+  "begrippen": [
+    { "term": "Subagent", "uitleg": "een hulp-Claude met een eigen opdracht en een eigen, schoon gesprek, die zijn resultaat terugmeldt." },
+    { "term": "disallowedTools", "uitleg": "een regel in de definitie van een subagent met tools die hij niet mag gebruiken." },
+    { "term": "Agent (tool)", "uitleg": "de tool waarmee Claude een subagent start. Heeft een subagent deze tool, dan kan hij zelf ook subagents starten." },
+    { "term": "Fork", "uitleg": "een subagent die een kopie van je hele gesprek meekrijgt, in plaats van met een leeg gesprek te beginnen." }
+  ],
+  "uitleg": "**Wat de subagentpagina zegt over nesten:**\n- een subagent mag standaard eigen subagents starten, tot drie lagen onder je hoofdgesprek;\n- op die grens houdt Claude Code de tool Agent achter, behalve bij een fork;\n- met CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH in settings.json stel je het aantal lagen in. De waarde 1 zet nesten uit.\n\n**Voor één subagent:** laat Agent weg uit tools, of zet hem in disallowedTools. De documentatie noemt precies dit voorbeeld: een reviewer die alleen mag lezen.\n\n**Nesten kan ook nuttig zijn,** bijvoorbeeld een reviewer die per bevinding een controleur start. Volgens de best practices kost elke subagent wel extra tokens, omdat hij eigen verzoeken stuurt.\n\n**Nog strakker:** geef de reviewer alleen tools: Read, Grep, Glob. Dan heeft hij alleen wat je noemt, en dus ook geen Agent.",
+  "kernpunt": "Moet een subagent alleen lezen, kijk dan ook of hij Agent heeft: anders kan hij zelf weer subagents starten.",
+  "toepassing": "Open vandaag de bestanden in .claude/agents van een project. Zoek een subagent die alleen hoort te lezen en controleer of Agent uit zijn tools is weggelaten of in disallowedTools staat.",
+  "bron": {
+    "titel": "Create custom subagents | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261228-hoster-belooft-http2-ranking",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "HTTP/1.1 en HTTP/2: hoe Googlebot crawlt en wat het (niet) oplevert",
+  "matrix": ["5.1.1"],
+  "cel": "leadgen",
+  "titel": "'Met HTTP/2 scoort je site beter in Google', zegt de nieuwe hoster",
+  "intro": "Een installatiebedrijf met 80 dienstpagina's zoekt een nieuwe hoster. Eén aanbieder schrijft in de offerte: 'Wij ondersteunen HTTP/2, daardoor scoort jullie site beter in Google.' Die variant kost € 40 per maand meer. De klant vraagt of dat argument klopt. HTTP/2 is een nieuwere versie van de afspraken waarmee een browser of crawler pagina's bij een server opvraagt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat klopt er van de belofte van de hoster?",
+    "opties": [
+      "Het klopt, want Google geeft sites die via HTTP/2 bereikbaar zijn een kleine bonus in de ranking.",
+      "Het klopt niet, want Googlebot crawlt alleen via HTTP/1.1, dus HTTP/2 heeft voor Google geen enkel effect.",
+      "Het klopt, want met HTTP/2 crawlt Google alle 80 pagina's vaker, en vaker crawlen geeft betere posities.",
+      "Het klopt niet, want Google kiest zelf het protocol, en HTTP/2 scheelt hooguit rekenkracht, geen posities."
+    ],
+    "juist": 3,
+    "hint": "Kijk in elke optie naar twee dingen: wat doet Googlebot, en wat levert dat op?"
+  },
+  "kern": "Googlebot kan via beide versies crawlen en kiest zelf. HTTP/2 kan rekenkracht besparen, maar geeft geen voordeel in de ranking.",
+  "afleiders": [
+    "**Kleine bonus:** het klinkt aannemelijk dat moderne techniek beloond wordt. Maar Google schrijft dat crawlen via HTTP/2 geen rankingvoordeel geeft.",
+    "**Alleen HTTP/1.1:** dat is wel de standaard van Googlebot. Maar Google ondersteunt ook HTTP/2 en schakelt over als dat beter crawlt.",
+    "**Vaker crawlen, betere posities:** meer aandacht van Googlebot voelt als iets goeds. Maar Google noemt als voordeel alleen minder rekenkracht, en sluit een rankingvoordeel uit.",
+    ""
+  ],
+  "kort": "Denk aan een bezorger die zelf kiest of hij met de bus of de bakfiets komt. Een bredere oprit maakt het afleveren soms wat makkelijker. Maar je pakket wordt er niet beter van. Zo werkt het ook met HTTP/2: de server en Googlebot hebben er misschien minder werk aan, de inhoud van je pagina's verandert niet.",
+  "begrippen": [
+    { "term": "HTTP/2", "uitleg": "een nieuwere versie van de afspraken waarmee een browser of crawler pagina's opvraagt. HTTP/1.1 is de oudere versie." },
+    { "term": "Googlebot", "uitleg": "het programma van Google dat pagina's ophaalt en leest, zodat ze in de zoekresultaten kunnen komen." },
+    { "term": "Rekenkracht", "uitleg": "het werk dat de processor en het geheugen van een server moeten doen om pagina's te versturen." }
+  ],
+  "uitleg": "**Wat Google schrijft** (overzicht van de Google-crawlers)\n- De crawlers ondersteunen HTTP/1.1 en HTTP/2.\n- De standaard is HTTP/1.1. Google kiest de versie die het best crawlt en kan per crawlsessie wisselen, op basis van eerdere crawlstatistieken.\n- Crawlen via HTTP/2 kan rekenkracht (zoals CPU en geheugen) besparen, voor de site en voor Googlebot.\n- Het levert geen rankingvoordeel op in Google Search.\n- Wil een site niet via HTTP/2 gecrawld worden, dan laat de server een 421-statuscode terugsturen als Google het via HTTP/2 probeert.\n- De crawlers ondersteunen compressie met gzip, deflate en Brotli.\n\n**Voor het gesprek met de klant**\nBeoordeel een hoster op betrouwbaarheid en snelheid voor echte bezoekers, niet op een belofte over posities. Vraag om bewijs als een aanbieder een SEO-voordeel noemt.",
+  "kernpunt": "Belooft iemand betere posities door een techniek op de server, vraag dan waar Google dat zelf zegt.",
+  "toepassing": "Zoek vandaag in de offerte of het contract van de hoster van één klant naar beloftes over SEO of Google. Zet bij elke belofte of Google het zelf zo schrijft.",
+  "bron": {
+    "titel": "Overview of Google crawlers and fetchers (user agents) | Google Crawling Infrastructure",
+    "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers"
+  }
+}

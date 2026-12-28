@@ -1,0 +1,44 @@
+{
+  "id": "20261228-gsc-property-zonder-www-na-verhuizing",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Search Console: domeinproperty of URL-voorvoegsel, en waarom data 'verdwijnt'",
+  "matrix": ["4.1.2"],
+  "cel": "leadgen",
+  "titel": "Sinds de overstap naar www zakken de klikken in het rapport naar nul",
+  "intro": "Een advocatenkantoor stapte in oktober over van https://kantoor-voorbeeld.nl naar https://www.kantoor-voorbeeld.nl, met nette 301-redirects. Het maandrapport haalt de cijfers uit de Search Console-property 'https://kantoor-voorbeeld.nl/'. Sinds oktober zakken de klikken daar naar bijna nul. Als je zelf zoekt, staat het kantoor nog op dezelfde plekken, nu met www in het adres. De aanvragen via de site zijn gelijk gebleven.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er aan de hand, en wat doe je?",
+    "opties": [
+      "De redirects kosten verkeer, want bij een 301 gaat veel linkwaarde verloren; zet ze daarom om naar 302-redirects.",
+      "Search Console loopt achter, want na een verhuizing komt de data van de nieuwe adressen pas na maanden binnen.",
+      "De property telt de www-adressen niet mee, want hij geldt alleen voor dat exacte begin; voeg een domeinproperty toe.",
+      "Google heeft de www-adressen nog niet opgenomen, want na een verhuizing moet je elke nieuwe URL zelf indienen."
+    ],
+    "juist": 2,
+    "hint": "De posities en de aanvragen bleven gelijk. Waar zijn de klikken dan gebleven?"
+  },
+  "kern": "Een property met URL-voorvoegsel telt alleen adressen die precies zo beginnen. De www-versie is een ander subdomein en valt erbuiten.",
+  "afleiders": [
+    "**301 kost waarde:** bij een daling denk je snel aan de redirects. Maar het kantoor staat nog op dezelfde plekken en de aanvragen zijn gelijk. Het verkeer is er nog, alleen niet in deze property.",
+    "**Data loopt maanden achter:** het rapport is inderdaad niet live. Maar dat verklaart geen daling naar bijna nul die al sinds oktober aanhoudt.",
+    "",
+    "**Elke URL zelf indienen:** dat klinkt als zorgvuldig werk. Maar het kantoor staat al met de www-adressen in Google, dus die pagina's zijn al opgenomen."
+  ],
+  "kort": "Denk aan een postvak met het opschrift 'Hoofdstraat 1'. Verhuist het bedrijf naar 'Hoofdstraat 1a', dan komt de post nog steeds aan, maar niet meer in dat vak. Wie alleen dat vak leegt, denkt dat er niets meer binnenkomt. Een property met URL-voorvoegsel is zo'n postvak: hij vangt alleen adressen die precies zo beginnen. Een domeinproperty is de brievenbus van het hele pand.",
+  "begrippen": [
+    { "term": "Property", "uitleg": "een website of deel van een website dat je in Search Console beheert, met eigen rapporten." },
+    { "term": "URL-voorvoegsel", "uitleg": "een property voor alle adressen die precies zo beginnen, inclusief http of https en eventueel www." },
+    { "term": "Domeinproperty", "uitleg": "een property voor het hele domein: alle subdomeinen, zoals www en m, en zowel http als https." },
+    { "term": "Subdomein", "uitleg": "een deel vóór de domeinnaam, zoals www of m in www.voorbeeld.nl en m.voorbeeld.nl." }
+  ],
+  "uitleg": "**Wat de helppagina over properties zegt**\n- **Domeinproperty** (bijvoorbeeld example.com): omvat alle subdomeinen (m, www enzovoort), meerdere protocollen (http, https) en alle paden daaronder. Verifiëren kan alleen met een DNS-record.\n- **URL-voorvoegsel** (bijvoorbeeld https://example.com): omvat alleen URL's die met dat voorvoegsel beginnen, inclusief het protocol. Subdomeinen zoals m.example.com vallen er niet onder. Er zijn veel manieren om te verifiëren.\n\n**Voor dit kantoor**\n- Voeg een domeinproperty toe (DNS-verificatie via de beheerder van het domein), of in elk geval een property voor https://www.kantoor-voorbeeld.nl/.\n- Laat het maandrapport voortaan uit die property lezen.\n- Zet in het rapport een korte toelichting over de overstap, zodat de daling in de oude property niet als verlies wordt gelezen.",
+  "kernpunt": "Daalt een rapport ineens naar nul na een wijziging in het adres, controleer dan eerst of de property dat adres nog dekt.",
+  "toepassing": "Kijk vandaag bij één klant welke Search Console-property het maandrapport gebruikt. Vergelijk het begin van die property met het adres waarop de site nu echt draait.",
+  "bron": {
+    "titel": "Add a website or platform property to Search Console | Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/34592?hl=en"
+  }
+}
