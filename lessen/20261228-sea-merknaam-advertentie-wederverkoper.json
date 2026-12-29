@@ -14,7 +14,7 @@
     "opties": [
       "Je haalt de merknaam uit je zoekwoorden, want een klacht van een merkeigenaar gaat over het gebruik van zijn merk als zoekwoord.",
       "Je vraagt de merkeigenaar om een dealercertificaat, want zonder certificaat mag een webshop geen merknaam in een advertentie noemen.",
-      "Je laat de advertentie naar de categorie met die onderdelen leiden, met prijzen, bestelknop en duidelijk dat je wederverkoper bent.",
+      "Je laat de advertentie naar de onderdelencategorie leiden, want daar staan prijzen, een bestelknop en de vermelding dat je wederverkoper bent.",
       "Je zet 'officieel dealer' in de advertentietekst, want met die vermelding mag de merknaam ook naar de homepage van de webshop leiden."
     ],
     "juist": 2
@@ -35,6 +35,8 @@
   "uitleg": "Volgens het merkenbeleid van Google Ads:\n- Een merkeigenaar kan een klacht indienen. Google kan dan het gebruik van het merk **in de advertentietekst** beperken. Alleen op de landingspagina telt niet.\n- Het gebruik als **zoekwoord** wordt onder dit beleid niet beperkt.\n\n**Uitzondering voor wederverkopers** (ook voor onderdelen, vervangingsonderdelen en passende producten):\n- de landingspagina is vooral bedoeld om die producten te verkopen;\n- je kunt er duidelijk kopen;\n- er staat commerciële informatie, zoals prijzen;\n- advertentie en pagina maken duidelijk of je wederverkoper of een informatieve site bent.\n\nOok een pagina die vooral informeert, zoals productdetails, kan onder een uitzondering vallen.\n\nGoogle neemt alleen klachten aan in landen en branches waar de merkeigenaar zijn rechten heeft aangetoond. Een beperkte advertentie kun je via de melding aanvechten. In de praktijk: pas eerst de landingspagina aan en vraag dan een nieuwe beoordeling.",
   "kernpunt": "Noemt de advertentie een merk van een ander, laat de klik dan landen op een pagina waar je dat merk echt kunt kopen.",
   "toepassing": "Zoek vandaag bij één webshopklant de advertenties met een merknaam van een leverancier op en open per advertentie de landingspagina.",
+  "herzien": "2026-12-29",
+  "wijziging": "Opties dezelfde vorm gegeven.",
   "bron": {
     "titel": "Trademarks - Google Advertising Policies Help",
     "url": "https://support.google.com/adspolicy/answer/6118?hl=en"

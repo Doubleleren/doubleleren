@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-rapport-drie-kanalen-weergaveconversies",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads, Microsoft Ads en ChatGPT Ads naast elkaar rapporteren: click-through en view-through conversies gelijk trekken",
+  "matrix": ["sea:5.4.4"],
+  "cel": "ecom",
+  "titel": "ChatGPT Ads heeft de laagste kosten per aankoop: eerlijk vergeleken?",
+  "intro": "Je collega maakt voor een webshop in hardloopkleding een maandrapport met drie kolommen: Google Ads, Microsoft Ads en ChatGPT Ads. Bij Google en Microsoft heeft hij alleen aankopen na een klik opgenomen. Voor ChatGPT Ads nam hij het totaal uit Ads Manager over. In het rapport is ChatGPT Ads nu het goedkoopste kanaal per aankoop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan voordat het rapport naar de klant gaat?",
+    "opties": [
+      "Je neemt bij ChatGPT Ads alleen de click-through conversies, want de andere twee kolommen tellen geen aankopen na een vertoning.",
+      "Je telt de drie kolommen op tot één totaal, want dan valt het verschil in telmethode tussen de kanalen vanzelf tegen elkaar weg.",
+      "Je laat het zo, want ChatGPT Ads telt alleen aankopen die in ChatGPT zelf zijn afgerond, dus dat getal is al het strengst.",
+      "Je zet de drie kolommen op dezelfde tijdzone, want het verschil in kosten per aankoop komt door een verschuiving per dag."
+    ],
+    "juist": 0
+  },
+  "kern": "OpenAI raadt de click-through conversies aan als het andere rapport vertoningen uitsluit. Naast kanalen die alleen klikken tellen, hoort dus alleen die kolom.",
+  "afleiders": [
+    "",
+    "**Optellen tot één totaal:** OpenAI waarschuwt juist dat optellen dezelfde aankoop dubbel kan tellen. Het verschil in telmethode verdwijnt er niet door, het verstopt zich alleen.",
+    "**Al het strengst:** OpenAI zegt nergens dat alleen aankopen in ChatGPT tellen, en raadt bij een vergelijking juist de click-through conversies aan. Het totaal is dus niet het strengste getal.",
+    "**Zelfde tijdzone:** volgens OpenAI beïnvloeden tijdzones de dagtotalen. In een maandtotaal scheelt dat alleen aan de randen van de maand, geen structureel lagere prijs."
+  ],
+  "kort": "Denk aan drie verkopers in een winkel. Twee tellen alleen klanten die ze zelf hebben geholpen. De derde telt ook iedereen die langs zijn stand liep en later iets kocht. Natuurlijk lijkt die derde de beste verkoper. Pas als ze alle drie op dezelfde manier tellen, zie je wie echt het meeste oplevert.",
+  "begrippen": [
+    { "term": "Click-through conversie", "uitleg": "een aankoop na een klik op de advertentie." },
+    { "term": "View-through conversie", "uitleg": "een aankoop na het zien van een advertentie, zonder dat iemand erop klikte." },
+    { "term": "Ads Manager", "uitleg": "de omgeving van OpenAI waarin je ChatGPT Ads beheert en de resultaten bekijkt." }
+  ],
+  "uitleg": "Volgens de hulppagina van OpenAI over het vergelijken van conversietotalen:\n- Elk platform heeft eigen regels en tijdvensters voor attributie.\n- Sluit het andere rapport vertoningen uit, gebruik dan de click-through conversies.\n- Tools tellen herhaalde acties en dubbele events verschillend. Tel je de totalen op, dan kan dezelfde aankoop dubbel meetellen.\n- Tijdzones beïnvloeden de dagtotalen.\n- Een aankoop op woensdag na een klik op maandag kan in het ene rapport op maandag staan en in het andere op woensdag.\n\nIn de praktijk, voor een rapport met drie kanalen naast elkaar:\n- Zet onder de tabel per kanaal welke conversies meetellen en met welk venster.\n- Leg de kanalen elk naast het aantal bestellingen uit de webshop, niet opgeteld erbovenop.\n- Rapporteer per week of maand, niet per dag.",
+  "kernpunt": "Zet kanalen pas naast elkaar als ze op dezelfde manier tellen, en schrijf onder het rapport wat er per kolom meetelt.",
+  "toepassing": "Open vandaag het laatste rapport van één klant met meerdere advertentiekanalen en noteer per kolom of er ook conversies na een vertoning in zitten.",
+  "bron": {
+    "titel": "Comparing conversion totals in Ads Manager and other tools | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001632-comparing-conversion-totals-in-ads-manager-and-other-tools"
+  }
+}

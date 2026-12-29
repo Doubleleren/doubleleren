@@ -1,0 +1,42 @@
+{
+  "id": "20261229-goal-alt-teksten-meetbaar-eindpunt",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Met /goal een meetbaar eindpunt geven, zodat Claude doorwerkt tot het echt af is",
+  "matrix": ["coderen-met-ai:3.1.3", "coderen-met-ai:3.3.3"],
+  "cel": "ecom",
+  "titel": "Gisteren stopte Claude na 200 van de 600 alt-teksten",
+  "intro": "Claude Code schrijft in auto mode alt-teksten voor 600 productfoto's van een webshop in tuinverlichting. Ze komen in de kolom alt van fotos.csv. Gisteren stopte Claude na 200 rijen met een nette samenvatting van wat al klaar was. Vandaag zit je de hele middag in overleg en wil je dat Claude doorwerkt tot alles af is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarmee zorg je daar het best voor?",
+    "opties": [
+      "/goal maak alle alt-teksten af en lever goed werk, zodat Claude pas stopt als hij zelf vindt dat alles klaar is.",
+      "/goal elke rij in fotos.csv heeft een alt-tekst en verder is niets gewijzigd, zodat Claude 0 lege cellen moet laten zien.",
+      "/goal alle 600 rijen zijn ingevuld, zodat de controle-Claude fotos.csv na elke beurt zelf opent en natelt.",
+      "/loop 15m ga verder met de alt-teksten in fotos.csv, zodat Claude elk kwartier een nieuwe beurt start tot alles af is."
+    ],
+    "juist": 1
+  },
+  "kern": "Een goed doel heeft één meetbaar eindpunt en een controle die Claude zelf in het gesprek laat zien. Pas als de telling 0 lege cellen toont, is het doel gehaald.",
+  "afleiders": [
+    "**Goed werk leveren:** dat klinkt duidelijk. Maar volgens de documentatie werkt een doel het best met één meetbaar eindpunt, zoals een telling. 'Goed werk' kan de controle niet afvinken.",
+    "",
+    "**De controle telt zelf na:** dat lijkt het veiligst. Maar de controle-Claude opent geen bestanden en draait geen commando's. Hij beoordeelt alleen wat Claude in het gesprek liet zien.",
+    "**/loop elk kwartier:** dan start Claude wel steeds een nieuwe beurt. Maar /loop gaat op tijd, niet op een doel. Hij stopt niet omdat het bestand af is."
+  ],
+  "kort": "Vergelijk het met een klusjesman die je vraagt: 'Maak het terras netjes af.' Hij stopt als hij vindt dat het mooi genoeg is. Zeg je: 'Alle 600 tegels liggen, tel de lege plekken voor me', dan weten jullie allebei wanneer het klaar is. Een opzichter aan de deur hoeft dan alleen naar die telling te kijken.",
+  "begrippen": [
+    { "term": "/goal", "uitleg": "een opdracht met een eindvoorwaarde. Na elke beurt kijkt een apart model of de voorwaarde klopt. Zo niet, dan werkt Claude door." },
+    { "term": "Beurt", "uitleg": "één ronde waarin Claude werkt en daarna antwoordt. Normaal wacht hij na een beurt op jou." },
+    { "term": "/loop", "uitleg": "herhaalt een opdracht op een vaste tijd, bijvoorbeeld elk kwartier, in een sessie die openstaat." }
+  ],
+  "uitleg": "**Hoe /goal werkt:** na elke beurt stuurt Claude Code je voorwaarde en het gesprek naar een klein, snel model. Dat geeft één van drie oordelen: nog niet gehaald (Claude werkt door), gehaald (het doel vervalt) of onmogelijk.\n\n**Een goede voorwaarde heeft volgens de documentatie:**\n- één meetbaar eindpunt, zoals een telling of een lege wachtrij;\n- een genoemde controle, zodat het bewijs in het gesprek komt;\n- wat onderweg niet mag veranderen.\n\n**Grenzen:** zet er 'of stop na 20 beurten' bij om het te begrenzen. Een doel verandert je permissiestand niet: draai het in auto mode als je er niet bij bent. De controle kost extra tokens.\n\n**Status:** typ /goal zonder tekst om te zien hoe lang het loopt en wat de laatste reden was. Met /goal clear stop je het.",
+  "kernpunt": "Laat je Claude doorwerken zonder jou, geef dan een eindpunt dat Claude met een telling of testuitslag kan bewijzen.",
+  "toepassing": "Kies vandaag een klus die Claude Code voor je afmaakt, zoals een lijst opschonen. Schrijf er één /goal-voorwaarde bij met een telling als bewijs en iets wat niet mag veranderen.",
+  "bron": {
+    "titel": "Keep Claude working toward a goal | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/goal"
+  }
+}

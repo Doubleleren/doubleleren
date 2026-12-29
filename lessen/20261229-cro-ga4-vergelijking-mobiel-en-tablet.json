@@ -1,0 +1,42 @@
+{
+  "id": "20261229-cro-ga4-vergelijking-mobiel-en-tablet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Segmenteren in GA4: een vergelijking met twee waarden",
+  "matrix": ["cro:1.2.2"],
+  "cel": "leadgen",
+  "titel": "Mobiel en tablet samen naast desktop: de vergelijking blijft leeg",
+  "intro": "Een rijschool krijgt proeflesaanvragen via een formulier. Je wilt in GA4 de aanvragen van mobiel en tablet samen naast die van desktop zien. Je maakt een vergelijking op de dimensie apparaatcategorie. Een collega bouwde er eerder een, maar die toont nul gebruikers.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe bouw je de vergelijking 'mobiel en tablet'?",
+    "opties": [
+      "Eén voorwaarde met de waarden mobile en tablet, want waarden binnen één voorwaarde tellen als 'of'.",
+      "Twee voorwaarden, mobile en tablet, want voorwaarden binnen één vergelijking tellen als 'of'.",
+      "Twee losse vergelijkingen, want GA4 kan geen twee waarden in één vergelijking zetten, dus tel je zelf op.",
+      "Eén voorwaarde 'niet desktop', want een vergelijking kan per dimensie maar één waarde bevatten."
+    ],
+    "juist": 0
+  },
+  "kern": "Meerdere waarden in één voorwaarde betekenen 'mobile óf tablet'. Zo komen beide groepen in één vergelijking.",
+  "afleiders": [
+    "",
+    "**Twee voorwaarden:** dat lijkt hetzelfde, maar voorwaarden binnen één vergelijking tellen als 'en'. Geen bezoek is tegelijk mobile én tablet, dus de vergelijking blijft leeg. Dat is wat je collega overkwam.",
+    "**Twee losse vergelijkingen optellen:** GA4 kan wel meerdere waarden in één voorwaarde zetten. Zelf optellen is dan alleen extra werk, elke maand opnieuw.",
+    "**Eén voorwaarde 'niet desktop':** de reden klopt niet. Een voorwaarde mag meerdere waarden bevatten, dus je kunt gewoon precies kiezen wat je wilt zien."
+  ],
+  "kort": "Denk aan een vraag in een groep: 'Wie houdt van thee of koffie?' Dan steken de theedrinkers en de koffiedrinkers hun hand op. Vraag je 'Wie drinkt nu thee en koffie tegelijk?', dan steekt bijna niemand zijn hand op. Waarden in één voorwaarde zijn de 'of'-vraag. Losse voorwaarden zijn de 'en'-vraag.",
+  "begrippen": [
+    { "term": "Vergelijking", "uitleg": "een GA4-functie die een deel van je data naast andere data zet, elk in een eigen kleur." },
+    { "term": "Dimensie", "uitleg": "een kenmerk waarop je data kunt opsplitsen, zoals apparaatcategorie of land." },
+    { "term": "Voorwaarde", "uitleg": "een regel in een vergelijking: een dimensie met één of meer waarden die je wilt zien." }
+  ],
+  "uitleg": "Volgens de GA4-hulppagina over vergelijkingen:\n- Je kiest een dimensie, een matchtype en één of meer waarden.\n- Je kunt er tot vier extra voorwaarden aan toevoegen.\n- Meerdere waarden in dezelfde voorwaarde gelden met **of**-logica.\n- Meerdere voorwaarden in dezelfde vergelijking gelden met **en**-logica.\n- Per property kun je tot 200 vergelijkingen opslaan.\n\nIn de praktijk gebruik je 'en' om te versmallen. Bijvoorbeeld: apparaatcategorie is mobile **en** land is Nederland. 'Of' gebruik je om groepen samen te nemen.\n\nSla vergelijkingen op die je vaak nodig hebt, zoals mobiel+tablet en nieuw versus terugkerend. Dan bouw je ze niet elke maand opnieuw. Toont een vergelijking nul, kijk dan eerst of er twee voorwaarden op dezelfde dimensie staan.",
+  "kernpunt": "Wil je groepen samen zien, zet ze dan als waarden in één voorwaarde. Losse voorwaarden versmallen.",
+  "toepassing": "Maak vandaag bij één klant de opgeslagen vergelijking 'mobiel en tablet' aan. Zet hem in het aanvragenrapport naast desktop.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Comparisons",
+    "url": "https://support.google.com/analytics/answer/9269518"
+  }
+}

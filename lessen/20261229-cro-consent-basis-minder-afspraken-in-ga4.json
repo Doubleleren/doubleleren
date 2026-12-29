@@ -1,0 +1,43 @@
+{
+  "id": "20261229-cro-consent-basis-minder-afspraken-in-ga4",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Consent mode: waarom GA4 minder afspraken toont dan de agenda",
+  "matrix": ["cro:3.1.3"],
+  "cel": "leadgen",
+  "titel": "GA4: 40% minder afspraken. De agenda: evenveel als altijd",
+  "intro": "Een fysiotherapiepraktijk met vier vestigingen heeft sinds vorige maand een nieuwe cookiebanner. De Google-tags zijn daarin ingesteld volgens de basisopzet van consent mode. Sindsdien telt GA4 40% minder 'afspraak_gemaakt'-events. Het online agendasysteem van de praktijk telt evenveel afspraken via de site als de maanden ervoor. De klant vraagt of de site slechter converteert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke verklaring?",
+    "opties": [
+      "GA4 vult de weigeraars in deze opzet aan met een schatting, dus de daling van 40% in GA4 is echt.",
+      "Weigeraars sturen in deze opzet nog cookieloze pings, dus het gat moet een fout in de tracking zijn.",
+      "De tags blijven bij weigeraars geblokkeerd, dus hun afspraken komen in GA4 helemaal niet binnen.",
+      "De nieuwe banner schrikt bezoekers af, dus er worden echt minder afspraken via de site gemaakt."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij deze opzet stuurt een bezoeker die weigert niets naar GA4. Zijn afspraak staat wel in de agenda, maar niet in GA4.",
+  "afleiders": [
+    "**GA4 vult aan met een schatting:** volgens Google worden bij geblokkeerde tags geen gegevens verzameld, en gedragsmodellering kan alleen bij de geavanceerde opzet. Bovendien telt de agenda evenveel afspraken, dus de daling is niet echt.",
+    "**Weigeraars sturen cookieloze pings:** die pings verstuurt de tag alleen als hij al geladen is. Hier blijft hij geblokkeerd tot iemand accepteert, dus er gaat niets weg.",
+    "",
+    "**De banner schrikt af:** dan zou ook de agenda minder afspraken tellen. Die telt er evenveel, dus de bezoekers boeken gewoon. Alleen GA4 ziet het niet."
+  ],
+  "kort": "Denk aan een winkel waar de teller bij de deur alleen klanten telt die hun naam opgeven. Wie dat niet wil, loopt gewoon naar binnen en koopt iets. De kassa telt die verkoop wel, de deurteller niet. Zo werkt het hier ook: de agenda is de kassa, GA4 is de deurteller.",
+  "begrippen": [
+    { "term": "Consent mode", "uitleg": "een manier waarop Google-tags rekening houden met de cookiekeuze van een bezoeker." },
+    { "term": "Basis- en geavanceerde opzet", "uitleg": "basis: tags laden pas na toestemming. Geavanceerd: tags laden altijd, maar zonder cookies als iemand weigert." },
+    { "term": "Cookieloze ping", "uitleg": "een beperkt bericht aan Google zonder cookie, dat een persoon niet direct herkent." },
+    { "term": "Modelleren", "uitleg": "GA4 vult ontbrekende gegevens van bezoekers die weigerden aan met een schatting." }
+  ],
+  "uitleg": "Volgens Google's hulppagina over consent mode:\n- **Basisopzet:** Google-tags blijven geblokkeerd tot er toestemming is.\n- **Geavanceerde opzet:** tags laden vóór de banner. Weigert iemand, dan sturen ze cookieloze pings met grove gegevens.\n- Die pings maken gedrags- en conversiemodellering in GA4 mogelijk. In de vergelijkingstabel staat gedragsmodellering alleen bij de geavanceerde opzet. Conversiemodellering staat bij de basisopzet met een voetnoot: bij geblokkeerde tags worden geen gegevens verzameld.\n- Google zegt dat je met geblokkeerde tags niet alle voordelen van consent mode krijgt.\n\nGevolgen voor CRO, in de praktijk:\n- Bij de basisopzet zie je in GA4 alleen bezoekers die accepteerden. Absolute aantallen dalen, ook als het echte gedrag gelijk blijft.\n- Vergelijk cijfers van vóór en na een nieuwe banner niet zonder die kanttekening.\n- Leg de aantallen uit GA4 naast een bron die alles telt, zoals het agendasysteem of CRM. Het verschil laat zien hoeveel je mist.",
+  "kernpunt": "Daalt een maat in GA4 vlak na een nieuwe cookiebanner, vergelijk dan eerst met een eigen bron voordat je over conversie oordeelt.",
+  "toepassing": "Zoek vandaag bij één klant op hoe de cookiebanner de Google-tags laadt: pas na toestemming, of altijd met consent mode. Zet het in je meetdocument.",
+  "bron": {
+    "titel": "Google Analytics Help: Consent mode",
+    "url": "https://support.google.com/analytics/answer/9976101"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-chatgpt-ads-zakelijke-abonnees-geen-advertenties",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Hoe ChatGPT Ads verschillen van zoekadvertenties: plaatsing onder het antwoord, matching op context en wie geen advertenties ziet",
+  "matrix": ["sea:3.1.1"],
+  "cel": "ecom",
+  "titel": "Kantoorartikelen voor bedrijven: wie ziet je ChatGPT-advertentie?",
+  "intro": "Een webshop in kantoorartikelen verkoopt alleen aan bedrijven. De eigenaar leest dat ChatGPT Ads groeit en wil een deel van zijn Google-budget verschuiven. Zijn kopers zijn vooral office managers. Zij gebruiken ChatGPT op het werk, via het Business-abonnement van hun werkgever. Hij vraagt wat hij van het bereik mag verwachten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het belangrijkste dat je hem vertelt?",
+    "opties": [
+      "Het bereik is beperkt, want OpenAI toont geen advertenties aan gebruikers met een Business-, Plus- of Pro-abonnement.",
+      "Het bereik is groot, want zakelijke gebruikers zien advertenties zodra hun vraag precies een van je contexthints bevat.",
+      "Het bereik is groot, want de advertentie staat midden in het antwoord van ChatGPT, dus elke zakelijke gebruiker leest hem.",
+      "Het bereik is beperkt, want advertenties verschijnen alleen bij gesprekken waarin de gebruiker zelf een merknaam noemt."
+    ],
+    "juist": 0
+  },
+  "kern": "Wie Plus, Pro of een Business-abonnement heeft, ziet geen advertenties. Gebruiken de kopers van je klant ChatGPT vooral via zo'n abonnement van hun werkgever, dan bereik je hen daar niet.",
+  "afleiders": [
+    "",
+    "**Precies een contexthint:** contexthints helpen bij de matching, maar zijn volgens OpenAI geen exacte zoekwoorden. En op een Business-abonnement verschijnen helemaal geen advertenties.",
+    "**Midden in het antwoord:** advertenties staan volgens OpenAI onder het antwoord, niet erin. En Business-abonnees krijgen ze niet te zien.",
+    "**Alleen bij een merknaam:** OpenAI kiest advertenties op de context en de bedoeling van het gesprek, niet op een genoemde merknaam. Het echte punt is wie er überhaupt advertenties krijgt."
+  ],
+  "kort": "Denk aan een reclamebord bij de bezoekersingang van een kantoorgebouw. De vaste medewerkers komen via de personeelsingang binnen en zien het nooit. Hoe goed het bord ook is, die groep bereik je er niet mee. Bij ChatGPT zien abonnees met Plus, Pro of Business geen advertenties. Kijk dus eerst via welke ingang je doelgroep binnenkomt.",
+  "begrippen": [
+    { "term": "ChatGPT Ads", "uitleg": "advertenties van OpenAI die onder de antwoorden van ChatGPT verschijnen." },
+    { "term": "Contexthint", "uitleg": "een zin waarmee je beschrijft wat je aanbiedt en voor wie. Het systeem gebruikt hem bij het kiezen van advertenties, maar het is geen exact zoekwoord." },
+    { "term": "Business-abonnement", "uitleg": "een betaald zakelijk abonnement op ChatGPT dat een werkgever voor zijn medewerkers afneemt." }
+  ],
+  "uitleg": "Volgens de basispagina van OpenAI over advertenties in ChatGPT:\n- Advertenties verschijnen **onder** het antwoord van ChatGPT.\n- Het systeem kiest op verwachte relevantie en resultaat. Het kijkt onder meer naar de context en de bedoeling van het huidige gesprek, de landingspagina, de titel en tekst, en je contexthints. Contexthints zijn geen exacte zoekwoorden.\n- Staat personalisatie aan, dan tellen ook signalen uit iemands bredere gebruik van ChatGPT mee.\n- Er zijn **geen advertenties** voor gebruikers met Plus, Pro of een Business-abonnement, en niet voor accounts van gebruikers onder de 18.\n- Een advertentie heeft een naam, logo, kop (tot 50 tekens), beschrijving (tot 100 tekens), landingspagina en afbeelding.\n\nHet verschil met zoekadvertenties: daar bied je op woorden die iemand intypt. Hier leidt het systeem de bedoeling af uit het gesprek.\n\nIn de praktijk: hoe meer abonnees met Plus, Pro of Business in de doelgroep, hoe kleiner het bereik. Begin dan met een kleine test.",
+  "kernpunt": "Vraag bij ChatGPT Ads eerst welk abonnement je doelgroep gebruikt: wie Plus, Pro of Business heeft, ziet geen advertenties.",
+  "toepassing": "Vraag vandaag bij één B2B-webshopklant na of zijn kopers ChatGPT vooral via een zakelijk abonnement gebruiken, en zet dat in je kanaaladvies.",
+  "bron": {
+    "titel": "Ads in ChatGPT: The Basics | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+  }
+}

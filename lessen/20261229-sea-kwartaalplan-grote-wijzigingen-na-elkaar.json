@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-kwartaalplan-grote-wijzigingen-na-elkaar",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Optimalisaties plannen in een ritme van 90 dagen: grote wijzigingen na elkaar zetten en per stap beoordelen",
+  "matrix": ["sea:7.3.3"],
+  "cel": "ecom",
+  "titel": "Twee grote wijzigingen in het Q1-plan: allebei in de eerste week?",
+  "intro": "Een webshop in fietsonderdelen wil in het eerste kwartaal twee grote dingen in Google Ads: de campagnes opnieuw indelen naar marge, en optimaliseren op een nieuwe conversieactie voor nieuwe klanten. Tussen klik en aankoop zit gemiddeld vier dagen. Je collega wil allebei in week 1 doen, 'dan is de leerfase in één keer voorbij'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe plan je de twee wijzigingen in het kwartaal?",
+    "opties": [
+      "Allebei in week 1, want de status Leren duurt nooit langer dan 7 dagen; daarna beoordeel je beide wijzigingen in week 2.",
+      "Eerst de marge-indeling, en de doelwijziging pas na minstens twee weken, want je beoordeelt elke wijziging over twee weken.",
+      "Eerst de doelwijziging, en daarna elke week een stukje van de marge-indeling, want kleine stappen starten geen nieuwe leerfase.",
+      "Allebei in week 1, en daarna dagelijks het doel-ROAS bijstellen, want zo stuur je de leerfase sneller naar het nieuwe doel."
+    ],
+    "juist": 1
+  },
+  "kern": "Na een grote wijziging beoordeel je over twee conversiecycli of twee weken, wat langer is. Doe je er twee tegelijk, dan weet je niet welke wat deed.",
+  "afleiders": [
+    "**Allebei in week 1:** de status Leren verdwijnt binnen 7 dagen, maar volgens Google beoordeel je daarna nog over minstens twee weken. En met twee wijzigingen tegelijk zie je niet welke het verschil maakte.",
+    "",
+    "**Elke week een stukje:** campagnes toevoegen aan of weghalen uit een biedstrategie is volgens Google juist een wijziging die de leerfase start. Wekelijks schuiven betekent wekelijks opnieuw leren.",
+    "**Dagelijks het doel bijstellen:** Google raadt af om het doel meerdere keren binnen één conversiecyclus te wijzigen. Het systeem krijgt dan geen kans om zich op één doel in te stellen."
+  ],
+  "kort": "Denk aan een nieuwe medewerker die in zijn eerste week een nieuwe kassa én een nieuwe winkelindeling krijgt. Gaat het mis, dan weet niemand of het aan de kassa ligt of aan de indeling. Krijgt hij eerst de kassa en twee weken later de indeling, dan zie je per stap wat er gebeurt. Een biedstrategie leert ook per verandering.",
+  "begrippen": [
+    { "term": "Leerfase", "uitleg": "de periode waarin Smart Bidding zich instelt na een grote wijziging. In Google Ads staat dan de status Leren, hooguit 7 dagen." },
+    { "term": "Conversiecyclus", "uitleg": "de tijd tussen een klik en de aankoop. Bij deze webshop gemiddeld vier dagen." },
+    { "term": "Samenstelling", "uitleg": "welke campagnes, advertentiegroepen of zoekwoorden onder een biedstrategie vallen." }
+  ],
+  "uitleg": "Volgens de hulppagina over het leren van Smart Bidding verschijnt de status **Leren** bij drie soorten grote wijzigingen:\n- een nieuwe of opnieuw geactiveerde biedstrategie;\n- campagnes, advertentiegroepen of zoekwoorden die je toevoegt aan of weghaalt uit de biedstrategie;\n- een flinke wijziging van de conversiedoelen of -acties waarop je optimaliseert.\n\nBudget, doel-ROAS en targeting bijstellen start de leerfase niet. De status duurt nooit langer dan 7 dagen, maar de prestaties komen meestal pas binnen 1 tot 2 conversiecycli op het nieuwe doel. Beoordeel daarna over 2 conversiecycli of 2 weken, wat langer is, en houd rekening met conversies die later binnenkomen.\n\nIn de praktijk, voor een plan van 90 dagen:\n- Zet de grote wijzigingen achter elkaar, met per stap een beoordelingsmoment in de agenda.\n- Laat geen grote wijziging vlak voor een seizoensactie vallen.",
+  "kernpunt": "Plan in een kwartaal één grote wijziging tegelijk, met telkens een vast beoordelingsmoment voordat de volgende start.",
+  "toepassing": "Zet vandaag in het plan van één webshopklant achter elke geplande grote wijziging de datum waarop je hem beoordeelt.",
+  "bron": {
+    "titel": "About Smart Bidding learning - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13020501?hl=en"
+  }
+}

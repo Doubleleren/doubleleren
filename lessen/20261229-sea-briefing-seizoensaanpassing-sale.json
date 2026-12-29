@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-briefing-seizoensaanpassing-sale",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Werk duidelijk briefen en delegeren: een seizoensaanpassing voor een korte sale laten instellen",
+  "matrix": ["sea:8.3.2", "sea:1.6.5"],
+  "cel": "ecom",
+  "titel": "Een collega zet de seizoensaanpassing voor de sale: welke briefing?",
+  "intro": "Een webshop in beddengoed houdt van vrijdag tot en met zondag een sale met 30% korting. De Shopping-campagnes bieden op doel-ROAS. Je laat een junior collega een seizoensaanpassing instellen, want jij bent die dagen vrij. Je stuurt hem één bericht en bent daarna niet meer bereikbaar.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk bericht stuur je?",
+    "opties": [
+      "'Seizoensaanpassing op de Shopping-campagnes, vrijdag tot en met zondag, met de stijging in conversieratio van vorige sales, want die verwacht je weer.'",
+      "'Seizoensaanpassing op het hele account voor de hele maand, want hoe langer de periode, hoe meer data Smart Bidding heeft om van te leren.'",
+      "'Geen seizoensaanpassing maar een hoger dagbudget, want een seizoensaanpassing werkt niet op campagnes met doel-ROAS, alleen op handmatig CPC.'",
+      "'Seizoensaanpassing op de Shopping-campagnes, vrijdag tot en met zondag, met een stijging van 30%, want dat is de korting die de klant geeft.'"
+    ],
+    "juist": 0
+  },
+  "kern": "Een seizoensaanpassing vertelt Smart Bidding hoeveel de conversieratio verandert, voor welke campagnes en welke dagen. Dat getal schat je, bijvoorbeeld uit eerdere sales, niet uit de korting.",
+  "afleiders": [
+    "",
+    "**Hele account, hele maand:** volgens Google is een seizoensaanpassing ideaal voor korte acties van 1 tot 7 dagen. Boven de 14 dagen werkt hij mogelijk minder goed.",
+    "**Werkt niet op doel-ROAS:** Google noemt Shopping met doel-ROAS juist als situatie waarin het werkt. Met dit bericht laat je collega de aanpassing ten onrechte weg.",
+    "**30% omdat de korting 30% is:** de aanpassing gaat over de verwachte verandering in conversieratio, niet over de korting. 30% korting zegt niet hoeveel meer bezoekers kopen."
+  ],
+  "kort": "Denk aan een bakker die een drukke zaterdag verwacht. Zegt hij tegen zijn hulp alleen 'bak meer', dan weet die niet hoeveel en wanneer. 'Zaterdag, alleen broden, een derde meer, net als vorig jaar': daar kan de hulp mee aan de slag. Een goede briefing zegt wat, waar, wanneer en hoeveel, en waar dat getal vandaan komt.",
+  "begrippen": [
+    { "term": "Seizoensaanpassing", "uitleg": "een instelling waarmee je Smart Bidding vooraf laat weten dat de conversieratio een paar dagen hoger of lager zal zijn." },
+    { "term": "Conversieratio", "uitleg": "het deel van de klikken dat tot een aankoop leidt." },
+    { "term": "Doel-ROAS", "uitleg": "een biedstrategie waarbij je opgeeft hoeveel omzet elke euro advertentiekosten moet opleveren." }
+  ],
+  "uitleg": "Volgens de hulppagina over seizoensaanpassingen:\n- Het is een geavanceerd hulpmiddel om Smart Bidding te laten weten dat de conversieratio tijdens een actie verandert. Na de periode gaat de campagne terug naar normaal.\n- Het is ideaal voor korte acties van 1 tot 7 dagen en werkt mogelijk minder goed boven de 14 dagen.\n- Je kiest het bereik: specifieke campagnes, of een campagnetype in alle accounts onder een managersaccount.\n- Het werkt voor Search, Shopping, Demand Gen en Display met doel-ROAS of doel-CPA, en voor Performance Max met alle biedstrategieën.\n\n**Een briefing die je kunt delegeren** (eigen advies) bevat:\n- wat er moet gebeuren en waarom;\n- welke campagnes en welke dagen;\n- het getal en waar het vandaan komt;\n- wat je collega doet als iets niet klopt, en wie hij dan belt.",
+  "kernpunt": "Een briefing is klaar als een collega zonder vragen kan beginnen: wat, waar, wanneer, hoeveel en waarom.",
+  "toepassing": "Herlees vandaag de laatste taak die je aan een collega gaf en vul aan wat ontbrak: campagnes, data, getal of reden.",
+  "bron": {
+    "titel": "About seasonality adjustments - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10369906?hl=en"
+  }
+}

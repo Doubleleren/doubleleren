@@ -1,7 +1,7 @@
 {
   "id": "20261225-sea-smart-campagne-naar-performance-max",
   "type": "nieuws",
-  "niveau": "basis",
+  "niveau": "gevorderd",
   "vakgebied": "SEA",
   "onderwerp": "Google verwijst nieuwe adverteerders van Smart-campagnes naar Performance Max; bestaande Smart-campagnes blijven beheerbaar (december 2026)",
   "matrix": ["sea:9.2.2", "sea:1.3.3"],
@@ -35,6 +35,8 @@
   "uitleg": "Op de Engelse hulppagina over Smart-campagnes staat nu bovenaan: Smart-campagnes zijn geüpgraded naar Performance Max. Heb je een bestaande Smart-campagne, dan kun je die nog beheren met de uitleg op die pagina. Voor nieuwe campagnes verwijst Google naar het artikel over Performance Max maken.\n\nVolgens PPC Land stond die melding op 10 december nog niet op de pagina over het opzetten van een Smart-campagne, en op 23 december wel. Google noemt geen datum van de wijziging, geen einddatum en geen plan om bestaande campagnes om te zetten.\n\nWat de hulppagina over Performance Max zegt:\n- Google raadt conversiemeting aan. Zonder kun je de campagne wel maken, maar de uitgaven kunnen beperkt zijn.\n- Na grote wijzigingen kan de campagne tot 7 dagen de status Leren hebben.\n\nIn de praktijk: zorg dat de conversiemeting klopt voordat een klant ooit overstapt.",
   "kernpunt": "Een melding zonder einddatum vraagt om voorbereiden, niet om haast: eerst de meting op orde, dan pas overstappen.",
   "toepassing": "Zoek vandaag in je managersaccount welke klanten nog een Smart-campagne hebben, en noteer per klant of er conversiemeting is.",
+  "herzien": "2026-12-29",
+  "wijziging": "Na een lage score opnieuw gecontroleerd tegen de hulppagina over Smart-campagnes: vraag, antwoord en uitleg kloppen. De les is lastiger dan basisniveau, daarom is het niveau naar gevorderd gezet.",
   "bron": {
     "titel": "About Smart campaigns benefits and features - Google Ads Help",
     "url": "https://support.google.com/google-ads/answer/7457632?hl=en"

@@ -1,0 +1,44 @@
+{
+  "id": "20261229-robots-txt-hoofdletter-vacaturezoeker",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "robots.txt: waarom een disallow-regel niet werkt (hoofdletters in het pad)",
+  "matrix": ["1.1.8", "1.3.6"],
+  "cel": "leadgen",
+  "titel": "De vacaturezoeker staat in robots.txt, maar Googlebot crawlt gewoon door",
+  "intro": "Een uitzendbureau wil dat Googlebot de zoekresultaten van de vacaturezoeker niet meer crawlt. Drie weken geleden zette de developer dit in robots.txt:\n\nUser-agent: googlebot\nDisallow: /Vacatures/zoeken\n\nDe adressen zien eruit als /vacatures/zoeken?functie=chauffeur&regio=utrecht. In de serverlogs haalt Googlebot ze nog elke dag op.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waarom houdt deze regel Googlebot niet tegen?",
+    "opties": [
+      "De user-agent staat in kleine letters, want Google herkent de groep alleen als er 'Googlebot' met een hoofdletter staat.",
+      "Het pad begint met een hoofdletter V, want Google vergelijkt het pad in een disallow-regel inclusief hoofdletters.",
+      "De adressen bevatten parameters, want een disallow-regel geldt alleen voor adressen waar geen vraagteken in staat.",
+      "Google heeft de regel nog niet opgehaald, want robots.txt wordt maar eens per maand opnieuw gelezen door Google."
+    ],
+    "juist": 1,
+    "hint": "Leg de regel letter voor letter naast een adres uit de logs."
+  },
+  "kern": "Het pad in een robots.txt-regel is hoofdlettergevoelig. /Vacatures/zoeken blokkeert dus niet /vacatures/zoeken.",
+  "afleiders": [
+    "**User-agent in kleine letters:** het lijkt netjes om de naam precies over te nemen. Maar volgens Google zijn zowel het veld user-agent als de waarde ervan niet hoofdlettergevoelig.",
+    "",
+    "**Parameters:** een vraagteken lijkt een ander soort adres. Maar in Googles eigen voorbeelden blokkeert een regel als /fish/ ook /fish/?id=anything.",
+    "**Nog niet opgehaald:** dat kan kort na een wijziging. Maar Google bewaart robots.txt meestal hooguit 24 uur, dus na drie weken kent Google de regel."
+  ],
+  "kort": "Denk aan een cijferslot. 'Vacatures' en 'vacatures' zijn voor ons hetzelfde woord, maar voor het slot twee verschillende codes. Googlebot vergelijkt het pad uit je regel teken voor teken met het adres. Eén hoofdletter verschil, en de regel past niet. De naam van de bot mag je wel vrij schrijven: daar let Google niet op hoofdletters.",
+  "begrippen": [
+    { "term": "robots.txt", "uitleg": "een tekstbestand in de hoofdmap van een site dat crawlers vertelt welke adressen ze niet mogen ophalen." },
+    { "term": "Disallow", "uitleg": "de regel in robots.txt die een pad afsluit voor crawlers. Alles wat met dat pad begint, valt eronder." },
+    { "term": "User-agent", "uitleg": "de naam van de crawler waarvoor een groep regels geldt, zoals Googlebot." },
+    { "term": "Serverlogs", "uitleg": "de lijst die de server bijhoudt van elk bezoek, ook van crawlers, met adres en tijdstip." }
+  ],
+  "uitleg": "**Wat Google schrijft** (How Google interprets the robots.txt specification)\n- Bij allow en disallow is de veldnaam niet hoofdlettergevoelig, de waarde (het pad) wel.\n- Het veld user-agent en de waarde ervan zijn niet hoofdlettergevoelig.\n- Voorbeeld van Google: /fish past op /fish.php?id=anything, maar niet op /Fish.asp.\n- Google bewaart robots.txt meestal tot 24 uur in de cache.\n\n**Let op**\nDisallow stopt het crawlen, niet het indexeren. Google kan een geblokkeerd adres nog steeds tonen in de zoekresultaten, zonder snippet.\n\n**Oplossing** (eigen advies)\nSchrijf het pad precies zoals het in de adressen staat: Disallow: /vacatures/zoeken. Komen beide schrijfwijzen voor op de site, zet dan voor elke schrijfwijze een regel. Kijk daarna in de logs of de crawls stoppen.",
+  "kernpunt": "Werkt een disallow-regel niet, vergelijk dan eerst het pad letter voor letter met een echt adres uit de logs.",
+  "toepassing": "Open vandaag de robots.txt van één klant. Leg elk pad naast een echt adres van de site en kijk of hoofdletters en kleine letters overeenkomen.",
+  "bron": {
+    "titel": "How Google Interprets the robots.txt Specification | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt"
+  }
+}

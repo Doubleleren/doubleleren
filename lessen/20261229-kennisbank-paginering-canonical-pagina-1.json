@@ -1,0 +1,43 @@
+{
+  "id": "20261229-kennisbank-paginering-canonical-pagina-1",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Paginering van een kennisbank: welke instelling gaat in tegen Googles advies?",
+  "matrix": ["1.3.4", "1.3.3"],
+  "cel": "leadgen",
+  "titel": "Oudere artikelen in de kennisbank zakken weg na het nieuwe ontwerp",
+  "intro": "Een advocatenkantoor in arbeidsrecht heeft een kennisbank met 85 artikelen. Het overzicht telt 9 pagina's, met de nieuwste artikelen bovenaan. Sinds het nieuwe ontwerp krijgen de oudere artikelen veel minder vertoningen in Search Console. De developer somt op wat er aan het overzicht veranderd is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke van deze vier wijzigingen in het overzicht gaat in tegen wat Google adviseert voor paginering?",
+    "opties": [
+      "Pagina 2 tot en met 9 hebben dezelfde title en description als pagina 1, zodat het overzicht overal gelijk oogt.",
+      "Pagina 2 tot en met 9 hebben een canonical naar pagina 1, zodat Google het overzicht als één pagina behandelt.",
+      "Elke overzichtspagina heeft een eigen adres met ?pagina=2 en verder, zodat je elke pagina los kunt openen.",
+      "Elke overzichtspagina linkt onderaan terug naar pagina 1, zodat bezoekers snel bij de nieuwste artikelen komen."
+    ],
+    "juist": 1,
+    "hint": "Drie van de vier wijzigingen raadt Google zelf aan of staat het toe."
+  },
+  "kern": "Google ziet elke pagina van een reeks als een aparte pagina. Daarom hoort elke overzichtspagina een eigen canonical te hebben, niet een verwijzing naar pagina 1.",
+  "afleiders": [
+    "**Dezelfde title en description:** dat lijkt dubbele content. Maar Google schrijft dat pagina's in een reeks titels en beschrijvingen mogen delen, omdat het de reeks probeert te herkennen.",
+    "",
+    "**Eigen adres met ?pagina=:** dat lijkt veel extra adressen op te leveren. Maar Google raadt juist een uniek adres per pagina aan, bijvoorbeeld met een parameter als ?page=2.",
+    "**Terug naar pagina 1:** dat lijkt alleen voor bezoekers bedoeld. Maar Google noemt het zelf als iets om te overwegen: zo laat je zien waar de reeks begint."
+  ],
+  "kort": "Denk aan een archiefkast met negen laden, en in elke la liggen andere dossiers. Hang je op la 2 tot en met 9 een briefje 'zie la 1', dan zeg je dat die laden een kopie zijn van la 1. Dat klopt niet, want er liggen andere dossiers in. Een canonical naar pagina 1 is zo'n briefje. Laat daarom elke la naar zichzelf verwijzen.",
+  "begrippen": [
+    { "term": "Paginering", "uitleg": "een lange lijst verdeeld over meerdere pagina's, zoals pagina 1, 2 en 3 van een blogoverzicht." },
+    { "term": "Canonical", "uitleg": "een tag die aangeeft welk adres de hoofdversie van een pagina is. Andere adressen met dezelfde inhoud gelden dan als kopie." },
+    { "term": "Parameter", "uitleg": "het stukje achter het vraagteken in een adres, zoals ?pagina=2. Het geeft de pagina een eigen adres." }
+  ],
+  "uitleg": "**Wat Google adviseert** (pagina over paginering en incrementeel laden)\n- Geef elke pagina een uniek adres, bijvoorbeeld met ?page=n. Google behandelt de pagina's in een reeks als losse pagina's.\n- Gebruik pagina 1 niet als canonical van de hele reeks. Geef elke pagina een eigen canonical.\n- Link van elke pagina naar de volgende met een gewone <a href>. Zo vindt Googlebot de volgende pagina's.\n- Link eventueel van alle pagina's terug naar pagina 1, om het begin van de reeks aan te geven.\n- Titels en beschrijvingen mogen in een reeks hetzelfde zijn.\n\n**Waarom dit telt bij een kennisbank** (eigen advies)\nOudere artikelen staan vaak alleen op de diepere overzichtspagina's. Die pagina's zijn dan hun belangrijkste ingang. Link daarnaast vanuit verwante artikelen en dienstpagina's naar oudere artikelen die nog bezoekers trekken.",
+  "kernpunt": "Wijst een overzichtspagina met een paginanummer als canonical naar pagina 1, laat hem dan naar zichzelf wijzen.",
+  "toepassing": "Open vandaag bij één leadgenklant pagina 2 van de blog of kennisbank. Zoek in de broncode op 'canonical' en kijk of die naar pagina 2 zelf wijst.",
+  "bron": {
+    "titel": "Pagination, incremental page loading, and their impact on Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261229-feed-btw-tegenstrijdige-regels-audit",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Tegenstrijdige instructies in CLAUDE.md en .claude/rules opsporen met /doctor prompt-audit",
+  "matrix": ["coderen-met-ai:4.1.2", "coderen-met-ai:4.1.1"],
+  "cel": "ecom",
+  "titel": "De feed komt de ene keer met btw, de andere keer zonder",
+  "intro": "In de CLAUDE.md van het feedproject van een webshop staat: 'Prijzen in de feed altijd inclusief btw.' Een collega zette maanden geleden in .claude/rules/feed.md, dat laadt bij bestanden in de map feed: 'Prijzen exclusief btw aanleveren.' Claude maakt de feed de ene keer met en de andere keer zonder btw.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "IMPORTANT voor de regel in CLAUDE.md zetten, want bij twee regels kiest Claude dan altijd de nadrukkelijkste.",
+      "/doctor prompt-audit draaien en één regel schrappen, want bij tegenspraak kan Claude er willekeurig één kiezen.",
+      "De regel in CLAUDE.md laten staan en niets doen, want CLAUDE.md gaat altijd voor op een bestand in .claude/rules.",
+      "Bij elke opdracht 'inclusief btw' typen, want een instructie in de chat gaat altijd voor op beide bestanden."
+    ],
+    "juist": 1
+  },
+  "kern": "Spreken twee instructies elkaar tegen, dan kan Claude er willekeurig één kiezen. /doctor prompt-audit spoort zulke tegenspraak op, en daarna houd je één regel over.",
+  "afleiders": [
+    "**IMPORTANT ervoor:** nadruk lijkt de knoop door te hakken. Maar volgens de best practices helpt IMPORTANT hier waarschijnlijk niet, en zorgt veel nadruk er vooral voor dat Claude een regel te breed toepast. De tegenspraak blijft bestaan.",
+    "",
+    "**CLAUDE.md gaat voor:** het voelt als het hoofdbestand. Maar volgens de documentatie is er geen vaste winnaar: bij twee tegenstrijdige instructies kan Claude willekeurig kiezen. Daarom wisselt de uitkomst.",
+    "**Elke keer in de chat:** dan komt er een derde instructie bij, maar de twee bestanden spreken elkaar nog steeds tegen. En de dag dat je het vergeet, gaat het weer mis."
+  ],
+  "kort": "Vergelijk het met twee briefjes op de koelkast. Op het ene staat 'koop volle melk', op het andere 'koop halfvolle melk'. Wie boodschappen doet, kiest er één, en dat kan elke keer een andere zijn. Een derde briefje met 'LET OP' lost niets op. Je haalt één briefje weg.",
+  "begrippen": [
+    { "term": "CLAUDE.md", "uitleg": "een bestand met vaste instructies voor je project, dat Claude Code aan het begin van elke sessie leest." },
+    { "term": ".claude/rules", "uitleg": "een map met losse regelbestanden. Een regel met een paths-filter laadt alleen als Claude met de bijbehorende bestanden werkt." },
+    { "term": "/doctor prompt-audit", "uitleg": "een opdracht die je instructiebestanden nakijkt op verouderde, kapotte of tegenstrijdige regels en voorstellen doet." }
+  ],
+  "uitleg": "**Wat de pagina over geheugen zegt:** spreken twee instructies elkaar tegen, dan kan Claude er willekeurig één kiezen. Kijk daarom af en toe je CLAUDE.md-bestanden, die in submappen en .claude/rules na.\n\n**/doctor prompt-audit** doet dat voor je. Claude zoekt naar:\n- instructies die voor oudere modellen geschreven zijn;\n- verwijzingen naar bestanden of commando's die niet bestaan;\n- bestanden die elkaar tegenspreken.\n\nJe krijgt een rapport met voorgestelde wijzigingen. Er verandert niets in je bestanden tot jij Claude vraagt ze door te voeren. Standaard kijkt de audit naar CLAUDE.md, CLAUDE.local.md, AGENTS.md en de rules, skills, commands en subagents onder .claude/ en ~/.claude/. Met een pad erachter controleer je één bestand of map. Je hebt Claude Code v2.1.283 of nieuwer nodig.\n\n**Daarna:** vraag de klant welke prijs in de feed hoort, en zet die regel op één plek.",
+  "kernpunt": "Wisselt Claude tussen twee manieren van werken, zoek dan eerst naar twee instructies die elkaar tegenspreken.",
+  "toepassing": "Draai vandaag /doctor prompt-audit in een project waar je vaak werkt. Lees het rapport en laat Claude alleen de voorstellen doorvoeren die je zelf snapt.",
+  "bron": {
+    "titel": "How Claude remembers your project | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/memory"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261229-cro-srm-verkeer-omlaag-en-weer-omhoog",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Datavaliditeit: een scheve verdeling na het terugschroeven van testverkeer",
+  "matrix": ["cro:6.2.2"],
+  "cel": "ecom",
+  "titel": "Variant B wint, maar de testtool meldt 'SRM detected'",
+  "intro": "Een webshop in fietsonderdelen test een nieuwe productpagina, verdeeld 50/50. In de Black Friday-week zette marketing het testverkeer van 100% naar 10%, en daarna weer terug naar 100%. Nu staat er bij de test 'SRM detected'. Origineel: 14.200 bezoekers. Variant B: 12.100 bezoekers, met 6% meer omzet per bezoeker.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met deze test?",
+    "opties": [
+      "Langer laten lopen, want met meer bezoekers trekt de verdeling tussen beide varianten vanzelf weer gelijk.",
+      "Stoppen, de oorzaak herstellen en een kopie starten, want de verdeling van bezoekers is blijvend verstoord.",
+      "Handmatig meer verkeer naar B sturen, want dan komen beide varianten weer op hetzelfde aantal bezoekers.",
+      "Alleen de data na Black Friday gebruiken, want vanaf dat moment liep de test weer op het normale verkeer."
+    ],
+    "juist": 1
+  },
+  "kern": "Door het verkeer omlaag en weer omhoog te zetten, zijn bezoekers opnieuw verdeeld. Die schade herstel je niet meer binnen deze test.",
+  "afleiders": [
+    "**Langer laten lopen:** het klinkt logisch dat het zich uitmiddelt. Maar de oorzaak zit in hoe bezoekers verdeeld zijn, niet in te weinig data. Volgens Optimizely kan opnieuw indelen de resultaten onherstelbaar beschadigen.",
+    "",
+    "**Handmatig meer verkeer naar B:** zo verander je de verdeling opnieuw tijdens de test. Dat is precies wat het probleem veroorzaakte. Optimizely raadt bij een scheve verdeling aan te stoppen en de oorzaak te zoeken.",
+    "**Alleen de data na Black Friday:** de bezoekers die bij het terugzetten van variant wisselden, zitten ook in die data. De vergelijking blijft dus scheef."
+  ],
+  "kort": "Denk aan een loterij waarbij je halverwege de helft van de loten terugpakt en opnieuw uitdeelt. Sommige mensen hebben dan twee keer een lot, anderen een ander lot dan eerst. Wie wint er dan eerlijk? Dat valt niet meer na te gaan. Bij een test is het net zo: de eerlijke verdeling is weg, dus de uitslag zegt niets meer.",
+  "begrippen": [
+    { "term": "SRM (sample ratio mismatch)", "uitleg": "de verdeling van bezoekers over de varianten wijkt sterk af van wat je instelde, bijvoorbeeld 54/46 in plaats van 50/50." },
+    { "term": "Bucketing", "uitleg": "het indelen van een bezoeker in een variant. Normaal blijft iemand in dezelfde variant." },
+    { "term": "Testverkeer", "uitleg": "het deel van de bezoekers dat aan de test meedoet." }
+  ],
+  "uitleg": "Volgens Optimizely's pagina over oorzaken van scheve verdelingen:\n- Het indelen van bezoekers is 'sticky'. Zet je het testverkeer omlaag en daarna weer omhoog, dan worden bezoekers opnieuw ingedeeld. Dat kan de resultaten onherstelbaar beschadigen.\n- Langzaam opschalen in één richting veroorzaakt geen scheve verdeling.\n- Andere oorzaken: een redirecttest, foutieve variantcode, resultaten resetten, verschillende ID's per apparaat en zeer smalle targeting.\n\nWat je doet: vind je de oorzaak, stop de test, los het op, dupliceer de test en start de kopie. Vind je hem niet, stop de test of haal de varianten weg terwijl je zoekt. Op de pagina 'SRM detected' raadt Optimizely aan de test meteen te pauzeren.\n\nIn de praktijk: spreek vooraf af dat niemand het testverkeer van een lopende test terugschroeft. Moet een test tijdelijk weg, stop hem dan en begin later opnieuw.",
+  "kernpunt": "Is de verdeling van bezoekers scheef, vertrouw dan geen enkele uitslag uit die test. Zoek de oorzaak en begin opnieuw.",
+  "toepassing": "Open vandaag de lopende tests van één klant. Kijk in de wijzigingsgeschiedenis of iemand het testverkeer halverwege heeft verlaagd en weer verhoogd.",
+  "bron": {
+    "titel": "Optimizely: Possible causes for traffic imbalances",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/possible-causes-for-traffic-imbalances"
+  }
+}

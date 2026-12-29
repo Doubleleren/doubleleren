@@ -1,0 +1,43 @@
+{
+  "id": "20261229-weeklimiet-eerst-usage-bekijken",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Waar ging je verbruik heen? /usage bij een lange sessie met koppelingen",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:1.1.3"],
+  "cel": "leadgen",
+  "titel": "Woensdag al door je weeklimiet heen: waar kijk je eerst?",
+  "intro": "Je bouwt met Claude Code de weekrapporten met aanvragen voor een advocatenkantoor. Sinds maandag heb je één sessie open, met drie MCP-koppelingen. Elke ochtend typ je /compact om de sessie klein te houden. Woensdagmiddag verschijnt: 'You've hit your weekly limit'. Je wilt weten waar je verbruik heen ging.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "/usage openen, want dat toont welk deel van je verbruik naar koppelingen en subagents ging, met tips vanaf 10%.",
+      "Met /model naar Sonnet gaan, want de weeklimiet geldt per model en Sonnet heeft nog een eigen ruimte over.",
+      "/insights draaien, want dat rapport telt per MCP-koppeling en per subagent precies hoeveel tokens er gingen.",
+      "Vaker /compact typen, want samenvatten kost zelf niets en houdt elk volgend bericht in de sessie goedkoop."
+    ],
+    "juist": 0
+  },
+  "kern": "/usage laat zien waar je verbruik heen ging, per skill, subagent, plugin en MCP-koppeling. Voor gewoontes achter 10% of meer van je verbruik geeft het een tip.",
+  "afleiders": [
+    "",
+    "**Naar Sonnet:** dat helpt bij een melding over je Opus-limiet. Maar volgens de documentatie geldt de weeklimiet voor alle modellen samen. Een ander model geeft geen extra ruimte.",
+    "**/insights:** dat rapport gaat over hoe je werkt, zoals verkeerd begrepen vragen. Het telt geen tokens per koppeling. Die verdeling staat in /usage.",
+    "**Vaker /compact:** het voelt als opruimen. Maar /compact leest het hele gesprek om het samen te vatten, en is daardoor zelf een groot verzoek. Wil je een schone lei, dan kost /clear niets."
+  ],
+  "kort": "Vergelijk het met een mobiel abonnement dat halverwege de maand op is. Je gaat niet gokken welke app het was. Je opent het verbruiksoverzicht van je telefoon, dat per app laat zien wat er wegging. In Claude Code is /usage dat overzicht. Pas daarna weet je wat je moet veranderen.",
+  "begrippen": [
+    { "term": "/usage", "uitleg": "een overzicht in Claude Code van je verbruik, met per skill, subagent, plugin en koppeling een percentage, plus tips." },
+    { "term": "MCP-koppeling", "uitleg": "een verbinding tussen Claude Code en een andere dienst, zoals Search Console of Notion." },
+    { "term": "/compact", "uitleg": "laat Claude het gesprek tot nu toe samenvatten, zodat er minder context overblijft." },
+    { "term": "Cache", "uitleg": "tijdelijke opslag waardoor Claude Code een gesprek dat net nog actief was goedkoper opnieuw kan lezen." }
+  ],
+  "uitleg": "**Waarom verbruik in een lange sessie oploopt** (volgens de pagina over kosten):\n- Claude Code stuurt bij elk verzoek je hele gesprek mee. Een korte vraag in een sessie die al dagen openstaat, kost dus verbruik voor het hele gesprek.\n- Na een pauze langer dan de levensduur van de cache wordt je hele context opnieuw verwerkt.\n- Elke subagent stuurt eigen verzoeken.\n- /compact is zelf een groot verzoek; /clear kost niets.\n\n**Wat /usage toont:** op Pro, Max, Ultra, Team en Enterprise de verdeling over skills, subagents, plugins en MCP-servers, en tips voor gewoontes achter 10% of meer, zoals lange context en cache-missers. Met d of w wissel je tussen 24 uur en 7 dagen. Sommige tips voert Claude Code zelf uit als je op f drukt.\n\n**In de praktijk:** begin elke losse klus met /clear. Geef je /clear een naam mee, dan vind je de oude sessie terug via /resume.",
+  "kernpunt": "Raakt je verbruik sneller op dan je verwacht, kijk dan eerst in /usage voordat je iets aan je werkwijze verandert.",
+  "toepassing": "Typ vandaag /usage in Claude Code en druk op w. Kijk welke regel het grootste percentage heeft en voer die ene tip uit.",
+  "bron": {
+    "titel": "Manage costs effectively | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/costs"
+  }
+}

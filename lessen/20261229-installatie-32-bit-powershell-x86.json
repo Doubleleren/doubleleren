@@ -1,0 +1,43 @@
+{
+  "id": "20261229-installatie-32-bit-powershell-x86",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Claude Code installeren op Windows: de melding over 32-bit Windows",
+  "matrix": ["coderen-met-ai:1.2.1", "coderen-met-ai:2.1.2"],
+  "cel": "alle",
+  "titel": "'Claude Code does not support 32-bit Windows' op een nieuwe laptop",
+  "intro": "Je installeert Claude Code op je nieuwe Windows-laptop. Volgens de IT-afdeling is het een 64-bit laptop. Je typt 'PowerShell' in het startmenu, klikt op de eerste treffer en plakt de installatieregel uit de documentatie. Er verschijnt: 'Claude Code does not support 32-bit Windows'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Een nieuwere laptop aanvragen, want deze melding betekent dat Windows hier te oud is voor Claude Code.",
+      "Het CMD-installatiecommando gebruiken, want deze melding betekent dat je in CMD zit in plaats van PowerShell.",
+      "PowerShell zonder (x86) in de naam openen, want deze melding betekent dat je de 32-bit versie had gestart.",
+      "Eerst Git for Windows installeren, want deze melding betekent dat Claude Code geen eigen shell kan vinden."
+    ],
+    "juist": 2
+  },
+  "kern": "Op een 64-bit laptop betekent deze melding dat je Windows PowerShell (x86) opende, de 32-bit versie. Open PowerShell zonder (x86) en installeer opnieuw.",
+  "afleiders": [
+    "**Nieuwere laptop:** de melding noemt 32-bit Windows, dus het lijkt aan de laptop te liggen. Maar volgens de documentatie betekent hij op een 64-bit laptop dat je het (x86)-venster opende.",
+    "**CMD-commando:** CMD geeft bij deze installatieregel een andere fout: 'irm is not recognized'. Deze melding komt juist uit PowerShell, alleen uit de 32-bit versie.",
+    "",
+    "**Git for Windows:** Git is handig, maar optioneel. Zonder Git gebruikt Claude Code gewoon PowerShell. Vindt Claude Code echt geen shell, dan krijg je een andere melding."
+  ],
+  "kort": "Vergelijk het met een tv die op het verkeerde kanaal staat. De tv is prima, maar je kijkt naar de verkeerde zender. Windows heeft twee PowerShells naast elkaar: een gewone en een 32-bit versie met (x86) in de naam. Start je die, dan draait de installatie als 32-bit programma. Dat ondersteunt Claude Code niet.",
+  "begrippen": [
+    { "term": "PowerShell", "uitleg": "het ingebouwde venster van Windows waarin je commando's typt. Je herkent het aan PS aan het begin van de regel." },
+    { "term": "32-bit en 64-bit", "uitleg": "twee soorten Windows-programma's. Een 64-bit laptop kan ook een 32-bit programma starten, zoals PowerShell (x86)." },
+    { "term": "x86", "uitleg": "in Windows de naam voor de 32-bit versie van een programma, zoals Windows PowerShell (x86)." },
+    { "term": "Shell", "uitleg": "het programma waarin commando's draaien, zoals PowerShell of Git Bash." }
+  ],
+  "uitleg": "**Wat de terminalgids zegt:** op een 64-bit computer betekent 'Claude Code does not support 32-bit Windows' dat je Windows PowerShell (x86) opende. Die draait als 32-bit proces. Sluit het venster, open de versie zonder (x86) in de naam en draai de installatieregel opnieuw.\n\n**Andere meldingen tijdens het installeren:**\n- 'irm is not recognized': je zit in CMD. Open PowerShell of gebruik het CMD-commando uit de gids.\n- 'claude is not recognized' na een geslaagde installatie: de installatiemap staat nog niet in je PATH.\n- een melding dat Git for Windows of PowerShell nodig is: Claude Code vindt geen enkele shell.\n\n**Git for Windows** is optioneel. Het levert Git Bash, waarmee Claude Code de Bash-tool kan gebruiken. Zonder Git gebruikt Claude Code PowerShell.\n\n**Liever geen terminal?** De desktop-app van Claude Code werkt zonder terminal.",
+  "kernpunt": "Lees bij een installatiefout eerst welk venster je open hebt: PowerShell, PowerShell (x86) of CMD. Daar zit vaak de oorzaak.",
+  "toepassing": "Typ vandaag 'PowerShell' in het startmenu van je laptop en kijk welke treffers er staan. Zet de versie zonder (x86) vast aan je taakbalk.",
+  "bron": {
+    "titel": "Terminal guide for new users | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/terminal-guide"
+  }
+}

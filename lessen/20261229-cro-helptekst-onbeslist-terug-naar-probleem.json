@@ -1,0 +1,42 @@
+{
+  "id": "20261229-cro-helptekst-onbeslist-terug-naar-probleem",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Het onderliggende probleem: na een mislukte oplossing verder zoeken",
+  "matrix": ["cro:4.1.3"],
+  "cel": "leadgen",
+  "titel": "De helptekst hielp niet. 'Dan is dat veld dus niet het probleem'",
+  "intro": "Bij een leverancier van kozijnen stopt 60% van de bezoekers in het offerteformulier bij het veld 'Afmetingen in mm'. In een poll antwoorden veel van hen: 'Ik weet de maten niet.' Het team testte een helptekst onder het veld met uitleg hoe je meet. Uitslag: geen verschil in aanvragen. De klant concludeert dat het veld niet het probleem is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat stel je voor als volgende stap?",
+    "opties": [
+      "Het veld uit het onderzoek halen, want de test laat zien dat het geen invloed heeft op het aantal aanvragen.",
+      "De helptekst-test laten doorlopen tot hij wint, want het probleem is bewezen, dus de oplossing werkt ook.",
+      "Terug naar het probleem en een andere oplossing testen, want één oplossing faalde, het probleem niet.",
+      "Een andere kleur voor de verzendknop testen, want als het veld het probleem niet is, zit het in de knop."
+    ],
+    "juist": 2
+  },
+  "kern": "De data en de poll wijzen nog steeds op hetzelfde probleem. De test liet alleen zien dat deze ene oplossing het niet oplost.",
+  "afleiders": [
+    "**Het veld uit het onderzoek halen:** de test toetste de helptekst, niet het veld. Dat 60% daar stopt, is met de test niet verdwenen.",
+    "**Doorlopen tot hij wint:** een bewezen probleem betekent niet dat elke oplossing werkt. Wie wacht tot het groen wordt, test niets meer.",
+    "",
+    "**Een andere knopkleur:** daar wijst geen enkele bron op. De data en de poll gaan over het veld met de maten, niet over de knop."
+  ],
+  "kort": "Stel dat je hoofdpijn hebt omdat je te weinig drinkt. Je neemt een paracetamol en het helpt niet. Dan is de conclusie niet dat je geen hoofdpijn hebt. Het middel was gewoon niet het goede. Je gaat terug naar de oorzaak en probeert iets anders, zoals meer water drinken.",
+  "begrippen": [
+    { "term": "Probleemstelling", "uitleg": "een beschrijving van wat er misgaat voor de bezoeker, onderbouwd met data." },
+    { "term": "Poll", "uitleg": "een korte vraag op de site die bezoekers ter plekke kunnen beantwoorden." },
+    { "term": "Hypothese", "uitleg": "een toetsbare verwachting: als we dit veranderen, dan gebeurt dat, omdat …" }
+  ],
+  "uitleg": "Optimizely beschrijft een sterke hypothese in drie delen: het probleem, de voorgestelde oplossing en het verwachte resultaat. Het advies:\n- Begin met een probleem, niet met een oplossing.\n- Bevestig het probleem met kwalitatieve en kwantitatieve bronnen, niet met een aanname.\n- Beschrijf het vanuit de bezoeker, zodat je hypotheses over de oorzaak kunt maken.\n- Levert een oplossing niet het verwachte resultaat, gebruik dan de probleemstelling om andere oplossingen te verkennen.\n\nIn de praktijk schrijf je bij één probleem meteen twee of drie oplossingsrichtingen op. Hier bijvoorbeeld:\n- 'Maten later doorgeven' als keuze;\n- een keuze uit standaardmaten;\n- een foto uploaden in plaats van maten typen.\n\nValt de eerste af, dan heb je de volgende al klaar. Zo levert ook een test zonder winst iets op.",
+  "kernpunt": "Faalt een oplossing, kijk dan of het probleem nog in de data staat. Zo ja, test een andere oplossing voor hetzelfde probleem.",
+  "toepassing": "Pak vandaag één afgeronde test zonder winst. Schrijf het probleem erachter op en bedenk twee andere oplossingen ervoor.",
+  "bron": {
+    "titel": "Optimizely: Design an effective hypothesis",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+  }
+}

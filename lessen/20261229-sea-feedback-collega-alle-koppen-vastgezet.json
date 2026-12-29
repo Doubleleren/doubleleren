@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-feedback-collega-alle-koppen-vastgezet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Werk van een collega overzien en feedback geven: vastgezette koppen in een responsive zoekadvertentie",
+  "matrix": ["sea:8.3.1", "sea:1.5.1"],
+  "cel": "ecom",
+  "titel": "Je collega zette alle vijftien koppen vast: welke feedback geef je?",
+  "intro": "Een junior collega vraagt je om zijn nieuwe responsive zoekadvertentie voor een webshop in tuingereedschap te bekijken. Hij schreef vijftien koppen en zette ze allemaal vast: vijf op positie 1, vijf op positie 2 en vijf op positie 3. Op positie 1 staan vijf bijna gelijke koppen met de merknaam. 'Zo staat het merk zeker vooraan,' zegt hij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke feedback geef je?",
+    "opties": [
+      "Zo laten, want vijf koppen per positie geeft Google nog genoeg keuze; vastzetten heeft pas effect bij één kop per positie.",
+      "Alleen positie 1 vastzetten, met twee of drie verschillende merkkoppen, want bijna gelijke vaste koppen beperken het systeem.",
+      "Alles losmaken en de merknaam schrappen, want een vaste kop wordt door Google overgeslagen als hij niet bij de zoekterm past.",
+      "Het aantal koppen terugbrengen naar drie, want met vijftien koppen kan Google de vaste posities niet allemaal tegelijk vullen."
+    ],
+    "juist": 1
+  },
+  "kern": "Vastzetten verkleint het aantal combinaties. Bijna gelijke koppen op één plek beperken het systeem nog verder en kunnen de advertentiesterkte verlagen.",
+  "afleiders": [
+    "**Zo laten:** ook vijf koppen per positie beperken het aantal combinaties. En vijf bijna gelijke koppen op één plek beperken het systeem volgens Google extra.",
+    "",
+    "**Vaste kop wordt overgeslagen:** een kop die op positie 1 is vastgezet, wordt volgens Google altijd getoond. Hij wordt dus niet overgeslagen, en de merknaam mag best vooraan blijven.",
+    "**Terug naar drie koppen:** Google staat tot vijftien koppen toe en raadt zoveel mogelijk unieke koppen aan. Minder koppen geeft het systeem juist minder keuze."
+  ],
+  "kort": "Denk aan een kok die van de baas elke dag precies hetzelfde menu moet koken. Hij kan nooit inspelen op wat de gasten willen. Krijgt hij alleen een vaste soep en verder vrije hand, dan kiest hij per tafel iets passends. Vastzetten werkt zo: elke vaste kop neemt Google een stukje keuzevrijheid af.",
+  "begrippen": [
+    { "term": "Responsive zoekadvertentie", "uitleg": "een zoekadvertentie waarvoor je meerdere koppen en beschrijvingen opgeeft. Google kiest per zoekopdracht een combinatie." },
+    { "term": "Vastzetten", "uitleg": "een kop of beschrijving op één vaste positie in de advertentie zetten." },
+    { "term": "Advertentiesterkte", "uitleg": "de beoordeling van Google van hoe goed je koppen en beschrijvingen samen zijn opgezet." }
+  ],
+  "uitleg": "Volgens de hulppagina over responsive zoekadvertenties:\n- Je geeft minimaal 3 en maximaal 15 koppen op, en 2 tot 4 beschrijvingen. Google raadt zoveel mogelijk unieke koppen aan.\n- Een vastgezette kop verschijnt alleen op die positie. Vastzetten vermindert het aantal koppen dat bij een zoekopdracht kan passen.\n- Vastzetten wordt voor de meeste adverteerders niet aangeraden en kan de advertentiesterkte beïnvloeden.\n- Zet je toch vast, zet dan 2 of 3 unieke koppen per positie vast. Vermijd gelijke of bijna gelijke tekst op dezelfde plek.\n\n**Zo breng je de feedback** (eigen advies):\n- Begin bij zijn doel: het merk vooraan. Dat doel is prima.\n- Laat zien wat de huidige opzet kost, met de hulppagina erbij.\n- Geef één concrete aanpassing en laat hem die zelf doorvoeren.",
+  "kernpunt": "Geef feedback op doel én uitvoering: erken wat je collega wil bereiken en laat zien hoe het met minder beperkingen kan.",
+  "toepassing": "Bekijk vandaag een advertentie die een collega onlangs maakte, kijk welke koppen vastgezet zijn en geef één concrete tip met de hulppagina erbij.",
+  "bron": {
+    "titel": "About responsive search ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7684791?hl=en"
+  }
+}

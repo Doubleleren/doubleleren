@@ -1,0 +1,42 @@
+{
+  "id": "20261229-vestigingen-meta-description-zoekwoordenlijst",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Meta descriptions voor vestigingspagina's: zoekwoordenlijst, vaste tekst of eigen zinnen?",
+  "matrix": ["2.1.9"],
+  "cel": "leadgen",
+  "titel": "24 vestigingen, en de klant wil zoekwoorden in elke description",
+  "intro": "Een installatiebedrijf heeft 24 vestigingspagina's. De eigenaar wil per pagina een meta description als 'cv-ketel Amersfoort, cv-onderhoud Amersfoort, cv-monteur Amersfoort, ketel vervangen Amersfoort'. Hij hoopt zo op meer klikken uit Google.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je voor de descriptions van deze 24 pagina's?",
+    "opties": [
+      "Houd de lijst met zoekwoorden aan, want zo ziet Google in één keer voor welke diensten de vestiging gevonden wil worden.",
+      "Gebruik één vaste tekst voor alle 24 pagina's met alleen een andere plaatsnaam, want dan blijven ze goed te beheren.",
+      "Schrijf per vestiging een paar zinnen over wat daar speelt, want dan weet de zoeker wat hij op die pagina vindt.",
+      "Kort elke description in tot 120 tekens, want een langere description slaat Google over en vervangt hij door eigen tekst."
+    ],
+    "juist": 2,
+    "hint": "Voor wie is de tekst onder je zoekresultaat eigenlijk bedoeld?"
+  },
+  "kern": "Een description in gewone zinnen, met wat alleen voor die vestiging geldt, vertelt de zoeker wat hij op de pagina vindt. Een lijst zoekwoorden doet dat niet.",
+  "afleiders": [
+    "**Lijst met zoekwoorden:** dat lijkt goed voor de vindbaarheid. Maar Google schrijft dat een lange reeks zoekwoorden zoekers geen duidelijk beeld geeft van de pagina.",
+    "**Eén vaste tekst:** dat scheelt werk. Maar volgens Google helpen gelijke of bijna gelijke descriptions niet als losse pagina's in de zoekresultaten verschijnen.",
+    "",
+    "**Inkorten tot 120 tekens:** veel tools waarschuwen voor lengte. Maar Google zegt dat er geen limiet is. Een lange description wordt alleen afgekapt waar dat nodig is."
+  ],
+  "kort": "Zie de description als het bordje bij een etalage. 'Cv-ketel, cv-ketel, cv-ketel' op dat bordje vertelt een voorbijganger niets. 'Spoedservice in Amersfoort en omgeving, ook op zaterdag' wel. Google kiest de tekst onder je resultaat zelf. Het neemt je description vooral over als die de pagina beter beschrijft dan de tekst op de pagina.",
+  "begrippen": [
+    { "term": "Meta description", "uitleg": "een korte beschrijving van de pagina in de code. Bezoekers zien hem niet op de pagina, maar Google kan hem onder je zoekresultaat tonen." },
+    { "term": "Snippet", "uitleg": "de paar regels tekst onder de titel van een zoekresultaat." }
+  ],
+  "uitleg": "**Wat Google schrijft** (Control your snippets in search results)\n- Google maakt de snippet vooral uit de inhoud van de pagina. De meta description gebruikt het soms, als die een nauwkeuriger beeld geeft.\n- Er is geen limiet aan de lengte. De snippet wordt afgekapt waar nodig, meestal op de breedte van het scherm.\n- Gelijke of bijna gelijke descriptions op alle pagina's helpen niet.\n- Een lange reeks zoekwoorden geeft zoekers geen duidelijk beeld.\n- Voor grote sites met een database noemt Google automatisch gemaakte descriptions passend.\n\n**Aanpak voor 24 vestigingen** (eigen advies)\nHaal per vestiging de vaste gegevens uit het CMS: plaats, werkgebied, openingstijden, spoeddienst ja of nee. Bouw daar per vestiging een eigen zin van. Schrijf de descriptions van de drukste vestigingen met de hand.",
+  "kernpunt": "Vraagt een klant om zoekwoorden in de description, schrijf dan liever één heldere zin over wat die pagina anders maakt.",
+  "toepassing": "Zoek vandaag bij één leadgenklant met vestigingen in de broncode van drie vestigingspagina's naar 'description'. Verschillen ze alleen in de plaatsnaam, noteer dan per vestiging één gegeven dat erin hoort.",
+  "bron": {
+    "titel": "Control your snippets in search results | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/snippet"
+  }
+}

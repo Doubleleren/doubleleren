@@ -1,0 +1,43 @@
+{
+  "id": "20261229-ga4-api-precies-10000-rijen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een GA4-koppeling testen: de standaardlimiet van 10.000 rijen per rapport",
+  "matrix": ["coderen-met-ai:7.2.2"],
+  "cel": "leadgen",
+  "titel": "De GA4-koppeling werkt: precies 10.000 rijen",
+  "intro": "Claude Code bouwde voor een installateur van zonnepanelen een koppeling met de GA4 Data API. Het script haalt per dag, per landingspagina en per bron de sessies en key events van dit jaar op. Het draait zonder foutmelding. De uitkomst telt precies 10.000 rijen, en het totaal aan key events is lager dan in GA4 zelf.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat laat je Claude aanpassen?",
+    "opties": [
+      "De periode in losse maanden opknippen, want één verzoek aan de API kan nooit meer dan 10.000 rijen opleveren.",
+      "Een limit tot 250.000 rijen meegeven of verder bladeren, want zonder limit krijg je alleen de eerste 10.000.",
+      "Het script morgen de rest laten ophalen, want de API levert per property maximaal 10.000 rijen per dag.",
+      "Een dimensie minder opvragen, want de combinatie van dag, pagina en bron mag maar 10.000 rijen tellen."
+    ],
+    "juist": 1
+  },
+  "kern": "Standaard geeft een rapport via de API alleen de eerste 10.000 rijen. Met limit haal je er tot 250.000 per verzoek op, en daarboven blader je verder.",
+  "afleiders": [
+    "**Per maand opknippen:** dat lijkt veilig, want elk stuk blijft klein. Maar 10.000 is alleen de standaard. Volgens de documentatie haal je met limit tot 250.000 rijen in één verzoek op.",
+    "",
+    "**Morgen de rest:** dat klinkt als een daglimiet. Maar de 10.000 hoort bij één rapport zonder limit, niet bij een dag. Met een hogere limit krijg je vandaag al meer rijen.",
+    "**Een dimensie minder:** dan krijg je minder rijen, maar ook minder inzicht. En het is niet nodig: de combinatie mag meer rijen hebben, je moet ze alleen opvragen."
+  ],
+  "kort": "Vergelijk het met een webshop die standaard 24 producten per pagina toont. Zie je precies 24 producten, dan is dat niet het hele assortiment. Je zet het aantal per pagina hoger, of je klikt door naar de volgende pagina. Een rond getal als precies 10.000 is net zo'n teken: er komt nog meer.",
+  "begrippen": [
+    { "term": "GA4 Data API", "uitleg": "de manier om cijfers uit Google Analytics 4 met een script op te halen in plaats van in het scherm." },
+    { "term": "Limit", "uitleg": "het aantal rijen dat je in één verzoek opvraagt. Zonder limit krijg je er 10.000." },
+    { "term": "Verder bladeren (offset)", "uitleg": "de volgende rijen opvragen vanaf een startpunt, zoals bladzijde twee van een lijst." },
+    { "term": "Key event", "uitleg": "een actie die voor het bedrijf telt, zoals een verstuurd offerteformulier." }
+  ],
+  "uitleg": "**Wat de documentatie zegt:** een rapport bevat standaard alleen de eerste 10.000 rijen. Met \"limit\": 250000 in het verzoek krijg je er tot 250.000. Heeft het rapport meer rijen, dan stuur je een reeks verzoeken en blader je door de resultaten. Het voorbeeld in de documentatie gebruikt daarvoor limit samen met offset.\n\n**Waarom je snel aan 10.000 zit:** elke combinatie van dag, pagina en bron is één rij. Een jaar aan dagen keer tientallen pagina's keer een paar bronnen gaat daar snel overheen.\n\n**Laat Claude ook controleren:**\n- hoeveel rijen het script per verzoek binnenkrijgt;\n- dat het doorgaat tot alle rijen binnen zijn;\n- dat het totaal aan key events daarna naast het GA4-rapport ligt.\n\n**In de praktijk:** is het aantal rijen precies een rond getal, vermoed dan eerst een limiet.",
+  "kernpunt": "Krijg je uit een API precies een rond aantal rijen, controleer dan eerst of er een standaardlimiet is voordat je de cijfers gebruikt.",
+  "toepassing": "Open vandaag een script dat cijfers uit GA4 of Search Console haalt. Vraag Claude: 'Welke limiet geldt per verzoek, en haalt het script alle rijen op?' en laat het de regel in de code tonen.",
+  "bron": {
+    "titel": "Google Analytics Data API: Report basics",
+    "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/basics"
+  }
+}

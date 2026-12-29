@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-kwartaalplan-lange-offertecyclus",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Optimalisaties plannen in een ritme van 90 dagen bij een lange tijd tussen klik en getekende offerte",
+  "matrix": ["sea:7.3.3"],
+  "cel": "leadgen",
+  "titel": "Drie weken tussen klik en handtekening: wat past er in 90 dagen?",
+  "intro": "Een aannemer van dakkapellen importeert sinds kort elke week de getekende offertes uit zijn CRM in Google Ads. Tussen klik en handtekening zit gemiddeld drie weken. In januari wil je die getekende offertes als doel van de biedstrategie instellen. De klant wil daarna 'nog dit kwartaal' ook de campagnes per regio opsplitsen en een nieuw doel-CPA proberen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je in het plan voor dit kwartaal?",
+    "opties": [
+      "Doel in januari, regio-splitsing begin februari en het doel-CPA eind februari, want de status Leren is na 7 dagen weg.",
+      "Doel in januari en de regio-splitsing pas na minstens zes weken, want je beoordeelt over twee conversiecycli van drie weken.",
+      "Alle drie in januari, want een nieuw doel-CPA start zelf ook een leerfase, dus dan valt alles netjes in dezelfde week.",
+      "Eerst de regio-splitsing en het doel-CPA, en het nieuwe doel pas in april, want een doelwijziging vraagt een vol kwartaal."
+    ],
+    "juist": 1
+  },
+  "kern": "Na het inregelen beoordeel je over twee conversiecycli of twee weken, wat langer is. Bij drie weken per cyclus is dat al zes weken: er passen weinig grote stappen in een kwartaal.",
+  "afleiders": [
+    "**Na 7 dagen door:** de status Leren verdwijnt binnen 7 dagen, maar de prestaties komen pas binnen 1 tot 2 conversiecycli op het nieuwe doel. Bij drie weken per cyclus weet je na een week nog niets.",
+    "",
+    "**Doel-CPA start ook een leerfase:** volgens Google start een nieuw doel-CPA de leerfase juist niet. En alles in één week stapelen maakt onduidelijk welke wijziging wat deed.",
+    "**Een vol kwartaal per doel:** Google spreekt van 1 tot 2 conversiecycli, geen kwartaal. En zolang het oude doel blijft staan, stuurt het systeem nog niet op getekende offertes."
+  ],
+  "kort": "Denk aan een bakker die een nieuw recept test, maar het deeg moet drie weken rijzen. Proeft hij na één week, dan proeft hij nog niets. Hij moet een paar volle rijstijden afwachten voor hij weet of het recept beter is. Pas dan probeert hij het volgende. Hoe langer klanten over een offerte doen, hoe minder stappen er in een kwartaal passen.",
+  "begrippen": [
+    { "term": "Conversiecyclus", "uitleg": "de tijd tussen een klik en de conversie. Hier: van klik tot getekende offerte, gemiddeld drie weken." },
+    { "term": "Offline import", "uitleg": "conversies die niet op de site gebeuren, zoals een getekende offerte uit het CRM, achteraf naar Google Ads sturen." },
+    { "term": "Doel-CPA", "uitleg": "een biedstrategie waarbij je opgeeft wat een conversie gemiddeld mag kosten." }
+  ],
+  "uitleg": "Volgens de hulppagina over het leren van Smart Bidding:\n- Een flinke wijziging van de conversiedoelen of -acties, en campagnes toevoegen aan of weghalen uit een biedstrategie, starten de status **Leren**. Die duurt nooit langer dan 7 dagen.\n- De prestaties komen meestal binnen 1 tot 2 conversiecycli op het nieuwe doel.\n- Beoordeel daarna over 2 conversiecycli of 2 weken, wat langer is. Houd rekening met conversies die later binnenkomen.\n- Een nieuw doel-CPA start geen leerfase. Wijzig het doel wel niet meerdere keren binnen één conversiecyclus.\n- Voeg waar mogelijk campagnes en advertentiegroepen samen, zodat er meer conversiedata per biedstrategie is.\n\nIn de praktijk: een regio-splitsing doet dat laatste juist andersom. Bespreek met de klant of er per regio genoeg getekende offertes zijn voordat je splitst.",
+  "kernpunt": "Reken je kwartaalplan terug vanaf de conversiecyclus: hoe langer klanten erover doen, hoe minder grote stappen er passen.",
+  "toepassing": "Zoek vandaag bij één leadgenklant met offline import op hoeveel dagen er gemiddeld tussen klik en getekende offerte zit, en zet dat bovenaan het kwartaalplan.",
+  "bron": {
+    "titel": "About Smart Bidding learning - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/13020501?hl=en"
+  }
+}

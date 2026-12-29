@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-28T05:31:34",
+    "bijgewerkt":  "2026-12-29T05:34:35",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -16055,7 +16055,7 @@
                        "vakgebied":  "SEA",
                        "onderwerp":  "Google verwijst nieuwe adverteerders van Smart-campagnes naar Performance Max; bestaande Smart-campagnes blijven beheerbaar (december 2026)",
                        "type":  "nieuws",
-                       "niveau":  "basis",
+                       "niveau":  "gevorderd",
                        "matrix":  [
                                       "sea:9.2.2",
                                       "sea:1.3.3"
@@ -16068,7 +16068,8 @@
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2026-12-29"
                    },
                    {
                        "id":  "20261225-sea-uet-omzet-steeds-standaardwaarde",
@@ -16661,7 +16662,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom",
-                       "vormAfwijkend":  true
+                       "herzien":  "2026-12-29"
                    },
                    {
                        "id":  "20261228-sea-microsoft-dynamische-remarketing-kopers",
@@ -16765,6 +16766,477 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-automode-soft-deny-zonder-defaults",
+                       "titel":  "Eén extra blokkade voor het aanvragenarchief, en de rest is weg?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Auto mode aanscherpen met soft_deny zonder de ingebouwde regels kwijt te raken",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.4",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Voeg je eigen regels toe aan een auto mode-lijst, zet er dan altijd \"$defaults\" bij en controleer het resultaat met claude auto-mode config.",
+                       "bron":  {
+                                    "titel":  "Configure auto mode | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/auto-mode-config"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-cro-consent-basis-minder-afspraken-in-ga4",
+                       "titel":  "GA4: 40% minder afspraken. De agenda: evenveel als altijd",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Consent mode: waarom GA4 minder afspraken toont dan de agenda",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.1.3"
+                                  ],
+                       "kernpunt":  "Daalt een maat in GA4 vlak na een nieuwe cookiebanner, vergelijk dan eerst met een eigen bron voordat je over conversie oordeelt.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: Consent mode",
+                                    "url":  "https://support.google.com/analytics/answer/9976101"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-cro-ga4-vergelijking-mobiel-en-tablet",
+                       "titel":  "Mobiel en tablet samen naast desktop: de vergelijking blijft leeg",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Segmenteren in GA4: een vergelijking met twee waarden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.2.2"
+                                  ],
+                       "kernpunt":  "Wil je groepen samen zien, zet ze dan als waarden in één voorwaarde. Losse voorwaarden versmallen.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Comparisons",
+                                    "url":  "https://support.google.com/analytics/answer/9269518"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-cro-helptekst-onbeslist-terug-naar-probleem",
+                       "titel":  "De helptekst hielp niet. \u0027Dan is dat veld dus niet het probleem\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Het onderliggende probleem: na een mislukte oplossing verder zoeken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:4.1.3"
+                                  ],
+                       "kernpunt":  "Faalt een oplossing, kijk dan of het probleem nog in de data staat. Zo ja, test een andere oplossing voor hetzelfde probleem.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Design an effective hypothesis",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-cro-psi-velddata-welk-knelpunt",
+                       "titel":  "LCP 2,3 s, INP 340 ms, CLS 0,08: wat zet je bovenaan?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Snelheid meten: het grootste knelpunt uit de velddata halen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.3.2"
+                                  ],
+                       "kernpunt":  "Begin een snelheidsrapport bij de score die de grens voor \u0027goed\u0027 niet haalt, niet bij de score die het slechtst klinkt.",
+                       "bron":  {
+                                    "titel":  "web.dev: Web Vitals",
+                                    "url":  "https://web.dev/articles/vitals"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-cro-srm-verkeer-omlaag-en-weer-omhoog",
+                       "titel":  "Variant B wint, maar de testtool meldt \u0027SRM detected\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Datavaliditeit: een scheve verdeling na het terugschroeven van testverkeer",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.2.2"
+                                  ],
+                       "kernpunt":  "Is de verdeling van bezoekers scheef, vertrouw dan geen enkele uitslag uit die test. Zoek de oorzaak en begin opnieuw.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Possible causes for traffic imbalances",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/possible-causes-for-traffic-imbalances"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-feed-btw-tegenstrijdige-regels-audit",
+                       "titel":  "De feed komt de ene keer met btw, de andere keer zonder",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Tegenstrijdige instructies in CLAUDE.md en .claude/rules opsporen met /doctor prompt-audit",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.1.2",
+                                      "coderen-met-ai:4.1.1"
+                                  ],
+                       "kernpunt":  "Wisselt Claude tussen twee manieren van werken, zoek dan eerst naar twee instructies die elkaar tegenspreken.",
+                       "bron":  {
+                                    "titel":  "How Claude remembers your project | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/memory"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-ga4-api-precies-10000-rijen",
+                       "titel":  "De GA4-koppeling werkt: precies 10.000 rijen",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een GA4-koppeling testen: de standaardlimiet van 10.000 rijen per rapport",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.2"
+                                  ],
+                       "kernpunt":  "Krijg je uit een API precies een rond aantal rijen, controleer dan eerst of er een standaardlimiet is voordat je de cijfers gebruikt.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Data API: Report basics",
+                                    "url":  "https://developers.google.com/analytics/devguides/reporting/data/v1/basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-goal-alt-teksten-meetbaar-eindpunt",
+                       "titel":  "Gisteren stopte Claude na 200 van de 600 alt-teksten",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Met /goal een meetbaar eindpunt geven, zodat Claude doorwerkt tot het echt af is",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.1.3",
+                                      "coderen-met-ai:3.3.3"
+                                  ],
+                       "kernpunt":  "Laat je Claude doorwerken zonder jou, geef dan een eindpunt dat Claude met een telling of testuitslag kan bewijzen.",
+                       "bron":  {
+                                    "titel":  "Keep Claude working toward a goal | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/goal"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-installatie-32-bit-powershell-x86",
+                       "titel":  "\u0027Claude Code does not support 32-bit Windows\u0027 op een nieuwe laptop",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Claude Code installeren op Windows: de melding over 32-bit Windows",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:1.2.1",
+                                      "coderen-met-ai:2.1.2"
+                                  ],
+                       "kernpunt":  "Lees bij een installatiefout eerst welk venster je open hebt: PowerShell, PowerShell (x86) of CMD. Daar zit vaak de oorzaak.",
+                       "bron":  {
+                                    "titel":  "Terminal guide for new users | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/terminal-guide"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20261229-kennisbank-paginering-canonical-pagina-1",
+                       "titel":  "Oudere artikelen in de kennisbank zakken weg na het nieuwe ontwerp",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Paginering van een kennisbank: welke instelling gaat in tegen Googles advies?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.3.4",
+                                      "1.3.3"
+                                  ],
+                       "kernpunt":  "Wijst een overzichtspagina met een paginanummer als canonical naar pagina 1, laat hem dan naar zichzelf wijzen.",
+                       "bron":  {
+                                    "titel":  "Pagination, incremental page loading, and their impact on Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-productmarkup-prijs-komma-duizendtal",
+                       "titel":  "€ 1.249,95 op de pagina: hoe zet je dat in de productmarkup?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "JSON in productmarkup: een Nederlandse prijs goed noteren",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.3.4",
+                                      "2.2.1"
+                                  ],
+                       "kernpunt":  "Komt een prijs uit een Nederlands veld in de markup, laat hem dan omzetten naar alleen cijfers met een punt voor de centen.",
+                       "bron":  {
+                                    "titel":  "price - Schema.org Property",
+                                    "url":  "https://schema.org/price"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-robots-txt-hoofdletter-vacaturezoeker",
+                       "titel":  "De vacaturezoeker staat in robots.txt, maar Googlebot crawlt gewoon door",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "robots.txt: waarom een disallow-regel niet werkt (hoofdletters in het pad)",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.1.8",
+                                      "1.3.6"
+                                  ],
+                       "kernpunt":  "Werkt een disallow-regel niet, vergelijk dan eerst het pad letter voor letter met een echt adres uit de logs.",
+                       "bron":  {
+                                    "titel":  "How Google Interprets the robots.txt Specification | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-sea-bigquery-aanvragen-na-middernacht-utc",
+                       "titel":  "Aanvragen van na middernacht staan in BigQuery op de dag ervoor",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "GA4-export in BigQuery: leads per dag tellen met event_date of event_timestamp (UTC tegenover de tijdzone van de property)",
+                       "type":  "herhaling",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:5.3.6"
+                                  ],
+                       "kernpunt":  "Maak van event_timestamp nooit rechtstreeks een datum: tel per dag op event_date, of zet het tijdstip eerst om naar de tijdzone van de property.",
+                       "bron":  {
+                                    "titel":  "[GA4] BigQuery Export schema - Analytics Help",
+                                    "url":  "https://support.google.com/analytics/answer/7029846"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-sea-briefing-seizoensaanpassing-sale",
+                       "titel":  "Een collega zet de seizoensaanpassing voor de sale: welke briefing?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Werk duidelijk briefen en delegeren: een seizoensaanpassing voor een korte sale laten instellen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:8.3.2",
+                                      "sea:1.6.5"
+                                  ],
+                       "kernpunt":  "Een briefing is klaar als een collega zonder vragen kan beginnen: wat, waar, wanneer, hoeveel en waarom.",
+                       "bron":  {
+                                    "titel":  "About seasonality adjustments - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/10369906?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-sea-chatgpt-ads-zakelijke-abonnees-geen-advertenties",
+                       "titel":  "Kantoorartikelen voor bedrijven: wie ziet je ChatGPT-advertentie?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Hoe ChatGPT Ads verschillen van zoekadvertenties: plaatsing onder het antwoord, matching op context en wie geen advertenties ziet",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.1.1"
+                                  ],
+                       "kernpunt":  "Vraag bij ChatGPT Ads eerst welk abonnement je doelgroep gebruikt: wie Plus, Pro of Business heeft, ziet geen advertenties.",
+                       "bron":  {
+                                    "titel":  "Ads in ChatGPT: The Basics | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-sea-feedback-collega-alle-koppen-vastgezet",
+                       "titel":  "Je collega zette alle vijftien koppen vast: welke feedback geef je?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Werk van een collega overzien en feedback geven: vastgezette koppen in een responsive zoekadvertentie",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.3.1",
+                                      "sea:1.5.1"
+                                  ],
+                       "kernpunt":  "Geef feedback op doel én uitvoering: erken wat je collega wil bereiken en laat zien hoe het met minder beperkingen kan.",
+                       "bron":  {
+                                    "titel":  "About responsive search ads - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7684791?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-sea-kwartaalplan-grote-wijzigingen-na-elkaar",
+                       "titel":  "Twee grote wijzigingen in het Q1-plan: allebei in de eerste week?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Optimalisaties plannen in een ritme van 90 dagen: grote wijzigingen na elkaar zetten en per stap beoordelen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:7.3.3"
+                                  ],
+                       "kernpunt":  "Plan in een kwartaal één grote wijziging tegelijk, met telkens een vast beoordelingsmoment voordat de volgende start.",
+                       "bron":  {
+                                    "titel":  "About Smart Bidding learning - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13020501?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-sea-kwartaalplan-lange-offertecyclus",
+                       "titel":  "Drie weken tussen klik en handtekening: wat past er in 90 dagen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Optimalisaties plannen in een ritme van 90 dagen bij een lange tijd tussen klik en getekende offerte",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:7.3.3"
+                                  ],
+                       "kernpunt":  "Reken je kwartaalplan terug vanaf de conversiecyclus: hoe langer klanten erover doen, hoe minder grote stappen er passen.",
+                       "bron":  {
+                                    "titel":  "About Smart Bidding learning - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/13020501?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-sea-rapport-drie-kanalen-weergaveconversies",
+                       "titel":  "ChatGPT Ads heeft de laagste kosten per aankoop: eerlijk vergeleken?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads, Microsoft Ads en ChatGPT Ads naast elkaar rapporteren: click-through en view-through conversies gelijk trekken",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:5.4.4"
+                                  ],
+                       "kernpunt":  "Zet kanalen pas naast elkaar als ze op dezelfde manier tellen, en schrijf onder het rapport wat er per kolom meetelt.",
+                       "bron":  {
+                                    "titel":  "Comparing conversion totals in Ads Manager and other tools | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001632-comparing-conversion-totals-in-ads-manager-and-other-tools"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-sitemap-in-blogmap-producten-buiten-bereik",
+                       "titel":  "3.000 producten in de blogsitemap, en toch worden ze traag gevonden",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Sitemaps: voor welke adressen telt een sitemap in een submap?",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "1.4.1",
+                                      "1.1.11"
+                                  ],
+                       "kernpunt":  "Staat een sitemap in een submap, controleer dan of alle adressen erin onder die map vallen, of dien hem in via Search Console.",
+                       "bron":  {
+                                    "titel":  "Build and Submit a Sitemap | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261229-vestigingen-meta-description-zoekwoordenlijst",
+                       "titel":  "24 vestigingen, en de klant wil zoekwoorden in elke description",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Meta descriptions voor vestigingspagina\u0027s: zoekwoordenlijst, vaste tekst of eigen zinnen?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.9"
+                                  ],
+                       "kernpunt":  "Vraagt een klant om zoekwoorden in de description, schrijf dan liever één heldere zin over wat die pagina anders maakt.",
+                       "bron":  {
+                                    "titel":  "Control your snippets in search results | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/snippet"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261229-weeklimiet-eerst-usage-bekijken",
+                       "titel":  "Woensdag al door je weeklimiet heen: waar kijk je eerst?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Waar ging je verbruik heen? /usage bij een lange sessie met koppelingen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:1.1.3"
+                                  ],
+                       "kernpunt":  "Raakt je verbruik sneller op dan je verwacht, kijk dan eerst in /usage voordat je iets aan je werkwijze verandert.",
+                       "bron":  {
+                                    "titel":  "Manage costs effectively | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/costs"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
                    }
                ]
 }

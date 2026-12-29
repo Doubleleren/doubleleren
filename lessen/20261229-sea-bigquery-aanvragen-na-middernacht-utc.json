@@ -1,0 +1,42 @@
+{
+  "id": "20261229-sea-bigquery-aanvragen-na-middernacht-utc",
+  "type": "herhaling",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "GA4-export in BigQuery: leads per dag tellen met event_date of event_timestamp (UTC tegenover de tijdzone van de property)",
+  "matrix": ["sea:5.3.6"],
+  "cel": "leadgen",
+  "titel": "Aanvragen van na middernacht staan in BigQuery op de dag ervoor",
+  "intro": "Een installateur van warmtepompen krijgt een dagrapport met offerteaanvragen uit de GA4-export in BigQuery. De query telt generate_lead per DATE(TIMESTAMP_MICROS(event_timestamp)). Het totaal over november klopt met het CRM. Per dag niet: een aanvraag die het CRM op dinsdag om 00:20 noteert, staat in het rapport op maandag. De property staat op de tijdzone Amsterdam.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "Niets, want dagtabellen worden tot drie dagen na dato bijgewerkt; je draait het rapport over november later opnieuw.",
+      "Je groepeert op event_date, want die staat in de tijdzone van de property en event_timestamp staat in UTC.",
+      "Je groepeert op het volgende event, want event_timestamp is het moment waarop iemand het formulier opende.",
+      "Je zet het CRM-rapport op UTC, want GA4 slaat in de export alle tijdvelden in UTC op, ook event_date."
+    ],
+    "juist": 1
+  },
+  "kern": "event_timestamp staat in UTC, in de winter een uur achter op Nederland. Zo valt een aanvraag van 00:20 op de dag ervoor; event_date volgt de tijdzone van de property.",
+  "afleiders": [
+    "**Later opnieuw draaien:** november is al weken voorbij, dus die bijwerktermijn is verstreken. En late events veranderen het totaal, niet de dag van een aanvraag die er al stond.",
+    "",
+    "**Volgende event:** volgens het exportschema is event_timestamp het moment waarop GA4 het event ontving, niet het openen van het formulier. Een ander event kiezen lost de verschuiving niet op.",
+    "**CRM op UTC:** volgens het exportschema staat event_date in de tijdzone van de property. Tijdvelden als event_timestamp staan wel in UTC."
+  ],
+  "kort": "Denk aan een vlucht die om 00:20 Nederlandse tijd landt. Op de klok van Londen is het dan nog 23:20, de dag ervoor. Beide klokken kloppen, maar ze zetten de landing op een andere datum. GA4 bewaart bij elk event zo'n wereldklok én een gewone datum. Tel je op de wereldklok, dan verhuizen nachtelijke aanvragen naar gisteren.",
+  "begrippen": [
+    { "term": "event_timestamp", "uitleg": "veld in de GA4-export met het tijdstip waarop GA4 het event ontving, in microseconden en in UTC." },
+    { "term": "event_date", "uitleg": "veld in de GA4-export met de datum van het event, in de tijdzone die in de property is ingesteld." },
+    { "term": "UTC", "uitleg": "de wereldstandaardtijd. Nederland loopt er in de winter een uur op voor en in de zomer twee." }
+  ],
+  "uitleg": "Volgens het exportschema van GA4:\n- **event_date:** de datum waarop het event is gelogd, als JJJJMMDD in de tijdzone van de property.\n- **event_timestamp:** het tijdstip waarop GA4 het event ontving, in microseconden en in UTC.\n- Dagtabellen (events_JJJJMMDD) worden tot drie dagen na de datum van de events bijgewerkt. Wat later binnenkomt, wordt niet meer opgenomen.\n\nGevolgen voor een leadrapport:\n- Groepeer per dag of week op event_date. Dan vallen je dagen in de tijdzone van de property.\n- Wil je uren tonen, zet event_timestamp dan eerst om naar de tijdzone van de property (in de praktijk met een tijdzone-argument in je SQL).\n- Een vaste correctie van één uur gaat mis zodra de zomertijd begint: dan scheelt het twee uur.\n- Leg een rapport over gisteren pas definitief naast het CRM als die drie dagen voorbij zijn.",
+  "kernpunt": "Maak van event_timestamp nooit rechtstreeks een datum: tel per dag op event_date, of zet het tijdstip eerst om naar de tijdzone van de property.",
+  "toepassing": "Open vandaag één BigQuery-query of Looker Studio-bron van een leadgenklant en kijk of de datum uit event_date of uit event_timestamp komt.",
+  "bron": {
+    "titel": "[GA4] BigQuery Export schema - Analytics Help",
+    "url": "https://support.google.com/analytics/answer/7029846"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261229-automode-soft-deny-zonder-defaults",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Auto mode aanscherpen met soft_deny zonder de ingebouwde regels kwijt te raken",
+  "matrix": ["coderen-met-ai:3.2.4", "coderen-met-ai:6.2.3"],
+  "cel": "leadgen",
+  "titel": "Eén extra blokkade voor het aanvragenarchief, en de rest is weg?",
+  "intro": "Claude Code werkt in auto mode aan het script dat de aanvragen van een installatiebedrijf archiveert. De map aanvragen-archief mag nooit leeg worden gemaakt. Een collega zet daarom in ~/.claude/settings.json: \"autoMode\": { \"soft_deny\": [\"Nooit bestanden in aanvragen-archief/ verwijderen\"] }. Er staat verder niets in die lijst.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat moet er nog aan deze instelling veranderen?",
+    "opties": [
+      "Niets, want eigen regels komen altijd bovenop de ingebouwde lijst, dus die blijft gewoon volledig gelden.",
+      "Het blok naar .claude/settings.json van het project verplaatsen, want alleen daar leest auto mode het.",
+      "\"$defaults\" in environment zetten, want dan blijven de ingebouwde regels in alle vier de lijsten staan.",
+      "\"$defaults\" in de soft_deny-lijst zelf zetten, want anders kunnen de ingebouwde blokkades verdwijnen."
+    ],
+    "juist": 3
+  },
+  "kern": "Een eigen soft_deny-lijst zonder \"$defaults\" kan de ingebouwde regels van die lijst vervangen. Met \"$defaults\" erin komen je eigen regels erbij.",
+  "afleiders": [
+    "**Komt er altijd bij:** zo voelt het, want je voegt maar één regel toe. Maar volgens de documentatie kan een lijst zonder \"$defaults\" de ingebouwde regels van die lijst vervangen. Dan kun je bijvoorbeeld de blokkade op force pushes kwijtraken.",
+    "**Naar de projectinstellingen:** dat lijkt logisch voor een regel over één project. Maar auto mode leest autoMode juist niet uit .claude/settings.json. Anders zou een repo zijn eigen regels kunnen meesturen.",
+    "**$defaults in environment:** dat beschermt alleen de lijst environment. Volgens de documentatie wordt elke lijst apart beoordeeld. Voor soft_deny moet \"$defaults\" dus in soft_deny zelf staan.",
+    ""
+  ],
+  "kort": "Vergelijk het met het bord met huisregels in een kantine. Je wilt er één regel bij. Maar in plaats van hem onderaan te schrijven, hang je een nieuw bord op met alleen jouw regel. Dan zijn de oude regels weg, ook 'geen open vuur'. \"$defaults\" betekent: hang het oude bord terug en schrijf jouw regel eronder.",
+  "begrippen": [
+    { "term": "Auto mode", "uitleg": "een stand waarin Claude doorwerkt zonder steeds te vragen. Een apart controlemodel houdt riskante acties tegen." },
+    { "term": "soft_deny", "uitleg": "een lijst in de instellingen met acties die auto mode tegenhoudt, tenzij jij er duidelijk om vraagt." },
+    { "term": "\"$defaults\"", "uitleg": "een vaste tekst in een lijst die betekent: neem ook alle ingebouwde regels van deze lijst mee." },
+    { "term": "Force push", "uitleg": "een push die het werk op GitHub overschrijft, ook als daar werk van anderen staat." }
+  ],
+  "uitleg": "**Wat de pagina over auto mode zegt:**\n- er zijn vier lijsten: environment, allow, soft_deny en hard_deny;\n- zet je een eigen lijst, neem dan \"$defaults\" op in die lijst, zodat je geen ingebouwde regels kwijtraakt;\n- elke lijst wordt apart beoordeeld: alleen environment instellen laat de andere drie zoals ze zijn.\n\nVolgens de best practices kun je zonder \"$defaults\" in soft_deny onder meer de blokkades op force pushes en productie-deploys verliezen.\n\n**Controleren:** claude auto-mode config toont de vier lijsten zoals ze nu gelden, met jouw instellingen erin. claude auto-mode defaults toont de ingebouwde regels.\n\n**Waar:** auto mode leest autoMode uit ~/.claude/settings.json, managed settings of de vlag --settings. Niet uit de projectinstellingen.\n\n**Nog strenger?** Een soft_deny kan wijken als jij er duidelijk om vraagt. Moet het echt nooit, gebruik dan een deny-regel onder permissions: die geldt vóór de controle en jouw verzoek kan hem niet opheffen.",
+  "kernpunt": "Voeg je eigen regels toe aan een auto mode-lijst, zet er dan altijd \"$defaults\" bij en controleer het resultaat met claude auto-mode config.",
+  "toepassing": "Open vandaag ~/.claude/settings.json en zoek naar autoMode. Staat er een lijst zonder \"$defaults\", voeg het toe en draai claude auto-mode config om te zien of de ingebouwde regels terug zijn.",
+  "bron": {
+    "titel": "Configure auto mode | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/auto-mode-config"
+  }
+}

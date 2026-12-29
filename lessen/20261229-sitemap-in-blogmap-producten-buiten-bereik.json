@@ -1,0 +1,43 @@
+{
+  "id": "20261229-sitemap-in-blogmap-producten-buiten-bereik",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Sitemaps: voor welke adressen telt een sitemap in een submap?",
+  "matrix": ["1.4.1", "1.1.11"],
+  "cel": "ecom",
+  "titel": "3.000 producten in de blogsitemap, en toch worden ze traag gevonden",
+  "intro": "Een webshop in tuinmeubelen draait de blog op WordPress onder /blog/. Een plugin maakt /blog/sitemap.xml. De developer heeft daar ook alle 3.000 productadressen aan toegevoegd, zoals https://www.voorbeeld.nl/producten/loungeset-teak. De sitemap staat vermeld in robots.txt. In Search Console is geen sitemap ingediend. Nieuwe producten worden traag gevonden.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is volgens Googles uitleg over sitemaps het probleem met deze opzet?",
+    "opties": [
+      "De productadressen vallen buiten /blog/, want een sitemap die niet in Search Console staat, geldt alleen voor zijn eigen map.",
+      "De sitemap is te groot geworden, want boven de 1.000 URL's moet je een sitemap volgens Google opsplitsen in meerdere bestanden.",
+      "De sitemap mist priority en changefreq, want daarmee vertel je Google welke producten het vaker en sneller moet ophalen.",
+      "De sitemap moet een andere tekencodering hebben dan UTF-8, want met UTF-8 leest Google de Nederlandse tekens niet goed."
+    ],
+    "juist": 0,
+    "hint": "Kijk naar de plek van het bestand en naar de adressen die erin staan."
+  },
+  "kern": "Zonder indiening in Search Console telt een sitemap alleen voor adressen in zijn eigen map en daaronder. /blog/sitemap.xml dekt dus /blog/, niet /producten/.",
+  "afleiders": [
+    "",
+    "**Te groot:** 3.000 URL's klinkt als veel. Maar volgens Google mag één sitemap tot 50.000 URL's of 50 MB (ongecomprimeerd) bevatten.",
+    "**priority en changefreq:** die velden lijken een handige knop. Maar Google schrijft dat het priority en changefreq negeert.",
+    "**Andere tekencodering:** Nederlandse tekens lijken lastig. Maar Google schrijft juist voor dat een sitemap in UTF-8 moet staan."
+  ],
+  "kort": "Vergelijk het met een plattegrond die bij de ingang van één afdeling hangt. Die kaart geldt voor die afdeling. Staan er ook andere afdelingen op, dan gaat niemand ervan uit dat de kaart daarover gaat. Google behandelt een sitemap in een submap net zo. Hang de kaart daarom bij de hoofdingang, of meld hem officieel aan.",
+  "begrippen": [
+    { "term": "XML-sitemap", "uitleg": "een bestand voor zoekmachines met een lijst van de adressen die je in Google wilt hebben." },
+    { "term": "Submap", "uitleg": "een deel van de site onder een vaste naam, zoals /blog/. Alle adressen die met /blog/ beginnen, vallen eronder." },
+    { "term": "Hoofdmap", "uitleg": "het begin van de site, zoals https://www.voorbeeld.nl/. Een bestand daar heet bijvoorbeeld /sitemap.xml." }
+  ],
+  "uitleg": "**Wat Google schrijft** (Build and submit a sitemap)\n- Je mag een sitemap overal op je site zetten.\n- Maar zonder indiening in Search Console geldt een sitemap alleen voor adressen onder de map waar hij staat.\n- Een sitemap in de hoofdmap kan voor de hele site gelden. Daar raadt Google hem ook aan.\n- Limiet per sitemap: 50.000 URL's of 50 MB ongecomprimeerd. Gebruik volledige, absolute URL's en UTF-8.\n- lastmod gebruikt Google alleen als die consequent en controleerbaar klopt.\n\n**Aanpak** (eigen advies)\nLaat de blogplugin alleen de blog doen. Zet een aparte productsitemap in de hoofdmap, bijvoorbeeld /sitemap-producten.xml. Vermeld hem in robots.txt en dien hem ook in bij Search Console. Een aparte sitemap per paginatype laat je daarna ook per type zien wat er geïndexeerd is.",
+  "kernpunt": "Staat een sitemap in een submap, controleer dan of alle adressen erin onder die map vallen, of dien hem in via Search Console.",
+  "toepassing": "Open vandaag bij één webshopklant robots.txt en het onderdeel Sitemaps in Search Console. Noteer waar elke sitemap staat en of er adressen in staan die buiten die map vallen.",
+  "bron": {
+    "titel": "Build and Submit a Sitemap | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+  }
+}

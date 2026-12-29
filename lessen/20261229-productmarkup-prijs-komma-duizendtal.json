@@ -1,0 +1,44 @@
+{
+  "id": "20261229-productmarkup-prijs-komma-duizendtal",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "JSON in productmarkup: een Nederlandse prijs goed noteren",
+  "matrix": ["5.3.4", "2.2.1"],
+  "cel": "ecom",
+  "titel": "€ 1.249,95 op de pagina: hoe zet je dat in de productmarkup?",
+  "intro": "Een webshop in elektrische fietsen zet productmarkup op elke productpagina. De developer vult het prijsveld rechtstreeks uit het Nederlandse prijsveld van het CMS. Voor een fiets van € 1.249,95 staat er nu in de markup:\n\n\"price\": \"1.249,95\",\n\"priceCurrency\": \"EUR\"",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe hoort de prijs van deze fiets in de markup te staan?",
+    "opties": [
+      "\"price\": \"€ 1.249,95\", want met het eurosymbool erbij is voor Google meteen duidelijk om welke munt het gaat.",
+      "\"price\": \"1.249,95\" zoals het nu staat, want Google leest de prijs volgens de taal en het land van de pagina zelf.",
+      "\"price\": \"1,249.95\", want de Engelse notatie met een komma voor de duizendtallen is de standaard in schema.org.",
+      "\"price\": 1249.95, want schema.org vraagt een punt voor de centen en geen tekens die het getal leesbaarder maken."
+    ],
+    "juist": 3,
+    "hint": "Markup wordt gelezen door een machine, niet door je klant."
+  },
+  "kern": "Schema.org wil een kaal getal: een punt voor de centen, geen scheidingsteken voor de duizendtallen en geen valutateken. De munt staat al in priceCurrency.",
+  "afleiders": [
+    "**Met eurosymbool:** dat lijkt duidelijker. Maar schema.org vraagt de munt in priceCurrency te zetten, en geen symbolen in de prijs zelf.",
+    "**Laten staan:** de pagina is Nederlands, dus dat lijkt logisch. Maar schema.org schrijft voor dat je een punt gebruikt in plaats van een komma als decimaalteken.",
+    "**Engelse notatie:** de punt staat dan goed. Maar schema.org vraagt ook om geen tekens toe te voegen die het getal leesbaarder maken, dus ook geen komma voor de duizendtallen.",
+    ""
+  ],
+  "kort": "Vergelijk het met een rekenmachine. Tik je 1.249,95 in, dan weet hij niet wat de punt en de komma betekenen. Een machine wil één afspraak: alleen cijfers, met één punt voor de centen. Markup lezen machines, geen klanten. Daarom schrijf je de prijs daar zoals een machine hem verwacht, ook al is de pagina Nederlands.",
+  "begrippen": [
+    { "term": "Productmarkup", "uitleg": "extra code op een productpagina die zoekmachines in vaste velden vertelt wat het product is en wat het kost." },
+    { "term": "JSON-LD", "uitleg": "de notatie waarin je die markup meestal schrijft: velden met een naam en een waarde, zoals \"price\": 1249.95." },
+    { "term": "priceCurrency", "uitleg": "het veld voor de munt van de prijs, in een code van drie letters, zoals EUR." },
+    { "term": "Decimaalteken", "uitleg": "het teken voor de cijfers achter de komma. In Nederland is dat de komma, in schema.org de punt." }
+  ],
+  "uitleg": "**Wat schema.org voorschrijft** (eigenschap price)\n- Gebruik een punt (.) in plaats van een komma als decimaalteken.\n- Zet de munt in priceCurrency, niet als symbool zoals € of $ in de waarde.\n- Gebruik geen tekens om het getal leesbaarder te maken, zoals een duizendtalteken.\n\n**Wat Google erover zegt** (pagina over merchant listings)\nGoogle verwijst voor price naar de richtlijnen van schema.org. priceCurrency is verplicht als je een prijs opgeeft, als ISO 4217-code van drie letters. Voor merchant listings moet de prijs hoger zijn dan nul. In de voorbeelden staat de prijs als getal zonder aanhalingstekens, zoals 39.99.\n\n**Zo los je het op**\nLaat de developer de prijs omzetten voordat hij in de markup komt: de duizendtalpunt eruit, de komma wordt een punt. Controleer daarna een paar productpagina's met de Rich Results Test, ook een product boven de € 1.000.",
+  "kernpunt": "Komt een prijs uit een Nederlands veld in de markup, laat hem dan omzetten naar alleen cijfers met een punt voor de centen.",
+  "toepassing": "Open vandaag bij één webshopklant de broncode van een product boven de € 1.000. Zoek op \"price\" en kijk of daar een kaal getal staat, zoals 1249.95.",
+  "bron": {
+    "titel": "price - Schema.org Property",
+    "url": "https://schema.org/price"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261229-cro-psi-velddata-welk-knelpunt",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Snelheid meten: het grootste knelpunt uit de velddata halen",
+  "matrix": ["cro:3.3.2"],
+  "cel": "ecom",
+  "titel": "LCP 2,3 s, INP 340 ms, CLS 0,08: wat zet je bovenaan?",
+  "intro": "Een webshop in tuingereedschap vraagt om een snelheidsrapport voor de categoriepagina's op mobiel. PageSpeed Insights toont deze velddata van echte bezoekers (75e percentiel): LCP 2,3 seconden, INP 340 milliseconden en CLS 0,08. De klant wil weten waar het development-team als eerste aan moet werken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk knelpunt zet je bovenaan het rapport?",
+    "opties": [
+      "LCP, want een laadtijd van meer dan 2 seconden is te traag voor een categoriepagina op mobiel.",
+      "INP, want alleen die score ligt boven de grens voor 'goed', en die grens is 200 milliseconden.",
+      "CLS, want elke verschuiving boven de 0 betekent dat de pagina niet stabiel genoeg is voor bezoekers.",
+      "Geen, want twee van de drie scores zijn goed, en dat is genoeg om te slagen voor Core Web Vitals."
+    ],
+    "juist": 1
+  },
+  "kern": "Alleen INP haalt de grens voor 'goed' niet. Bezoekers wachten dus te lang op een reactie als ze iets aantikken.",
+  "afleiders": [
+    "**LCP, want boven de 2 seconden:** de grens voor 'goed' ligt op 2,5 seconden. Met 2,3 seconden zit de pagina daar net onder.",
+    "",
+    "**CLS, want boven de 0:** een klein beetje verschuiven mag. De grens voor 'goed' is 0,1, en 0,08 zit daaronder.",
+    "**Geen, want twee van de drie zijn goed:** een pagina slaagt pas als alle drie de scores goed zijn. Eén slechte score is genoeg om te zakken."
+  ],
+  "kort": "Denk aan een keuring van een auto. De remmen zijn goed, de lampen ook, maar het stuur reageert traag. Dan krijg je geen goedkeuring: alle onderdelen moeten in orde zijn. En de monteur begint bij het onderdeel dat afgekeurd is, niet bij wat net binnen de norm valt.",
+  "begrippen": [
+    { "term": "LCP", "uitleg": "hoe lang het duurt tot het grootste stuk inhoud, zoals een productfoto, in beeld staat." },
+    { "term": "INP", "uitleg": "hoe snel de pagina zichtbaar reageert als je ergens op tikt of klikt, zoals een filter." },
+    { "term": "CLS", "uitleg": "hoeveel de inhoud van de pagina onverwacht verspringt tijdens het laden." },
+    { "term": "Velddata (75e percentiel)", "uitleg": "metingen bij echte bezoekers. Het 75e percentiel is de waarde die 75% van de bezoeken haalt of beter." }
+  ],
+  "uitleg": "Volgens web.dev zijn dit de grenzen voor 'goed':\n- **LCP** (laden): binnen 2,5 seconden.\n- **INP** (reageren op interactie): 200 milliseconden of minder.\n- **CLS** (visuele stabiliteit): 0,1 of minder.\n\nweb.dev raadt aan te meten op het 75e percentiel van de paginaladingen, apart voor mobiel en desktop. Een pagina haalt de Core Web Vitals als alle drie de scores op dat percentiel goed zijn.\n\nIn de praktijk voor CRO: een trage INP voel je bij alles wat bezoekers aantikken. Denk aan filters, het kiezen van een variant of de knop 'In winkelwagen'. Noem in je rapport daarom niet alleen de score, maar ook welke interacties op de pagina er last van kunnen hebben. Dan weet development waar het moet zoeken.\n\nKijk ook naar desktop apart: daar kan het beeld anders zijn.",
+  "kernpunt": "Begin een snelheidsrapport bij de score die de grens voor 'goed' niet haalt, niet bij de score die het slechtst klinkt.",
+  "toepassing": "Zet vandaag de velddata van één sjabloon van een klant in een tabel met de drie grenzen ernaast. Markeer welke score de grens niet haalt.",
+  "bron": {
+    "titel": "web.dev: Web Vitals",
+    "url": "https://web.dev/articles/vitals"
+  }
+}
