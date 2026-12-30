@@ -1,0 +1,43 @@
+{
+  "id": "20261230-meta-description-template-3000-producten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Meta descriptions op grote webshops: uniek, en automatisch gemaakt mag",
+  "matrix": ["2.1.9"],
+  "cel": "ecom",
+  "titel": "3.000 producten, één meta description: wat nu?",
+  "intro": "Een webshop in fietsonderdelen heeft 3.000 productpagina's. Ze hebben allemaal dezelfde meta description: 'Bestel snel en voordelig bij ons. Gratis verzending vanaf €50.' De developer zegt dat er geen tijd is om 3.000 teksten met de hand te schrijven. In de productdatabase staan per artikel merk, type, maat en materiaal.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het beste advies voor de meta descriptions?",
+    "opties": [
+      "Per product automatisch een tekst laten maken uit merk, type en kenmerken, want Google moedigt dat aan bij grote sites.",
+      "De meta description weghalen, want Google maakt snippets altijd uit de paginatekst en negeert de meta description.",
+      "De huidige tekst laten staan, want één vaste tekst op elke pagina versterkt het merk en Google toont hem dan vaker.",
+      "Eerst alle 3.000 met de hand laten schrijven, want automatisch gemaakte teksten ziet Google als spam en negeert ze."
+    ],
+    "juist": 0,
+    "hint": "Wat heeft iemand die op één specifiek remblok zoekt aan de tekst onder het resultaat?"
+  },
+  "kern": "Elke pagina verdient een eigen beschrijving, en bij duizenden producten mag je die uit de productgegevens laten opbouwen.",
+  "afleiders": [
+    "",
+    "**Weghalen:** snippets komen inderdaad vooral uit de paginatekst. Maar Google gebruikt de meta description soms wel, als die de pagina beter beschrijft. Weghalen gooit die kans weg.",
+    "**Vaste tekst laten staan:** herhaling lijkt goed voor het merk. Maar volgens Google helpen gelijke of bijna gelijke beschrijvingen op elke pagina niet als losse pagina's in de resultaten staan.",
+    "**Alles met de hand:** handwerk lijkt veiliger. Maar Google schrijft dat automatisch gemaakte beschrijvingen bij grote, databasegedreven sites passend zijn en worden aangemoedigd, zolang ze leesbaar en gevarieerd zijn."
+  ],
+  "kort": "Stel je een catalogus voor waarin onder elk product dezelfde zin staat: 'Mooi product, snel geleverd'. Je moet dan elk product openslaan om te zien wat het is. Een eigen regel per product, zoals 'Shimano-remblokken voor schijfremmen, organisch', laat meteen zien of het past. Die regel kun je prima uit de productgegevens opbouwen.",
+  "begrippen": [
+    { "term": "Meta description", "uitleg": "een korte beschrijving in de code van een pagina, die Google soms als tekst onder het zoekresultaat toont." },
+    { "term": "Snippet", "uitleg": "de tekst onder de titel in een zoekresultaat. Google maakt die per zoekopdracht." },
+    { "term": "Template", "uitleg": "een vast patroon waarin gegevens per pagina automatisch worden ingevuld, zoals merk en type." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nIn de documentatie over snippets staat:\n- Snippets komen vooral uit de inhoud van de pagina zelf, en verschillen per zoekopdracht.\n- Google gebruikt de meta description soms, als die een beter beeld geeft dan de paginatekst.\n- Gelijke of bijna gelijke beschrijvingen op elke pagina helpen niet. Gebruik sitebrede teksten hooguit op de homepage en overzichtspagina's.\n- Bij grote, databasegedreven sites zijn automatisch gemaakte beschrijvingen passend en aangemoedigd.\n- Er is geen vaste maximale lengte; Google kort lange teksten zelf in.\n\n**Aanpak (eigen advies)**\n- Bouw een template zoals: '[Merk] [type] in maat [maat], van [materiaal]. Gratis verzending vanaf €50.'\n- Zet het onderscheidende deel vooraan.\n- Controleer twintig willekeurige producten op lege velden of rare zinnen.\n- Schrijf alleen voor bestsellers een eigen tekst met de hand.",
+  "kernpunt": "Geef elke productpagina een eigen beschrijving uit zijn eigen gegevens. Een vaste zin voor alle pagina's laat de bezoeker niets kiezen.",
+  "toepassing": "Crawl vandaag bij één webshopklant twintig productpagina's en tel hoeveel verschillende meta descriptions je ziet.",
+  "bron": {
+    "titel": "Control your snippets in search results | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/snippet"
+  }
+}

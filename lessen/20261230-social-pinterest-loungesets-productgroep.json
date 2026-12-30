@@ -1,0 +1,42 @@
+{
+  "id": "20261230-social-pinterest-loungesets-productgroep",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Pinterest: shopping ads en Performance+ voor catalogusverkoop",
+  "matrix": ["social-ads:3.2.2"],
+  "cel": "ecom",
+  "titel": "Alleen loungesets promoten op Pinterest: lukt dat met Performance+?",
+  "intro": "Een webshop in tuinmeubelen heeft zijn productcatalogus op Pinterest staan, met een aparte productgroep 'Loungesets'. Dit voorjaar wil de klant op Pinterest alleen die loungesets adverteren, niet de rest van het assortiment. Hij vraagt of je daarvoor een Performance+-campagne met het doel Sales kunt gebruiken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Een gewone shopping-campagne met het doel Sales en alleen de productgroep Loungesets, want Performance+ gebruikt altijd alle producten.",
+      "Een Performance+-campagne waarin je de productgroep Loungesets kiest, want daar selecteer je zelf welke productgroep meedoet.",
+      "Een Performance+-campagne met zoekwoordsuggesties rond loungesets, want die suggesties beperken de campagne tot die producten.",
+      "Een Performance+-campagne met een klantenlijst van eerdere loungesetkopers, want dan toont Pinterest alleen die productgroep."
+    ],
+    "juist": 0
+  },
+  "kern": "Performance+ voor catalogusverkoop werkt altijd met de productgroep All Products en heeft geen keuzemenu voor productgroepen. Een gewone shopping-campagne kan wel één productgroep promoten.",
+  "afleiders": [
+    "",
+    "**Productgroep kiezen in Performance+:** volgens Pinterest heeft Performance+ geen keuzemenu voor productgroepen. Het gebruikt altijd All Products; ook met Priority Products blijven alle producten meedoen.",
+    "**Zoekwoordsuggesties:** die zijn bij Performance+-campagnes met een catalogus niet beschikbaar. En zoekwoorden bepalen niet welke producten meedoen.",
+    "**Klantenlijst:** die bepaalt wie de advertentie ziet, niet welke producten. Pinterest maakt er een extra advertentiegroep voor die op die mensen richt."
+  ],
+  "kort": "Vergelijk Performance+ met een etalagist die altijd de hele winkel mag gebruiken. Hij kiest zelf wat hij in de etalage zet, en je kunt geen hoek afplakken. Wil je dat alleen de loungesets in de etalage komen, dan richt je die etalage zelf in met een gewone campagne.",
+  "begrippen": [
+    { "term": "Productgroep", "uitleg": "een selectie uit je Pinterest-catalogus, bijvoorbeeld één categorie, die je los kunt adverteren." },
+    { "term": "Shopping ad", "uitleg": "een Pinterest-advertentie die producten uit je catalogus toont, met prijs en link naar de productpagina." },
+    { "term": "Performance+", "uitleg": "de geautomatiseerde campagne-opzet van Pinterest. Het systeem regelt dan meer zelf, zoals bieden en doelgroepen." }
+  ],
+  "uitleg": "Volgens de Pinterest-hulppagina over Performance+:\n- Performance+ bestaat voor de doelen Consideration, Leads en Sales.\n- Een Sales-campagne gebruikt de productgroep **All Products** en heeft **geen keuzemenu voor productgroepen**.\n- Een campagne met catalogus maakt automatisch twee advertentiegroepen: één voor nieuwe mensen met All Products en één voor dynamische retargeting. Voeg je een klantenlijst toe, dan komt er een derde groep bij die op die mensen richt.\n- Suggesties voor interesses en zoekwoorden zijn bij catalogus-campagnes niet beschikbaar.\n\nVolgens de hulppagina over shopping ads kies je bij een gewone opzet het doel **Sales** en selecteer je per advertentiegroep de productgroepen. Zoekwoorden of interesses zijn daar niet nodig: Pinterest gebruikt je productdata. Pinterest raadt aan te beginnen met All Products en daarna campagnes of advertentiegroepen op te splitsen.",
+  "kernpunt": "Wil je een deel van de catalogus promoten, kies dan een gewone shopping-campagne met die productgroep; Performance+ neemt altijd alles mee.",
+  "toepassing": "Kijk vandaag bij één Pinterest-klant welke productgroepen er in de catalogus staan, en of er één is die je apart zou willen promoten.",
+  "bron": {
+    "titel": "Pinterest Performance+ - Pinterest Help",
+    "url": "https://help.pinterest.com/en/business/article/performance-plus"
+  }
+}

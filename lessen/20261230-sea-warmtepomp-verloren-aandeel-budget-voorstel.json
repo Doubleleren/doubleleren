@@ -1,0 +1,43 @@
+{
+  "id": "20261230-sea-warmtepomp-verloren-aandeel-budget-voorstel",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Groeikansen signaleren en vertalen naar een voorstel: verloren vertoningsaandeel door budget",
+  "matrix": ["sea:8.2.3", "sea:1.9.3"],
+  "cel": "leadgen",
+  "titel": "Aanvragen kosten €45, de klant betaalt er €80 voor: waar zit de groei?",
+  "intro": "Een installateur van warmtepompen krijgt via de zoekcampagne 'Warmtepomp' 40 aanvragen per maand. Een aanvraag kost €45; de klant wil hooguit €80 betalen. De campagne heeft een vertoningsaandeel van 55%. Het verloren vertoningsaandeel is 37% door budget en 8% door rang. De klant heeft genoeg monteurs voor meer werk.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk voorstel leg je de klant voor?",
+    "opties": [
+      "De advertenties en landingspagina verbeteren, want een betere rang is hier de snelste weg naar meer vertoningen.",
+      "Meer budget voor 'Warmtepomp', want de advertenties vallen vooral weg door het budget en elke aanvraag kost nog ruim onder €80.",
+      "Hogere biedingen voor 'Warmtepomp', want met een hoger bod win je de veilingen die je nu door het budget misloopt.",
+      "Nieuwe zoekwoorden in breed zoeken toevoegen, want het huidige zoekvolume is op en meer zoekwoorden geven meer aanvragen."
+    ],
+    "juist": 1
+  },
+  "kern": "Ruim een derde van de tijd verscheen de advertentie niet door te weinig budget, terwijl een aanvraag nog ver onder de grens blijft. Daar ligt de groeikans.",
+  "afleiders": [
+    "**Rang verbeteren:** de campagne verliest maar 8% door rang. Het grote verlies zit in het budget, dus betere advertenties leveren hier weinig extra vertoningen op.",
+    "",
+    "**Hoger bieden:** de vertoningen vallen weg omdat het budget op is. In de praktijk maakt een hoger bod elke klik duurder, waardoor het budget nog eerder op is.",
+    "**Nieuwe zoekwoorden:** het zoekvolume is niet op. De advertentie mist nu al ruim een derde van de zoekopdrachten waarvoor hij in aanmerking kwam."
+  ],
+  "kort": "Denk aan een bakker die elke dag om twee uur door zijn brood heen is. 's Middags staan er nog klanten voor de deur. Een mooiere etalage helpt dan niet. Meer brood bakken wel, zolang hij er winst op maakt. Hier is het budget het brood.",
+  "begrippen": [
+    { "term": "Vertoningsaandeel", "uitleg": "hoe vaak je advertentie verscheen, gedeeld door hoe vaak hij had kunnen verschijnen." },
+    { "term": "Verloren vertoningsaandeel (budget)", "uitleg": "het deel van de tijd dat je advertentie niet verscheen omdat het budget op was." },
+    { "term": "Verloren vertoningsaandeel (rang)", "uitleg": "het deel van de tijd dat je advertentie niet verscheen omdat hij de veiling verloor op advertentierang." },
+    { "term": "Advertentierang", "uitleg": "de score per veiling die bepaalt of en waar je advertentie verschijnt, onder meer op basis van je bod en de kwaliteit." }
+  ],
+  "uitleg": "Volgens de hulppagina van Google over vertoningsaandeel:\n- **Vertoningsaandeel:** je vertoningen op het zoeknetwerk gedeeld door het geschatte aantal vertoningen waarvoor je in aanmerking kwam.\n- **Verloren vertoningsaandeel (budget):** het percentage van de tijd dat je advertenties niet verschenen door onvoldoende budget. Alleen op campagneniveau.\n- **Verloren vertoningsaandeel (rang):** het percentage van de tijd dat ze niet verschenen door een te lage advertentierang.\n- De cijfers worden binnen 1 à 2 dagen bijgewerkt.\n\n**Het voorstel opbouwen** (eigen advies):\n- Laat zien hoe vaak de advertentie wegviel, en waarom.\n- Reken met de grens van de klant: €45 tegen €80 geeft ruimte.\n- Stel een stap voor, bijvoorbeeld 25% meer budget, met een evaluatie na een maand.\n- Zeg eerlijk dat extra aanvragen vaak iets duurder zijn dan het huidige gemiddelde.",
+  "kernpunt": "Verliest een winstgevende campagne vooral vertoningen door budget, stel dan meer budget voor, niet hogere biedingen of nieuwe teksten.",
+  "toepassing": "Zet vandaag bij één leadgenklant de kolommen voor verloren vertoningsaandeel (budget en rang) aan en noteer welke campagne onder het doel blijft en toch door budget wegvalt.",
+  "bron": {
+    "titel": "Get impression share data - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7103314"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261230-cro-url-targeting-salepagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Test bouwen in de tool: de juiste URL-targeting kiezen",
+  "matrix": ["cro:5.2.1"],
+  "cel": "ecom",
+  "titel": "Een test op de salepagina, maar niet op /sale-voorwaarden",
+  "intro": "Een woonwinkel test een nieuwe banner op https://www.woonwinkel.nl/sale. Veel bezoekers komen binnen via advertenties, met ?utm_source=... achter de URL. Anderen sorteren, dan staat er ?sort=prijs achter. De site heeft ook de pagina's /sale-voorwaarden en /wholesale. Je stelt in Optimizely in op welke URL's de test draait.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke URL-targeting kies je?",
+    "opties": [
+      "Substring '/sale', want die vangt de salepagina met alle parameters erachter, en verder niets op de site.",
+      "Exact match op de volledige URL, want die neemt alleen de salepagina mee, ook met parameters erachter.",
+      "Regex 'sale', want een reguliere expressie is de enige manier om parameters achter de URL te negeren.",
+      "Simple match op de hele URL, want die negeert parameters zoals ?sort en laat andere pagina's erbuiten."
+    ],
+    "juist": 3
+  },
+  "kern": "Simple match kijkt naar de pagina zelf en negeert wat na het vraagteken komt. Zo tellen bezoekers via advertenties en sorteren mee.",
+  "afleiders": [
+    "**Substring '/sale':** substring zoekt die tekens overal in de URL. Dus /sale-voorwaarden doet ook mee.",
+    "**Exact match:** die negeert parameters juist níet. Bezoekers met ?utm_source of ?sort vallen dan buiten de test.",
+    "**Regex 'sale':** dit vindt 'sale' overal in de URL, ook in /wholesale en /sale-voorwaarden. En voor parameters negeren heb je geen regex nodig.",
+    ""
+  ],
+  "kort": "Denk aan een uitnodiging voor een feest op 'Dorpsstraat 12'. Of iemand nou zegt 'Dorpsstraat 12, achterdeur' of 'Dorpsstraat 12, met de fiets', het blijft hetzelfde huis. Simple match werkt zo: wat na het vraagteken komt, is een detail. Substring werkt anders. Die nodigt iedereen uit wiens adres 'straat' bevat.",
+  "begrippen": [
+    { "term": "URL-targeting", "uitleg": "de instelling in een testtool die bepaalt op welke pagina's de test draait." },
+    { "term": "Parameter", "uitleg": "het stuk na het vraagteken in een URL, zoals ?sort=prijs. Vaak verandert de pagina zelf er niet door." },
+    { "term": "Substring", "uitleg": "een stukje tekst dat ergens in een langere tekst voorkomt." }
+  ],
+  "uitleg": "Optimizely kent vier soorten URL-matching:\n- **Simple** (standaard): voor één pagina. Negeert parameters en hashes, http of https, www en een slash aan het eind. Een andere submap of extensie telt wel als andere pagina.\n- **Exact:** negeert ook http/https, www en de slash, maar níet de parameters.\n- **Substring:** de tekens mogen overal in de URL staan. Parameters, submappen en subdomeinen tellen mee.\n- **Regex:** voor lastige URL-patronen. Let op: regex is hoofdlettergevoelig, de andere drie niet.\n\nIn de praktijk: open vóór de start een paar echte URL's uit je analytics, met en zonder parameters. Check in de preview of de test op elke URL wel of niet verschijnt. Zo vind je een te ruime of te krappe targeting voordat bezoekers het merken.",
+  "kernpunt": "Test je één pagina, kies dan simple match. Gebruik substring alleen als je bewust een groep pagina's wilt.",
+  "toepassing": "Kijk vandaag bij een lopende test van een klant welke URL-matching er staat. Controleer met drie echte URL's of de test daar terecht wel of niet draait.",
+  "bron": {
+    "titel": "Optimizely: Target URLs to choose where your experiment runs",
+    "url": "https://docs.optimizely.com/web-experimentation/docs/mWsN-target-urls-to-choose-where-your-experiment-runs"
+  }
+}

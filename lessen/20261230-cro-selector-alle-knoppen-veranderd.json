@@ -1,0 +1,42 @@
+{
+  "id": "20261230-cro-selector-alle-knoppen-veranderd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "CSS-selectors: één knop aanpassen in een testvariant",
+  "matrix": ["cro:3.2.1"],
+  "cel": "ecom",
+  "titel": "'Bestel nu' staat ineens op elke knop van de productpagina",
+  "intro": "Een webshop in koffiebonen test 'Bestel nu' tegen 'In winkelwagen' op de productpagina. Je collega kiest in de testtool de selector '.knop'. In de preview staat 'Bestel nu' nu ook op 'Afrekenen', 'Inschrijven' en 'Bekijk alle bonen'. In de broncode zie je: alle knoppen hebben de klasse 'knop', en de bestelknop staat in een formulier met de klasse 'productformulier'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke selector gebruik je voor de variant?",
+    "opties": [
+      "'#knop', want een id-selector kiest de eerste knop op de pagina en laat de andere knoppen met rust.",
+      "'button', want een selector op het soort element is nauwkeuriger dan een selector op een klasse.",
+      "'.productformulier .knop', want dan kies je alleen knoppen die binnen het bestelformulier staan.",
+      "'.productformulier', want dan pas je het bestelformulier aan, en daarmee ook de knop die erin staat."
+    ],
+    "juist": 2
+  },
+  "kern": "Een klasse kan op veel elementen staan. Met het formulier ervoor kies je alleen de knop die daarbinnen zit.",
+  "afleiders": [
+    "**'#knop':** een id-selector zoekt naar een element met precies dat id. 'knop' is hier een klasse, geen id, dus deze selector vindt niets.",
+    "**'button':** dit kiest elementen op hun soort. Dan krijg je juist álle knoppen op de pagina, niet minder.",
+    "",
+    "**'.productformulier':** dit kiest het hele formulier. Vervang je daarvan de tekst, dan verdwijnen ook de velden en de knop zelf."
+  ],
+  "kort": "Roep je in een vol café 'Jan!', dan kijken alle Jannen op. Roep je 'Jan aan de bar!', dan reageert er maar één. Een selector werkt net zo. '.knop' roept iedereen met die klasse. Zet je het formulier ervoor, dan zoek je alleen binnen dat formulier.",
+  "begrippen": [
+    { "term": "CSS-selector", "uitleg": "een korte aanwijzing die zegt welke elementen op de pagina je bedoelt, zoals '.knop' of '#menu'." },
+    { "term": "Klasse", "uitleg": "een label in de HTML (class=\"...\") dat op veel elementen tegelijk kan staan." },
+    { "term": "Id", "uitleg": "een naam in de HTML (id=\"...\") voor één bepaald element." }
+  ],
+  "uitleg": "Volgens MDN:\n- Een **klasseselector** ('.knop') kiest elementen op basis van hun class-attribuut. De voorbeelden op MDN laten zien dat dit alle elementen met die klasse zijn.\n- Een **id-selector** ('#knop') kiest een element waarvan het id precies overeenkomt.\n- Een **typeselector** ('button') kiest elementen op hun naam, dus elk element van dat soort.\n- Een **spatie** tussen twee selectors betekent: het tweede element moet ergens binnen het eerste staan.\n\nIn de praktijk: kies de kortste selector die alleen het juiste element raakt. Controleer dat in DevTools. Typ in de console document.querySelectorAll('.productformulier .knop').length. Staat er 1, dan klopt hij.\n\nLet ook op lijsten met producten. Staat het bestelformulier daar ook, dan raakt dezelfde selector meer knoppen.",
+  "kernpunt": "Controleer bij elke testvariant hoeveel elementen je selector raakt, voordat je de test start.",
+  "toepassing": "Open vandaag een productpagina van een klant en zoek in DevTools een selector die alleen de bestelknop raakt. Tel de treffers in de console.",
+  "bron": {
+    "titel": "MDN Web Docs: Descendant combinator",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Descendant_combinator"
+  }
+}

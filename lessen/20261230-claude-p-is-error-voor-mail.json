@@ -1,0 +1,43 @@
+{
+  "id": "20261230-claude-p-is-error-voor-mail",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Uitvoer van claude -p controleren voordat een script hem doorstuurt",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:3.3.3"],
+  "cel": "leadgen",
+  "titel": "De klant kreeg vanochtend een mail met alleen een limietmelding",
+  "intro": "Een installatiebedrijf krijgt elke ochtend een mail met een samenvatting van de aanvragen van gisteren. Je script draait 's nachts claude -p met --output-format json, haalt het veld result eruit en mailt dat naar de klant. Vanochtend stond er in de mail geen samenvatting, maar alleen een melding over een limiet.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat bouw je in, zodat dit niet meer gebeurt?",
+    "opties": [
+      "Alleen mailen als result langer is dan 200 tekens, want een foutmelding van Claude Code is altijd kort.",
+      "Overstappen op --output-format text, want bij die uitvoer komt een fout nooit in het bestand terecht.",
+      "Alleen mailen als subtype op success staat, want bij een limiet of mislukte aanmelding verandert het subtype.",
+      "Vóór het mailen kijken of is_error op false staat, want bij een API-fout kan subtype gewoon success zijn."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij een fout zoals een limiet kan de foutmelding in result staan. Alleen is_error vertelt je betrouwbaar dat het mis ging.",
+  "afleiders": [
+    "**Langer dan 200 tekens:** een foutmelding is vaak kort, dus dit voelt als een handige vuistregel. Maar dat is een gok. Een lange melding glipt erdoor, en een korte goede samenvatting houd je onterecht tegen.",
+    "**Tekstuitvoer:** zonder JSON lijkt er minder mis te kunnen gaan. Maar volgens de documentatie verschijnen sommige fouten, zoals een ontbrekende aanmelding, gewoon als resultaat in de uitvoer. Je ziet dan nog minder dat het fout ging.",
+    "**Kijken naar subtype:** success klinkt als 'het is gelukt'. Maar bij een API-fout zoals een limiet of een mislukte aanmelding blijft subtype op success staan. Alleen is_error wordt dan true.",
+    ""
+  ],
+  "kort": "Vergelijk het met een postbode die altijd een envelop aflevert, ook als de inhoud niet is gelukt. Soms zit er dan een briefje in met 'kon niet bezorgd worden'. Wie de envelop blind doorstuurt, stuurt dat briefje mee. is_error is het stempel op de envelop dat zegt of de inhoud klopt. Daar kijk je eerst naar.",
+  "begrippen": [
+    { "term": "claude -p", "uitleg": "Claude Code zonder venster draaien, bijvoorbeeld 's nachts vanuit een script. Het voert één opdracht uit en stopt dan." },
+    { "term": "--output-format json", "uitleg": "laat claude -p zijn antwoord als JSON teruggeven: een vast blok met velden, zoals result met de tekst en is_error." },
+    { "term": "is_error", "uitleg": "een veld in de JSON-uitvoer. Staat het op true, dan is de run door een fout gestopt en is result geen echt antwoord." },
+    { "term": "Rate limit", "uitleg": "een grens aan hoeveel verzoeken je in korte tijd mag doen. Kom je eroverheen, dan weigert de dienst even." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Met --output-format json krijg je één blok met onder meer result, session_id en is_error. Om te voorkomen dat je een fout voor Claudes antwoord aanziet, kijk je eerst naar is_error en pas daarna naar result. Beëindigt een API-fout de run, zoals een mislukte aanmelding of een rate limit, dan staat is_error op true. Het veld subtype staat dan nog steeds op success.\n\n**Zo bouw je het in:**\n- Laat het script eerst is_error lezen.\n- Is het true, stuur dan geen mail naar de klant, maar een melding naar jezelf.\n- Is het false, gebruik dan result.\n\n**Gebruik je --json-schema?** Kijk dan ook of het veld structured_output er is. Eindigt een run zonder geldige uitvoer, dan ontbreekt dat veld.\n\nIn de praktijk: laat bij een fout liever niets naar de klant gaan dan iets halfs.",
+  "kernpunt": "Stuurt een script de uitvoer van claude -p door, laat het dan eerst is_error controleren.",
+  "toepassing": "Open vandaag een script van je dat claude -p gebruikt. Kijk of het is_error leest voordat het result doorgeeft. Zo niet, vraag Claude Code die controle toe te voegen.",
+  "bron": {
+    "titel": "Run Claude Code programmatically | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/headless"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261230-mcp-lokale-versie-wint-van-team",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Dezelfde MCP-server op twee plekken: welke definitie Claude Code gebruikt",
+  "matrix": ["coderen-met-ai:4.4.2", "coderen-met-ai:4.4.1"],
+  "cel": "ecom",
+  "titel": "Het team gebruikt het nieuwe adres van de feedserver, jij het oude",
+  "intro": "In de repo van een webshopklant staat een .mcp.json met de server 'feedcheck'. Vorige week gaf het team die server een nieuwe url, want de oude stopt. Bij je collega's werkt alles. Jij krijgt nog steeds foutmeldingen over het oude adres. Maanden geleden probeerde je 'feedcheck' in deze map uit met claude mcp add, zonder verdere opties.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er aan de hand, en wat doe je?",
+    "opties": [
+      "Je voegt hem opnieuw toe met --scope user en de nieuwe url, want je eigen versie gaat voor die van het team.",
+      "Je draait claude mcp reset-project-choices, want je hebt de nieuwe url uit .mcp.json nog niet goedgekeurd.",
+      "Je lokale versie met dezelfde naam gaat voor die uit .mcp.json, dus je haalt je lokale versie weg.",
+      "Je wacht een dag af, want Claude Code voegt de oude en de nieuwe velden van de server even samen."
+    ],
+    "juist": 2
+  },
+  "kern": "Staat een server met dezelfde naam op twee plekken, dan gebruikt Claude Code er één. Je lokale versie wint, met al zijn oude velden.",
+  "afleiders": [
+    "**Opnieuw met --scope user:** een eigen versie voor al je projecten klinkt als een nette oplossing. Maar user staat in de volgorde onder local en project. Je oude lokale versie wint dus nog steeds.",
+    "**reset-project-choices:** dat wist je eerdere akkoord voor servers uit .mcp.json. Maar je probleem is niet dat de server niet start. Hij start wel, alleen met het oude adres uit je eigen versie.",
+    "",
+    "**Een dag wachten:** het lijkt alsof oude gegevens nog even blijven hangen. Maar Claude Code mengt geen velden van twee versies. Het neemt één versie helemaal over, en dat blijft je lokale."
+  ],
+  "kort": "Vergelijk het met een briefje op je eigen bureau naast het rooster op het prikbord. Het team past het rooster aan. Maar jij kijkt eerst naar je eigen briefje, en daar staat nog de oude tijd. Zolang dat briefje er ligt, zie je het nieuwe rooster niet. Je lokale koppeling is dat briefje.",
+  "begrippen": [
+    { "term": "MCP-server", "uitleg": "een koppeling die Claude toegang geeft tot een andere dienst of tool, zoals een feedcontrole of Search Console." },
+    { "term": "Lokale versie (local scope)", "uitleg": "een koppeling die je met claude mcp add zonder opties toevoegt. Hij geldt alleen voor jou en alleen in die map." },
+    { "term": ".mcp.json", "uitleg": "een bestand in de hoofdmap van de repo met koppelingen die het hele team deelt." }
+  ],
+  "uitleg": "**De volgorde volgens de documentatie.** Staat dezelfde server op meer plekken, dan verbindt Claude Code één keer, met de definitie van de hoogste bron:\n- local (je eigen versie in deze map, opgeslagen in ~/.claude.json);\n- project (.mcp.json in de repo);\n- user (je eigen versie voor al je projecten);\n- servers uit plugins;\n- connectors van claude.ai (in claude -p, de SDK en VS Code staan die boven plugins).\n\nDe hele definitie komt uit die ene bron. Velden worden niet samengevoegd. Ook als je lokale versie alleen een oude url heeft, wint hij volledig.\n\n**Zo los je het op:**\n- Typ claude mcp list. Staat dezelfde naam in meer scopes met een ander adres, dan waarschuwt Claude Code daar voor dat conflict.\n- Verwijder je lokale versie met claude mcp remove feedcheck --scope local. Bij een naam op meer plekken noem je de scope erbij.\n- Daarna laadt de versie uit .mcp.json. Keurde je die nog niet goed, dan vraagt Claude Code in een gewone sessie eerst om akkoord.",
+  "kernpunt": "Wijkt jouw koppeling af van die van het team, kijk dan eerst of je zelf een versie met dezelfde naam hebt staan.",
+  "toepassing": "Typ vandaag in een gedeelde repo claude mcp list. Staat een server daar ook als lokale versie, terwijl hij al in .mcp.json staat? Verwijder dan je eigen versie.",
+  "bron": {
+    "titel": "Connect Claude Code to tools via MCP | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/mcp"
+  }
+}

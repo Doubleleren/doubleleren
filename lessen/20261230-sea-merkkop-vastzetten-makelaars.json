@@ -1,0 +1,43 @@
+{
+  "id": "20261230-sea-merkkop-vastzetten-makelaars",
+  "type": "herhaling",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "De klant adviseren over advertentiekwaliteit en kosten: vastgezette koppen en advertentiesterkte",
+  "matrix": ["sea:1.5.6", "sea:1.5.1"],
+  "cel": "leadgen",
+  "titel": "Advertentiesterkte 'Slecht' door een verplichte merkkop: wat adviseer je?",
+  "intro": "Een makelaarsorganisatie met franchisevestigingen wil aanvragen voor een gratis waardebepaling. Het hoofdkantoor eist dat elke advertentie de merknaam in de eerste kop toont. Daarom staat in alle advertenties dezelfde merkkop vast op positie 1. De advertentiesterkte is overal 'Slecht'. De klant vraagt: 'Betalen we daardoor meer per klik? En moet die vastzetting eraf?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk advies geef je de klant?",
+    "opties": [
+      "Alle vastzettingen weghalen, want Google zet de merknaam uit zichzelf al vaak genoeg in de eerste kop.",
+      "Alles zo laten, want vastzetten heeft geen invloed op hoe vaak en in welke combinaties je advertentie getoond wordt.",
+      "De advertentiesterkte eerst naar 'Goed' brengen, want een slechte sterkte verlaagt je advertentierang en maakt klikken duurder.",
+      "Drie verschillende merkkoppen op positie 1 vastzetten, want dan blijft de eis staan en kan Google weer combinaties testen."
+    ],
+    "juist": 3
+  },
+  "kern": "De klikprijs stijgt niet door het label 'Slecht'. Wel kan Google met één vaste kop minder testen. Meerdere versies op dezelfde plek lossen beide op.",
+  "afleiders": [
+    "**Alles losmaken:** dan is de eis van het hoofdkantoor niet meer gegarandeerd. Moet je voor zulke regels vastzetten, dan raadt Google meerdere unieke versies op dezelfde plek aan.",
+    "**Zo laten:** vastzetten beperkt volgens Google het aantal koppen dat getoond kan worden. Met één vaste kop valt er op positie 1 niets te testen.",
+    "**Eerst de sterkte omhoog:** volgens Google telt advertentiesterkte niet mee voor advertentierang, kwaliteitsscore of het winnen van veilingen. Het label maakt klikken dus niet duurder.",
+    ""
+  ],
+  "kort": "Denk aan een restaurant waar de eigenaar eist dat elk menu begint met de huisspecialiteit. Schrijf je dat gerecht steeds op dezelfde manier op, dan leert de kok nooit welke omschrijving gasten het lekkerst vinden. Schrijf je het op drie manieren, dan staat de specialiteit nog steeds bovenaan. En nu zie je welke omschrijving het best werkt.",
+  "begrippen": [
+    { "term": "Vastzetten", "uitleg": "een kop of beschrijving vastpinnen op één plek in de advertentie, zodat Google hem altijd daar toont." },
+    { "term": "Advertentiesterkte", "uitleg": "een beoordeling van Google (van Slecht tot Uitstekend) die laat zien hoe goed je advertentie is opgebouwd, met tips." },
+    { "term": "Advertentierang", "uitleg": "de score per veiling die bepaalt of en waar je advertentie verschijnt." },
+    { "term": "Responsive zoekadvertentie", "uitleg": "een zoekadvertentie waarin je meerdere koppen en beschrijvingen invult, waarna Google zelf combinaties maakt." }
+  ],
+  "uitleg": "Volgens de hulppagina van Google over advertentiesterkte:\n- De sterkte bepaalt niet of je advertentie mag draaien. Hij telt niet mee voor advertentierang, kwaliteitsscore of het winnen van veilingen.\n- Vastzetten beperkt hoeveel koppen en beschrijvingen getoond kunnen worden. Meerdere identieke of erg gelijke koppen op één plek blokkeren testen en verlagen de sterkte.\n- Moet je vastzetten voor regels, zet dan meerdere **unieke** versies op dezelfde plek en laat de rest los.\n- Geef zoveel mogelijk unieke koppen en beschrijvingen, tot 15 koppen en 4 beschrijvingen.\n- Volgens eigen data van Google zien adverteerders die advertenties en sitelinks van Slecht naar Uitstekend brengen gemiddeld 15% meer conversies.\n\n**Het advies aan de klant:** de klikprijs stijgt niet door het label. Wel laat je kansen liggen, omdat Google minder kan testen. Met drie merkkoppen op positie 1 houd je de eis én de testruimte.",
+  "kernpunt": "Moet een kop vast voor de regels, zet dan meerdere verschillende versies op die plek, nooit één.",
+  "toepassing": "Zoek vandaag bij één leadgenklant een advertentie met een vastgezette kop en voeg op dezelfde positie twee andere versies toe die ook aan de eis voldoen.",
+  "bron": {
+    "titel": "About Ad Strength for responsive search ads - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9921843"
+  }
+}

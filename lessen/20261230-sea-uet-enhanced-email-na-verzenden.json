@@ -1,0 +1,43 @@
+{
+  "id": "20261230-sea-uet-enhanced-email-na-verzenden",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Enhanced Conversions in Microsoft Ads via GTM: het e-mailadres meesturen als het pas na het versturen van een formulier bestaat",
+  "matrix": ["sea:2.4.1"],
+  "cel": "leadgen",
+  "titel": "Enhanced Conversions staat aan, maar UET stuurt geen e-mailadres mee",
+  "intro": "Een advocatenkantoor meet aanvragen in Microsoft Ads met een Event-doel waarop Enhanced Conversions aanstaat. In GTM heeft je collega bij de page view-tag 'Send enhanced conversion values' aangevinkt, met een variabele voor het e-mailadres. Dat adres komt pas in de dataLayer na het versturen van het formulier. In UET Tag Helper staat bij de conversie geen em= in pid.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je in GTM aan?",
+    "opties": [
+      "Je laat de page view-tag nog een keer vuren na het versturen, want alleen die tag kan een e-mailadres meesturen.",
+      "Je zet het e-mailadres in het event label van de conversietag, want Microsoft haalt het daar zelf uit en versleutelt het.",
+      "Je geeft de conversietag een parameter pid met het e-mailadres als object, want het adres bestaat pas na het versturen.",
+      "Je laat het zo, want Microsoft vult het e-mailadres achteraf zelf aan vanuit de klikgegevens van de advertentie."
+    ],
+    "juist": 2
+  },
+  "kern": "De page view-tag vuurde al voordat er een e-mailadres was. Komt het adres pas later, dan gaat het mee met de conversietag zelf.",
+  "afleiders": [
+    "**Page view-tag opnieuw:** volgens Analytics Mania kan ook de conversietag het adres meesturen, via pid. In de praktijk vervuilt een tweede page view bovendien je bezoekcijfers.",
+    "**Event label:** dat veld is voor je eigen indeling van events. Volgens Analytics Mania moet de parameter voor gebruikersgegevens precies pid heten.",
+    "",
+    "**Laten zoals het is:** Tag Helper laat zien wat er echt verstuurd wordt. Staat er geen em= in pid, dan is er geen e-mailadres meegegaan."
+  ],
+  "kort": "Denk aan een pakketje dat je 's ochtends al op de post doet. Het adres van de ontvanger krijg je pas 's middags. Dat kun je niet meer op het eerste pakketje plakken. Je geeft het mee aan het pakketje dat je daarna verstuurt. Zo gaat het met de tags: de page view-tag is al weg voordat het e-mailadres bestaat.",
+  "begrippen": [
+    { "term": "Enhanced Conversions", "uitleg": "extra gegevens, zoals een e-mailadres of telefoonnummer, die je met een conversie meestuurt zodat Microsoft hem beter aan een advertentieklik kan koppelen." },
+    { "term": "pid", "uitleg": "de parameter in de UET-tag waarmee je die gebruikersgegevens meestuurt. In Tag Helper staat em= voor e-mail en pn= voor telefoon." },
+    { "term": "dataLayer", "uitleg": "een lijst op de pagina waarin de site gegevens klaarzet voor Google Tag Manager, zoals 'formulier verstuurd' met het e-mailadres." },
+    { "term": "Custom JavaScript-variabele", "uitleg": "een variabele in GTM die je met een klein stukje code vult, bijvoorbeeld om het e-mailadres in de juiste vorm te zetten." }
+  ],
+  "uitleg": "Volgens Analytics Mania hangt de opzet af van één vraag: **is het e-mailadres er al voordat de UET-tag vuurt?**\n- **Ja:** vink in de page view-tag *Send enhanced conversion values* aan en vul de velden voor e-mail en telefoon. Conversietags op die pagina nemen de gegevens over.\n- **Nee** (zoals hier): maak een Data Layer Variable voor het adres en een Custom JavaScript-variabele die een object met het e-mailadres teruggeeft. Voeg in de conversietag onder *Define your own event parameters* een parameter toe die precies **pid** heet, met die variabele als waarde.\n\n**Controle:** kijk eerst in GTM Preview in welk event het adres verschijnt. Verstuur dan een testaanvraag met Tag Helper aan en open *Parameter details* bij het Custom conversion-event. Staat er em=, dan ging het adres mee. De waarde hoort gehasht te zijn, dus niet leesbaar.\n\nControleer de conversies een dag na het publiceren.",
+  "kernpunt": "Bestaat het e-mailadres pas na de actie, stuur het dan mee met de conversietag en niet met de page view-tag.",
+  "toepassing": "Open vandaag bij één leadgenklant met Microsoft Ads GTM Preview, verstuur een afgesproken testaanvraag en kijk in welk event het e-mailadres verschijnt.",
+  "bron": {
+    "titel": "Microsoft Ads conversion tracking with Google Tag Manager - Analytics Mania",
+    "url": "https://www.analyticsmania.com/post/bing-ads-conversion-tracking-with-google-tag-manager-a-k-a-microsoft-ads/"
+  }
+}

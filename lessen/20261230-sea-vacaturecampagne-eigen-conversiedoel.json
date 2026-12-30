@@ -1,0 +1,43 @@
+{
+  "id": "20261230-sea-vacaturecampagne-eigen-conversiedoel",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Afspraken met de klant vastleggen in het account: standaarddoelen en een campagnespecifiek conversiedoel",
+  "matrix": ["sea:8.2.2", "sea:5.1.2"],
+  "cel": "leadgen",
+  "titel": "Afgesproken: alleen 'Vacatures' stuurt op sollicitaties",
+  "intro": "Een schoonmaakbedrijf adverteert voor bedrijfsschoonmaak en zoekt ook schoonmakers. In het startgesprek is vastgelegd: alle campagnes sturen op offerteaanvragen, alleen de campagne 'Vacatures' stuurt op sollicitaties. Een collega heeft 'Sollicitatie' als primaire actie aan de standaarddoelen van het account toegevoegd. Sindsdien tellen de dienstcampagnes ook sollicitaties als conversie.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je de afspraak goed in het account?",
+    "opties": [
+      "Sollicitatie uit de standaarddoelen halen en 'Vacatures' een eigen doel geven, want zo stuurt elke campagne op de afspraak.",
+      "Sollicitatie in de standaarddoelen laten staan als secundaire actie, want dan kan 'Vacatures' er nog steeds op sturen.",
+      "Beide acties primair in de standaarddoelen laten, want Smart Bidding leert vanzelf welke campagne bij welke actie hoort.",
+      "Een aparte Google Ads-account voor 'Vacatures' openen, want binnen één account kun je maar één soort conversie meten."
+    ],
+    "juist": 0
+  },
+  "kern": "Standaarddoelen gelden voor elke campagne die ze gebruikt. Wijkt één campagne af, dan geef je die een eigen doel, zodat de rest blijft sturen op offerteaanvragen.",
+  "afleiders": [
+    "",
+    "**Secundair laten staan:** een secundaire actie telt niet mee in de kolom Conversies waarop geboden wordt. Dan stuurt ook 'Vacatures' er niet meer op.",
+    "**Beide primair:** Smart Bidding leert niet vanzelf welke campagne bij welke actie hoort. Elke campagne met de standaarddoelen telt beide acties als conversie.",
+    "**Apart account:** dat is niet nodig. Een campagne kan eigen doelen krijgen in plaats van de standaarddoelen van het account."
+  ],
+  "kort": "Denk aan een kantoor met één gezamenlijke takenlijst op het prikbord. Iedereen werkt die lijst af. Schrijf je daar 'sollicitanten werven' bij, dan gaat ook de afdeling verkoop daarmee aan de slag. Beter geef je de recruiter een eigen lijstje. De standaarddoelen zijn het prikbord, een eigen campagnedoel is dat lijstje.",
+  "begrippen": [
+    { "term": "Standaarddoelen", "uitleg": "de conversiedoelen die voor het hele account als standaard staan. Elke campagne die ze gebruikt, stuurt erop." },
+    { "term": "Campagnespecifiek doel", "uitleg": "een conversiedoel dat je voor één campagne kiest in plaats van de standaarddoelen van het account." },
+    { "term": "Primaire actie", "uitleg": "een conversieactie die meetelt voor het bieden en in de kolom Conversies." },
+    { "term": "Secundaire actie", "uitleg": "een conversieactie die je alleen bekijkt, in de kolom Alle conversies. Er wordt niet op geboden." }
+  ],
+  "uitleg": "Volgens de hulppagina van Google over conversiedoelen:\n- Een **primaire** actie telt mee voor bieden en voor de kolom Conversies, als de campagne op dat doel stuurt.\n- Een **secundaire** actie telt alleen mee in Alle conversies, om te bekijken.\n- Een campagne met **standaarddoelen** gebruikt alle doelen die als standaard voor het account staan. Met **campagnespecifieke doelen** kies je zelf welke doelen gelden.\n- Google raadt aan campagnes zoveel mogelijk op dezelfde doelen te laten sturen, zodat het systeem over campagnes heen leert. Een afwijkende campagne houd je dus bewust apart.\n\n**Afspraken vastleggen** (eigen advies):\n- Noteer in het verslag van het startgesprek per campagne op welke actie hij stuurt.\n- Controleer na elke wijziging aan conversies of de doelen per campagne nog kloppen.\n- Leg de klant uit waarom 'Vacatures' apart staat: andere actie, ander doel.",
+  "kernpunt": "Stuurt één campagne op iets anders dan de rest, geef die campagne een eigen doel en laat de standaarddoelen met rust.",
+  "toepassing": "Open vandaag bij één klant met meer soorten aanvragen het overzicht van conversiedoelen en controleer per campagne of hij stuurt op wat met de klant is afgesproken.",
+  "bron": {
+    "titel": "About conversion goals - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/10995103"
+  }
+}

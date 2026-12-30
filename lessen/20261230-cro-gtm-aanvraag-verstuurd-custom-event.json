@@ -1,0 +1,42 @@
+{
+  "id": "20261230-cro-gtm-aanvraag-verstuurd-custom-event",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Tagmanagement: een formulier zonder bedankpagina meten met een dataLayer-event",
+  "matrix": ["cro:3.1.2"],
+  "cel": "leadgen",
+  "titel": "Het bedankje verschijnt op dezelfde pagina. Hoe tel je aanvragen?",
+  "intro": "Een advocatenkantoor heeft een contactformulier zonder aparte bedankpagina. Na 'Verstuur' verschijnt een bedankje op dezelfde pagina, en de URL blijft gelijk. Is een veld fout ingevuld, dan toont het formulier een foutmelding en gaat er niets weg. Je wilt de aanvragen in Google Tag Manager meten. De developer kan code toevoegen die draait na een geslaagde verzending.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe meet je alleen de aanvragen die echt verstuurd zijn?",
+    "opties": [
+      "Een klik-trigger op de knop 'Verstuur', want elke klik op die knop is een aanvraag die je wilt tellen.",
+      "De developer pusht na succes een event naar de dataLayer, en daarop zet je een trigger voor aangepast event.",
+      "Een paginaweergave-trigger op de URL van het formulier, want daar verschijnt na het versturen het bedankje.",
+      "Een trigger voor aangepast event met regex '.*', want die vangt elk event, dus ook de verstuurde aanvragen."
+    ],
+    "juist": 1
+  },
+  "kern": "Het event komt pas als de verzending gelukt is. Zo tel je geen pogingen met foutmeldingen mee.",
+  "afleiders": [
+    "**Klik op 'Verstuur':** een klik is nog geen aanvraag. Wie een fout veld heeft, klikt ook, en soms drie keer. Die pogingen tel je dan allemaal mee.",
+    "",
+    "**Paginaweergave op de formulier-URL:** de URL verandert niet na het versturen. Je telt dan iedereen die het formulier alleen maar opent.",
+    "**Regex '.*':** Google waarschuwt hier juist voor. Met '.*' gaat de trigger af bij álle events, niet alleen bij verstuurde aanvragen."
+  ],
+  "kort": "Vergelijk het met een winkel. Een bel die gaat zodra iemand de deurklink aanraakt, rinkelt ook als de deur op slot zit. Een kassabon komt pas als er echt betaald is. Een klik-trigger is die deurbel. Het event na een geslaagde verzending is de kassabon: het telt alleen wat echt gelukt is.",
+  "begrippen": [
+    { "term": "dataLayer", "uitleg": "een lijstje op de pagina waarin de site berichten voor Tag Manager zet, zoals 'aanvraag verstuurd'." },
+    { "term": "Trigger", "uitleg": "de regel in Tag Manager die bepaalt wanneer een tag afgaat, bijvoorbeeld bij een klik of een event." },
+    { "term": "Aangepast event", "uitleg": "een event met een eigen naam dat de site zelf naar de dataLayer stuurt." }
+  ],
+  "uitleg": "Volgens de Tag Manager-hulp wordt de trigger voor aangepaste events het vaakst gebruikt voor formulieren waarvan het standaardgedrag is aangepast, bijvoorbeeld als de browser-gebeurtenis 'submit' is overschreven. In de praktijk zie je dat vaak bij formulieren die zonder nieuwe pagina versturen.\n\nZo werkt het:\n- De site doet na een geslaagde verzending dataLayer.push({'event': 'aanvraag_verstuurd'}).\n- In GTM maak je een trigger voor aangepast event met precies die eventnaam.\n- Je kunt extra gegevens meesturen, zoals het rechtsgebied: dataLayer.push({'event': 'aanvraag_verstuurd', 'rechtsgebied': 'arbeidsrecht'}).\n\nGebruik je regex in de eventnaam, wees dan voorzichtig met '.*'. Google raadt een strakkere regex aan.\n\nIn de praktijk: spreek de eventnaam vooraf schriftelijk af met de developer. Test daarna in de voorbeeldmodus van GTM één goede en één foute verzending.",
+  "kernpunt": "Meet een aanvraag op het moment dat hij gelukt is, niet op het moment dat iemand op de knop drukt.",
+  "toepassing": "Kijk vandaag in GTM van een leadgen-klant welke trigger het contactformulier meet. Is het een klik-trigger, verstuur dan een fout ingevuld formulier en kijk of de tag toch afgaat.",
+  "bron": {
+    "titel": "Tag Manager Help: Custom event trigger",
+    "url": "https://support.google.com/tagmanager/answer/7679219"
+  }
+}

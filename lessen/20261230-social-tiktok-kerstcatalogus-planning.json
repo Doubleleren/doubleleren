@@ -1,0 +1,42 @@
+{
+  "id": "20261230-social-tiktok-kerstcatalogus-planning",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Van idee naar campagne: planning rond een seizoenspiek",
+  "matrix": ["social-ads:4.5.3"],
+  "cel": "ecom",
+  "titel": "Begin december live met TikTok-catalogusadvertenties: wanneer begin je?",
+  "intro": "Een webshop in kerstdecoratie wil vanaf begin december catalogusadvertenties op TikTok draaien, voor de drukste weken van het jaar. Het is nu eind oktober. Er staat nog geen productcatalogus in TikTok, en de TikTok Pixel stuurt alleen paginaweergaven door. De klant vraagt om een planning.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke planning past bij de aanbevelingen van TikTok?",
+    "opties": [
+      "De catalogus pas eind november uploaden, want producten zijn binnen een dag bruikbaar en dan kloppen de prijzen het best.",
+      "Nu de catalogus uploaden en de pixel-events met content_id inrichten, zodat alles minstens vier weken voor de start klaarstaat.",
+      "In november eerst met losse video's starten, want catalogusadvertenties hebben geen pixel-events nodig om te kunnen draaien.",
+      "Nu één productset met de hele catalogus maken, want TikTok raadt aan om alle producten samen in één productset te zetten."
+    ],
+    "juist": 1
+  },
+  "kern": "TikTok raadt aan producten minstens 28 dagen voor de campagne te uploaden. Daarnaast zijn ViewContent, AddToCart en CompletePayment met content_id de minimale eis voor catalogusadvertenties.",
+  "afleiders": [
+    "**Eind november uploaden:** producten zijn na ongeveer 24 uur bruikbaar, maar TikTok raadt aan ze minstens 28 dagen vooraf te uploaden. Dat helpt volgens TikTok bij de verwerking van de productvoorbeelden.",
+    "",
+    "**Eerst losse video's:** volgens TikTok zijn ViewContent, AddToCart en CompletePayment met content_id verplicht voor advertenties op basis van een catalogus.",
+    "**Eén set met alles:** TikTok raadt juist af om alle producten in één productset te zetten. Kies bijvoorbeeld je bestsellers of één categorie."
+  ],
+  "kort": "Denk aan een bakker die voor kerst een speciale taart wil verkopen. Hij bestelt de ingrediënten niet de avond ervoor, al zou de groothandel ze morgen leveren. Hij wil eerst proefbakken en zien wat er misgaat. Een catalogus werkt net zo: technisch is hij snel klaar, maar je wilt tijd hebben om fouten te vinden voordat de drukte begint.",
+  "begrippen": [
+    { "term": "Productcatalogus", "uitleg": "een lijst van je producten met prijs, foto en link, waaruit TikTok automatisch advertenties maakt." },
+    { "term": "Productset", "uitleg": "een selectie uit de catalogus, zoals bestsellers of één categorie, die je in een campagne gebruikt." },
+    { "term": "content_id", "uitleg": "het product-ID dat de pixel meestuurt. Het moet gelijk zijn aan het ID van het product in de catalogus." }
+  ],
+  "uitleg": "Volgens de Shopping Ads-checklist van TikTok:\n- **Minimale eis:** de events ViewContent, AddToCart en CompletePayment, met de parameter content_id. Beter is ook Events API naast de pixel.\n- **Catalogus:** maak hem aan in Business Center. Kies een uploadmanier die past bij de grootte en hoe vaak er iets verandert (handmatig, bestand, feed, partnerkoppeling of API).\n- **Timing:** producten zijn na ongeveer 24 uur bruikbaar, maar upload ze **minstens 28 dagen voor de campagne**.\n- **Productsets:** gebruik bijvoorbeeld bestsellers of één categorie. TikTok raadt af alle producten in één set te zetten.\n- Controleer in Catalog Manager of de events binnenkomen en of het aantal per stap afneemt: van productweergave naar winkelwagen naar betaling.\n\nIn de praktijk ziet een planning er zo uit: week 1 catalogus en events, week 2 controleren en fouten oplossen, week 3 en 4 een kleine test, en dan opschalen in de piek.",
+  "kernpunt": "Plan een seizoenscampagne terug vanaf de piek en geef catalogus en meting minstens vier weken voorsprong.",
+  "toepassing": "Zet vandaag voor één klant met een seizoenspiek de startdatum van die piek in je agenda, met vier weken eerder een herinnering om catalogus en events te controleren.",
+  "bron": {
+    "titel": "Shopping Ads Checklist - TikTok for Business",
+    "url": "https://ads.tiktok.com/business/library/TikTok_ShoppingAds_Checklist.pdf"
+  }
+}

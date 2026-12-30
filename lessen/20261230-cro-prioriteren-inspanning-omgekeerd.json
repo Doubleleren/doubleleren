@@ -1,0 +1,41 @@
+{
+  "id": "20261230-cro-prioriteren-inspanning-omgekeerd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Prioriteren op impact en inspanning: de score van inspanning omdraaien",
+  "matrix": ["cro:2.3.2", "cro:4.3.2"],
+  "cel": "leadgen",
+  "titel": "Zes weken bouwen staat bovenaan de backlog. Klopt dat?",
+  "intro": "Voor een uitzendbureau staan drie ideeën in de backlog. Je collega geeft impact en inspanning elk een score van 1 tot 5 en telt die op.\n\n- Sollicitatieformulier korter: impact 4, inspanning 1 (een uur werk). Totaal 5.\n- Nieuwe vacaturezoeker: impact 4, inspanning 5 (zes weken bouwen). Totaal 9.\n- Andere knoptekst: impact 2, inspanning 1. Totaal 3.\n\nDe vacaturezoeker staat nu bovenaan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat gaat er mis in deze rangorde?",
+    "opties": [
+      "Optellen mag niet, want impact en inspanning zijn verschillende dingen, dus je moet ze vermenigvuldigen.",
+      "Er gaat niets mis, want een groot project levert de meeste kennis op, dus het hoort hoog in de lijst.",
+      "Veel werk moet een lage score krijgen, want het model zet juist veel impact met weinig werk bovenaan.",
+      "De knoptekst hoort bovenaan, want het idee met de minste inspanning gaat altijd voor, wat de impact ook is."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij optellen moet een hoge score altijd 'beter' betekenen. Dus weinig werk krijgt veel punten, en veel werk weinig.",
+  "afleiders": [
+    "**Vermenigvuldigen:** optellen is precies hoe Optimizely het model beschrijft. En vermenigvuldigen lost het niet op: 4 × 5 is nog steeds meer dan 4 × 1.",
+    "**Er gaat niets mis:** het doel van het model is de snelle winst vinden. Een idee met dezelfde impact en zes weken werk hoort onder een idee van een uur.",
+    "",
+    "**De knoptekst bovenaan:** impact telt ook mee. Het korte formulier kost net zo weinig werk, maar levert meer op."
+  ],
+  "kort": "Stel dat je een vakantie kiest met punten voor 'mooi weer' en 'reistijd'. Geef je veel punten aan een lange reis, dan wint de verste bestemming, ook als je dat helemaal niet wilt. Elke score moet dezelfde kant op wijzen: hoger is beter. Bij reistijd betekent dat: kort reizen geeft de meeste punten.",
+  "begrippen": [
+    { "term": "Backlog", "uitleg": "de lijst met alle testideeën die nog moeten gebeuren." },
+    { "term": "Prioriteringsmodel", "uitleg": "een vaste manier om ideeën punten te geven, zodat je ziet welke je eerst doet." }
+  ],
+  "uitleg": "Optimizely beschrijft een basismodel met twee scores:\n- **Impact:** wat het idee doet voor de doelen van je programma.\n- **Inspanning:** hoe makkelijk of moeilijk het is, en welke mensen en middelen ervoor nodig zijn.\n\nJe geeft beide een getal en telt ze op tot één score. Ideeën met veel inspanning krijgen een lage score. Zo komen ideeën met veel impact en weinig werk bovenaan.\n\nOptimizely waarschuwt ook: impact is lastig in cijfers te vangen. En wie 25 ideeën prioriteert maar er maar vijf uitvoert, prioriteert misschien te veel.\n\nIn de praktijk: zet in de kolomkop van je sheet wat een 5 betekent, bijvoorbeeld '5 = minder dan een dag werk'. Dan scoort iedereen dezelfde kant op.",
+  "kernpunt": "Laat elke score in je prioriteringsmodel dezelfde kant op wijzen: een hoger getal is altijd beter.",
+  "toepassing": "Open vandaag de backlog van een klant en check bij inspanning of een 5 'weinig werk' betekent. Staat het andersom, draai de scores om en kijk wat er verschuift.",
+  "bron": {
+    "titel": "Optimizely: Create a basic prioritization framework",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/create-a-basic-prioritization-framework"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261230-cro-weekendactie-bandit-of-ab-test",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "CRO",
+  "onderwerp": "Testontwerp kiezen: multi-armed bandit of A/B-test bij een korte actie",
+  "matrix": ["cro:5.1.2"],
+  "cel": "ecom",
+  "titel": "Drie koppen voor een weekendactie. Welke testopzet kies je?",
+  "intro": "Een webshop in sportkleding heeft een actie van vrijdag tot en met zondag. Voor de actiebanner op de homepage zijn er drie koppen. De klant wil in die drie dagen zoveel mogelijk verkopen. Een blijvende keuze voor een kop is niet nodig: maandag gaat de banner weg.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke opzet kies je in de testtool?",
+    "opties": [
+      "Een multi-armed bandit, want die stuurt tijdens de actie meer verkeer naar de kop die het best werkt.",
+      "Een A/B/n-test van drie weken, want alleen een volledige test laat zeker zien welke kop de beste is.",
+      "Een multi-armed bandit, want die geeft sneller dan een A/B-test een significante winnaar voor het rapport.",
+      "Een A/B/n-test van drie dagen, want door het extra verkeer van de actie haal je de steekproef dan zeker."
+    ],
+    "juist": 0
+  },
+  "kern": "Het doel is hier zoveel mogelijk verkopen in drie dagen, niet een les voor later. Daar is een bandit voor gemaakt.",
+  "afleiders": [
+    "",
+    "**A/B/n van drie weken:** de actie duurt drie dagen. Na het weekend is de banner weg en heb je niets meer aan de winnaar.",
+    "**Bandit voor significantie:** een multi-armed bandit geeft juist géén statistische significantie. Hij verschuift verkeer, maar bewijst niets.",
+    "**A/B/n van drie dagen:** Optimizely raadt minstens een volle week aan, zodat elk soort gedrag meetelt. Een weekend alleen is geen gewone week."
+  ],
+  "kort": "Denk aan een marktkoopman met drie soorten aardbeien. Hij hoeft niet te weten welke soort volgend jaar het best verkoopt. Hij wil vandaag zoveel mogelijk kwijt. Dus legt hij steeds meer neer van de soort die het hardst gaat. Een A/B-test is meer een proefveld: je wacht tot het einde en weet dan welke soort echt beter is.",
+  "begrippen": [
+    { "term": "Multi-armed bandit", "uitleg": "een testopzet die tijdens de test steeds meer bezoekers naar de variant stuurt die op dat moment het best presteert." },
+    { "term": "A/B/n-test", "uitleg": "een test met een origineel en meerdere varianten, waarbij elke variant een vast deel van het verkeer krijgt." },
+    { "term": "Statistische significantie", "uitleg": "de mate waarin je erop kunt vertrouwen dat een verschil niet door toeval komt." }
+  ],
+  "uitleg": "Optimizely zet de twee opzetten zo tegenover elkaar:\n- **Multi-armed bandit:** haalt zoveel mogelijk conversies uit korte, tijdelijke ervaringen. Voorbeelden zijn acties en koppen, die snel hun waarde verliezen. Hij verdeelt het verkeer steeds opnieuw, naar de variant die op dat moment het best presteert. Hij geeft geen statistische significantie.\n- **A/B/n-test:** vergelijkt elke variant met het origineel. Het doel is significantie: weten of een variant beter of slechter is.\n\nOptimizely raadt verder aan om een A/B-test minstens één volle week te laten lopen.\n\nIn de praktijk: vraag eerst wat de klant na de test wil weten. 'Welke kop gebruiken we voortaan?' vraagt een A/B-test in een gewone periode. 'Zoveel mogelijk omzet dit weekend' vraagt een bandit. Rapporteer de uitkomst van een bandit niet als bewezen winnaar.",
+  "kernpunt": "Wil je leren wat blijvend beter werkt, kies dan een A/B-test. Wil je een korte actie zo goed mogelijk benutten, kies dan een bandit.",
+  "toepassing": "Kijk vandaag in de actiekalender van een webshopklant welke korte actie eraan komt. Noteer of de klant daarbij iets wil leren of alleen zoveel mogelijk wil verkopen.",
+  "bron": {
+    "titel": "Optimizely: Experimentation distribution methods",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/experimentation-distribution-methods"
+  }
+}

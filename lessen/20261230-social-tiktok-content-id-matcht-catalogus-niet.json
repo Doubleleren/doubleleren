@@ -1,0 +1,43 @@
+{
+  "id": "20261230-social-tiktok-content-id-matcht-catalogus-niet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "TikTok: catalogus koppelen en catalogusadvertenties inzetten",
+  "matrix": ["social-ads:2.2.1"],
+  "cel": "ecom",
+  "titel": "Retargeting op TikTok, maar slechts 40% van de events past bij de catalogus",
+  "intro": "Een schoenenwebshop wil met TikTok-catalogusadvertenties bezoekers terughalen die een product bekeken. De catalogus staat in Catalog Manager. Bij Event Sources zie je dat maar 40% van de events een content_id heeft die bij een product in de catalogus past. De pixel stuurt als content_id het interne artikelnummer van de webshop. In de catalogus staan de producten met hun SKU.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "Je start eerst met een prospecting-campagne, want voor nieuwe mensen is 40% passende events ruim voldoende om te beginnen.",
+      "Je haalt het ViewContent-event uit de pixel, want voor catalogusadvertenties telt alleen of de betaling met content_id binnenkomt.",
+      "Je laat de pixel als content_id de SKU uit de catalogus sturen, want TikTok koppelt een event alleen aan een product met dezelfde ID.",
+      "Je voegt meer producten aan de catalogus toe, want met een groter aanbod past vanzelf een groter deel van de events bij de catalogus."
+    ],
+    "juist": 2
+  },
+  "kern": "De content_id in de pixel moet gelijk zijn aan de SKU-ID in de catalogus. Voor retargeting raadt TikTok minstens 80% passende events aan.",
+  "afleiders": [
+    "**Eerst prospecting:** ook daarvoor raadt TikTok minstens 50% passende events aan. Met 40% zit je daar nog onder.",
+    "**ViewContent eruit:** volgens TikTok zijn ViewContent, AddToCart en CompletePayment samen de minimale eis voor catalogusadvertenties.",
+    "",
+    "**Meer producten toevoegen:** een artikelnummer wordt geen SKU door het aanbod groter te maken. De ID's blijven verschillen."
+  ],
+  "kort": "Denk aan een pakketbezorger met een adreslijst. Staat op het pakket een klantnummer en op de lijst een straatnaam, dan vindt hij het huis niet. Pas als op allebei hetzelfde staat, komt het pakket aan. TikTok moet zo elk event aan het juiste product koppelen, en dat lukt alleen als de ID's gelijk zijn.",
+  "begrippen": [
+    { "term": "content_id", "uitleg": "het product-ID dat de pixel bij een event meestuurt, zodat TikTok weet om welk product het ging." },
+    { "term": "SKU", "uitleg": "een unieke productcode die een webshop per artikel gebruikt, vaak ook als ID in de catalogus." },
+    { "term": "Retargeting", "uitleg": "advertenties tonen aan mensen die al eerder op je website waren of een product bekeken." },
+    { "term": "Prospecting", "uitleg": "advertenties tonen aan nieuwe mensen die je merk nog niet kennen." }
+  ],
+  "uitleg": "Volgens de Shopping Ads-checklist van TikTok:\n- De **minimale eis** voor advertenties op basis van een catalogus: ViewContent, AddToCart en CompletePayment, met de parameter **content_id**.\n- Controleer in Catalog Manager bij **Event Sources** of meer dan 50% van de events een content_id heeft. ViewContent op pagina's die geen productpagina zijn, haalt die 100% niet; dat hoort zo.\n- Aanbevolen deel van de events met een content_id die bij de voorraad past: **minstens 50% voor prospecting** en **minstens 80% voor retargeting**.\n- Met de tabel **Sample Events** exporteer je voorbeelden: events zonder content_id, events met een content_id die niet bij de voorraad past, en events die wel passen.\n- Past de content_id niet, zorg dan dat hij gelijk is aan de **SKU-ID in de catalogus**.\n\nIn de praktijk ligt de fout vaak in de koppeling: de catalogus gebruikt een ander ID-veld dan de pixel. Vergelijk dan één product in beide.",
+  "kernpunt": "Catalogusadvertenties werken pas als de product-ID in de pixel en in de catalogus precies hetzelfde zijn.",
+  "toepassing": "Exporteer vandaag bij één TikTok-klant de Sample Events in Catalog Manager en vergelijk de content_id van één event met de ID van datzelfde product in de catalogus.",
+  "bron": {
+    "titel": "Shopping Ads Checklist - TikTok for Business",
+    "url": "https://ads.tiktok.com/business/library/TikTok_ShoppingAds_Checklist.pdf"
+  }
+}

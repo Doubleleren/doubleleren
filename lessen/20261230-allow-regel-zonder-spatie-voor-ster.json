@@ -1,0 +1,42 @@
+{
+  "id": "20261230-allow-regel-zonder-spatie-voor-ster",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een allow-regel voor één script: wat de * en de spatie ervoor betekenen",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:3.2.4"],
+  "cel": "alle",
+  "titel": "Bash(python export*) moest alleen het exportscript vrijgeven",
+  "intro": "In de map van een klantrapport staan drie scripts: export.py haalt de cijfers op, export_wissen.py maakt de exportmap leeg en rapport.py maakt de pdf. Je wilt dat Claude export.py met elke combinatie van opties mag draaien zonder het te vragen. Je zet daarom in .claude/settings.json de allow-regel Bash(python export*).",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke conclusie over deze regel klopt?",
+    "opties": [
+      "Hij geeft export.py met opties niet vrij, want een * in een Bash-regel past nooit op tekst met spaties.",
+      "Hij geeft ook rapport.py vrij, want Claude Code kijkt alleen naar python zodra er een * in de regel staat.",
+      "Hij geeft ook export_wissen.py vrij, want zonder spatie voor de * telt alles wat op export volgt mee.",
+      "Hij geeft export.py alleen zonder opties vrij, want een * aan het eind past alleen op het kale commando."
+    ],
+    "juist": 2
+  },
+  "kern": "Claude Code vergelijkt alles vóór de * letterlijk. Zonder spatie past python export* dus ook op python export_wissen.py.",
+  "afleiders": [
+    "**Geen spaties:** een * lijkt op één woord te slaan. Maar volgens de documentatie past een * in een Bash-regel op elke tekst, ook met spaties. Opties na export.py vallen er dus gewoon onder.",
+    "**Ook rapport.py:** het voelt alsof een * de hele regel ruim maakt. Maar alles vóór de * moet letterlijk kloppen. rapport.py begint niet met export, dus die valt erbuiten.",
+    "",
+    "**Alleen kaal:** een * aan het eind past juist op alles wat volgt. Met een spatie ervoor past hij bovendien ook op het kale commando, zonder opties."
+  ],
+  "kort": "Vergelijk het met een gastenlijst waarop staat: 'iedereen wiens naam begint met Jan'. Dan komt Jan binnen, maar ook Jansen en Janneke. Wil je alleen Jan, dan schrijf je 'Jan' met een spatie erachter. Een * in een regel werkt net zo. De spatie ervoor bepaalt of het woord daar moet ophouden.",
+  "begrippen": [
+    { "term": "Allow-regel", "uitleg": "een instelling die vooraf toestemming geeft, zodat Claude Code een bepaald commando uitvoert zonder het jou te vragen." },
+    { "term": "Wildcard (*)", "uitleg": "een teken dat staat voor 'elke tekst'. Zo dekt één regel een hele groep commando's." },
+    { "term": ".claude/settings.json", "uitleg": "het instellingenbestand van een project voor Claude Code, met onder meer de toestemmingsregels." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Een * in een Bash-regel past op elke tekst, ook met spaties. Alles vóór de eerste * vergelijkt Claude Code letterlijk. De spatie vóór een * aan het eind hoort bij de regel:\n- Bash(ls *) past op ls -la en op ls, maar niet op lsof;\n- Bash(ls*) past ook op lsof.\n\n**Zo maak je hem strak:**\n- Gebruik Bash(python export.py *). Die past op python export.py met en zonder opties, maar niet op export_wissen.py.\n- Bash(python export.py:*) betekent hetzelfde.\n- Wil je zeker weten dat het wisscript altijd vraagt of geblokkeerd wordt, zet het dan in ask of deny. Regels gaan in de volgorde deny, ask, allow. De eerste die past, beslist.\n\nIn de praktijk: lees een allow-regel na als een zin die begint met 'alles wat begint met …'. Hoort daar meer bij dan je bedoelde, voeg dan een spatie of een bestandsnaam toe.",
+  "kernpunt": "Zet in een allow-regel altijd een spatie of de volledige bestandsnaam vóór de *, anders geef je ook langere namen vrij.",
+  "toepassing": "Open vandaag .claude/settings.json in een eigen project. Zoek allow-regels met een * zonder spatie ervoor. Bedenk bij elke regel welk ander commando er ook mee begint, en maak hem zo nodig strakker.",
+  "bron": {
+    "titel": "Configure permissions: Wildcard patterns | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permissions"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20261230-social-meta-traplift-leeftijd-advertentietekst",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta-advertentiebeleid: persoonlijke kenmerken en afkeuringen voorkomen",
+  "matrix": ["social-ads:1.11.1"],
+  "cel": "leadgen",
+  "titel": "Trapliften voor ouderen: mag je de lezer op zijn leeftijd aanspreken?",
+  "intro": "Een leverancier van trapliften wil via Meta meer aanvragen voor een gratis adviesgesprek aan huis. De meeste klanten zijn ouder dan 65. Het team heeft vier koppen voor een lead-advertentie bedacht en vraagt welke Meta goedkeurt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke kop past bij de regels van Meta over persoonlijke kenmerken?",
+    "opties": [
+      "'Ben jij 65+? Vraag gratis advies aan.' Dat mag, want leeftijd is geen gevoelig kenmerk zoals gezondheid of geloof.",
+      "'Jouw knieën willen niet meer? Bel ons.' Dat mag, want de tekst noemt een klacht en niet een medische aandoening.",
+      "'Moeite met de trap op jouw leeftijd?' Dat mag, want de tekst noemt geen getal en zegt dus niet hoe oud de lezer is.",
+      "'Trapliften voor senioren: gratis advies aan huis.' Dat mag, want het noemt een leeftijdsgroep zonder de lezer aan te spreken."
+    ],
+    "juist": 3
+  },
+  "kern": "Een terloopse verwijzing naar een leeftijdsgroep mag. Een tekst die stelt of suggereert dat de lezer een bepaalde leeftijd of klacht heeft, mag niet.",
+  "afleiders": [
+    "**'Ben jij 65+?':** leeftijd staat juist in Meta's lijst van persoonlijke kenmerken. Meta noemt 'Ben je 18 jaar?' als voorbeeld van wat niet mag.",
+    "**'Jouw knieën':** ook dat suggereert iets over de gezondheid van de lezer, en gezondheid is een persoonlijk kenmerk.",
+    "**'Op jouw leeftijd':** zonder getal suggereert het nog steeds dat de lezer oud is. 'Jouw' bij een persoonlijk kenmerk mag niet.",
+    ""
+  ],
+  "kort": "Vergelijk het met een bord bij een buurthuis. 'Koffieochtend voor senioren' hangt er gewoon. Maar niemand zou een voorbijganger aanspreken met 'Hé, jij bent toch al 70?' Het eerste zegt voor wie iets is, het tweede zegt iets over jou. Meta keurt alleen de eerste soort goed.",
+  "begrippen": [
+    { "term": "Persoonlijk kenmerk", "uitleg": "gevoelige informatie over iemand, zoals leeftijd, gezondheid, geloof of een kwetsbare financiële situatie." },
+    { "term": "Lead-advertentie", "uitleg": "een advertentie die mensen vraagt hun gegevens achter te laten, bijvoorbeeld voor een adviesgesprek." }
+  ],
+  "uitleg": "Volgens het beleid van Meta over privacy en persoonlijke kenmerken:\n- Een advertentie mag niet stellen of suggereren dat iemand een **persoonlijk kenmerk** heeft. Leeftijd en gezondheid staan in die lijst, net als onder meer geloof, een kwetsbare financiële situatie en strafblad.\n- 'Jij', 'jouw' of 'andere' bij zo'n kenmerk mag niet.\n- Wel toegestaan: een **terloopse verwijzing naar geslacht, leeftijdsgroepen of leeftijden**, en 'jij' of 'jouw' zonder kenmerk.\n- Meta's voorbeelden: 'Meet seniors' mag, 'Are you 18 years old?' mag niet.\n- Meta raadt aan de tekst op de voordelen van het product of de dienst te richten.\n\nIn de praktijk: begin bij het aanbod ('gratis advies aan huis', 'binnen een dag geplaatst') en noem de doelgroep hooguit als groep. Het beleid verbiedt ook advertenties die naar iemands persoonlijke kenmerken vragen.",
+  "kernpunt": "Noem gerust voor wie je dienst is, maar zeg nooit wat de lezer is of heeft.",
+  "toepassing": "Lees vandaag de koppen en teksten van één leadgen-campagne na en herschrijf elke zin die 'jij' of 'jouw' koppelt aan leeftijd, gezondheid of geld.",
+  "bron": {
+    "titel": "Privacy violations and personal attributes - Meta Advertising Standards",
+    "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/"
+  }
+}

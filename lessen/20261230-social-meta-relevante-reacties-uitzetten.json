@@ -1,0 +1,42 @@
+{
+  "id": "20261230-social-meta-relevante-reacties-uitzetten",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta: Advantage+ creative-verbeteringen bewust aan- of uitzetten",
+  "matrix": ["social-ads:5.2.1"],
+  "cel": "ecom",
+  "titel": "Een klacht over levertijd staat ineens onder je advertentie",
+  "intro": "Een webshop in outdoorkleding draait een afbeeldingsadvertentie met alle Advantage+ creative-verbeteringen aan. De klant ziet op Instagram onder de advertentie een reactie van een klant over een late levering, prominent in beeld. Hij wil dat zulke reacties daar niet meer verschijnen. De bijgesneden versies en de tekstvarianten van Meta wil hij houden, want die werken goed.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je uit?",
+    "opties": [
+      "Alleen Relevant comments, want die verbetering toont de meest relevante reactie onder je advertentie op Facebook en Instagram.",
+      "Alle Advantage+ creative-verbeteringen tegelijk, want reacties onder een advertentie kun je niet los van de rest uitschakelen.",
+      "Alleen Visual touch-ups, want die verbetering past je afbeelding aan en zet daarbij reacties van klanten groot in beeld.",
+      "Alleen Add overlays, want die verbetering zet tekst over je afbeelding heen, zoals reacties die klanten hebben geplaatst."
+    ],
+    "juist": 0
+  },
+  "kern": "Elke verbetering is een losse instelling. Relevant comments toont een reactie onder je advertentie, dus die zet je uit en de rest laat je aan.",
+  "afleiders": [
+    "",
+    "**Alles uitzetten:** dat kan, maar dan verliest de klant ook de varianten die hij wil houden. Meta laat je elke verbetering apart aan- of uitzetten.",
+    "**Visual touch-ups:** die verbetering snijdt je afbeelding bij en breidt hem uit, zodat hij in meer plaatsingen past. Met reacties heeft hij niets te maken.",
+    "**Add overlays:** die verbetering zet tekst die jij hebt opgegeven over de afbeelding. Reacties van klanten komen daar niet in."
+  ],
+  "kort": "Zie de verbeteringen als losse knoppen op een koffiemachine. Wil je geen suiker meer, dan zet je alleen de suikerknop uit. Je trekt niet de stekker eruit, want dan heb je ook geen koffie. Zo werkt het hier ook: je zoekt de ene knop die het probleem veroorzaakt.",
+  "begrippen": [
+    { "term": "Advantage+ creative", "uitleg": "een set automatische verbeteringen van Meta die varianten van je advertentie maakt, zoals bijgesneden afbeeldingen of andere tekstcombinaties." },
+    { "term": "Overlay", "uitleg": "tekst of een vormpje dat over een afbeelding heen staat." },
+    { "term": "Plaatsing", "uitleg": "de plek waar een advertentie verschijnt, zoals de Instagram-feed, Stories of Facebook." }
+  ],
+  "uitleg": "Volgens de Marketing API-gids voor Advantage+ creative is elke verbetering een aparte instelling die je aan (OPT_IN) of uit (OPT_OUT) zet. Een paar voorbeelden, met de naam in Ads Manager:\n- **Text improvements**: toont je tekstopties als hoofdtekst, kop of beschrijving.\n- **Visual touch-ups**: snijdt je afbeelding bij en breidt hem uit voor meer plaatsingen (alleen afbeeldingen).\n- **Add overlays**: zet tekst die jij opgeeft als overlay op de afbeelding. Dit wordt met AI gemaakt.\n- **Relevant comments**: toont de meest relevante reactie onder je advertentie op Facebook en Instagram.\n- **Expand image**: breidt je afbeelding uit met AI voor meer plaatsingen.\n\nDe oude bundel 'standard enhancements' is vervangen door deze losse instellingen. Zitten er AI-verbeteringen bij, dan maak je de advertentie via de API eerst gepauzeerd aan en bekijk je de voorbeelden. Vind je een voorbeeld niet goed, maak dan een advertentie zonder die verbetering.",
+  "kernpunt": "Zie je iets ongewensts bij een advertentie, zoek dan de ene verbetering die het veroorzaakt en zet alleen die uit.",
+  "toepassing": "Open vandaag bij één klant een actieve advertentie, bekijk welke Advantage+ creative-verbeteringen aanstaan en controleer in de voorbeelden of je ze allemaal wilt houden.",
+  "bron": {
+    "titel": "Get started with Advantage+ creative - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/creative/advantage-creative/get-started"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261230-sea-microsoft-copilot-daling-eerst-oorzaak",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Copilot in Microsoft Advertising gebruiken voor analyse en foutopsporing bij een daling in conversies",
+  "matrix": ["sea:2.5.4"],
+  "cel": "ecom",
+  "titel": "Conversies gehalveerd in Microsoft Ads: wat vraag je Copilot eerst?",
+  "intro": "Een webshop in kattenvoer adverteert ook in Microsoft Ads. Vanochtend zie je dat de conversies van de afgelopen week bijna gehalveerd zijn ten opzichte van de week ervoor. Kosten en klikken zijn gelijk gebleven. Over een halfuur belt de klant, en je wilt Copilot in Microsoft Advertising gebruiken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar laat je Copilot als eerste naar kijken?",
+    "opties": [
+      "Nieuwe advertentieteksten laten maken, want betere teksten trekken weer meer kopers en dat herstelt de conversies.",
+      "Afbeeldingen laten omzetten naar video met Image Animation, want video levert in Microsoft Ads de meeste aankopen op.",
+      "De oorzaak van de daling laten zoeken en de meting laten checken, want alleen de conversies zakten, niet de klikken.",
+      "Asset-aanbevelingen laten maken op basis van de URL, want die vullen de campagne aan met nieuwe teksten en beelden."
+    ],
+    "juist": 2
+  },
+  "kern": "Bij gelijke klikken en minder conversies laat je Copilot eerst de oorzaak zoeken en de conversiemeting nalopen. Teksten en beelden lossen een meetprobleem niet op.",
+  "afleiders": [
+    "**Nieuwe teksten:** de klikken zijn gelijk, dus mensen komen nog net zo goed binnen. Nieuwe teksten veranderen niets aan wat er na de klik misgaat.",
+    "**Image Animation:** dat maakt van een foto een video-asset. Het verklaart geen daling, en Microsoft zegt nergens dat video de meeste aankopen oplevert.",
+    "",
+    "**Asset-aanbevelingen:** die zijn bedoeld om een campagne snel op te zetten vanaf je URL. Ze zoeken geen oorzaak van een daling."
+  ],
+  "kort": "Denk aan een winkel waar evenveel mensen binnenlopen als vorige week, maar de kassa de helft minder bonnen telt. Dan maak je niet eerst een nieuwe etalage. Je kijkt of de kassa goed werkt en of er in de winkel iets veranderd is. Copilot is hier de collega die je vraagt om dat eerst na te lopen.",
+  "begrippen": [
+    { "term": "Copilot in Microsoft Advertising", "uitleg": "een AI-assistent in het Microsoft Ads-platform die je in een chat vragen stelt over je account, cijfers en advertenties." },
+    { "term": "Conversiemeting", "uitleg": "de opzet die bijhoudt welke bezoekers na een klik iets kopen of aanvragen, in Microsoft Ads via de UET-tag." },
+    { "term": "Asset", "uitleg": "een bouwsteen van een advertentie, zoals een kop, beschrijving, afbeelding of video." }
+  ],
+  "uitleg": "Volgens de productpagina van Microsoft doet Copilot in Microsoft Advertising onder meer:\n- **Diagnostiek:** problemen vinden in je account, campagnes en conversiemeting, en volgende stappen voorstellen.\n- **Prestatieanalyse:** prestaties samenvatten en vergelijken, en in de chat de oorzaken achter pieken en dalingen zoeken.\n- **Asset-aanbevelingen en -generatie:** teksten, beelden en video's maken op basis van je landingspagina.\n\nMicrosoft noemt de aanbevelingen een startpunt dat je zelf bijschaaft.\n\nIn de praktijk:\n- Vergelijk deze week met vorige week en vraag naar de oorzaak van de daling.\n- Laat de conversiemeting nalopen en controleer de uitkomst zelf, bijvoorbeeld met UET Tag Helper.\n- Klopt de meting, kijk dan of er op de site iets veranderde, zoals een nieuwe checkout.",
+  "kernpunt": "Zakken alleen de conversies, laat Copilot dan eerst de oorzaak en de meting nalopen voordat je iets aan de advertenties verandert.",
+  "toepassing": "Open vandaag bij één klant Copilot in Microsoft Advertising, vergelijk de afgelopen week met de week ervoor en controleer de uitleg van Copilot in de cijfers.",
+  "bron": {
+    "titel": "Copilot in Microsoft Advertising Platform - Microsoft Advertising",
+    "url": "https://about.ads.microsoft.com/en/tools/productivity/copilot-in-microsoft-advertising"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261230-synoniempaginas-dakkapel-rankbrain",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "RankBrain en neural matching: waarom je geen pagina per synoniem nodig hebt",
+  "matrix": ["10.1.5", "2.1.4"],
+  "cel": "leadgen",
+  "titel": "Vijf pagina's voor één dakkapel: moeten er nog meer bij?",
+  "intro": "Een dakdekker heeft een dienstpagina 'Dakkapel plaatsen'. Een vorig bureau schreef daarnaast vier pagina's: 'dakkapel laten plaatsen', 'dakkapel installeren', 'dakkapel monteren' en 'dakkapel laten zetten'. De teksten zijn bijna gelijk. De klant vraagt of er nog meer varianten bij moeten, 'anders vindt Google ons niet op die woorden'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Nog meer varianten maken, want Google toont een pagina vooral als die precies de woorden uit de zoekopdracht bevat.",
+      "Alles bundelen op één sterke pagina, want Google koppelt verwante woorden aan hetzelfde begrip, ook zonder exacte match.",
+      "Elke variant een eigen pagina laten houden, want Googles taalsystemen zien elke formulering als een apart onderwerp.",
+      "Alle varianten vaak herhalen op de hoofdpagina, want Google koppelt een woord pas aan je pagina als het er vaak staat."
+    ],
+    "juist": 1,
+    "hint": "Denk na over hoe Google een zoekopdracht begrijpt: woord voor woord, of als vraag?"
+  },
+  "kern": "Google begrijpt dat 'installeren', 'monteren' en 'laten zetten' over hetzelfde gaan. Eén goede pagina dekt al die zoekopdrachten.",
+  "afleiders": [
+    "**Meer varianten:** vroeger leek een exacte match nodig. Maar volgens Google kan RankBrain relevante content tonen, ook als niet alle woorden uit de zoekopdracht erin staan.",
+    "",
+    "**Eigen pagina per variant:** het lijkt veilig om elke formulering apart te dekken. Maar volgens Googles gids herkent neural matching de begrippen in zoekopdrachten en pagina's. Een andere verwoording maakt er geen ander onderwerp van.",
+    "**Vaak herhalen:** herhaling voelt als een duidelijk signaal. Maar Google hoeft het woord niet letterlijk te zien om het begrip te koppelen. Een tekst vol herhalingen leest bovendien slecht."
+  ],
+  "kort": "Vraag je in een bouwmarkt naar 'een boormachine', dan stuurt de medewerker je ook naar het rek met 'klopboren'. Hij weet dat het over hetzelfde gaat. Google werkt net zo: het koppelt woorden aan begrippen. Vijf bijna gelijke pagina's zijn dan vijf keer hetzelfde rek, met de klanten verspreid over vijf paden.",
+  "begrippen": [
+    { "term": "RankBrain", "uitleg": "een AI-systeem van Google dat helpt begrijpen hoe woorden samenhangen met begrippen." },
+    { "term": "Neural matching", "uitleg": "een AI-systeem van Google dat begrippen in zoekopdrachten en op pagina's herkent, ook als ze anders verwoord zijn." },
+    { "term": "Exacte match", "uitleg": "wanneer een pagina letterlijk dezelfde woorden bevat als de zoekopdracht." }
+  ],
+  "uitleg": "**Wat Google zelf schrijft**\nIn de gids over rankingsystemen beschrijft Google onder meer deze drie AI-systemen:\n- **RankBrain** helpt begrijpen hoe woorden met begrippen samenhangen. Daardoor kan Google relevante content tonen, ook als die niet alle exacte woorden van de zoekopdracht bevat.\n- **Neural matching** herkent hoe begrippen in zoekopdrachten en pagina's worden weergegeven.\n- **BERT** begrijpt hoe combinaties van woorden verschillende betekenissen uitdrukken.\n\n**Wat dat betekent voor deze klant**\nDe vier extra pagina's voegen geen nieuwe informatie toe. In de praktijk concurreren zulke pagina's met elkaar en met de hoofdpagina.\n\n**Aanpak (eigen advies)**\n- Kies 'Dakkapel plaatsen' als hoofdpagina.\n- Neem wat uniek is uit de andere vier over (bijvoorbeeld een veelgestelde vraag).\n- Zet de oude URL's met een 301 door naar de hoofdpagina en pas interne links aan.\n- Gebruik de synoniemen gewoon waar ze natuurlijk passen in de tekst.",
+  "kernpunt": "Maak een nieuwe pagina voor een nieuwe vraag of dienst, niet voor een nieuw woord voor dezelfde dienst.",
+  "toepassing": "Zoek vandaag in Search Console bij één leadgen-klant de zoekopdrachten met een dienstnaam en kijk of verschillende URL's op bijna dezelfde woorden vertoningen krijgen.",
+  "bron": {
+    "titel": "A guide to Google Search ranking systems | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261230-social-meta-koffiebonen-klikken-geen-aankopen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta: het juiste campagnedoel en de juiste optimalisatie kiezen",
+  "matrix": ["social-ads:1.5.4"],
+  "cel": "ecom",
+  "titel": "Veel goedkope klikken, bijna geen bestellingen: wat stel je anders in?",
+  "intro": "Een webshop in koffiebonen draait al een maand een Meta-campagne die optimaliseert op linkklikken. De kosten per klik zijn laag, maar er komen bijna geen bestellingen uit. De Meta Pixel meet aankopen al goed: het Purchase-event komt in Events Manager binnen met waarde en valuta. De klant wil meer verkopen uit hetzelfde budget.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing laat Meta zoeken naar mensen die waarschijnlijk iets kopen?",
+    "opties": [
+      "Optimaliseren op weergaven van de landingspagina, want dan zoekt Meta mensen die de webshop ook echt laden en dus kopen.",
+      "Optimaliseren op bereik, want dan ziet zoveel mogelijk unieke mensen de advertentie en komen de kopers vanzelf mee.",
+      "Op linkklikken blijven optimaliseren met een sterkere tekst, want een betere advertentie trekt vanzelf de kopers aan.",
+      "Het doel Sales met optimalisatie op conversies voor Purchase, want dan zoekt Meta mensen die vaker een conversie doen."
+    ],
+    "juist": 3
+  },
+  "kern": "Meta zoekt mensen die de actie doen waarop je optimaliseert. Wil je aankopen, laat Meta dan optimaliseren op de conversie Purchase en niet op klikken.",
+  "afleiders": [
+    "**Weergaven van de landingspagina:** Meta zoekt dan mensen die klikken en de pagina laden. Of ze daarna kopen, telt niet mee.",
+    "**Bereik:** Meta zoekt dan zoveel mogelijk unieke mensen per dag, ongeacht of ze klikken of kopen.",
+    "**Sterkere tekst bij linkklikken:** een betere tekst helpt, maar Meta blijft zoeken naar mensen die graag klikken. Dat zijn niet per se kopers.",
+    ""
+  ],
+  "kort": "Vergelijk het met een uitzendbureau dat je vraagt om 'mensen die op de vacature reageren'. Dan krijg je veel reacties, maar niet per se mensen die de baan willen. Vraag je om 'mensen die het contract tekenen', dan zoekt het bureau anders. Meta werkt net zo: het levert precies het resultaat waar je om vraagt.",
+  "begrippen": [
+    { "term": "Campagnedoel", "uitleg": "het doel dat je in Meta kiest bij het maken van een campagne, zoals Traffic, Leads of Sales." },
+    { "term": "Optimalisatie", "uitleg": "de actie waarvoor Meta je advertenties zo goed mogelijk probeert te leveren, bijvoorbeeld klikken of aankopen." },
+    { "term": "Conversie", "uitleg": "een waardevolle actie op de website die je meet, zoals een aankoop." }
+  ],
+  "uitleg": "Volgens de Marketing API-referentie van de advertentieset betekenen de optimalisatiedoelen:\n- **OFFSITE_CONVERSIONS**: mensen zoeken die waarschijnlijk een conversie op de site doen.\n- **LINK_CLICKS**: mensen zoeken die waarschijnlijk op de link in de advertentie klikken.\n- **LANDING_PAGE_VIEWS**: mensen zoeken die waarschijnlijk klikken en de landingspagina laden.\n- **VALUE**: de totale aankoopwaarde zo hoog mogelijk maken binnen het attributievenster.\n- **REACH**: zoveel mogelijk unieke mensen per dag bereiken.\n\nVolgens dezelfde referentie is het doel Sales bedoeld om mensen te vinden die waarschijnlijk iets kopen of een andere belangrijke actie doen. In de praktijk: kies voor een webshop het doel Sales en optimaliseer op Purchase zodra de pixel aankopen betrouwbaar meet. Volgens dezelfde referentie kan de levering schommelen zolang een advertentieset nog leert. Beoordeel een nieuwe opzet dus niet na twee dagen.",
+  "kernpunt": "Laat Meta optimaliseren op de actie die de klant echt wil, niet op een stap ervoor.",
+  "toepassing": "Bekijk vandaag bij één webshopklant van elke actieve campagne op welke actie de advertentiesets optimaliseren, en zet een vraagteken bij elke set die op klikken stuurt terwijl de klant verkopen wil.",
+  "bron": {
+    "titel": "Ad Set - Marketing API reference - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign/"
+  }
+}

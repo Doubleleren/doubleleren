@@ -1,0 +1,41 @@
+{
+  "id": "20261230-cro-steekproef-per-variant-looptijd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Looptijd berekenen: de steekproef geldt per variant",
+  "matrix": ["cro:5.3.1"],
+  "cel": "ecom",
+  "titel": "De calculator zegt 9.000. Hoeveel weken laat je de test lopen?",
+  "intro": "Een webshop in fietsonderdelen test een nieuwe indeling van de productfoto's: A tegen B, elk de helft van het verkeer. Je vult de steekproefcalculator van Evan Miller in. Die toont 9.000, met daaronder 'per variation'. Op de productpagina's in de test komen 4.500 bezoekers per week. De klant vraagt wanneer de uitslag er is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke looptijd zet je in het testplan?",
+    "opties": [
+      "2 weken, want 9.000 bezoekers gedeeld door 4.500 per week is precies twee volle weken testen.",
+      "4 weken, want elke variant heeft 9.000 bezoekers nodig, samen 18.000, en dat is vier weken.",
+      "1 week, want een volle week dekt alle weekdagen, en dan is het verschil tussen A en B wel zichtbaar.",
+      "Geen vaste duur, want je stopt op de dag dat de tool voor het eerst 'significant' meldt, ook na twee dagen."
+    ],
+    "juist": 1
+  },
+  "kern": "Het getal uit de calculator geldt voor elke variant apart. Met twee varianten heb je het dubbele aantal bezoekers nodig.",
+  "afleiders": [
+    "**2 weken:** dan reken je alsof 9.000 het totaal is. Maar elke variant krijgt maar de helft van het verkeer, dus na twee weken heeft elke variant er pas 4.500.",
+    "",
+    "**1 week:** een volle week is het minimum, geen garantie. Of je genoeg gegevens hebt, hangt af van de steekproef die je berekende.",
+    "**Stoppen bij 'significant':** je berekende vooraf hoeveel bezoekers per variant nodig zijn, en Optimizely raadt minstens een volle week aan. Na twee dagen stoppen negeert beide."
+  ],
+  "kort": "Stel dat je twee recepten wilt vergelijken en elk recept door 20 mensen wilt laten proeven. Dan heb je 40 proevers nodig, niet 20. Zo werkt een steekproefcalculator ook. Het getal dat hij geeft, is per recept. Vergeet je dat, dan proeft elk recept maar door de helft van de mensen, en zegt de uitslag weinig.",
+  "begrippen": [
+    { "term": "Steekproef", "uitleg": "het aantal bezoekers dat je nodig hebt om een verschil van een bepaalde grootte betrouwbaar te zien." },
+    { "term": "MDE", "uitleg": "het kleinste verschil dat je met de test wilt kunnen zien. Hoe kleiner, hoe meer bezoekers je nodig hebt." }
+  ],
+  "uitleg": "De calculator van Evan Miller vraagt om:\n- de huidige conversieratio (baseline);\n- het kleinste verschil dat je wilt zien (MDE), absoluut of relatief;\n- de power: hoe vaak je dat verschil vindt als het echt bestaat;\n- het significantieniveau: hoe vaak je een verschil 'vindt' dat er niet is.\n\nDe uitkomst staat er 'per variation' bij: het aantal per variant.\n\nVoor de looptijd deel je het totaal door het aantal bezoekers per week dat alle varianten samen krijgen. Optimizely raadt ook aan altijd minstens één volle week (zeven dagen) te testen, zodat alle soorten gedrag meetellen.\n\nIn de praktijk: rond af op hele weken. Met drie varianten (A, B en C) is het 27.000 en dus zes weken. Elke extra variant maakt de test langer.",
+  "kernpunt": "Vermenigvuldig de uitkomst van de calculator met het aantal varianten, en deel dan pas door je verkeer per week.",
+  "toepassing": "Pak vandaag het testplan van een lopende test en reken de looptijd na: steekproef per variant maal het aantal varianten, gedeeld door het verkeer per week.",
+  "bron": {
+    "titel": "Evan Miller: Sample Size Calculator",
+    "url": "https://www.evanmiller.org/ab-testing/sample-size.html"
+  }
+}

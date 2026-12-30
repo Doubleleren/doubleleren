@@ -1,0 +1,43 @@
+{
+  "id": "20261230-linkbuilder-product-voor-link",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Uitbesteed linkbuildingwerk controleren: betaalde links en product in ruil voor een link",
+  "matrix": ["6.2.1", "1.3.2"],
+  "cel": "ecom",
+  "titel": "Het linkrapport van de freelancer: wat kaart je aan?",
+  "intro": "Een freelance linkbuilder levert het maandrapport voor een webshop in koffiebonen. Er zijn twintig nieuwe links: twaalf in artikelen waarvoor de shop betaalde, vijf van bloggers die gratis een pakket bonen kregen in ruil voor een review met link, en drie spontane vermeldingen. Alle links staan als gewone link in de tekst.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke links bespreek je met de freelancer?",
+    "opties": [
+      "Alleen de twaalf betaalde artikelen, want bij de vijf reviews ging er geen geld over de tafel en dan geldt de regel niet.",
+      "Alle twintig, ook de spontane vermeldingen, want Google ziet elke link uit een linkbuildingcampagne als spam, hoe die ook ontstond.",
+      "Geen enkele, want betaalde links horen volgens Google gewoon bij het web, zolang de artikelen inhoudelijk bij koffie passen.",
+      "De betaalde artikelen én de vijf reviews, want ook een gratis product in ruil voor een link vraagt om sponsored of nofollow."
+    ],
+    "juist": 3,
+    "hint": "Wat telt voor Google als 'betalen' voor een link?"
+  },
+  "kern": "Ruil je iets van waarde tegen een link, geld of een product, dan moet die link gemarkeerd zijn. Anders is het linkspam.",
+  "afleiders": [
+    "**Alleen de betaalde artikelen:** zonder geld lijkt het geen betaling. Maar Google noemt goederen ruilen voor links, en een product sturen in ruil voor een stuk met link, uitdrukkelijk als voorbeelden van linkspam.",
+    "**Alle twintig:** voorzichtig lijkt verstandig. Maar spontane vermeldingen zijn niet geruild of gekocht. Die vallen niet onder de voorbeelden van linkspam.",
+    "**Geen enkele:** Google erkent inderdaad dat betaalde links bij het web horen, voor reclame en sponsoring. Maar alleen als ze rel=\"sponsored\" of rel=\"nofollow\" hebben. Relevantie verandert daar niets aan.",
+    ""
+  ],
+  "kort": "Een recensie in een tijdschrift is iets anders dan een advertentie. Betaalt een merk voor de pagina, dan staat er 'advertentie' boven. Dat geldt ook als het merk geen geld gaf maar een gratis product. Een link werkt hetzelfde: is hij geruild, dan hoort er een label bij. Zo weet Google dat het geen onafhankelijke aanbeveling is.",
+  "begrippen": [
+    { "term": "Linkspam", "uitleg": "links die vooral gemaakt zijn om de positie in Google te beïnvloeden, bijvoorbeeld door ze te kopen of te ruilen." },
+    { "term": "rel=\"sponsored\"", "uitleg": "een label in de code van een link dat aangeeft dat ervoor betaald is of dat het om sponsoring gaat." },
+    { "term": "rel=\"nofollow\"", "uitleg": "een label in de code van een link waarmee je aangeeft dat Google hem niet als aanbeveling moet tellen." }
+  ],
+  "uitleg": "**Wat Googles spambeleid zegt**\nOnder linkspam noemt Google het kopen of verkopen van links voor rankingdoeleinden, met onder meer deze voorbeelden:\n- geld ruilen voor links of voor artikelen met links;\n- goederen of diensten ruilen voor links;\n- iemand een product sturen in ruil voor een stuk met een link.\n\nGoogle erkent dat betaalde links normaal zijn voor reclame en sponsoring, mits ze rel=\"nofollow\" of rel=\"sponsored\" hebben.\n\n**Wat je met de freelancer bespreekt (eigen advies)**\n- Vraag de bloggers en sites om de 17 geruilde links alsnog te markeren.\n- Leg vast dat elke betaalde of geruilde plaatsing voortaan met sponsored of nofollow wordt opgeleverd.\n- Laat het rapport per link vermelden of er iets tegenover stond. Dan kun je het zelf controleren.\n- De drie spontane vermeldingen laat je zoals ze zijn.",
+  "kernpunt": "Controleer bij uitbesteed linkbuildingwerk per link of er iets tegenover stond, en eis dan een label.",
+  "toepassing": "Open vandaag het laatste linkbuildingrapport van één klant en zet bij elke link of er geld, een product of niets tegenover stond.",
+  "bron": {
+    "titel": "Spam policies for Google web search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  }
+}

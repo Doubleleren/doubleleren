@@ -1,0 +1,43 @@
+{
+  "id": "20261230-claude-p-achtergrondsubagents-tien-minuten",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "claude -p en subagents op de achtergrond: hoe lang de run op hun werk wacht",
+  "matrix": ["coderen-met-ai:5.1.2", "coderen-met-ai:4.3.1"],
+  "cel": "ecom",
+  "titel": "Exitcode 0, maar drie van de twaalf feeds ontbreken in het rapport",
+  "intro": "Je nachtscript laat claude -p de productfeeds van twaalf categorieën van een webshop controleren. Claude start daarvoor subagents op de achtergrond. De run eindigt met exitcode 0, maar in het rapport ontbreken drie categorieën. In de foutuitvoer van de run staat een regel die begint met 'Background tasks still running'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is er gebeurd, en wat doe je?",
+    "opties": [
+      "--max-turns verhogen, want de run stopte omdat hij te weinig stappen had voor alle twaalf categorieën.",
+      "CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS verhogen, want Claude Code stopte na tien minuten met wachten.",
+      "Niets, want exitcode 0 betekent dat alles klaar was en de drie categorieën dus geen afwijkingen hadden.",
+      "De run hervatten met --continue, want dan maken de gestopte subagents hun controle alsnog af."
+    ],
+    "juist": 1
+  },
+  "kern": "claude -p wacht standaard tien minuten na Claudes laatste beurt op subagents op de achtergrond. Daarna stopt het dat werk en eindigt toch met 0.",
+  "afleiders": [
+    "**--max-turns verhogen:** een te krappe grens kan een run inderdaad afkappen. Maar de regel 'Background tasks still running' wijst niet naar een stappengrens. Hij noemt achtergrondwerk dat na de wachttijd is gestopt.",
+    "",
+    "**Exitcode 0 is klaar:** meestal klopt dat. Maar de documentatie noemt precies dit geval: exitcode 0 terwijl werk van een subagent ontbreekt. De regel 'Background tasks still running' zegt dat dat werk is gestopt.",
+    "**Hervatten met --continue:** dat werkt voor een gesprek. Maar Claude Code heeft het gestopte werk weggegooid, ook wat al half af was. Er valt voor die subagents niets meer af te maken."
+  ],
+  "kort": "Vergelijk het met een taxi die op drie passagiers wacht. De chauffeur wacht tien minuten. Wie dan nog niet buiten staat, blijft achter, en de rit telt toch als gereden. Zo wacht claude -p op subagents op de achtergrond. Duurt hun werk langer, dan geef je de chauffeur zelf meer wachttijd.",
+  "begrippen": [
+    { "term": "Subagent op de achtergrond", "uitleg": "een hulp-Claude die een deeltaak doet terwijl het hoofdgesprek doorgaat. Het resultaat komt later terug." },
+    { "term": "Exitcode", "uitleg": "een getal dat een programma bij het stoppen teruggeeft. 0 betekent meestal: geslaagd." },
+    { "term": "Foutuitvoer (stderr)", "uitleg": "een apart kanaal waarop een programma meldingen en waarschuwingen schrijft, los van het eigenlijke antwoord." },
+    { "term": "Omgevingsvariabele", "uitleg": "een instelling die je voor het starten van een programma meegeeft, zoals CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** Na Claudes laatste beurt kan een run van claude -p openblijven om op achtergrondwerk te wachten. Standaard stopt Claude Code dat werk tien minuten na de laatste beurt. Wat dat werk al had gedaan, gooit het weg. Eindigt een run met 0 maar mist er werk van een subagent, zoek dan in de foutuitvoer naar de regel 'Background tasks still running'. Die regel noemt het werk dat is gestopt.\n\n**Zo geef je meer tijd:**\n- Zet CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS in milliseconden, bijvoorbeeld 1800000 voor dertig minuten. Met 0 is er geen grens.\n- Loopt een lang commando van een subagent tegen zijn eigen tijdslimiet, verhoog dan ook BASH_DEFAULT_TIMEOUT_MS.\n- Let op: met --max-budget-usd stopt de run het achtergrondwerk zodra het budget op is.\n\nIn de praktijk: laat je script de foutuitvoer bewaren, en controleer of het rapport alle twaalf categorieën bevat voordat je het doorstuurt.",
+  "kernpunt": "Exitcode 0 bewijst niet dat al het achtergrondwerk af is. Controleer of alles wat je vroeg in het resultaat staat.",
+  "toepassing": "Kijk vandaag bij een script met claude -p of het de foutuitvoer ergens bewaart. Zo niet, laat Claude Code die naar een logbestand schrijven, zodat je een melding over achtergrondwerk terugvindt.",
+  "bron": {
+    "titel": "Run Claude Code programmatically: Background tasks at exit | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/headless"
+  }
+}

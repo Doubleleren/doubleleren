@@ -1,0 +1,48 @@
+{
+  "id": "20261230-koopgids-freelancer-naam-eigenaar",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "E-E-A-T: juiste auteursinformatie bij koopgidsen van een webshop",
+  "matrix": ["11.1.6", "11.1.5"],
+  "cel": "ecom",
+  "titel": "De koopgids is van de freelancer, de naam van de eigenaar?",
+  "intro": "Een webshop in tuingereedschap heeft twintig koopgidsen. Een freelance tekstschrijver met veel tuinkennis schreef ze. Er staat nu geen naam bij. De eigenaar wil er zijn eigen naam en foto boven zetten, met 'twintig jaar hovenier', omdat dat betrouwbaarder oogt. Hij heeft de gidsen zelf niet geschreven of gecontroleerd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je over de auteursvermelding boven de koopgidsen?",
+    "opties": [
+      "De eigenaar als auteur noemen, want Google kijkt vooral naar de ervaring van het bedrijf, niet naar wie de tekst schreef.",
+      "Een verzonnen expert met stockfoto noemen, want één vaste deskundige oogt betrouwbaarder dan wisselende schrijvers.",
+      "De eigenaar als auteur noemen, want zijn twintig jaar als hovenier gelden voor Google als bewijs bij elke tekst van de shop.",
+      "De freelancer als auteur noemen met een korte bio, want Google vraagt om juiste auteursinformatie en wijst misleiding af."
+    ],
+    "juist": 3,
+    "hint": "Wat ziet de lezer als hij op de naam klikt, en klopt dat met wat er echt gebeurde?"
+  },
+  "kern": "Een naamregel moet kloppen. Wie de tekst schreef, staat erboven, met een link naar meer over die persoon.",
+  "afleiders": [
+    "**Ervaring van het bedrijf:** het bedrijf staat toch achter de tekst? Maar Google vraagt juist of het voor bezoekers duidelijk is wie de content maakte, en vraagt om juiste auteursinformatie.",
+    "**Verzonnen expert:** één vast gezicht lijkt professioneel. Maar Google noemt verzonnen makersprofielen, zoals neppe namen en AI-portretten, uitdrukkelijk een vorm van misleiding.",
+    "**Jaren als hovenier:** zijn ervaring is echt. Maar hij schreef deze gidsen niet en controleerde ze ook niet. Zijn naam erboven geeft de lezer dus een verkeerd beeld van wie de kennis leverde.",
+    ""
+  ],
+  "kort": "Op een etiket in de supermarkt staat wie het product maakte. Plakt een winkel er een bekende naam op terwijl iemand anders het maakte, dan voelt de klant zich bedrogen zodra hij het ontdekt. Een naamregel boven een tekst werkt hetzelfde. Hij helpt de lezer alleen als hij klopt.",
+  "begrippen": [
+    { "term": "Byline", "uitleg": "de regel boven of onder een artikel met de naam van de schrijver." },
+    { "term": "E-E-A-T", "uitleg": "ervaring, deskundigheid, gezag en betrouwbaarheid: waar Google op let om de kwaliteit van content in te schatten." },
+    { "term": "Auteursbio", "uitleg": "een korte tekst of pagina over de schrijver: wie het is en waarom die persoon iets van het onderwerp weet." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nIn de pagina over nuttige, betrouwbare content stelt Google de 'Wie'-vraag: is het voor bezoekers duidelijk wie de content schreef? Staat er een byline waar je die verwacht, en leidt die naar meer informatie over de auteur?\n\nGoogle moedigt juiste auteursinformatie sterk aan, maar waarschuwt tegen misleidende. Verzonnen profielen, AI-portretten, bedachte namen of valse kwalificaties noemt Google een vorm van misleiding. Van de onderdelen van E-E-A-T is vertrouwen volgens Google het belangrijkste.\n\n**Aanpak voor deze shop (eigen advies)**\n- Zet de freelancer erboven, met een korte bio over zijn tuinkennis.\n- Wil de eigenaar zijn vakkennis inbrengen? Laat hem de gidsen dan echt nalezen en aanvullen, en vermeld dat eerlijk.\n- Maak één auteurspagina per schrijver en link de byline daarheen.",
+  "kernpunt": "Zet bij een tekst de naam van wie hem echt schreef, en laat ervaring van anderen alleen zien als die er echt aan bijdroegen.",
+  "toepassing": "Open vandaag drie koopgidsen of blogs van een webshopklant en noteer per tekst of er een naam bij staat, en of die naam naar meer informatie over de schrijver leidt.",
+  "bron": {
+    "titel": "Creating helpful, reliable, people-first content | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  "video": {
+    "titel": "Author SEO: Optimize Your Site for Google E-E-A-T",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=D9hyyjQ-t90"
+  }
+}

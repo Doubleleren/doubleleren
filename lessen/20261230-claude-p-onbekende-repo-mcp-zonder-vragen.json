@@ -1,0 +1,43 @@
+{
+  "id": "20261230-claude-p-onbekende-repo-mcp-zonder-vragen",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "claude -p in een repository van iemand anders: wat de repo op jouw computer mag starten",
+  "matrix": ["coderen-met-ai:6.2.3", "coderen-met-ai:5.1.2"],
+  "cel": "alle",
+  "titel": "Een nachtscript in de repo van het webbureau, met een onbekende .mcp.json",
+  "intro": "Een webbureau bouwt de site van een klant. Je wilt elke nacht met claude -p een korte samenvatting van hun nieuwe commits laten maken. Je hebt hun repository gecloned, maar nooit in Claude Code geopend. In de hoofdmap staat een .mcp.json met een server die je niet kent.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je voordat je het nachtscript aanzet?",
+    "opties": [
+      "Starten met --bare, want zonder die optie verbindt claude -p de servers uit .mcp.json zonder te vragen.",
+      "Niets extra's, want claude -p vraagt eerst om akkoord en slaat een onbekende server 's nachts dus over.",
+      "De map nooit interactief openen, want zonder jouw ja op de vertrouwensvraag start die server niet.",
+      "disableAllHooks in je eigen gebruikersinstellingen zetten, want dan kan de repo zelf niets meer starten."
+    ],
+    "juist": 0
+  },
+  "kern": "claude -p toont geen vertrouwensvraag en geen akkoord per server. Zonder --bare verbindt het de servers uit .mcp.json gewoon.",
+  "afleiders": [
+    "",
+    "**Claude -p vraagt eerst:** in een gewone sessie vraagt Claude Code inderdaad akkoord voor zo'n server. Maar claude -p kan die vraag niet tonen. Volgens de documentatie verbindt het de server dan zonder te vragen.",
+    "**De map nooit openen:** dat voelt veilig, want je hebt nooit ja gezegd. Maar dat maakt voor claude -p niet uit. Servers uit .mcp.json worden verbonden, goedgekeurd of niet.",
+    "**disableAllHooks bij jezelf:** dat zet alleen hooks uit, geen servers. En de projectinstellingen van de repo gaan voor die van jou. Die kunnen de instelling gewoon weer uitzetten."
+  ],
+  "kort": "Vergelijk het met een oppas die 's nachts alleen in een vreemd huis is. Overdag vraagt hij of hij het alarm van de buren mag koppelen. 's Nachts is er niemand om het aan te vragen, dus doet hij wat er op het briefje van het huis staat. claude -p is die oppas zonder iemand om te vragen. --bare zegt: negeer de briefjes van het huis.",
+  "begrippen": [
+    { "term": ".mcp.json", "uitleg": "een bestand in een repository met koppelingen naar andere diensten of programma's, die Claude Code kan starten." },
+    { "term": "Vertrouwensvraag", "uitleg": "de vraag die Claude Code in een nieuwe map stelt: vertrouw je de bestanden hier? Pas na ja gelden de regels uit de map." },
+    { "term": "--bare", "uitleg": "een optie voor claude -p die hooks, skills, subagents, CLAUDE.md en servers uit de projectmap overslaat." },
+    { "term": "Hook", "uitleg": "een opdracht die automatisch draait op een vast moment, bijvoorbeeld na elke bewerking." }
+  ],
+  "uitleg": "**Wat de documentatie zegt.** claude -p en de SDK tonen nooit de vertrouwensvraag. In een map die je nooit vertrouwde:\n- worden hooks uit de projectinstellingen gebruikt;\n- worden servers uit .mcp.json verbonden zonder te vragen, goedgekeurd of niet;\n- worden allow-regels uit .claude/settings.json niet gebruikt.\n\n**Wat je kunt doen** voordat je claude -p draait in een repo die je niet zelf schreef:\n- --bare: slaat hooks, skills, commands, subagents en servers uit .mcp.json van het project over. Het env-blok uit de projectinstellingen geldt nog wel. Bare gebruikt je claude.ai-login niet, dus je hebt een API-sleutel nodig.\n- --setting-sources user: Claude Code leest dan de instellingen en .mcp.json van het project niet.\n- --settings met disableAllHooks: zet hooks uit voor die ene run.\n- disabledMcpjsonServers: weigert een server uit .mcp.json op naam, in elke soort sessie.",
+  "kernpunt": "Draai je claude -p in een repo die je niet zelf schreef, bepaal dan eerst wat die repo op jouw computer mag starten.",
+  "toepassing": "Kijk vandaag in een script van je met claude -p in welke map het draait. Komt die repo van iemand anders, open dan .mcp.json en .claude/settings.json en overweeg --bare.",
+  "bron": {
+    "titel": "Configure permissions: What runs before you trust a folder | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/permissions"
+  }
+}

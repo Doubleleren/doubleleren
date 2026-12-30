@@ -1,0 +1,43 @@
+{
+  "id": "20261230-bedrijfsprofiel-andere-stad-afstand",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Lokale ranking: relevantie, afstand en bekendheid, en wat je de klant belooft",
+  "matrix": ["2.1.1", "6.2.2"],
+  "cel": "leadgen",
+  "titel": "Ook in de stad verderop bovenaan de kaart?",
+  "intro": "Een loodgietersbedrijf zit in Amersfoort en heeft één Bedrijfsprofiel op Google. De eigenaar wil ook in Utrecht, twintig kilometer verderop, bovenaan de kaart staan bij de zoekopdracht 'loodgieter'. Hij vraagt of meer reviews dat regelen, of dat hij beter bij Google kan betalen voor een hogere plek.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vertel je de klant?",
+    "opties": [
+      "Dat reviews de doorslag geven, dus met genoeg goede reviews staat hij in elke stad bovenaan, ongeacht de afstand.",
+      "Dat de afstand tot de zoeker meetelt, dus in Utrecht heeft hij het lastig tegen loodgieters daar, en kopen kan niet.",
+      "Dat betalen voor zijn Bedrijfsprofiel de snelste weg is, want Google verkoopt hogere lokale plekken net als advertenties.",
+      "Dat afstand alleen telt als de zoeker zijn locatie deelt, dus zonder gedeelde locatie maakt de vestigingsplaats niet uit."
+    ],
+    "juist": 1,
+    "hint": "Denk na over wat Google nog meer weet van iemand die in Utrecht op 'loodgieter' zoekt."
+  },
+  "kern": "Afstand is een van de drie hoofdfactoren voor lokale resultaten. Een bedrijf twintig kilometer verderop heeft daarom een achterstand die je niet wegkoopt.",
+  "afleiders": [
+    "**Reviews geven de doorslag:** reviews helpen echt, volgens Google. Maar ze vallen onder bekendheid, één van de drie factoren. Afstand blijft daarnaast gewoon meetellen.",
+    "",
+    "**Betalen voor een plek:** bij advertenties kun je betalen, dus het lijkt logisch. Maar Google schrijft dat je een betere lokale ranking niet kunt aanvragen of kopen.",
+    "**Alleen bij gedeelde locatie:** zonder locatie lijkt Google niets te weten. Maar Google schrijft dat het dan gebruikt wat het al over de locatie van de zoeker weet."
+  ],
+  "kort": "Zoek je 's avonds een pizzeria, dan kies je meestal niet de beste van het land. Je kiest een goede die dichtbij is. Google redeneert bij lokale zoekopdrachten net zo: wat past, wat is dichtbij, en wat staat bekend als goed. Een prima zaak twintig kilometer verderop verliest het daardoor vaak van een goede zaak om de hoek.",
+  "begrippen": [
+    { "term": "Bedrijfsprofiel", "uitleg": "de gratis vermelding van een bedrijf in Google Zoeken en Maps, met adres, openingstijden en reviews." },
+    { "term": "Lokale ranking", "uitleg": "de volgorde waarin bedrijven in de kaart en de lokale resultaten van Google verschijnen." },
+    { "term": "Bekendheid", "uitleg": "hoe bekend een bedrijf is, onder meer af te lezen aan links naar het bedrijf en het aantal reviews." }
+  ],
+  "uitleg": "**Wat Google schrijft**\nIn de hulppagina van Google Bedrijfsprofiel staat dat lokale resultaten vooral draaien om drie dingen:\n- **Relevantie:** hoe goed een profiel past bij de zoekopdracht.\n- **Afstand:** hoe ver het bedrijf van de zoeker is. Deelt de zoeker geen locatie, dan gebruikt Google wat het al over die locatie weet.\n- **Bekendheid:** hoe bekend een bedrijf is, onder meer via links en het aantal reviews. Meer reviews en goede scores kunnen helpen.\n\nOok staat er dat je een betere lokale ranking niet kunt aanvragen of kopen.\n\n**Verwachtingen managen (eigen advies)**\n- Beloof geen toppositie in de kaart buiten de eigen omgeving.\n- Werk aan wat je wel kunt sturen: een volledig profiel, reviews en een goede dienstpagina.\n- Voor Utrecht kun je organisch werken met een echte pagina over het werkgebied, of adverteren. Dat is betaald verkeer, geen hogere lokale ranking.",
+  "kernpunt": "Wil een klant lokaal scoren in een plaats waar hij niet zit, leg dan eerst uit dat afstand meeweegt, en spreek pas daarna doelen af.",
+  "toepassing": "Zoek vandaag voor één leadgen-klant de hoofddienst plus de eigen plaats en plus een plaats twintig kilometer verderop, en noteer waar het bedrijf in beide kaarten staat.",
+  "bron": {
+    "titel": "Tips to improve your local ranking on Google - Google Business Profile Help",
+    "url": "https://support.google.com/business/answer/7091"
+  }
+}

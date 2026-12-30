@@ -1,0 +1,42 @@
+{
+  "id": "20261230-sea-overleg-verklaringen-periode-zonder-vandaag",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Een klantgesprek voorbereiden met de verklaringen in Google Ads: welke periodes je vergelijkt",
+  "matrix": ["sea:8.2.1", "sea:1.9.1"],
+  "cel": "ecom",
+  "titel": "Morgen overleg over de daling, maar Google Ads geeft geen verklaring",
+  "intro": "Morgenochtend heb je het maandoverleg met een webshop in tuingereedschap. De conversiewaarde van de Performance Max-campagne, die biedt op maximale conversiewaarde, daalde deze week. Je wilt het gesprek voorbereiden met de verklaringen in Google Ads. Je kiest als periode 'afgelopen 7 dagen, inclusief vandaag' en vergelijkt met de 14 dagen daarvoor. Het paneel met verklaringen blijft leeg.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan om toch een verklaring te krijgen?",
+    "opties": [
+      "Je vergelijkt met dezelfde week vorig jaar, want verklaringen kijken naar seizoenen en hebben daarvoor een jaar data nodig.",
+      "Je zet de campagne om naar een zoekcampagne, want verklaringen werken alleen voor zoekcampagnes met handmatige biedingen.",
+      "Je kiest twee aaneengesloten weken die gisteren eindigen, want met vandaag of ongelijke periodes komt er geen verklaring.",
+      "Je wacht tot na het overleg, want verklaringen verschijnen pas als een daling minstens een volle maand aanhoudt."
+    ],
+    "juist": 2
+  },
+  "kern": "Google geeft alleen een verklaring als de periode vandaag niet bevat, en als beide periodes even lang zijn en op elkaar aansluiten.",
+  "afleiders": [
+    "**Zelfde week vorig jaar:** verklaringen kijken juist niet verder terug dan de laatste 90 dagen. Een vergelijking met vorig jaar levert dus geen verklaring op.",
+    "**Omzetten naar zoekcampagne:** Performance Max hoort bij de campagnetypes met verklaringen. Omzetten is niet nodig en gooit je campagne overhoop.",
+    "",
+    "**Wachten tot na het overleg:** Google noemt geen minimale duur van een maand. De verandering moet groot genoeg zijn en de periodes moeten kloppen."
+  ],
+  "kort": "Denk aan het vergelijken van twee weken boodschappen. Tel je deze week mee terwijl het pas dinsdag is, dan lijkt het of je minder uitgaf. Zet je één week naast twee weken, dan klopt het ook niet. Google geeft daarom pas een verklaring als de vergelijking eerlijk is: hele dagen, even lang, direct na elkaar.",
+  "begrippen": [
+    { "term": "Verklaringen", "uitleg": "een functie in Google Ads die bij een grote verandering in je cijfers laat zien wat de waarschijnlijke oorzaak is, zoals een budgetwijziging." },
+    { "term": "Conversiewaarde", "uitleg": "de omzet of waarde die bij je conversies hoort, bij een webshop meestal het bedrag van de bestellingen." },
+    { "term": "Performance Max", "uitleg": "een campagnetype dat met één budget advertenties toont op alle kanalen van Google." }
+  ],
+  "uitleg": "Volgens de hulppagina van Google over verklaringen:\n- Ze geven inzicht in **grote** veranderingen in je prestaties, voor campagnes of advertentiegroepen die het ondersteunen.\n- Je ziet ze door met de muis op een blauw onderstreept cijfer te gaan staan en *View explanations* te kiezen.\n- Standaard vergelijkt Google met de vorige periode van dezelfde lengte. Bij een eigen vergelijking moeten beide periodes **even lang en aaneengesloten** zijn.\n- Bevat de periode **vandaag**, of gaat hij verder terug dan **90 dagen**, dan is er geen verklaring.\n- Soorten verklaringen zijn onder meer biedingen, budget, conversie-instellingen, assets, targeting, concurrentie en zoekinteresse, en de wijzigingsgeschiedenis.\n- Ze werken onder meer voor Search, Performance Max, Demand Gen, Display en Video. Welke cijfers een verklaring krijgen, hangt af van de biedstrategie: conversiewaarde alleen bij maximale conversiewaarde.\n\nIn de praktijk: zet de oorzaak bovenaan je agenda voor het overleg, samen met wat je eraan gaat doen.",
+  "kernpunt": "Bereid een gesprek over een daling voor met twee hele, even lange periodes die gisteren eindigen.",
+  "toepassing": "Open vandaag bij één klant met een overleg deze week de campagnes, vergelijk de laatste 7 hele dagen met de 7 daarvoor en noteer de verklaringen.",
+  "bron": {
+    "titel": "About explanations - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/9000655"
+  }
+}

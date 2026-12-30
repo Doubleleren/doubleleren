@@ -1,0 +1,42 @@
+{
+  "id": "20261230-sea-espressobonen-verloren-aandeel-rang",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Groeikansen signaleren en vertalen naar een voorstel: verloren vertoningsaandeel door rang in plaats van budget",
+  "matrix": ["sea:8.2.3", "sea:1.9.3"],
+  "cel": "ecom",
+  "titel": "De klant biedt dubbel budget aan: wat stel je voor?",
+  "intro": "Een webshop in koffiebonen heeft een zoekcampagne voor espressobonen. Het vertoningsaandeel is 35%. Het verloren vertoningsaandeel is 4% door budget en 61% door rang. De klant biedt aan het dagbudget te verdubbelen, 'zodat we vaker te zien zijn'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat stel je de klant voor?",
+    "opties": [
+      "Het budget verdubbelen, want met twee keer zoveel budget verschijnt de advertentie vanzelf ongeveer twee keer zo vaak.",
+      "Het budget verdelen over meer campagnes, want Google geeft kleinere campagnes voorrang in de veiling en dat verhoogt de rang.",
+      "Niets veranderen, want een vertoningsaandeel van 35% is voor een zoekcampagne in een drukke markt al het hoogst haalbare.",
+      "Eerst werken aan de rang met bod, advertenties en landingspagina, want de advertentie valt vooral weg door een te lage rang."
+    ],
+    "juist": 3
+  },
+  "kern": "De advertentie mist vooral veilingen op rang, nauwelijks door budget. Meer geld raakt het echte probleem dus amper.",
+  "afleiders": [
+    "**Budget verdubbelen:** de campagne verliest maar 4% door budget. Met meer geld win je geen veilingen die je op rang verliest, dus het extra budget wordt grotendeels niet gebruikt.",
+    "**Verdelen over campagnes:** volgens Google bepalen onder meer je bod, de kwaliteit van advertentie en landingspagina en de zoekcontext je rang. De grootte van een campagne hoort daar niet bij.",
+    "**Niets veranderen:** de advertentie viel ruim 60% van de tijd weg door rang. Dat is geen plafond van de markt, maar ruimte die je met een betere rang kunt winnen.",
+    ""
+  ],
+  "kort": "Denk aan een sollicitant die bij 6 van de 10 bedrijven niet door de eerste selectie komt. Meer brieven versturen helpt dan weinig. Hij moet zijn brief en cv beter maken. Hier is meer budget het versturen van extra brieven, en de rang het cv.",
+  "begrippen": [
+    { "term": "Vertoningsaandeel", "uitleg": "hoe vaak je advertentie verscheen, gedeeld door hoe vaak hij had kunnen verschijnen." },
+    { "term": "Verloren vertoningsaandeel (rang)", "uitleg": "het deel van de tijd dat je advertentie niet verscheen omdat hij de veiling verloor op advertentierang." },
+    { "term": "Advertentierang", "uitleg": "de score per veiling die bepaalt of en waar je advertentie verschijnt." }
+  ],
+  "uitleg": "Volgens de hulppagina van Google over vertoningsaandeel is **verloren vertoningsaandeel (rang)** het percentage van de tijd dat je advertenties op het zoeknetwerk niet verschenen door een te lage advertentierang. Bij **budget** is dat door onvoldoende budget.\n\nVolgens de hulppagina over advertentierang tellen onder meer mee: je bod, de kwaliteit van advertentie en landingspagina, de drempels, de concurrentie in de veiling, de context van de zoekopdracht en het verwachte effect van assets.\n\n**Je voorstel aan de klant** (eigen advies):\n- Laat zien dat budget nu niet de rem is.\n- Begin met zoekwoorden en advertenties die beter aansluiten op de zoekopdracht, en een landingspagina die echt over espressobonen gaat.\n- Voeg relevante assets toe, zoals sitelinks naar populaire soorten.\n- Verhoog daarna zo nodig het bod of het doel, en kijk na een paar weken of het verlies door rang daalt.",
+  "kernpunt": "Kijk vóór elk budgetvoorstel waarom vertoningen verloren gaan: alleen bij verlies door budget helpt meer budget.",
+  "toepassing": "Zet vandaag bij één webshopklant de kolommen voor verloren vertoningsaandeel aan en noteer bij de grootste zoekcampagne of budget of rang de rem is.",
+  "bron": {
+    "titel": "Get impression share data - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7103314"
+  }
+}

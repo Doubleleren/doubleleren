@@ -1,0 +1,43 @@
+{
+  "id": "20261230-social-meta-purchase-zonder-value-currency",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta Pixel: standaard events met de juiste parameters",
+  "matrix": ["social-ads:1.12.2"],
+  "cel": "ecom",
+  "titel": "Purchase komt binnen, maar Meta weet niet wat de bestelling waard was",
+  "intro": "Een webshop in fietsonderdelen stuurt bij elke bestelling een Purchase-event via de Meta Pixel. In Events Manager zie je dat het event binnenkomt met content_ids en content_type, maar zonder andere parameters. De klant wil zijn Meta-campagnes voortaan op omzet beoordelen en vraagt wat de developer moet aanpassen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat moet de developer aan het Purchase-event toevoegen?",
+    "opties": [
+      "content_type met de waarde product, want daarmee haalt Meta de prijs van elk besteld product uit de catalogus.",
+      "value en currency, want Meta noemt juist die twee parameters verplicht bij het standaard event Purchase.",
+      "num_items met het aantal producten, want Meta vermenigvuldigt dat aantal met de prijzen uit de catalogus.",
+      "Een extra AddToCart met value, want Meta telt de waarde van de winkelwagen op bij de bestelling erna."
+    ],
+    "juist": 1
+  },
+  "kern": "Bij Purchase zijn value en currency verplicht. Zonder die twee stuurt de webshop wel een bestelling door, maar geen bedrag.",
+  "afleiders": [
+    "**content_type:** die parameter zegt alleen of de ID's producten of productgroepen zijn. Hij vervangt de verplichte value en currency niet, en hij zat er al in.",
+    "",
+    "**num_items:** dat is het aantal artikelen, een extra parameter. Value en currency blijven verplicht bij Purchase.",
+    "**Extra AddToCart:** dat is een ander event met een eigen betekenis. Het vult de ontbrekende value en currency van Purchase niet aan."
+  ],
+  "kort": "Vergelijk het met een kassabon zonder bedrag. Je ziet dat er iets verkocht is en welk product het was, maar niet voor hoeveel en in welke munt. Wil je omzet tellen, dan moet het bedrag én de munt op elke bon staan.",
+  "begrippen": [
+    { "term": "Meta Pixel", "uitleg": "een stukje code op de website dat acties van bezoekers, zoals een aankoop, doorgeeft aan Meta." },
+    { "term": "Standaard event", "uitleg": "een vaste actie die Meta herkent, zoals ViewContent, AddToCart en Purchase." },
+    { "term": "Parameter", "uitleg": "extra informatie bij een event, zoals de waarde van de bestelling of de ID's van de producten." },
+    { "term": "content_ids", "uitleg": "de ID's van de producten in het event, bijvoorbeeld SKU's." }
+  ],
+  "uitleg": "Volgens de referentie van standaard events van de Meta Pixel:\n- Bij **Purchase** zijn **value en currency verplicht**. Value is een getal (geheel of met decimalen).\n- Voor **Advantage+ catalog ads** zijn bij Purchase, ViewContent en Search ook **contents of content_ids** verplicht. Bij AddToCart is dat contents.\n- **content_ids** is een lijst met product-ID's, zoals SKU's.\n- **content_type** is product of product_group. Geef je geen content_type mee, dan koppelt Meta het event aan elk item met dezelfde ID, ongeacht het type.\n- In **contents** heeft elk object een id en een quantity nodig.\n\nBij ViewContent, AddToCart en InitiateCheckout zijn value en currency niet verplicht. In de praktijk stuur je ze toch mee, zodat je ook de waarde van winkelwagens en bezochte producten kunt zien.",
+  "kernpunt": "Stuur bij Purchase altijd value en currency mee, en bij catalogusadvertenties ook de product-ID's.",
+  "toepassing": "Open vandaag bij één webshopklant Events Manager, bekijk een recent Purchase-event en controleer of value, currency en content_ids erin staan.",
+  "bron": {
+    "titel": "Meta Pixel Reference: standard events - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/meta-pixel/reference"
+  }
+}

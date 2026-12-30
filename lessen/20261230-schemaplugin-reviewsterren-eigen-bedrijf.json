@@ -1,0 +1,44 @@
+{
+  "id": "20261230-schemaplugin-reviewsterren-eigen-bedrijf",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Schema-plugins: een nieuwe optie voor reviewsterren kritisch beoordelen",
+  "matrix": ["2.2.10", "2.2.3"],
+  "cel": "leadgen",
+  "titel": "Nieuwe plugin-optie 'Toon reviewsterren': aanzetten?",
+  "intro": "Een installateur van warmtepompen gebruikt een WordPress-plugin voor structured data. Na een update staat er een nieuwe optie: 'Toon reviewsterren'. Zet je die aan, dan krijgt elke dienstpagina LocalBusiness-markup met een gemiddelde score van 4,8. Dat cijfer komt uit de reviewwidget op de eigen site. In die widget kiest het bedrijf zelf welke klantreacties zichtbaar zijn.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je over deze optie?",
+    "opties": [
+      "Aanzetten, want de reacties komen van echte klanten, en dat is voor Google genoeg om sterren te tonen bij het bedrijf.",
+      "Alleen op de homepage aanzetten, want daar mag een bedrijf zijn eigen gemiddelde score volgens Google wel als sterren tonen.",
+      "Uit laten, want reviews die een bedrijf zelf over zichzelf beheert, geven bij LocalBusiness-markup geen recht op sterren.",
+      "Uit laten en zelf markup maken met de score van een externe reviewsite, want reviews van andere sites mag je wel bundelen."
+    ],
+    "juist": 2,
+    "hint": "Kijk naar wie bepaalt welke reviews er in die widget staan."
+  },
+  "kern": "Bepaalt het bedrijf zelf welke reviews over zichzelf zichtbaar zijn, dan komen zijn bedrijfspagina's niet in aanmerking voor reviewsterren.",
+  "afleiders": [
+    "**Echte klanten:** de reacties zijn misschien echt. Maar Google kijkt ook naar wie ze beheert. Beheert het bedrijf de reviews over zichzelf, dan krijgt LocalBusiness-markup geen sterren.",
+    "**Alleen de homepage:** de homepage lijkt de logische plek voor een bedrijfsscore. Maar de regel geldt voor elke pagina met LocalBusiness- of Organization-markup, dus ook voor de homepage.",
+    "",
+    "**Externe reviewsite:** een onafhankelijke score lijkt eerlijker. Maar Googles richtlijn zegt juist dat je geen reviews of scores van andere websites mag bundelen."
+  ],
+  "kort": "Een restaurant mag geen eigen recensie in de krant schrijven en die dan als onafhankelijk oordeel presenteren. Ook niet als de lof gemeend is. Wie zijn eigen beoordelingen kiest, kan altijd de mooiste uitzoeken. Daarom telt Google zulke sterren niet voor het bedrijf zelf. Een plugin-optie verandert daar niets aan.",
+  "begrippen": [
+    { "term": "Structured data", "uitleg": "extra code op een pagina die zoekmachines vertelt wat er staat, zoals een bedrijf, product of review." },
+    { "term": "LocalBusiness", "uitleg": "een type structured data voor een bedrijf met een vestiging of werkgebied, zoals een installateur." },
+    { "term": "AggregateRating", "uitleg": "markup voor een gemiddelde score, opgebouwd uit meerdere reviews." },
+    { "term": "Schema-plugin", "uitleg": "een uitbreiding voor een CMS als WordPress die structured data automatisch aan pagina's toevoegt." }
+  ],
+  "uitleg": "**De regel**\nVolgens Googles richtlijnen voor review snippets komen pagina's met LocalBusiness- of andere Organization-markup niet in aanmerking voor sterren als het bedrijf zelf de reviews over zichzelf beheert. Verder:\n- scores moeten rechtstreeks van gebruikers komen;\n- reviews of scores van andere websites bundel je niet;\n- de gemarkeerde reviews moeten voor bezoekers op die pagina te zien zijn.\n\n**Waarom dit bij plugins vaak misgaat (eigen advies)**\nEen plugin weet niet wie de reviews beheert. Hij zet de markup erin zodra je de optie aanzet. Controleer daarom na elke plugin-update welke nieuwe markup er standaard aan staat.\n\n**Wat wel kan**\nGoogle ondersteunt reviewmarkup onder meer voor producten, cursussen, evenementen en software. Voor een dienstverlener (eigen advies) zit de winst eerder in reviews op het Bedrijfsprofiel en echte klantverhalen op de site, zonder sterrenmarkup.",
+  "kernpunt": "Zet je een plugin-optie voor markup aan, check dan eerst of de inhoud voldoet aan Googles richtlijnen, niet alleen of de code klopt.",
+  "toepassing": "Open vandaag bij één klant met een schema-plugin de instellingen en noteer welke markup-opties aan staan die je niet bewust hebt gekozen.",
+  "bron": {
+    "titel": "Review snippet (Review, AggregateRating) structured data | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+  }
+}

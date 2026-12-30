@@ -1,0 +1,42 @@
+{
+  "id": "20261230-cro-segment-mobiel-ads-wint-nieuwe-test",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Segmentanalyse achteraf: een winnend segment in een onbesliste test",
+  "matrix": ["cro:6.2.3"],
+  "cel": "leadgen",
+  "titel": "Onbeslist, maar mobiel uit Google Ads wint met 18%",
+  "intro": "Een fysiotherapiepraktijk test een nieuwe pagina om een afspraak te maken. Na de geplande vier weken is er geen duidelijk verschil: de uitslag is onbeslist. Je klikt door de segmenten in de testtool. Bij bezoekers op mobiel die uit Google Ads komen, wint de nieuwe pagina met 18%, met 'significant' erbij. De klant wil de nieuwe pagina nu alleen voor die groep live zetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je met dit segment?",
+    "opties": [
+      "Alleen voor die groep live zetten, want binnen het segment is het verschil significant, dus dat is bewezen.",
+      "Het segment negeren, want uitkomsten per segment achteraf zeggen niets, dus je kijkt er beter niet naar.",
+      "Doorzoeken tot er drie winnende segmenten zijn, want drie segmenten die winnen zijn samen wel bewijs.",
+      "Een nieuwe test voor die groep opzetten, want een segment achteraf is een idee, maar nog geen bewijs."
+    ],
+    "juist": 3
+  },
+  "kern": "Optimizely raadt af te besluiten op losse segmenten. Een winnend segment achteraf is een idee: toets het in een eigen test.",
+  "afleiders": [
+    "**Live voor die groep:** Optimizely raadt af om wijzigingen door te voeren op basis van losse segmenten. Besluit op het effect over alle bezoekers in de test.",
+    "**Negeren:** dat gooit een bruikbaar idee weg. Segmenten zijn juist goed om nieuwe testrichtingen te vinden.",
+    "**Doorzoeken tot drie:** dat is precies wat Optimizely afraadt: segmenten zoeken om een zwak besluit te steunen. Meer segmenten maken het geen besluit over alle bezoekers.",
+    ""
+  ],
+  "kort": "Gooi je met tien dobbelstenen, dan is de kans groot dat er een zes bij zit. Dat maakt die ene steen niet bijzonder. Zo werkt het ook met segmenten. Klik je er genoeg door, dan 'wint' er vaak wel één door toeval. Of die winst echt is, weet je pas als je met die steen opnieuw gooit: een nieuwe test.",
+  "begrippen": [
+    { "term": "Segment", "uitleg": "een deel van de bezoekers in de test, zoals alleen mobiel of alleen bezoekers uit Google Ads." },
+    { "term": "Onbeslist", "uitleg": "de test laat geen duidelijke winst of duidelijk verlies zien." },
+    { "term": "Toevalstreffer", "uitleg": "een uitslag die er goed uitziet, maar door toeval komt en bij een nieuwe meting verdwijnt." }
+  ],
+  "uitleg": "Optimizely zegt hierover:\n- Optimizely raadt af om wijzigingen door te voeren op basis van losse segmenten.\n- Zoek geen segmenten om een zwak besluit te steunen.\n- Baseer je besluit op het effect over alle bezoekers in de test. Gebruik segmenten om mogelijkheden en testrichtingen te vinden.\n- Grote groepen zoals desktop en mobiel zijn goede kandidaten voor een gerichtere, strengere vervolgtest.\n\nIn de praktijk: zet een nieuwe test op die alleen mobiele bezoekers uit Google Ads toelaat. Bereken de steekproef opnieuw, want die groep is kleiner dan al het verkeer. Schrijf in je rapport: 'idee uit segmentanalyse, nog niet bewezen'.",
+  "kernpunt": "Een winnend segment achteraf is een nieuwe hypothese. Besluit pas na een eigen test voor die groep.",
+  "toepassing": "Zoek vandaag in een testrapport van een klant een conclusie over één segment. Staat er 'bewezen', herschrijf het dan als idee voor een vervolgtest.",
+  "bron": {
+    "titel": "Optimizely: Simpson's Paradox: Discover possibilities with your segments, not shipping decisions",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/simpson-s-paradox-discover-possibilities-with-your-segments-not-shipping-decisions"
+  }
+}

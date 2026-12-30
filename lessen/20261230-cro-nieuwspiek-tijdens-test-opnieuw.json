@@ -1,0 +1,41 @@
+{
+  "id": "20261230-cro-nieuwspiek-tijdens-test-opnieuw",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Valkuilen: een test die liep tijdens een onrustige periode",
+  "matrix": ["cro:5.3.2"],
+  "cel": "leadgen",
+  "titel": "Midden in de test verdubbelen de aanvragen door het nieuws",
+  "intro": "Een installateur van zonnepanelen test vier weken een kortere offertepagina. In week 2 verschijnt een groot nieuwsbericht over zonnepanelen. De aanvragen verdubbelen die week, en veel bezoekers komen voor het eerst. Na vier weken wint de korte pagina met 12%, en de testtool meldt 'significant'. De klant wil hem meteen live zetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "De test later opnieuw draaien, want een piek door het nieuws kan de uitslag kleuren naar één soort bezoeker.",
+      "Meteen live zetten, want de tool meldt 'significant', dus de nieuwspiek heeft de uitslag niet beïnvloed.",
+      "Week 2 uit de cijfers halen, want dan blijven er drie volle weken over, en dat is genoeg voor een besluit.",
+      "Alleen de nieuwe bezoekers bekijken, want die kwamen door het nieuws, dus bij hen zie je het echte effect."
+    ],
+    "juist": 0
+  },
+  "kern": "Een uitslag uit een onrustige periode kan gelden voor de bezoekers van dát moment. Herhaal de test in een gewone periode voordat je besluit.",
+  "afleiders": [
+    "",
+    "**Meteen live:** 'significant' zegt dat het verschil waarschijnlijk geen toeval is in deze groep bezoekers. Het zegt niet dat die groep lijkt op je gewone bezoekers.",
+    "**Week 2 weghalen:** Optimizely raadt bij een test in een onrustige periode aan hem opnieuw te draaien voordat je handelt, niet om achteraf cijfers weg te laten. En je gooit een kwart van de geplande looptijd weg.",
+    "**Alleen nieuwe bezoekers:** een segment achteraf is goed om ideeën op te doen, niet om op te beslissen. En je wilt juist weten wat werkt voor je gewone bezoekers."
+  ],
+  "kort": "Stel dat je een nieuw ijsje test in de week van een hittegolf. Het verkoopt geweldig. Maar in die week verkoopt bijna elk ijsje goed, en er komen andere klanten dan normaal. Of het nieuwe ijsje ook in een gewone week beter verkoopt, weet je pas als je het dan opnieuw probeert.",
+  "begrippen": [
+    { "term": "Significant", "uitleg": "de testtool vindt het verschil te groot om goed door toeval te verklaren, binnen de bezoekers die in de test zaten." },
+    { "term": "Segment", "uitleg": "een deel van de bezoekers, zoals alleen nieuwe bezoekers of alleen mobiel." }
+  ],
+  "uitleg": "Optimizely zegt over het handelen na een test:\n- Liep je test in een onrustige periode, probeer hem dan opnieuw voordat je iets doet met de uitslag.\n- Externe factoren kunnen ervoor zorgen dat je je site optimaliseert voor één soort bezoeker of situatie.\n- Overweeg de test opnieuw te draaien vanwege seizoenen en bepaalde pieken in verkeer.\n- Segmenten en filters zijn alleen om data te verkennen, niet om te beslissen.\n\nIn de praktijk: noteer tijdens elke test wat er buiten de site gebeurt. Denk aan nieuws, acties, campagnes of een storing. Zet dat in je testdocument. Dan zie je achteraf meteen of een uitslag uit een gewone periode komt.\n\nWil de klant niet wachten? Leg dan uit wat het risico is: een pagina die vooral werkt voor bezoekers die door het nieuws kwamen.",
+  "kernpunt": "Noteer bij elke test wat er buiten de site gebeurde. Liep hij in een onrustige periode, herhaal hem dan voordat je besluit.",
+  "toepassing": "Zet vandaag in het testdocument van een lopende test een kopje 'Buiten de site' en noteer wat er tijdens de looptijd speelde: acties, campagnes, nieuws.",
+  "bron": {
+    "titel": "Optimizely: Take action based on the results of an experiment",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/take-action-based-on-the-results-of-an-experiment"
+  }
+}
