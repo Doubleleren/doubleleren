@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-chatgpt-bid-cap-niet-te-vroeg-bijsturen",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: de Bid Cap bijsturen op basis van genoeg resultaten",
+  "matrix": ["sea:3.2.3"],
+  "cel": "leadgen",
+  "titel": "Vier dagen, drie aanvragen van €95: de Bid Cap nu al aanpassen?",
+  "intro": "Een schoonmaakbedrijf voor kantoren draait sinds vier dagen een conversiegerichte campagne in ChatGPT Ads, met lead_created als event. De Bid Cap staat op €60. Er kwamen drie aanvragen binnen, elk voor ongeveer €95. Een collega wil meteen ingrijpen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke stap neem je nu?",
+    "opties": [
+      "De campagne laten sturen op een ander event, want het event kun je na het maken van de campagne gewoon wisselen.",
+      "De Bid Cap op het aanbevolen bedrag van OpenAI zetten, want dat bedrag past het systeem aan op je branche.",
+      "Eerst meer aanvragen afwachten voor je de Bid Cap fors aanpast, want drie aanvragen zijn te weinig om op te sturen.",
+      "De Bid Cap meteen halveren naar €30, want dan dalen de kosten per aanvraag vanzelf mee naar ongeveer €48."
+    ],
+    "juist": 2
+  },
+  "kern": "Na vier dagen en drie aanvragen weet je nog te weinig. OpenAI raadt aan genoeg volume af te wachten voor je biedingen, budget of advertenties flink wijzigt.",
+  "afleiders": [
+    "**Ander event:** het event kun je na het maken van de campagne niet meer wijzigen. Voor een ander event maak je een nieuwe campagne.",
+    "**Aanbevolen bedrag:** OpenAI geeft op dit moment geen aanbevolen bedrag voor de Bid Cap. Er is dus niets om op over te stappen.",
+    "",
+    "**Halveren:** de kosten per aanvraag bepaalt de veiling, niet de cap. Je kunt dus niet uitrekenen dat een cap van €30 tot €48 per aanvraag leidt."
+  ],
+  "kort": "Denk aan een nieuwe bakker die na drie dagen zijn recept omgooit, omdat er op dinsdag weinig klanten kwamen. Drie dagen zeggen meer over toeval dan over het brood. Een campagne met drie aanvragen werkt net zo. Eén aanvraag meer of minder verschuift het gemiddelde flink. Pas met meer aanvragen zie je wat de campagne echt kost.",
+  "begrippen": [
+    { "term": "Bid Cap", "uitleg": "het hoogste bedrag dat je wilt bieden voor een conversie in een conversiegerichte ChatGPT Ads-campagne." },
+    { "term": "lead_created", "uitleg": "een standaardevent van OpenAI voor een ingevulde aanvraag. Een conversiegerichte campagne stuurt op zo'n standaardevent." },
+    { "term": "Volume", "uitleg": "hoeveel resultaten, zoals aanvragen, er binnen zijn gekomen. Met weinig volume zegt een gemiddelde weinig." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over conversiegerichte campagnes:\n- Beoordeel de resultaten over voldoende volume voordat je grote wijzigingen doet aan biedingen, budget of advertenties.\n- Pas daarna de Bid Cap, de biedstrategie of andere biedinstellingen aan op basis van levering en resultaten.\n- Een campagne stuurt op één standaardevent. Dat kun je na het maken niet wijzigen.\n- Er is op dit moment geen aanbevolen bedrag voor de Bid Cap.\n\nVolgens de pagina over het vergelijken van conversietotalen kan het 24 tot 48 uur duren voordat conversies in Ads Manager verschijnen. De laatste dagen zijn dus mogelijk nog niet compleet.\n\nIn de praktijk: spreek met de klant vooraf af na hoeveel aanvragen of weken je de Bid Cap herziet. Verander dan één ding tegelijk, zodat je ziet wat het effect is.",
+  "kernpunt": "Pas een Bid Cap pas flink aan als er genoeg aanvragen zijn om een patroon te zien, niet na een paar dagen.",
+  "toepassing": "Schrijf vandaag voor één klant met ChatGPT Ads op na hoeveel aanvragen je de Bid Cap voor het eerst herziet, en zet dat in het klantdossier.",
+  "bron": {
+    "titel": "Creating conversion-optimized campaigns in Ads Manager | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

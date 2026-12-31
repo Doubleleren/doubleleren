@@ -1,0 +1,41 @@
+{
+  "id": "20261231-cro-testplan-qa-routes-bezorgkeuze",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Testopzet documenteren: wat QA nodig heeft vóór livegang",
+  "matrix": ["cro:5.1.1"],
+  "cel": "ecom",
+  "titel": "Het testplan is bijna af. Wat moet QA nog weten?",
+  "intro": "Een webshop in matrassen test een nieuwe keuze voor het bezorgmoment in de checkout. Het testdocument bevat al de hypothese, de primaire KPI, screenshots van beide varianten en de looptijd. De developer bouwt morgen. De QA-collega vraagt: 'Wat moet ik precies nalopen voordat hij live gaat?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat voeg je nog toe aan het testplan, zodat QA de test vóór livegang kan nakijken?",
+    "opties": [
+      "Een overzicht van eerdere tests op de checkout, zodat QA weet welke ideeën al eens verloren hebben.",
+      "De verwachte extra omzet per maand, zodat QA kan beoordelen of de test genoeg oplevert om te bouwen.",
+      "De routes waarlangs bezoekers in de test komen, met per route wat ze zien, zodat QA elke route naloopt.",
+      "Een tweede variant met een andere bezorgkeuze, zodat QA in één ronde meteen twee versies kan nakijken."
+    ],
+    "juist": 2
+  },
+  "kern": "QA controleert of de test doet wat hij moet doen. Daarvoor heeft QA per route van de bezoeker het verwachte resultaat nodig.",
+  "afleiders": [
+    "**Eerdere tests:** dat helpt bij het bedenken van ideeën, niet bij het nakijken van deze bouw. QA ziet er niet aan of de variant goed werkt.",
+    "**Verwachte omzet:** die hoort bij de keuze om te testen, vóór het bouwen. QA kan er niet mee controleren of de test werkt.",
+    "",
+    "**Een tweede variant:** dat vergroot de test, het helpt QA niet. Optimizely noemt een slecht afgebakende scope juist als valkuil."
+  ],
+  "kort": "Stel dat iemand een nieuw huis keurt. Met alleen de bouwtekening weet hij niet wat hij moet proberen. Krijgt hij een lijst 'via de voordeur: licht gaat aan, via de garage: deur gaat open', dan kan hij elke ingang aflopen. Een testplan werkt net zo: per route van de bezoeker staat erin wat hij hoort te zien.",
+  "begrippen": [
+    { "term": "QA", "uitleg": "kwaliteitscontrole: iemand loopt de test na voordat bezoekers hem te zien krijgen." },
+    { "term": "Primaire KPI", "uitleg": "de ene maat die bepaalt of de test gewonnen of verloren is." }
+  ],
+  "uitleg": "Optimizely beschrijft wat een basis-experimentplan bevat: waarom je test (hypothese), wanneer en waar de varianten draaien, wie ze ziet, wat de variant verandert en hoe je succes meet.\n\nVoor QA noemt Optimizely een aparte lijst: hoe een bezoeker in de test komt of erdoorheen navigeert, met het verwachte resultaat. Het QA-team gebruikt die lijst om de test vóór livegang te beoordelen.\n\nValkuilen volgens Optimizely: een slecht afgebakende scope, ontbrekende screenshots, te weinig documentatie voor QA en een plan dat niet bij de juiste mensen ligt.\n\nIn de praktijk voor deze checkout: denk aan routes als 'via mobiel, met een bestaand account, met een kortingscode, terug vanaf de betaalpagina'. Schrijf per route wat de bezoeker in A en in B ziet.",
+  "kernpunt": "Schrijf in elk testplan per route van de bezoeker op wat hij hoort te zien. Dat is de checklist voor QA.",
+  "toepassing": "Pak vandaag het testplan van de eerstvolgende test. Schrijf drie routes op waarlangs bezoekers binnenkomen, met per route wat ze in A en B moeten zien.",
+  "bron": {
+    "titel": "Optimizely: Create a basic experiment plan",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/create-a-basic-experiment-plan"
+  }
+}

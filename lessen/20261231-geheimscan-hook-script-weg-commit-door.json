@@ -1,0 +1,43 @@
+{
+  "id": "20261231-geheimscan-hook-script-weg-commit-door",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een beveiligende hook die zelf faalt: onFailure op block",
+  "matrix": ["coderen-met-ai:4.5.1", "coderen-met-ai:6.2.1"],
+  "cel": "leadgen",
+  "titel": "Het scanscript is weg, en Claude commit gewoon door",
+  "intro": "In de repo van een tool die offerteaanvragen van een installatiebedrijf verwerkt, draait een PreToolUse-hook vóór elke git commit. Het script scan-geheimen.sh zoekt naar API-sleutels en stopt met exit 2 als het er een vindt. Na het opruimen van de map scripts/ bestaat dat bestand niet meer. Claude committe vandaag gewoon, met alleen een melding dat de hook mislukte.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zorgt ervoor dat een kapotte scanner de commit voortaan ook tegenhoudt?",
+    "opties": [
+      "In het script elke foutcode vervangen door exit 2, zodat ook een scanner die vastloopt de commit altijd tegenhoudt.",
+      "De timeout van de hook verhogen naar twintig minuten, zodat de scanner genoeg tijd krijgt voordat de commit doorgaat.",
+      "In CLAUDE.md zetten dat Claude nooit commit zonder geslaagde scan, zodat Claude bij een foutmelding zelf stopt.",
+      "Op de hook \"onFailure\": \"block\" zetten, zodat een hook die niet start of vastloopt de commit ook tegenhoudt."
+    ],
+    "juist": 3
+  },
+  "kern": "Start een hook niet of loopt hij vast, dan gaat de actie standaard door. Met onFailure op block telt zo'n mislukking als exit 2.",
+  "afleiders": [
+    "**Exit 2 in het script:** dat werkt alleen als het script draait. Het bestand bestaat niet meer, dus er komt geen exitcode uit. De hook start niet eens.",
+    "**Langere timeout:** de scanner liep niet vast, hij werd niet gevonden. Meer tijd verandert daar niets aan. De standaardtimeout is bovendien al tien minuten.",
+    "**Regel in CLAUDE.md:** Claude leest die en volgt hem meestal. Maar het blijft Claudes eigen afweging. Een regel zonder uitzonderingen dwing je af in de instellingen.",
+    ""
+  ],
+  "kort": "Vergelijk het met een elektrisch slot. Bij een nooduitgang wil je dat de deur opengaat als de stroom uitvalt. Bij een kluis wil je het omgekeerde: geen stroom, dan blijft hij dicht. Een hook staat standaard ingesteld als nooduitgang. Met onFailure op block maak je er een kluis van.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "een eigen script dat Claude Code vanzelf draait op een vast moment, bijvoorbeeld vlak voor een commando." },
+    { "term": "Exitcode", "uitleg": "het getal waarmee een script stopt. Bij een hook houdt exit 2 de actie tegen." },
+    { "term": "Timeout", "uitleg": "de maximale tijd die een hook krijgt. Is die om, dan telt de hook als mislukt." },
+    { "term": "onFailure", "uitleg": "een instelling op een hook die zegt wat er gebeurt als de hook zelf faalt: de actie doorlaten of tegenhouden." }
+  ],
+  "uitleg": "**Wat telt als mislukking?** Volgens de hooks-referentie onder meer:\n- het script start niet, bijvoorbeeld omdat het niet bestaat;\n- een andere exitcode dan 0 of 2;\n- een timeout;\n- uitvoer die niet te lezen is.\n\nOp de meeste momenten voert Claude Code de actie dan toch uit. Met \"onFailure\": \"block\" op een command-, http- of mcp_tool-hook doet een mislukking wat exit 2 doet. Bij PreToolUse wordt de aanroep dus tegengehouden.\n\n**Geen effect** heeft onFailure op onder meer Stop-hooks en op hooks die op de achtergrond draaien.\n\nDe best practices noemen precies dit voorbeeld: bij een hook die commits op geheimen scant, wil je de commit liever tegenhouden dan ongescand doorlaten terwijl de scanner uitvalt.\n\nIn de praktijk zet je onFailure alleen op hooks die iets beschermen. Een kapotte opmaakhook die alles blokkeert, legt je werk onnodig stil.",
+  "kernpunt": "Beschermt een hook iets, laat hem dan ook dichtgaan als hij zelf kapot is.",
+  "toepassing": "Zoek vandaag in .claude/settings.json van een project de hooks die iets tegenhouden. Zet er \"onFailure\": \"block\" bij en test het door het script even een andere naam te geven.",
+  "bron": {
+    "titel": "Hooks reference | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/hooks"
+  }
+}

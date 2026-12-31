@@ -1,0 +1,42 @@
+{
+  "id": "20261231-social-meta-conversion-leads-welke-fase",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta-leadgeneratie: leadkwaliteit terugkoppelen via het CRM",
+  "matrix": ["social-ads:1.6.2"],
+  "cel": "ecom",
+  "titel": "CRM koppelen aan Meta: op welke salesfase laat je sturen?",
+  "intro": "Een webshop in kantoormeubilair haalt via Meta-leadadvertenties zo'n 400 aanvragen per maand binnen voor de inrichting van hele kantoren. Sales houdt drie fases bij in het CRM. 'Gebeld': 90% van de leads, binnen 2 dagen. 'Offerte verstuurd': 20%, binnen 2 weken. 'Order getekend': 4%, gemiddeld na 7 weken. Je koppelt het CRM aan Meta om op betere leads te sturen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Op welke fase laat je Meta optimaliseren?",
+    "opties": [
+      "Op 'gebeld', want die fase komt snel en vaak voor, dus Meta krijgt de meeste signalen om van te leren.",
+      "Op 'offerte verstuurd', want die volgt snel genoeg op de aanvraag en is niet te gewoon of te zeldzaam.",
+      "Op 'order getekend', want dat is de fase die de klant echt geld oplevert en dus het zuiverste signaal.",
+      "Op elke ingevulde aanvraag, want het CRM vertelt Meta niets over een lead wat Meta zelf nog niet weet."
+    ],
+    "juist": 1
+  },
+  "kern": "Meta vraagt een fase die binnen 28 dagen na de aanvraag valt en die ongeveer 1% tot 40% van de leads haalt. Alleen 'offerte verstuurd' voldoet aan beide.",
+  "afleiders": [
+    "**Gebeld:** bijna iedereen haalt die fase (90%). Meta vraagt een fase met een conversieratio tussen 1% en 40%, en 90% valt daar ver boven.",
+    "",
+    "**Order getekend:** die fase komt gemiddeld pas na 7 weken. Meta vraagt een fase die binnen 28 dagen na de aanvraag valt.",
+    "**Elke aanvraag:** dan stuurt Meta op aantallen, net als nu. De koppeling is juist bedoeld om Meta te leren welke leads verder komen in de verkoop."
+  ],
+  "kort": "Vergelijk het met een sportcoach die moet leren wat werkt. Laat je hem alleen kijken of spelers op de training komen, dan leert hij niets: iedereen komt. Laat je hem een heel seizoen wachten op de eindstand, dan is hij te laat om bij te sturen. Een tussenmoment dat niet iedereen haalt en snel bekend is, leert hem het meest.",
+  "begrippen": [
+    { "term": "CRM", "uitleg": "het systeem waarin sales bijhoudt wat er met elke aanvraag gebeurt." },
+    { "term": "Conversion leads", "uitleg": "een doel in Meta waarbij je gegevens uit je CRM terugstuurt, zodat Meta stuurt op leads die verder komen in de verkoop." },
+    { "term": "Lead-ID", "uitleg": "het nummer dat Meta aan elke aanvraag uit een leadformulier geeft. Daarmee koppel je CRM-gegevens terug aan de juiste lead." }
+  ],
+  "uitleg": "Volgens de Meta-documentatie over de Conversions API voor CRM-integratie:\n- Je stuurt fases uit het CRM via de Conversions API naar Meta. Dat staat los van een koppeling voor websitegebeurtenissen.\n- Bewaar het Meta-lead-ID (15 tot 17 cijfers) in het CRM en stuur het mee. Lukt dat niet, dan een klik-ID, telefoonnummer of e-mailadres.\n- Upload de gegevens minstens één keer per dag.\n- De fase waarop je optimaliseert valt binnen 28 dagen na de aanvraag en heeft een conversieratio tussen 1% en 40%.\n- Meta controleert eerst je gegevens (ongeveer 1 à 2 dagen). Daarna volgt een leerfase van 2 tot 4 weken.\n\nIn de praktijk: stuur hier alle drie de fases mee, ook al optimaliseer je op één.",
+  "kernpunt": "Laat Meta sturen op de eerste salesfase die snel bekend is en die maar een deel van de leads haalt.",
+  "toepassing": "Vraag vandaag bij één klant met leadadvertenties welke fases het CRM bijhoudt. Schat per fase het percentage leads en hoe lang het duurt.",
+  "bron": {
+    "titel": "Conversions API for CRM integration - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration"
+  }
+}

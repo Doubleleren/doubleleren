@@ -1,0 +1,42 @@
+{
+  "id": "20261231-loop-in-lange-sessie-verbruik",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Contextbeheer: een /loop in een lange sessie stuurt elke keer het hele gesprek mee",
+  "matrix": ["coderen-met-ai:3.2.2", "coderen-met-ai:5.1.1"],
+  "cel": "ecom",
+  "titel": "Een korte check elk kwartier, en toch schiet je verbruik omhoog",
+  "intro": "Je werkt sinds negen uur in één sessie aan het feedscript van een webshop in fietsonderdelen. Om twaalf uur start je in diezelfde sessie: /loop 15m kijk of de nieuwe voorraadexport al in de map staat en meld het. 's Middags werk je niet meer in die sessie. Toch is je verbruik aan het eind van de dag veel hoger dan normaal.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat verklaart het hoge verbruik het best?",
+    "opties": [
+      "Elke run van de loop is een nieuwe beurt in dezelfde sessie, en die stuurt telkens het hele gesprek van de ochtend mee.",
+      "Elke run van de loop start een nieuwe sessie, en die laadt telkens CLAUDE.md en alle gekoppelde MCP-servers opnieuw in.",
+      "De loop vat het gesprek vóór elke run samen met /compact, en juist dat samenvatten van de ochtend kost per keer het meest.",
+      "De loop draait ook door als je laptop dicht is, en daardoor liep hij na werktijd nog de hele avond en nacht door."
+    ],
+    "juist": 0
+  },
+  "kern": "Een run van /loop is gewoon een beurt in je sessie. En elke beurt stuurt het hele gesprek opnieuw mee, dus ook je ochtend.",
+  "afleiders": [
+    "",
+    "**Nieuwe sessie per run:** dan ging de ochtend juist níet mee. Volgens de documentatie is elke run een beurt in dezelfde sessie, met alles wat daar al stond.",
+    "**/compact voor elke run:** samenvatten kost inderdaad veel. Maar de loop doet dat niet per run. Hij stuurt het hele gesprek mee, en daar zit het verbruik.",
+    "**Laptop dicht:** /loop werkt alleen in een sessie die openstaat. Voor taken met de laptop dicht is er /schedule. En het verbruik ontstond al overdag."
+  ],
+  "kort": "Vergelijk het met een collega die je elk kwartier belt met één korte vraag. Maar voor elke vraag leest hij eerst het hele verslag van de ochtendvergadering voor. De vraag is kort, het voorlezen niet. Zo werkt een loop in een lange sessie. Start je hem in een lege sessie, dan is er weinig voor te lezen.",
+  "begrippen": [
+    { "term": "/loop", "uitleg": "herhaalt een opdracht op een vaste tijd, bijvoorbeeld elk kwartier, binnen een sessie die openstaat." },
+    { "term": "Beurt", "uitleg": "één keer dat Claude antwoordt. Daarvoor stuurt Claude Code het hele gesprek tot dan toe mee." },
+    { "term": "Prompt-cache", "uitleg": "een tijdelijke opslag van het gesprek. Zolang die geldig is, kost het opnieuw meesturen minder." }
+  ],
+  "uitleg": "**Waarom het oploopt:** volgens de best practices stuurt elke aanvraag het hele gesprek mee. Zolang de prompt-cache warm is, krijg je daar korting op. Daarna betaal je de volle prijs. Die cache duurt met een abonnement ongeveer een uur, met een API-sleutel ongeveer vijf minuten.\n\nOver /loop zegt de documentatie: elke run is een nieuwe beurt in dezelfde sessie, dus laat er geen draaien in een lang gesprek. Ook een goal en de subagents van Claude blijven aanvragen sturen terwijl jij niet typt.\n\n**Beter:**\n- start een loop in een nieuwe sessie, met alleen de check als opdracht;\n- of typ eerst /clear als je de ochtend niet meer nodig hebt;\n- kijk met /usage waar je verbruik naartoe ging.\n\nMoet de check ook doorgaan als je laptop dicht is, gebruik dan /schedule.",
+  "kernpunt": "Start een /loop in een eigen, lege sessie, niet in het gesprek waar je al uren in werkt.",
+  "toepassing": "Typ vandaag /usage en kijk waar je verbruik naartoe ging. Wil je een herhaalde check, start die dan in een nieuwe sessie met alleen die opdracht.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

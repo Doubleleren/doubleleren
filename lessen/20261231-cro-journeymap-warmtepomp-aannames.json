@@ -1,0 +1,42 @@
+{
+  "id": "20261231-cro-journeymap-warmtepomp-aannames",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Customer journey map: waar de inhoud vandaan komt",
+  "matrix": ["cro:2.4.2"],
+  "cel": "leadgen",
+  "titel": "Een middag journey mappen, zonder één klant te spreken",
+  "intro": "Een installateur van warmtepompen wil weten waarom veel offerteaanvragen nooit een afspraak worden. Het team plant een middag om een customer journey map te maken: van de eerste zoekopdracht tot de installatie. Er is nog geen klantonderzoek gedaan. De accountmanager stelt voor om per fase in te vullen wat de klant denkt en voelt, op basis van wat het team zelf verwacht.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is je advies voor deze middag?",
+    "opties": [
+      "Aannames apart markeren en emoties pas invullen na klantgesprekken, want die horen uit onderzoek te komen.",
+      "Doorgaan zoals gepland, want het team spreekt klanten vaak en weet dus goed wat zij per fase voelen.",
+      "Elke klik en elk formulierveld per fase uitschrijven, want hoe meer detail, hoe sneller je de uitval vindt.",
+      "Particulieren, VvE's en aannemers in één map zetten, want dan zie je alle klanten in één overzicht."
+    ],
+    "juist": 0
+  },
+  "kern": "Een journey map is zo betrouwbaar als het bewijs erachter. Wat je nog niet weet, mag erin, maar dan duidelijk als aanname.",
+  "afleiders": [
+    "",
+    "**Doorgaan zoals gepland:** NN/g zegt dat gedachten en gevoelens in de map uit gebruikersonderzoek moeten komen, het liefst als letterlijke uitspraken. Wat het team denkt, is een aanname.",
+    "**Elke klik uitschrijven:** volgens NN/g is een journey map een verhaal van de belangrijkste stappen, geen logboek van elke handeling.",
+    "**Alle klanten in één map:** NN/g raadt één actor per map aan. Een VvE en een particulier lopen een heel andere route."
+  ],
+  "kort": "Stel dat je een plattegrond tekent van een stad waar je één keer was. De grote lijnen kloppen misschien, maar je weet niet waar mensen echt verdwalen. Pas als je met bewoners meeloopt, zie je de lastige kruispunten. Een journey map werkt net zo: uit je hoofd tekenen mag als schets, maar het gevoel van de klant moet je bij de klant ophalen.",
+  "begrippen": [
+    { "term": "Customer journey map", "uitleg": "een tekening van de route die een klant aflegt om een doel te bereiken, met wat hij doet, denkt en voelt." },
+    { "term": "Actor", "uitleg": "het type klant dat je in de map volgt, bijvoorbeeld een particuliere huiseigenaar." },
+    { "term": "VvE", "uitleg": "Vereniging van Eigenaars: de eigenaren van appartementen in één gebouw, die samen beslissen." }
+  ],
+  "uitleg": "NN/g noemt vijf onderdelen van een journey map:\n- **Actor:** één type gebruiker per map.\n- **Scenario en verwachtingen:** de situatie en het doel van de actor.\n- **Fasen:** de grote stappen van de reis.\n- **Acties, gedachten en emoties:** wat de actor per fase doet, denkt en voelt.\n- **Kansen:** concrete verbeterpunten, met een eigenaar en een maat voor succes.\n\nEchte scenario's horen op onderzoek te rusten. Verwachte scenario's mogen op aannames rusten, maar die moet je duidelijk zo aangeven.\n\nNN/g waarschuwt ook voor AI: wees voorzichtig met wat AI afleidt over gedachten en gevoelens, en controleer citaten tegen het oorspronkelijke onderzoek.\n\nIn de praktijk: gebruik de middag om de fasen en vragen op te stellen. Bel daarna vijf aanvragers die afhaakten en vul dan pas de emoties in.",
+  "kernpunt": "Vul gedachten en gevoelens in een journey map pas in als je ze bij echte klanten hebt opgehaald. Tot dan staan ze er als aanname.",
+  "toepassing": "Open vandaag een bestaande journey map van een klant. Markeer elke emotie of gedachte zonder bron als aanname en noteer welke vraag je in een klantgesprek stelt om die te toetsen.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Journey Mapping 101",
+    "url": "https://www.nngroup.com/articles/journey-mapping-101/"
+  }
+}

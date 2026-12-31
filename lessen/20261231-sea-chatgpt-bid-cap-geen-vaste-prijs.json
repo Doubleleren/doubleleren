@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-chatgpt-bid-cap-geen-vaste-prijs",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: de Bid Cap is een maximaal bod per conversie, geen vaste prijs per aankoop",
+  "matrix": ["sea:3.2.3"],
+  "cel": "ecom",
+  "titel": "Bid Cap €40, toch €46 per aankoop: is er iets kapot?",
+  "intro": "Een webshop in koffiemachines draait in ChatGPT Ads een conversiegerichte campagne op aankopen, met betalen per klik. De Bid Cap staat op €40. Na drie weken zijn de kosten per aankoop gemiddeld €46. De klant mailt: 'Ik had toch maximaal €40 ingesteld? Is er iets kapot?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Er is iets misgegaan, want met een Bid Cap van €40 kunnen de kosten per aankoop nooit boven de €40 uitkomen.",
+      "Er is niets kapot, want de Bid Cap is het hoogste bod per conversie in de veiling en geen vaste prijs per aankoop.",
+      "Er is niets kapot, want OpenAI gebruikt de eerste weken zijn eigen aanbevolen bedrag in plaats van jouw cap.",
+      "Je vraagt OpenAI het verschil terug, want bij deze campagne betaal je per aankoop en nooit meer dan de Bid Cap."
+    ],
+    "juist": 1
+  },
+  "kern": "De Bid Cap begrenst wat het systeem per conversie wil bieden. Wat een aankoop uiteindelijk kost, bepaalt de veiling.",
+  "afleiders": [
+    "**Nooit boven de cap:** volgens OpenAI is de Bid Cap geen gegarandeerde prijs per conversie. De werkelijke kosten bepaalt de veiling.",
+    "",
+    "**Eigen aanbevolen bedrag:** OpenAI geeft op dit moment geen aanbevolen bedrag. Het systeem werkt met de cap die jij instelt.",
+    "**Betalen per aankoop:** bij een conversiegerichte campagne betaal je per klik of per vertoning, nooit per conversie. Er valt dus niets terug te vragen."
+  ],
+  "kort": "Denk aan een makelaar die je opdraagt: 'Bied per huis hooguit wat het me waard is.' Onderweg betaal je ook voor bezichtigingen van huizen die je niet krijgt. Je grens zegt dus iets over je bod, niet over wat het hele traject kost. Zo werkt de Bid Cap ook. Het systeem biedt per klik naar de kans op een aankoop, maar niet elke betaalde klik wordt een aankoop.",
+  "begrippen": [
+    { "term": "Bid Cap", "uitleg": "het hoogste bedrag dat je wilt bieden voor een conversie in een conversiegerichte ChatGPT Ads-campagne." },
+    { "term": "Conversiegerichte campagne", "uitleg": "een campagne die stuurt op één gekozen actie, zoals een aankoop. Je betaalt per klik of per vertoning." },
+    { "term": "Veiling", "uitleg": "het moment waarop het systeem bepaalt welke advertentie verschijnt en wat die kost." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over conversiegerichte campagnes:\n- De **Bid Cap** is het maximale bedrag dat je wilt bieden voor een conversie. Het systeem gebruikt de voorspelde kans op een conversie om het bod in de veiling te bepalen.\n- De werkelijke kosten per conversie bepaalt de veiling. De Bid Cap is geen prijs per conversie en geen gegarandeerde kosten per acquisitie.\n- Er is op dit moment geen aanbevolen bedrag.\n- Volg de resultaten en stel de Bid Cap of andere biedinstellingen bij op basis van levering en resultaten.\n\nVolgens dezelfde pagina kies je tussen betalen per geldige klik of per vertoning. Optimaliseren op conversies betekent niet dat je per conversie betaalt.\n\nIn de praktijk: reken met de klant met de werkelijke kosten per aankoop tegen zijn marge, niet met de cap.",
+  "kernpunt": "Zet een Bid Cap nooit in een rapport als 'onze kosten per aankoop': het is een grens voor het bod, geen prijs.",
+  "toepassing": "Leg vandaag bij één klant met ChatGPT Ads de Bid Cap naast de werkelijke kosten per conversie van de laatste twee weken, en noteer het verschil.",
+  "bron": {
+    "titel": "Creating conversion-optimized campaigns in Ads Manager | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

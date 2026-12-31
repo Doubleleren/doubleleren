@@ -1,0 +1,43 @@
+{
+  "id": "20261231-partnercontract-verplichte-link",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Externe links: een link die je in een partnercontract verplicht",
+  "matrix": ["2.1.16"],
+  "cel": "leadgen",
+  "titel": "Veertig partners moeten linken: slim contract of risico?",
+  "intro": "Een installateur van warmtepompen werkt met veertig vaste partners: aannemers en architecten. In het partnercontract staat: 'Partner plaatst op zijn website een vermelding met een link naar onze site, met de tekst warmtepomp installateur.' Partners mogen de link volgens het contract niet aanpassen. De klant wil hetzelfde contract volgend jaar ook gebruiken voor nieuwe partners.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je over deze afspraak?",
+    "opties": [
+      "Partners in het contract zelf nofollow of sponsored laten kiezen, want een verplichte gewone link is linkspam.",
+      "De afspraak gewoon laten staan, want partners tekenen vrijwillig en er gaat geen geld om in ruil voor de link.",
+      "De link naar de footer van alle partnersites verplaatsen, want een link in elke footer oogt minder als afspraak.",
+      "De ankertekst per partner laten verschillen, want alleen steeds dezelfde tekst maakt een contractlink verdacht."
+    ],
+    "juist": 0
+  },
+  "kern": "Google noemt een link die je in een contract verplicht, zonder dat de ander hem mag markeren, als voorbeeld van linkspam.",
+  "afleiders": [
+    "",
+    "**Vrijwillig getekend:** er is geen betaling, dus het lijkt geen gekochte link. Maar Google noemt verplichte links in voorwaarden of contracten apart als linkspam, ook zonder geld.",
+    "**In de footer:** een footer lijkt onopvallend. Maar links die breed in footers of sjablonen van veel sites staan, noemt Google zelf ook als voorbeeld van linkspam.",
+    "**Andere ankertekst:** wisselende tekst lijkt natuurlijker. Maar het probleem is de verplichting zelf, niet de woorden. Ook met wisselende tekst blijft het een afgedwongen link."
+  ],
+  "kort": "Een link werkt voor Google als een aanbeveling. Denk aan een referentie op een cv: die telt omdat iemand hem vrijwillig geeft. Staat in een contract dat je partner je moet aanbevelen, dan zegt die referentie niets meer. Mag de partner de link markeren als zakelijke afspraak, dan klopt het beeld weer.",
+  "begrippen": [
+    { "term": "Linkspam", "uitleg": "links die vooral bedoeld zijn om de positie in Google te beïnvloeden, in plaats van bezoekers te helpen." },
+    { "term": "Nofollow en sponsored", "uitleg": "labels in een link (rel=\"nofollow\" of rel=\"sponsored\") die Google vertellen dat de link geen gewone aanbeveling is." },
+    { "term": "Ankertekst", "uitleg": "de klikbare woorden van een link." },
+    { "term": "Footer", "uitleg": "het blok onderaan elke pagina van een site, met vaste links en gegevens." }
+  ],
+  "uitleg": "**Wat Google onder linkspam rekent** (spambeleid van Google Search)\n- Links verplichten in algemene voorwaarden, een contract of een vergelijkbare afspraak, zonder dat de eigenaar van de andere site de link mag markeren.\n- Overmatig links ruilen, of partnerpagina's die alleen bestaan om naar elkaar te linken.\n- Links die breed in footers of sjablonen van veel sites staan.\n\nGekochte links voor reclame of sponsoring zijn wel toegestaan, mits ze rel=\"nofollow\" of rel=\"sponsored\" hebben.\n\n**Aanpak voor deze klant** (eigen advies)\n- Laat de vermelding bij partners staan: voor bezoekers is een lijst met partners nuttig.\n- Pas de tekst van het contract aan: de partner mag de link markeren, met sponsored of nofollow.\n- Laat de verplichte ankertekst vallen.\n- Stuur bestaande partners een korte mail met de nieuwe afspraak.",
+  "kernpunt": "Leg in een contract nooit een gewone link vast; laat de partner altijd vrij om hem te markeren.",
+  "toepassing": "Zoek vandaag in de partner- of dealervoorwaarden van één klant naar het woord 'link' en noteer of partners die link mogen markeren.",
+  "bron": {
+    "titel": "Spam policies for Google web search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  }
+}

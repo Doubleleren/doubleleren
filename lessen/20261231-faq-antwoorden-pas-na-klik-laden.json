@@ -1,0 +1,48 @@
+{
+  "id": "20261231-faq-antwoorden-pas-na-klik-laden",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Mobile-first: uitklapblokken mogen, maar geen inhoud die pas na een klik wordt opgehaald",
+  "matrix": ["8.1.2", "5.3.3"],
+  "cel": "leadgen",
+  "titel": "Antwoorden pas ophalen na een klik: sneller, maar ook beter?",
+  "intro": "Een fysiotherapiepraktijk heeft per behandeling een dienstpagina met tien veelgestelde vragen. Nu staan alle antwoorden al in de HTML en klappen ze open als je op een vraag tikt. De developer wil een nieuwe plug-in. Die haalt een antwoord pas bij de server op als iemand op de vraag tikt. 'Dan laadt de pagina sneller,' zegt hij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je over de nieuwe plug-in?",
+    "opties": [
+      "Doen, want tekst in een uitklapblok telt voor Google nu toch al niet mee, dus er gaat niets verloren.",
+      "Doen, want Google tikt de vragen bij het crawlen open en haalt de antwoorden dan alsnog op.",
+      "Niet doen, want Google haalt geen inhoud op die pas na een tik laadt, dus de antwoorden vallen weg.",
+      "Niet doen, want uitklapblokken mogen op mobiel niet, dus alle antwoorden moeten altijd openstaan."
+    ],
+    "juist": 2
+  },
+  "kern": "Een uitklapblok met de tekst al in de pagina is prima. Tekst die pas na een tik wordt opgehaald, krijgt Google niet te zien.",
+  "afleiders": [
+    "**Telt toch niet mee:** verborgen tekst klinkt als tekst die minder telt. Maar Google noemt uitklapblokken en tabbladen juist een prima ontwerp op mobiel, zolang de inhoud gelijk is aan desktop.",
+    "**Google tikt open:** een crawler die alles bekijkt, lijkt ook alles open te tikken. Maar Google schrijft dat het geen inhoud laadt waarvoor iemand moet tikken, vegen of typen.",
+    "",
+    "**Mag niet op mobiel:** veel mensen denken dat alles zichtbaar moet zijn. Maar Google noemt inhoud in uitklapblokken of tabbladen zetten zelf als manier om ruimte te sparen op mobiel."
+  ],
+  "kort": "Vergelijk het met een folder met flapjes. Nu staat onder elk flapje het antwoord al gedrukt. Wie de folder doorbladert, heeft alles in handen. Met de plug-in staat onder het flapje alleen: 'vraag het antwoord bij ons op'. Google bladert de folder door, maar vraagt nooit iets op. Wat pas na een tik komt, mist hij dus.",
+  "begrippen": [
+    { "term": "Uitklapblok", "uitleg": "een vraag of kop waaronder tekst openklapt als je erop tikt (ook wel accordeon genoemd)." },
+    { "term": "HTML", "uitleg": "de code van de pagina zoals de server hem meestuurt. Wat daarin staat, krijgt Google direct mee." },
+    { "term": "Mobile-first indexing", "uitleg": "Google gebruikt de mobiele versie van een pagina om hem op te nemen en te beoordelen." },
+    { "term": "Plug-in", "uitleg": "een uitbreiding voor een CMS zoals WordPress, die er een functie aan toevoegt." }
+  ],
+  "uitleg": "**Wat Google schrijft** (gids over mobile-first indexing)\n- Google neemt de mobiele inhoud op. Zorg dat die dezelfde inhoud heeft als desktop.\n- Een ander ontwerp op mobiel mag, bijvoorbeeld inhoud in uitklapblokken of tabbladen.\n- Laad hoofdinhoud niet pas na een handeling van de gebruiker. Google laadt geen inhoud waarvoor iemand moet vegen, klikken of typen.\n- Gebruik de URL-inspectie om te controleren of de inhoud zichtbaar is in de pagina zoals Google hem ziet.\n\n**Aanpak** (eigen advies)\n- Houd de antwoorden in de HTML en laat alleen het openklappen over aan de knop.\n- Wil de developer de pagina sneller maken, kijk dan eerst naar zware afbeeldingen en scripts. Tien korte antwoorden in tekst zijn zelden het probleem.\n- Test een dienstpagina na elke wijziging met een live test en zoek in de HTML naar een zin uit een antwoord.",
+  "kernpunt": "Uitklappen mag, ophalen na een tik niet: de tekst moet al in de pagina staan voordat iemand ergens op drukt.",
+  "toepassing": "Open vandaag een dienstpagina met veelgestelde vragen van een klant, doe een live test in de URL-inspectie en zoek in de HTML naar een zin uit een van de antwoorden.",
+  "bron": {
+    "titel": "Mobile-first indexing best practices | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+  },
+  "video": {
+    "titel": "Essential JavaScript SEO tips - JavaScript SEO",
+    "kanaal": "Google Search Central",
+    "url": "https://www.youtube.com/watch?v=nwGY-9lwTF4"
+  }
+}

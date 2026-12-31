@@ -1,0 +1,41 @@
+{
+  "id": "20261231-cro-safari-weinig-bestellingen-niet-overslaan",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Browser- en apparaatcheck: welke browsers test je?",
+  "matrix": ["cro:3.3.1"],
+  "cel": "ecom",
+  "titel": "'Safari levert bijna niets op, die slaan we over'",
+  "intro": "Een webshop in fietsonderdelen gaat een nieuwe checkout testen. Je spreekt met de developer af op welke browsers jullie de varianten vóór livegang controleren. Hij opent GA4: maar 0,3% van de bestellingen komt uit Safari. 'Safari kunnen we dus overslaan,' zegt hij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zeg je tegen de developer?",
+    "opties": [
+      "Akkoord, want je test op de browsers waar de bestellingen vandaan komen, en Safari levert er bijna geen.",
+      "Niet akkoord, want je test altijd op alle browsers en apparaten die er bestaan, hoe klein de groep ook is.",
+      "Akkoord, als je Safari nabootst in de responsive modus van Chrome, want dat is genoeg voor zo'n kleine groep.",
+      "Eerst kijken of de checkout in Safari werkt, want weinig bestellingen kan ook komen doordat hij daar stuk is."
+    ],
+    "juist": 3
+  },
+  "kern": "Weinig bestellingen uit een browser kan het gevolg zijn van een fout in die browser. Wie dan stopt met testen, ziet de fout nooit.",
+  "afleiders": [
+    "**Akkoord, Safari overslaan:** MDN waarschuwt precies hiervoor. Heb je geen gebruikers op een browser, dan kan dat komen doordat je site daar al kapot was.",
+    "**Alle browsers en apparaten:** volgens MDN kun je niet elke combinatie testen. Je test op de belangrijkste: meestal die je doelgroep veel gebruikt.",
+    "**Nabootsen in Chrome:** zo'n responsive modus is volgens MDN voor snelle checks van schermmaten. Een echt toestel met de echte browser geeft het meest getrouwe beeld.",
+    ""
+  ],
+  "kort": "Stel dat een restaurant een kapotte ingang voor rolstoelen heeft. Na een jaar zegt de eigenaar: 'Er komen nooit rolstoelgebruikers, die ingang hoeft niet gerepareerd.' Hij leest het gevolg als een oorzaak. Met browsercijfers gebeurt hetzelfde: lage cijfers kunnen betekenen dat bezoekers wel kwamen, maar niet konden bestellen.",
+  "begrippen": [
+    { "term": "Livegang", "uitleg": "het moment dat de test echt voor bezoekers aan staat." },
+    { "term": "Responsive modus", "uitleg": "een functie in de browser waarmee je op je computer een kleiner scherm nabootst." }
+  ],
+  "uitleg": "MDN beschrijft hoe je bepaalt welke browsers je test:\n- Een analytics-tool is een veel nauwkeuriger bron, want die laat zien welke browsers bezoekers echt gebruiken.\n- Let op misleidende vertekening: als je site op een browser kapot was, heb je daar ook geen gebruikers.\n\nMDN deelt browsers in drie groepen in. A: gangbare browsers, grondig testen en volledig ondersteunen. B: oudere browsers, testen en minstens de kern laten werken. C: zeldzame browsers, niet testen.\n\nOver apparaten zegt MDN: een echt toestel geeft de grootste nauwkeurigheid. Emulators en virtuele machines zijn een handige aanvulling.\n\nIn de praktijk: vergelijk in GA4 per browser niet alleen bestellingen, maar ook sessies en de conversieratio. Veel sessies en bijna geen bestellingen is een rode vlag.",
+  "kernpunt": "Lees weinig gebruik van een browser niet als reden om hem over te slaan, maar als vraag: werkt de site daar wel?",
+  "toepassing": "Zet vandaag in GA4 voor één webshop de conversieratio per browser naast elkaar. Valt er één ver onder de rest, doorloop de checkout dan zelf in die browser.",
+  "bron": {
+    "titel": "MDN Web Docs: Strategies for carrying out testing",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Testing_strategies"
+  }
+}

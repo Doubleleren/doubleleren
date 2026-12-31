@@ -1,0 +1,43 @@
+{
+  "id": "20261231-prompt-hook-prijzenmap-toch-bewerkt",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een hook die iets moet tegenhouden: command-hook of prompt-hook",
+  "matrix": ["coderen-met-ai:4.5.1", "coderen-met-ai:6.2.3"],
+  "cel": "ecom",
+  "titel": "De hook moest de prijzenmap beschermen, en toch is zomer.csv bewerkt",
+  "intro": "Voor een webshop in tuinartikelen laat je Claude Code productteksten herschrijven. De map prijzen/ mag Claude nooit aanpassen. Een collega maakte daarvoor een PreToolUse-hook van het type prompt, met de tekst: 'Weiger als het bestand in prijzen/ staat.' Wekenlang ging het goed. Gisteren is prijzen/zomer.csv toch bewerkt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan, zodat dit niet meer kan gebeuren?",
+    "opties": [
+      "De tekst van de prompt strenger maken met NOOIT in hoofdletters, zodat het model de regel niet meer over het hoofd ziet.",
+      "Er een agent-hook van maken, zodat een subagent eerst met Read en Grep in de map kan kijken voordat hij beslist.",
+      "Er een command-hook van maken die het pad zelf controleert en met exit 2 stopt, zodat geen model meer hoeft te beslissen.",
+      "De regel ook bovenaan in CLAUDE.md zetten, zodat Claude de map prijzen/ al overslaat voordat de hook nog nodig is."
+    ],
+    "juist": 2
+  },
+  "kern": "Een prompt-hook laat een model beslissen, dus het blijft een oordeel. Een command-hook met exit 2 voert Claude Code zelf uit, elke keer.",
+  "afleiders": [
+    "**NOOIT in hoofdletters:** meer nadruk voelt als meer zekerheid. Maar de hook blijft een model dat de tekst leest en afweegt. Ook een streng verwoorde vraag is geen slot.",
+    "**Agent-hook:** een subagent die eerst rondkijkt, lijkt grondiger. Maar ook bij een agent-hook beslist een model. Grondiger is nog niet zeker.",
+    "",
+    "**Regel in CLAUDE.md:** die helpt Claude de map meestal te mijden. Maar CLAUDE.md is een verzoek, geen blokkade. Het lek zat juist in een beslissing van een model."
+  ],
+  "kort": "Vergelijk een portier met een poortje dat alleen met een pasje opengaat. De portier schat per bezoeker in of die naar binnen mag. Hij heeft bijna altijd gelijk, maar het blijft een inschatting. Het poortje kijkt alleen naar het pasje en twijfelt nooit. Een prompt-hook is de portier, een command-hook het poortje.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "iets wat Claude Code vanzelf uitvoert op een vast moment, bijvoorbeeld vlak voordat Claude een bestand bewerkt." },
+    { "term": "Prompt-hook", "uitleg": "een hook die een vraag aan een Claude-model stelt. Dat model geeft het besluit terug, dus een model beslist." },
+    { "term": "Command-hook", "uitleg": "een hook die een eigen script draait. Het script beslist, met een vaste controle zoals: staat het bestand in prijzen/?" },
+    { "term": "Exit 2", "uitleg": "de code waarmee een hookscript stopt om een actie tegen te houden. Claude Code laat de bewerking dan niet doorgaan." }
+  ],
+  "uitleg": "**Vijf soorten hooks** (volgens de hooks-referentie):\n- command, http en mcp_tool voeren iets vasts uit: een script, een webadres of een tool;\n- prompt stelt één vraag aan een Claude-model, dat zijn besluit als JSON teruggeeft;\n- agent start een subagent die eerst met Read, Grep en Glob kan kijken.\n\nDe best practices zeggen het letterlijk: een prompt- of agent-hook vraagt een ander model om te beslissen, dus die is ook niet deterministisch. Wil je een regel afdwingen, gebruik dan een command-, http- of mcp_tool-hook.\n\n**Zo bouw je het:** een PreToolUse-hook met matcher Edit|Write. Het script leest het pad uit de invoer en stopt met exit 2 als het in prijzen/ ligt.\n\n**Ook bewerkingen via sommige terminalcommando's blokkeren?** De best practices raden daarvoor een deny-regel aan, zoals Edit(./prijzen/**).\n\nIn de praktijk is een prompt-hook wel handig voor oordelen met uitzonderingen, zoals 'is deze tekst af?'.",
+  "kernpunt": "Moet iets echt nooit gebeuren, laat dan een script beslissen en geen model.",
+  "toepassing": "Typ vandaag /hooks in een project waar je hooks gebruikt. Staat er een hook van het type prompt of agent die iets moet tegenhouden, laat Claude er dan een command-hook met exit 2 van maken.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

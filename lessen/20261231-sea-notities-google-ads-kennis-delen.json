@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-notities-google-ads-kennis-delen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Kennis delen in het team: wijzigingen vastleggen met notities in Google Ads",
+  "matrix": ["sea:8.3.4"],
+  "cel": "leadgen",
+  "titel": "Waarom stortten de aanvragen vorig voorjaar in? Niemand weet het meer",
+  "intro": "Je werkt een nieuwe collega in op het account van een installatiebedrijf. Hij vraagt waarom de aanvragen vorig voorjaar twee weken instortten. Niemand weet het nog. Het team wil voortaan elke grote wijziging vastleggen, zodat iedereen het later terugvindt. De nieuwe collega heeft voorlopig alleen-lezentoegang tot het account.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke afspraak werkt?",
+    "opties": [
+      "De nieuwe collega houdt de notities in Google Ads bij, want met alleen-lezentoegang mag je wel notities maken, maar geen campagnes wijzigen.",
+      "Iedereen zet een notitie in Google Ads, want die is alleen zichtbaar voor wie hem schreef, zodat ieder zijn eigen logboek heeft.",
+      "Je houdt een los document bij in plaats van notities, want notities in Google Ads kun je later niet terugzoeken op een periode.",
+      "Iedereen zet een notitie in Google Ads bij de wijziging, want die ziet iedereen met toegang; de nieuwe collega kan alleen nog meelezen."
+    ],
+    "juist": 3
+  },
+  "kern": "Notities in Google Ads ziet iedereen met toegang tot het account. Maken en bewerken kan alleen wie toegang heeft om te bewerken.",
+  "afleiders": [
+    "**Collega maakt notities:** met alleen leestoegang kun je notities wel zien, maar niet maken. Daarvoor heb je toegang om te bewerken nodig.",
+    "**Alleen voor de schrijver:** volgens Google kan iedereen met toegang tot het account een notitie zien. Juist daardoor is het een gedeeld logboek.",
+    "**Niet terug te zoeken:** je kunt notities filteren op een periode en zo alle notities uit die tijd terugzien.",
+    ""
+  ],
+  "kort": "Denk aan een logboek dat aan een machine in een fabriek hangt. Wie iets aan de machine verandert, schrijft het erin, met de datum. De volgende monteur ziet meteen wat er gebeurde, zonder rond te bellen. Een notitie in Google Ads werkt zo: hij hangt op de datum in de grafiek. Wie later een dip ziet, ziet de verklaring er direct bij.",
+  "begrippen": [
+    { "term": "Notitie", "uitleg": "een korte tekst in Google Ads bij een datum, die uitlegt wat er op dat moment in het account gebeurde." },
+    { "term": "Prestatiegrafiek", "uitleg": "de grafiek bovenaan in Google Ads die resultaten zoals klikken of conversies per dag laat zien." },
+    { "term": "Alleen-lezentoegang", "uitleg": "toegang waarmee je alles in het account kunt bekijken, maar niets kunt wijzigen." }
+  ],
+  "uitleg": "Volgens de Google Ads-hulppagina over notities:\n- Notities geven context bij belangrijke gebeurtenissen, zoals een piek in verkeer of een lager budget voor een campagne.\n- Ze staan bij de prestatiegrafiek, zodat je ziet wat er op een bepaald moment gebeurde.\n- Iedereen met toegang tot het account kan notities zien. Alleen wie toegang heeft om te bewerken, kan ze maken, bewerken of verwijderen.\n- Je kunt filteren op een periode om alle notities uit die tijd te zien.\n\nIn de praktijk maakt een korte vaste vorm notities bruikbaar voor het hele team:\n- wat je veranderde;\n- waarom;\n- wat je verwacht en wanneer je het controleert.\n\nZo leert een nieuwe collega het account kennen uit de geschiedenis zelf. En jij hoeft niet elke keer opnieuw uit te leggen wat er ooit gebeurde.",
+  "kernpunt": "Leg elke grote wijziging vast in een notitie in het account zelf: wat, waarom en wanneer je het controleert.",
+  "toepassing": "Zet vandaag bij één klant een notitie bij de laatste grote wijziging die nog niet beschreven is, met wat, waarom en wanneer je het controleert.",
+  "bron": {
+    "titel": "About notes - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/7561135?hl=en"
+  }
+}

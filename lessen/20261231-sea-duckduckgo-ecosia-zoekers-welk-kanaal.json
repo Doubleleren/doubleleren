@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-duckduckgo-ecosia-zoekers-welk-kanaal",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "De rol van kanalen bepalen: zoekers op DuckDuckGo en Ecosia bereiken met Microsoft Advertising",
+  "matrix": ["sea:7.4.1"],
+  "cel": "leadgen",
+  "titel": "Veel bezoekers via DuckDuckGo en Ecosia: hoe bereik je die met advertenties?",
+  "intro": "Een advocatenkantoor voor privacyrecht adverteert alleen in Google Ads. In GA4 ziet de klant dat een flink deel van het organische verkeer van DuckDuckGo en Ecosia komt. Hij vraagt of hij ook op die zoekmachines advertenties kan tonen, en via welk kanaal.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Een zoekcampagne in Microsoft Advertising, want zoekadvertenties daar kunnen bij zoekresultaten op DuckDuckGo en Ecosia verschijnen.",
+      "Een Audience-campagne in Microsoft Advertising, want die advertenties verschijnen tussen de zoekresultaten van DuckDuckGo en Ecosia.",
+      "Een campagne in ChatGPT Ads, want die advertenties verschijnen ook bij de zoekresultaten van privacyvriendelijke zoekmachines.",
+      "Geen extra kanaal, want privacyvriendelijke zoekmachines zoals DuckDuckGo en Ecosia tonen geen advertenties bij zoekresultaten."
+    ],
+    "juist": 0
+  },
+  "kern": "Zoekadvertenties van Microsoft Advertising kunnen verschijnen bij zoekresultaten op onder meer Bing, Yahoo, DuckDuckGo en Ecosia.",
+  "afleiders": [
+    "",
+    "**Audience-campagne:** die advertenties verschijnen op sites als MSN, Microsoft Edge en Outlook.com, niet bij zoekresultaten. Voor zoekers heb je zoekadvertenties nodig.",
+    "**ChatGPT Ads:** die advertenties verschijnen onder de antwoorden in ChatGPT, niet bij de zoekresultaten van andere zoekmachines.",
+    "**Geen advertenties:** volgens Microsoft kunnen zoekadvertenties juist bij zoekresultaten op DuckDuckGo en Ecosia verschijnen."
+  ],
+  "kort": "Denk aan een krant die zijn advertentiepagina's ook in een paar streekbladen laat meedrukken. Wie in de krant adverteert, staat dan ook in die bladen. Microsoft doet iets vergelijkbaars met zoekadvertenties: ze kunnen ook op zoekmachines van partners verschijnen. Zo bereik je met één campagne zoekers die Google niet gebruiken.",
+  "begrippen": [
+    { "term": "Zoekadvertentie", "uitleg": "een advertentie die verschijnt bij zoekresultaten, als iemand zoekt op iets wat bij je zoekwoorden past." },
+    { "term": "Audience-campagne", "uitleg": "een campagne in Microsoft Advertising met beeldadvertenties op sites als MSN en Outlook.com, gericht op een doelgroep." },
+    { "term": "Advertentiedistributie", "uitleg": "de instelling die bepaalt of je zoekadvertenties op het hele netwerk verschijnen of alleen op Microsoft-sites en geselecteerd verkeer." }
+  ],
+  "uitleg": "Volgens de Microsoft-pagina over het Microsoft Advertising Network:\n- **Zoekadvertenties** bereiken mensen die actief zoeken. Ze kunnen verschijnen bij zoekresultaten op sites als Microsoft Bing, AOL, Yahoo, DuckDuckGo, Ecosia en andere partners.\n- **Audience-advertenties** bereiken je doelgroep op sites als MSN, Microsoft Start, Microsoft Edge en Outlook.com.\n- Met de instellingen voor advertentiedistributie kies je of je zoekadvertenties op het hele netwerk verschijnen, of alleen op Microsoft-sites en geselecteerd verkeer.\n- Waar je advertenties verschijnen, hangt ook af van je doel, het advertentietype en de targeting.\n\nIn de praktijk: bepaal de rol van een kanaal op waar de doelgroep zoekt. Gebruik het verkeer per zoekmachine uit GA4 als onderbouwing. Start met dezelfde zoekwoorden als in Google, zodat je de resultaten eerlijk kunt vergelijken.",
+  "kernpunt": "Komt een deel van het verkeer van andere zoekmachines dan Google, kijk dan of Microsoft Advertising die zoekers bereikt.",
+  "toepassing": "Open vandaag bij één leadgenklant in GA4 het verkeer per bron, en noteer welk deel van het organische zoekverkeer niet van Google komt.",
+  "bron": {
+    "titel": "What is the Microsoft Advertising Network? - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutadvertisingnetwork"
+  }
+}

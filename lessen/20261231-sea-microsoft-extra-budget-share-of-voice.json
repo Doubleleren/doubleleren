@@ -1,0 +1,43 @@
+{
+  "id": "20261231-sea-microsoft-extra-budget-share-of-voice",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "Extra budget voor Microsoft Ads onderbouwen met het share of voice-rapport",
+  "matrix": ["sea:2.5.3"],
+  "cel": "ecom",
+  "titel": "€500 extra per maand: welk cijfer pleit voor Microsoft?",
+  "intro": "Een webshop in fietsonderdelen wil €500 per maand extra uitgeven en twijfelt tussen Google en Microsoft. De zoekcampagne in Microsoft Ads haalt een ROAS van 650%, bij een doel van 400%. In het share of voice-rapport staat: Impression share 23%, Top impression share lost to budget 38%, Absolute top impression share lost to rank 5%, Relative CTR 1,4.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk cijfer onderbouwt het best dat extra budget op Microsoft iets oplevert?",
+    "opties": [
+      "De Top impression share lost to budget van 38%, want zoveel vertoningen bovenaan liep de campagne mis door te weinig budget.",
+      "De Absolute top impression share lost to rank van 5%, want dat is het deel dat de campagne misliep door een te laag budget.",
+      "De Impression share van 23%, want de overige 77% van de vertoningen ging naar concurrenten met een hoger dagbudget.",
+      "De Relative CTR van 1,4, want een CTR boven het gemiddelde betekent dat de campagne bij meer budget meer vertoningen krijgt."
+    ],
+    "juist": 0
+  },
+  "kern": "Alleen dit cijfer laat zien dat er vertoningen bovenaan bleven liggen door te weinig budget. Samen met een ROAS boven het doel is dat je onderbouwing.",
+  "afleiders": [
+    "",
+    "**Lost to rank:** dit verlies komt door een te lage advertentierang. Die hangt af van onder meer bod, advertentieprestaties en relevantie, niet van budget.",
+    "**Impression share 23%:** de rest gaat niet alleen naar concurrenten met meer budget. Microsoft meet apart hoeveel je misloopt door budget en hoeveel door rang.",
+    "**Relative CTR:** die vergelijkt je CTR met andere advertenties op dezelfde plekken. Hij zegt niets over vertoningen die je misliep door budget."
+  ],
+  "kort": "Denk aan een marktkraam die om twee uur uitverkocht is, terwijl er nog klanten in de rij staan. Meer voorraad meenemen levert dan direct meer verkoop op. Lopen de klanten naar de buurman omdat zijn kraam beter is, dan helpt extra voorraad niet. Het rapport vertelt welk van de twee er speelt. Alleen in het eerste geval is meer budget het antwoord.",
+  "begrippen": [
+    { "term": "Share of voice-rapport", "uitleg": "een rapport in Microsoft Ads dat schat hoeveel vertoningen en klikken je kreeg en hoeveel je misliep, en waardoor." },
+    { "term": "Impression share", "uitleg": "het geschatte deel van alle vertoningen in je markt dat je advertentie kreeg." },
+    { "term": "Advertentierang", "uitleg": "bepaalt waar je advertentie staat ten opzichte van andere, op basis van onder meer bod, prestaties en relevantie." },
+    { "term": "ROAS", "uitleg": "omzet gedeeld door advertentiekosten, als percentage. 650% is €6,50 omzet per €1." }
+  ],
+  "uitleg": "Volgens de Microsoft-pagina over het share of voice-rapport:\n- **Impression share:** het geschatte deel van alle beschikbare vertoningen in je markt dat je kreeg.\n- **Top impression share lost to budget:** het geschatte deel van de vertoningen boven de zoekresultaten dat je misliep door onvoldoende budget.\n- **Absolute top impression share lost to rank:** hoe vaak een te lage advertentierang je van de eerste plek hield. Die rang hangt af van onder meer bod, advertentieprestaties, relevantie, extensies en concurrenten.\n- **Relative CTR:** je CTR gedeeld door de gemiddelde CTR van advertenties op dezelfde plekken.\n- Het rapport is een schatting op basis van zoekverkeer. Voor harde cijfers gebruik je de gewone rapporten.\n\nIn de praktijk onderbouw je extra budget met twee dingen samen: rendement boven het doel én vertoningen die blijven liggen door budget. Verhoog stap voor stap en controleer of de ROAS boven het doel blijft.",
+  "kernpunt": "Onderbouw extra budget voor Microsoft met verlies door budget plus rendement boven het doel, niet met een laag vertoningsaandeel alleen.",
+  "toepassing": "Zet vandaag bij één klant in Microsoft Ads de kolommen Competitive (Share of Voice) aan via Columns > Modify columns, en noteer per campagne het verlies door budget.",
+  "bron": {
+    "titel": "The share of voice report shows how well you're competing - Microsoft Advertising | Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_imprsharereports"
+  }
+}

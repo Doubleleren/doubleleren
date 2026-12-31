@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-30T05:35:29",
+    "bijgewerkt":  "2026-12-31T05:32:41",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -3898,16 +3898,16 @@
                                       "12.1.1",
                                       "12.1.6"
                                   ],
-                       "kernpunt":  "Wil een klant uit AI Overviews, bespreek dan eerst wat een snippet-beperking kost in gewone klikken, want dezelfde instelling raakt allebei.",
+                       "kernpunt":  "Wil een klant uit AI Overviews, kijk dan naar de AI-instelling in Search Console, niet naar Google-Extended.",
                        "bron":  {
-                                    "titel":  "AI features and your website | Google Search Central",
-                                    "url":  "https://developers.google.com/search/docs/appearance/ai-features"
+                                    "titel":  "Control how your content is used for generative AI at Google | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "alle",
-                       "herzien":  "2026-11-06"
+                       "herzien":  "2026-12-31"
                    },
                    {
                        "id":  "20261105-gtm-klik-telefoonnummer",
@@ -17958,6 +17958,582 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-cro-interval-door-nul-productpagina",
+                       "titel":  "\u0027+4% voor variant B\u0027, maar het interval loopt van -2% tot +10%",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Statistiek: een betrouwbaarheidsinterval dat door nul loopt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.1.3"
+                                  ],
+                       "kernpunt":  "Lees bij elk testresultaat eerst of het interval nul bevat, en pas daarna het getal in het midden.",
+                       "bron":  {
+                                    "titel":  "Online Statistics Education: Significance Testing and Confidence Intervals",
+                                    "url":  "https://onlinestatbook.com/2/logic_of_hypothesis_testing/sign_conf.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-cro-journeymap-warmtepomp-aannames",
+                       "titel":  "Een middag journey mappen, zonder één klant te spreken",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Customer journey map: waar de inhoud vandaan komt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.4.2"
+                                  ],
+                       "kernpunt":  "Vul gedachten en gevoelens in een journey map pas in als je ze bij echte klanten hebt opgehaald. Tot dan staan ze er als aanname.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Journey Mapping 101",
+                                    "url":  "https://www.nngroup.com/articles/journey-mapping-101/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-cro-meetplan-generate-lead-waarde",
+                       "titel":  "\u0027offerte_verstuurd\u0027 of generate_lead: wat komt in het meetplan?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Meetplan: een offerteaanvraag meten met een aanbevolen event",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:1.3.2"
+                                  ],
+                       "kernpunt":  "Kijk eerst of er een aanbevolen event bestaat voordat je een eigen eventnaam bedenkt, en stuur bij elke waarde de valuta mee.",
+                       "bron":  {
+                                    "titel":  "Google Analytics Help: [GA4] Recommended events",
+                                    "url":  "https://support.google.com/analytics/answer/9267735"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-cro-safari-weinig-bestellingen-niet-overslaan",
+                       "titel":  "\u0027Safari levert bijna niets op, die slaan we over\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Browser- en apparaatcheck: welke browsers test je?",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.3.1"
+                                  ],
+                       "kernpunt":  "Lees weinig gebruik van een browser niet als reden om hem over te slaan, maar als vraag: werkt de site daar wel?",
+                       "bron":  {
+                                    "titel":  "MDN Web Docs: Strategies for carrying out testing",
+                                    "url":  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Testing_strategies"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-cro-testplan-qa-routes-bezorgkeuze",
+                       "titel":  "Het testplan is bijna af. Wat moet QA nog weten?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Testopzet documenteren: wat QA nodig heeft vóór livegang",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.1.1"
+                                  ],
+                       "kernpunt":  "Schrijf in elk testplan per route van de bezoeker op wat hij hoort te zien. Dat is de checklist voor QA.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Create a basic experiment plan",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/create-a-basic-experiment-plan"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-cro-variantcode-element-nog-niet-geladen",
+                       "titel":  "In de console werkt je variant, live geeft hij \u0027null\u0027",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "JavaScript voor varianten: code die te vroeg draait",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:3.2.2"
+                                  ],
+                       "kernpunt":  "Test variantcode niet alleen in de console van een geladen pagina. Laat hem draaien zoals hij live draait, en check of hij op het element wacht.",
+                       "bron":  {
+                                    "titel":  "MDN Web Docs: Document: querySelector() method",
+                                    "url":  "https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-faq-antwoorden-pas-na-klik-laden",
+                       "titel":  "Antwoorden pas ophalen na een klik: sneller, maar ook beter?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Mobile-first: uitklapblokken mogen, maar geen inhoud die pas na een klik wordt opgehaald",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "8.1.2",
+                                      "5.3.3"
+                                  ],
+                       "kernpunt":  "Uitklappen mag, ophalen na een tik niet: de tekst moet al in de pagina staan voordat iemand ergens op drukt.",
+                       "bron":  {
+                                    "titel":  "Mobile-first indexing best practices | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+                                },
+                       "video":  {
+                                     "titel":  "Essential JavaScript SEO tips - JavaScript SEO",
+                                     "kanaal":  "Google Search Central",
+                                     "url":  "https://www.youtube.com/watch?v=nwGY-9lwTF4"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-geheimscan-hook-script-weg-commit-door",
+                       "titel":  "Het scanscript is weg, en Claude commit gewoon door",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een beveiligende hook die zelf faalt: onFailure op block",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.1",
+                                      "coderen-met-ai:6.2.1"
+                                  ],
+                       "kernpunt":  "Beschermt een hook iets, laat hem dan ook dichtgaan als hij zelf kapot is.",
+                       "bron":  {
+                                    "titel":  "Hooks reference | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/hooks"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-hypotheekblog-schrijver-en-controleur",
+                       "titel":  "De blog is van marketing, de adviseur leest na: wiens naam erboven?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "E-E-A-T: schrijver en deskundige controleur eerlijk vermelden bij YMYL-blogs",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "11.1.6",
+                                      "11.1.3"
+                                  ],
+                       "kernpunt":  "Noem bij geld- of gezondheidsonderwerpen wie schreef en welke deskundige nalas, en dat laatste alleen als die deskundige de tekst echt las.",
+                       "bron":  {
+                                    "titel":  "Creating helpful, reliable, people-first content | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+                                },
+                       "video":  {
+                                     "titel":  "Author SEO: Optimize Your Site for Google E-E-A-T",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=D9hyyjQ-t90"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen",
+                       "juistLangst":  true
+                   },
+                   {
+                       "id":  "20261231-kostenpagina-uit-ai-overviews-snippet-houden",
+                       "titel":  "Weg uit AI Overviews, maar de tekst onder de link houden: hoe?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Uit AI Overviews en AI Mode, maar de gewone snippet houden: de AI-instelling in Search Console",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "12.1.5"
+                                  ],
+                       "kernpunt":  "Wil een klant alleen uit de AI-antwoorden van Google, kies dan de AI-instelling in Search Console en laat snippets en indexering met rust.",
+                       "bron":  {
+                                    "titel":  "Search generative AI control - Search Console Help",
+                                    "url":  "https://support.google.com/webmasters/answer/16908024"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-loop-in-lange-sessie-verbruik",
+                       "titel":  "Een korte check elk kwartier, en toch schiet je verbruik omhoog",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Contextbeheer: een /loop in een lange sessie stuurt elke keer het hele gesprek mee",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:3.2.2",
+                                      "coderen-met-ai:5.1.1"
+                                  ],
+                       "kernpunt":  "Start een /loop in een eigen, lege sessie, niet in het gesprek waar je al uren in werkt.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-partnercontract-verplichte-link",
+                       "titel":  "Veertig partners moeten linken: slim contract of risico?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Externe links: een link die je in een partnercontract verplicht",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "2.1.16"
+                                  ],
+                       "kernpunt":  "Leg in een contract nooit een gewone link vast; laat de partner altijd vrij om hem te markeren.",
+                       "bron":  {
+                                    "titel":  "Spam policies for Google web search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/essentials/spam-policies"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-prompt-hook-prijzenmap-toch-bewerkt",
+                       "titel":  "De hook moest de prijzenmap beschermen, en toch is zomer.csv bewerkt",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een hook die iets moet tegenhouden: command-hook of prompt-hook",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.1",
+                                      "coderen-met-ai:6.2.3"
+                                  ],
+                       "kernpunt":  "Moet iets echt nooit gebeuren, laat dan een script beslissen en geen model.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-robots-blokkeert-css-map-thema",
+                       "titel":  "Nieuw thema, en Google ziet de productpagina als kale tekst",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "CSS en JavaScript geblokkeerd in robots.txt: wat Google dan van een pagina ziet",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "5.3.6",
+                                      "1.3.6"
+                                  ],
+                       "kernpunt":  "Ziet de screenshot in de live test er anders uit dan de pagina voor bezoekers, kijk dan eerst in robots.txt of er CSS of scripts geblokkeerd zijn.",
+                       "bron":  {
+                                    "titel":  "Introduction to robots.txt | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-sea-chatgpt-ads-naast-shopping-rol-in-mix",
+                       "titel":  "ROAS 8 in ChatGPT, 4 in Shopping: alles naar ChatGPT?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De rol van ChatGPT Ads in de totale mix duiden: aanvullend of overlappend met Google Shopping",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.5.4"
+                                  ],
+                       "kernpunt":  "Een hoge ROAS in één platform zegt nog niet of een kanaal aanvult of overlapt: kijk naar de echte orders.",
+                       "bron":  {
+                                    "titel":  "ChatGPT Ads overview for advertisers | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-sea-chatgpt-bid-cap-geen-vaste-prijs",
+                       "titel":  "Bid Cap €40, toch €46 per aankoop: is er iets kapot?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: de Bid Cap is een maximaal bod per conversie, geen vaste prijs per aankoop",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.2.3"
+                                  ],
+                       "kernpunt":  "Zet een Bid Cap nooit in een rapport als \u0027onze kosten per aankoop\u0027: het is een grens voor het bod, geen prijs.",
+                       "bron":  {
+                                    "titel":  "Creating conversion-optimized campaigns in Ads Manager | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-sea-chatgpt-bid-cap-niet-te-vroeg-bijsturen",
+                       "titel":  "Vier dagen, drie aanvragen van €95: de Bid Cap nu al aanpassen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: de Bid Cap bijsturen op basis van genoeg resultaten",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.2.3"
+                                  ],
+                       "kernpunt":  "Pas een Bid Cap pas flink aan als er genoeg aanvragen zijn om een patroon te zien, niet na een paar dagen.",
+                       "bron":  {
+                                    "titel":  "Creating conversion-optimized campaigns in Ads Manager | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-sea-duckduckgo-ecosia-zoekers-welk-kanaal",
+                       "titel":  "Veel bezoekers via DuckDuckGo en Ecosia: hoe bereik je die met advertenties?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De rol van kanalen bepalen: zoekers op DuckDuckGo en Ecosia bereiken met Microsoft Advertising",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:7.4.1"
+                                  ],
+                       "kernpunt":  "Komt een deel van het verkeer van andere zoekmachines dan Google, kijk dan of Microsoft Advertising die zoekers bereikt.",
+                       "bron":  {
+                                    "titel":  "What is the Microsoft Advertising Network? - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_aboutadvertisingnetwork"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-sea-kwaliteitsscore-nieuwe-zoekwoorden-eigen-groep",
+                       "titel":  "Nieuwe zoekwoorden, oude advertenties: waar zit het lek in de score?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "De onderdelen van de kwaliteitsscore analyseren: nieuwe zoekwoorden in een advertentiegroep met een ander thema",
+                       "type":  "herhaling",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.5.3"
+                                  ],
+                       "kernpunt":  "Zakt alleen de advertentierelevantie bij een nieuwe groep zoekwoorden, geef die zoekwoorden dan een eigen groep met eigen tekst.",
+                       "bron":  {
+                                    "titel":  "5 ways to use Quality Score to improve your performance - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/6167130?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-sea-microsoft-extra-budget-share-of-voice",
+                       "titel":  "€500 extra per maand: welk cijfer pleit voor Microsoft?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Extra budget voor Microsoft Ads onderbouwen met het share of voice-rapport",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:2.5.3"
+                                  ],
+                       "kernpunt":  "Onderbouw extra budget voor Microsoft met verlies door budget plus rendement boven het doel, niet met een laag vertoningsaandeel alleen.",
+                       "bron":  {
+                                    "titel":  "The share of voice report shows how well you\u0027re competing - Microsoft Advertising | Microsoft Learn",
+                                    "url":  "https://learn.microsoft.com/en-us/advertising/msa-help/hlp_ba_conc_imprsharereports"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-sea-notities-google-ads-kennis-delen",
+                       "titel":  "Waarom stortten de aanvragen vorig voorjaar in? Niemand weet het meer",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Kennis delen in het team: wijzigingen vastleggen met notities in Google Ads",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:8.3.4"
+                                  ],
+                       "kernpunt":  "Leg elke grote wijziging vast in een notitie in het account zelf: wat, waarom en wanneer je het controleert.",
+                       "bron":  {
+                                    "titel":  "About notes - Google Ads Help",
+                                    "url":  "https://support.google.com/google-ads/answer/7561135?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-sea-verificatie-financiele-diensten-hypotheekleads",
+                       "titel":  "Hypotheekleads zonder eigen vergunning: wie start de verificatie?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads-beleid voor financiële diensten: verificatie in Nederland voor een leadsite zonder eigen vergunning",
+                       "type":  "verdieping",
+                       "niveau":  "expert",
+                       "matrix":  [
+                                      "sea:1.10.1"
+                                  ],
+                       "kernpunt":  "Heeft een financiële klant zelf geen vergunning, zoek dan eerst de geverifieerde partij die voor hem tekent, niet het G2-formulier.",
+                       "bron":  {
+                                    "titel":  "Financial Services Verification - Netherlands - Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/15332527?hl=en\u0026co=GENIE.CountryCode%3DNL"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20261231-social-bereikcampagne-welke-kpi",
+                       "titel":  "Een nieuw merk bekend maken: waaraan zie je of het gelukt is?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Funnelstrategie: doelstellingen vertalen naar campagne-KPI\u0027s",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.3.3"
+                                  ],
+                       "kernpunt":  "Kies de KPI pas als het doel in één zin vaststaat, en neem het cijfer dat precies die zin meet.",
+                       "bron":  {
+                                    "titel":  "Ad Set - Marketing API reference - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-social-meta-conversion-leads-welke-fase",
+                       "titel":  "CRM koppelen aan Meta: op welke salesfase laat je sturen?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Meta-leadgeneratie: leadkwaliteit terugkoppelen via het CRM",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "social-ads:1.6.2"
+                                  ],
+                       "kernpunt":  "Laat Meta sturen op de eerste salesfase die snel bekend is en die maar een deel van de leads haalt.",
+                       "bron":  {
+                                    "titel":  "Conversions API for CRM integration - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-social-meta-drie-doelgroepen-eigen-budget",
+                       "titel":  "Drie doelgroepen eerlijk testen: waar zet je het budget?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Meta: campagnebudget (CBO) of budget per advertentieset (ABO) kiezen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:1.2.2"
+                                  ],
+                       "kernpunt":  "Wil je advertentiesets eerlijk vergelijken, geef ze dan elk een eigen budget; wil je vooral resultaat, laat Meta verdelen met één campagnebudget.",
+                       "bron":  {
+                                    "titel":  "Advantage Campaign Budget - Marketing API - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/advantage-campaign-budget"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-social-meta-instant-form-hogere-intentie",
+                       "titel":  "Offerteaanvragen vol tikfouten: welke formulierinstelling pak je aan?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Meta-leadgeneratie: Instant Forms bouwen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:1.6.1"
+                                  ],
+                       "kernpunt":  "Klaagt sales over slordige of vergeten aanvragen, kijk dan eerst naar het formuliertype voordat je extra vragen toevoegt.",
+                       "bron":  {
+                                    "titel":  "Lead Forms for Ads - Marketing API - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-social-pinterest-domein-al-geclaimd",
+                       "titel":  "Het domein van de webshop staat nog in het Pinterest-account van het oude bureau",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Pinterest inrichten: bedrijfsaccount en domeinclaim",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:3.1.1"
+                                  ],
+                       "kernpunt":  "Claim een domein altijd in een account van de klant zelf, want het kan maar in één account tegelijk staan.",
+                       "bron":  {
+                                    "titel":  "Claim your website - Pinterest Help",
+                                    "url":  "https://help.pinterest.com/en/business/article/claim-your-website"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20261231-social-pinterest-pintitel-zoekwoord-vooraan",
+                       "titel":  "\u0027Ontdek onze nieuwste collectie\u0027: een sterke pintitel voor een vloerkleed?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Pinterest: pintitel en tekstoverlay afstemmen op zoekgedrag",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:5.4.1"
+                                  ],
+                       "kernpunt":  "Begin een pintitel met de woorden waarop mensen zoeken; de creatieve zin mag erna.",
+                       "bron":  {
+                                    "titel":  "Review ad specs - Pinterest Help",
+                                    "url":  "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
                    }
                ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": "20261231-social-bereikcampagne-welke-kpi",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Funnelstrategie: doelstellingen vertalen naar campagne-KPI's",
+  "matrix": ["social-ads:4.3.3"],
+  "cel": "ecom",
+  "titel": "Een nieuw merk bekend maken: waaraan zie je of het gelukt is?",
+  "intro": "Een webshop in duurzame babykleding lanceert in maart een nieuw merk op Meta. De klant formuleert het doel zo: zoveel mogelijk verschillende ouders in Nederland laten kennismaken met het merk, en de advertentie gemiddeld niet vaker dan twee keer per week laten zien. Na maart wil hij weten of de campagne geslaagd is.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke KPI laat zien of het doel van maart gehaald is?",
+    "opties": [
+      "Het aantal bereikte mensen en de gemiddelde frequentie, want die meten precies wat de klant als doel noemde.",
+      "De ROAS van de campagne, want de klant wil uiteindelijk omzet en die laat zien of het nieuwe merk verkoopt.",
+      "De CTR van de advertenties, want een hoog klikpercentage laat zien dat veel verschillende ouders het merk kennen.",
+      "De kosten per aankoop, want daarmee vergelijk je deze campagne eerlijk met de andere campagnes van de klant."
+    ],
+    "juist": 0
+  },
+  "kern": "Het doel gaat over hoeveel verschillende mensen de advertentie zien en hoe vaak. Bereik en frequentie tellen precies dat.",
+  "afleiders": [
+    "",
+    "**ROAS:** die meet omzet per bestede euro. Omzet is niet het doel dat de klant voor maart noemde, dus ROAS zegt niet of dat doel gehaald is.",
+    "**CTR:** die telt klikken op vertoningen. Hij zegt niet hoeveel verschillende mensen je bereikte of hoe vaak iemand de advertentie zag.",
+    "**Kosten per aankoop:** die hoort bij een doel rond verkopen. Deze campagne moet mensen laten kennismaken, dus de vergelijking meet het verkeerde."
+  ],
+  "kort": "Denk aan een folder die je in een wijk rondbrengt. Het doel is elke brievenbus één of twee keer. Dan tel je achteraf de brievenbussen, niet hoeveel mensen de volgende dag in de winkel staan. Een KPI is pas bruikbaar als hij meet wat het doel belooft.",
+  "begrippen": [
+    { "term": "KPI", "uitleg": "het cijfer waarmee je afspreekt of een campagne geslaagd is." },
+    { "term": "Bereik", "uitleg": "het aantal verschillende mensen dat je advertentie minstens één keer zag." },
+    { "term": "Frequentie", "uitleg": "hoe vaak iemand je advertentie gemiddeld zag." },
+    { "term": "ROAS en CTR", "uitleg": "ROAS is omzet gedeeld door advertentiekosten. CTR is het deel van de vertoningen waarop iemand klikte." }
+  ],
+  "uitleg": "De doelen in Meta laten zien dat elke fase iets anders meet. Volgens de Marketing API-referentie over advertentiesets:\n- **REACH** optimaliseert om zoveel mogelijk unieke mensen te bereiken per dag of per periode die je in de frequentie-instelling opgeeft.\n- Het veld voor frequentie-instellingen (frequency_control_specs) kun je alleen invullen bij de doelen REACH en THRUPLAY.\n- **AD_RECALL_LIFT** richt zich op mensen die de advertentie eerder onthouden.\n- **OFFSITE_CONVERSIONS** en **VALUE** sturen op conversies en aankoopwaarde.\n\nIn de praktijk werk je in drie stappen:\n1. Laat de klant het doel in één zin zeggen.\n2. Kies het cijfer dat precies dat doel meet, en spreek een streefwaarde af.\n3. Leg vast welke cijfers je wel laat zien maar niet als maatstaf gebruikt.\n\nZo voorkom je dat een bereikcampagne na afloop wordt afgerekend op verkopen.",
+  "kernpunt": "Kies de KPI pas als het doel in één zin vaststaat, en neem het cijfer dat precies die zin meet.",
+  "toepassing": "Neem vandaag één lopende campagne van een klant. Schrijf het doel in één zin op en kijk of de KPI in je rapportage dat doel echt meet.",
+  "bron": {
+    "titel": "Ad Set - Marketing API reference - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign/"
+  }
+}

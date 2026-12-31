@@ -1,0 +1,42 @@
+{
+  "id": "20261231-social-pinterest-pintitel-zoekwoord-vooraan",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Pinterest: pintitel en tekstoverlay afstemmen op zoekgedrag",
+  "matrix": ["social-ads:5.4.1"],
+  "cel": "ecom",
+  "titel": "'Ontdek onze nieuwste collectie': een sterke pintitel voor een vloerkleed?",
+  "intro": "Een webshop in vloerkleden maakt Pinterest-advertenties voor een wasbaar vloerkleed. Uit onderzoek blijkt dat mensen vooral zoeken op 'wasbaar vloerkleed woonkamer'. Het ontwerp is klaar. De pintitel is 'Ontdek onze nieuwste collectie: Lotte, het kleed dat alles kan'. De tekstoverlay op de afbeelding is 'Liefde op het eerste gezicht'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je als eerste aan?",
+    "opties": [
+      "Je zet 'wasbaar vloerkleed' vooraan in de titel, want in de feed is vaak alleen het begin van de titel te zien.",
+      "Je laat de titel leeg en zet alles in de beschrijving, want de beschrijving staat in de feed groot onder de pin.",
+      "Je houdt de overlay zoals hij is, want een speelse zin valt op Pinterest meer op dan wat het kleed precies doet.",
+      "Je zet de zoekwoorden alleen in de bordtitel, want Pinterest gebruikt de titel van de pin zelf niet bij zoeken."
+    ],
+    "juist": 0
+  },
+  "kern": "Het zoekwoord hoort vooraan in de titel. Afhankelijk van het apparaat toont Pinterest in de feed alleen de eerste 20 à 25 tekens.",
+  "afleiders": [
+    "",
+    "**Titel leeg, alles in de beschrijving:** de beschrijving staat niet in de home- of zoekfeed. Zonder titel toont Pinterest daar helemaal niets.",
+    "**Speelse overlay houden:** Pinterest raadt juist aan helderheid boven slimheid te zetten. Een overlay zegt beter wat je krijgt, zoals 'waterproof' of 'free shipping'.",
+    "**Alleen de bordtitel:** Pinterest raadt aan in elke pintitel en beschrijving relevante zoekwoorden te zetten, niet alleen in borden."
+  ],
+  "kort": "Vergelijk het met de rug van een boek in de kast. Je ziet alleen de eerste woorden, dus daar moet staan waar het boek over gaat. 'Ontdek onze nieuwste' vertelt niemand dat het om een wasbaar vloerkleed gaat. Wie zoekt, wil meteen herkennen wat hij zocht.",
+  "begrippen": [
+    { "term": "Pintitel", "uitleg": "de titel bij een pin of advertentie, tot 100 tekens. In de feed is vaak alleen het begin te zien." },
+    { "term": "Tekstoverlay", "uitleg": "tekst die in de afbeelding zelf staat." },
+    { "term": "Beschrijving", "uitleg": "de langere tekst bij een pin. Je ziet hem niet in de feed, maar Pinterest gebruikt hem om te bepalen voor wie de pin relevant is." }
+  ],
+  "uitleg": "Volgens de Pinterest-pagina met advertentiespecificaties:\n- Een titel mag tot 100 tekens. Afhankelijk van het apparaat zijn de eerste 20 à 25 tekens in de feed te zien.\n- Zonder titel en zonder rich pin-titel staat er niets.\n- De beschrijving mag tot 800 tekens. Hij staat niet in de home- of zoekfeed, maar het algoritme gebruikt hem voor relevantie.\n- Aanbevolen beeldverhouding: 2:3 (1000 × 1500 pixels).\n\nVolgens het Pinterest-blog over je publiek opbouwen gebruiken mensen Pinterest als zoekmachine. Zet daarom altijd een titel en beschrijving met relevante zoekwoorden, en vul alle velden in.\n\nVolgens het blog over creatives onderin de funnel: zeg helder wat de koper krijgt, kies een leesbare lettergrootte en laat de landingspagina passen bij de pin.\n\nIn de praktijk: de merknaam of productnaam ('Lotte') mag na het zoekwoord.",
+  "kernpunt": "Begin een pintitel met de woorden waarop mensen zoeken; de creatieve zin mag erna.",
+  "toepassing": "Pak vandaag vijf actieve pins of advertenties van één klant. Zeggen de eerste 25 tekens van de titel wat het product is?",
+  "bron": {
+    "titel": "Review ad specs - Pinterest Help",
+    "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+  }
+}

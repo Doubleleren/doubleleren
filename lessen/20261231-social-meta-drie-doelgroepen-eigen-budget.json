@@ -1,0 +1,43 @@
+{
+  "id": "20261231-social-meta-drie-doelgroepen-eigen-budget",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta: campagnebudget (CBO) of budget per advertentieset (ABO) kiezen",
+  "matrix": ["social-ads:1.2.2"],
+  "cel": "ecom",
+  "titel": "Drie doelgroepen eerlijk testen: waar zet je het budget?",
+  "intro": "Een webshop in hardloopschoenen wil in Meta drie doelgroepen tegen elkaar testen. Elke doelgroep krijgt een eigen advertentieset, met dezelfde advertenties. De klant wil na twee weken een eerlijke vergelijking. Daarom vraagt hij dat elke advertentieset ongeveer €30 per dag uitgeeft.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe stel je het budget in?",
+    "opties": [
+      "Eén campagnebudget van €90 per dag, want Meta verdeelt dat automatisch in gelijke delen over de drie sets.",
+      "Een campagnebudget van €90 met per set een minimum van €30, want dat minimum garandeert Meta elke dag.",
+      "Een budget van €30 per advertentieset, met budget delen uit, want dan bepaal je zelf wat elke set krijgt.",
+      "Een budget van €30 per advertentieset, met budget delen aan, want dan blijft elke set op zijn eigen bedrag."
+    ],
+    "juist": 2
+  },
+  "kern": "Met een budget per advertentieset leg je zelf vast wat elke set krijgt. Budget delen staat uit, zodat Meta geen geld tussen de sets verschuift.",
+  "afleiders": [
+    "**Eén campagnebudget:** Meta verdeelt dat niet in gelijke delen. Het schuift het geld doorlopend naar de set met de beste kansen op resultaat.",
+    "**Minimum per set:** zo'n minimum is volgens Meta een streven, geen garantie. Meta doet zijn best, maar belooft het bedrag niet.",
+    "",
+    "**Budget delen aan:** dan mogen de sets tot 20% van hun dagbudget met elkaar delen. De best lopende set krijgt dan meer, en de test is niet meer gelijk."
+  ],
+  "kort": "Vergelijk het met zakgeld voor drie kinderen. Geef je één pot en laat je Meta verdelen, dan krijgt wie het meest oplevert het meest. Wil je weten wat elk kind met hetzelfde bedrag doet, dan krijgt ieder een eigen envelop. Een campagnebudget is die ene pot. Een budget per advertentieset is de envelop.",
+  "begrippen": [
+    { "term": "Advertentieset", "uitleg": "het niveau onder de campagne. Hier stel je onder meer de doelgroep in, en bij een budget per set ook het budget." },
+    { "term": "Campagnebudget (CBO)", "uitleg": "één budget voor de hele campagne. Meta heet het nu Advantage campaign budget en verdeelt het zelf over de advertentiesets." },
+    { "term": "Budget per advertentieset (ABO)", "uitleg": "elke advertentieset krijgt een eigen budget dat jij instelt." },
+    { "term": "Budget delen", "uitleg": "een instelling bij budgetten per advertentieset: sets mogen dan een deel van hun dagbudget aan elkaar afstaan." }
+  ],
+  "uitleg": "Volgens de Meta-documentatie over **Advantage campaign budget**:\n- Meta verdeelt het campagnebudget in realtime over de advertentiesets, naar waar de beste kansen op resultaat liggen.\n- Je kunt per set een minimum of maximum instellen. Een minimum is geen garantie: Meta doet zijn best om het te halen.\n- Alle sets delen dezelfde biedstrategie. Zet je het campagnebudget uit, dan geef je elke set een eigen budget.\n\nVolgens de pagina over **budget delen** (ad set budget sharing) mogen sets tot 20% van hun dagbudget delen. Het werkt alleen met dagbudgetten en zonder campagnebudget.\n\nMeta kan een set op een dag ook meer laten uitgeven dan zijn dagbudget. Een test met eigen budgetten is dus niet per dag op de euro gelijk. In de praktijk vergelijk je daarom over de hele testperiode.\n\nIn de praktijk: wil je vooral zoveel mogelijk resultaat, dan past een campagnebudget. Beoordeel dan op campagneniveau.",
+  "kernpunt": "Wil je advertentiesets eerlijk vergelijken, geef ze dan elk een eigen budget; wil je vooral resultaat, laat Meta verdelen met één campagnebudget.",
+  "toepassing": "Kijk vandaag bij één klant welke campagnes een campagnebudget hebben en welke een budget per advertentieset. Past dat bij wat de klant met die campagne wil weten of bereiken?",
+  "bron": {
+    "titel": "Advantage Campaign Budget - Marketing API - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/guides/advantage-campaign-budget"
+  }
+}

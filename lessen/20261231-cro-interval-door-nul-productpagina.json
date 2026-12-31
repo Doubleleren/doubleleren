@@ -1,0 +1,41 @@
+{
+  "id": "20261231-cro-interval-door-nul-productpagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Statistiek: een betrouwbaarheidsinterval dat door nul loopt",
+  "matrix": ["cro:6.1.3"],
+  "cel": "ecom",
+  "titel": "'+4% voor variant B', maar het interval loopt van -2% tot +10%",
+  "intro": "Een webshop in koffiebonen testte vier weken een nieuwe productpagina. De test is klaar volgens plan. De testtool toont voor variant B: +4% bestellingen. Daaronder staat het 95%-betrouwbaarheidsinterval van het verschil: van -2% tot +10%. De klant mailt: 'Dus B is 4% beter? Dan zetten we hem live.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is het eerlijkste antwoord aan de klant?",
+    "opties": [
+      "Ja, B is 4% beter, want dat getal is de beste schatting en het interval is alleen een foutmarge eromheen.",
+      "Dat weten we niet, want het interval loopt van iets slechter tot duidelijk beter en bevat dus ook nul.",
+      "Nee, B is precies even goed als A, want het interval bevat nul en dan is bewezen dat er geen verschil is.",
+      "Nee, B is waarschijnlijk 10% beter, want de bovenkant van het interval geeft het echte effect van de test."
+    ],
+    "juist": 1
+  },
+  "kern": "Elke waarde binnen het interval is aannemelijk, ook 0%. Je kunt dus niet zeggen dat B beter is, en ook niet dat hij even goed is.",
+  "afleiders": [
+    "**B is 4% beter:** de 4% is één punt in het interval. Ligt nul er ook in, dan is het verschil niet significant en mag je geen winst claimen.",
+    "",
+    "**Precies even goed:** een interval door nul bewijst geen gelijkheid. Ook -2% en +10% blijven aannemelijk, dus 'geen verschil' is net zo min bewezen.",
+    "**10% beter:** de bovenkant is de gunstigste mogelijkheid, niet de waarschijnlijkste. De onderkant ligt net zo goed in het interval."
+  ],
+  "kort": "Stel dat een vriend zegt: 'Ik ben er tussen vijf minuten te vroeg en tien minuten te laat.' Dan weet je niet of hij op tijd is, want 'precies op tijd' valt ook binnen zijn schatting. Een interval werkt hetzelfde. Ligt nul ertussen, dan kan de variant beter, slechter of gelijk zijn. Pas als het hele interval boven nul ligt, weet je de richting.",
+  "begrippen": [
+    { "term": "Betrouwbaarheidsinterval", "uitleg": "de band van waarden waarbinnen het echte verschil tussen A en B aannemelijk ligt." },
+    { "term": "Significant", "uitleg": "het verschil is zo duidelijk dat toeval als verklaring onwaarschijnlijk is." }
+  ],
+  "uitleg": "Volgens Online Statistics Education hangen significantie en het interval direct samen:\n- Is een verschil significant op het 0,05-niveau, dan bevat het 95%-interval geen nul.\n- Ligt het hele interval aan één kant van nul, dan staat de richting van het effect vast.\n- Bevat het interval nul, dan is het verschil niet significant.\n\nBelangrijk: ook dan mag je niet concluderen dat er geen verschil is. Elke waarde in het interval blijft aannemelijk.\n\nIn de praktijk schrijf je zo'n resultaat op als: 'B scoorde tussen 2% slechter en 10% beter; we kunnen niet zeggen dat B beter is.' Of B toch live gaat, is dan een keuze op andere gronden, zoals kosten of merkbeleving. Presenteer die keuze niet als testwinst.",
+  "kernpunt": "Lees bij elk testresultaat eerst of het interval nul bevat, en pas daarna het getal in het midden.",
+  "toepassing": "Open vandaag het laatste afgeronde testrapport van een klant. Kijk of het interval van de primaire KPI nul bevat en of de conclusie in het rapport daarbij past.",
+  "bron": {
+    "titel": "Online Statistics Education: Significance Testing and Confidence Intervals",
+    "url": "https://onlinestatbook.com/2/logic_of_hypothesis_testing/sign_conf.html"
+  }
+}

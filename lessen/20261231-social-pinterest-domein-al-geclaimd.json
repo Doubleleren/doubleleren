@@ -1,0 +1,42 @@
+{
+  "id": "20261231-social-pinterest-domein-al-geclaimd",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Pinterest inrichten: bedrijfsaccount en domeinclaim",
+  "matrix": ["social-ads:3.1.1"],
+  "cel": "ecom",
+  "titel": "Het domein van de webshop staat nog in het Pinterest-account van het oude bureau",
+  "intro": "Een webshop in keukenaccessoires stapt over naar jullie bureau. Je richt een Pinterest-bedrijfsaccount in voor de klant en wilt het domein van de webshop claimen. Dat lukt niet: het vorige bureau heeft het domein destijds in zijn eigen Pinterest-account geclaimd. De klant verkoopt daarnaast via een Etsy-shop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Je zet de HTML-tag van het nieuwe account naast de oude, want een domein kan in meerdere accounts geclaimd staan.",
+      "Je vraagt het vorige bureau de claim op te heffen, want een website kan maar bij één Pinterest-account horen.",
+      "Je claimt voorlopig het adres van de Etsy-shop, want een marktplaatswinkel telt bij Pinterest als eigen domein.",
+      "Je claimt via een DNS TXT-record, want die methode gaat bij Pinterest vóór een eerdere claim met een HTML-tag."
+    ],
+    "juist": 1
+  },
+  "kern": "Een website kan maar door één Pinterest-account geclaimd zijn. Het oude account moet de claim eerst opheffen, daarna claim je hem in het account van de klant.",
+  "afleiders": [
+    "**HTML-tag ernaast:** een tweede tag helpt niet. Pinterest laat een website maar door één account claimen.",
+    "",
+    "**Etsy-adres:** volgens Pinterest kun je de meeste marktplaatswinkels, zoals Etsy, eBay en Amazon, niet claimen.",
+    "**DNS TXT-record:** dat is alleen een andere manier om te bewijzen dat het domein van jou is. De regel van één account per website blijft gelden."
+  ],
+  "kort": "Vergelijk het met een naambordje bij de voordeur. Er past er maar één. Zolang het bordje van de vorige huurder er hangt, kun je het jouwe niet ophangen, hoe je het ook bevestigt. Je vraagt dus eerst of hij het zijne weghaalt.",
+  "begrippen": [
+    { "term": "Domein claimen", "uitleg": "aan Pinterest bewijzen dat een website van jou is. Pins van die site worden dan aan je profiel gekoppeld." },
+    { "term": "HTML-tag", "uitleg": "een regel code die je in de head van de website zet, zodat Pinterest ziet dat jij de site beheert." },
+    { "term": "DNS TXT-record", "uitleg": "een tekstregel in de domeininstellingen. Ook daarmee bewijs je dat het domein van jou is." }
+  ],
+  "uitleg": "Volgens de Pinterest-hulppagina over het claimen van je website:\n- Na het claimen zie je hoe vaak je content op Pinterest gedeeld wordt. Pins van je site linken naar je profiel, met je profielfoto en een knop om je te volgen.\n- Een bedrijfsaccount is niet verplicht maar wel aangeraden.\n- Je moet eigenaar zijn van het domein en de broncode kunnen aanpassen.\n- Methodes: een HTML-tag in de head, een HTML-bestand in de hoofdmap, een DNS TXT-record (kan tot 72 uur duren) of, voor sommige accounts, Google Merchant Center.\n- Een website kan maar door één account geclaimd zijn.\n- Opheffen gaat via Instellingen, Claimed accounts, Unclaim. Pins van die site zijn daarna niet meer aan dat account gekoppeld.\n\nIn de praktijk: zet bij een overstap in de overdracht dat het oude bureau de claim opheft. Spreek ook af dat de klant zelf eigenaar is van het nieuwe account.",
+  "kernpunt": "Claim een domein altijd in een account van de klant zelf, want het kan maar in één account tegelijk staan.",
+  "toepassing": "Kijk vandaag bij één Pinterest-klant onder Instellingen, Claimed accounts of het domein geclaimd is, en in wiens account.",
+  "bron": {
+    "titel": "Claim your website - Pinterest Help",
+    "url": "https://help.pinterest.com/en/business/article/claim-your-website"
+  }
+}

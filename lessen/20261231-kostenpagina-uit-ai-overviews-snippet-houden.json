@@ -1,0 +1,44 @@
+{
+  "id": "20261231-kostenpagina-uit-ai-overviews-snippet-houden",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Uit AI Overviews en AI Mode, maar de gewone snippet houden: de AI-instelling in Search Console",
+  "matrix": ["12.1.6", "12.1.5"],
+  "cel": "leadgen",
+  "titel": "Weg uit AI Overviews, maar de tekst onder de link houden: hoe?",
+  "intro": "Een dakdekker heeft een uitgebreide pagina 'wat kost een nieuw plat dak'. De prijzen per vierkante meter staan nu vaak in AI Overviews van Google, en de aanvragen via die pagina zijn gedaald. De eigenaar wil met de hele site uit AI Overviews en AI Mode. In de gewone zoekresultaten wil hij blijven, met de tekst onder zijn link erbij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak past bij wat de eigenaar wil?",
+    "opties": [
+      "Op de hele site nosnippet zetten, want dan mag Google geen tekst meer gebruiken voor AI Overviews en AI Mode.",
+      "Google-Extended blokkeren in robots.txt, want die regel bepaalt of Google je site in AI Overviews laat zien.",
+      "De site uitsluiten in de AI-instelling van Search Console, want die geldt niet voor het gewone resultaat.",
+      "Een noindex op de kostenpagina zetten, want die regel haalt alleen de AI-samenvatting uit Google weg."
+    ],
+    "juist": 2,
+    "hint": "Twee wensen tegelijk: weg uit de AI-antwoorden, en de gewone vermelding precies zo houden."
+  },
+  "kern": "De AI-instelling in Search Console haalt de site uit AI Overviews en AI Mode. Snippets en indexering blijven daarbij ongemoeid.",
+  "afleiders": [
+    "**Nosnippet:** dat houdt de tekst inderdaad uit de AI-antwoorden. Maar nosnippet blokkeert ook de gewone tekst onder de link, en die wil de eigenaar juist houden.",
+    "**Google-Extended:** de naam klinkt als 'Google AI'. Maar Google-Extended gaat over training en grounding van producten als de Gemini-app, en heeft geen invloed op opname in Search.",
+    "",
+    "**Noindex:** het lijkt een gerichte ingreep op één pagina. Maar noindex haalt de pagina uit alle zoekresultaten van Google, de AI-functies én het gewone resultaat."
+  ],
+  "kort": "Vergelijk het met een winkel in een winkelcentrum. Je kunt de beheerder vragen je niet meer op het grote scherm bij de ingang te tonen, zonder dat je je winkel sluit of je naambord weghaalt. De instelling in Search Console is zo'n verzoek: alleen de AI-plekken gaan uit. Haal je de tekst weg of sluit je de pagina af voor Google, dan raak je ook alle gewone bezoekers.",
+  "begrippen": [
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." },
+    { "term": "Nosnippet", "uitleg": "een robotregel die Google verbiedt tekst uit de pagina te tonen, ook de tekst onder het gewone zoekresultaat." },
+    { "term": "Google-Extended", "uitleg": "een naam in robots.txt waarmee je regelt of Google je content mag gebruiken voor training en grounding van onder meer de Gemini-app." },
+    { "term": "Noindex", "uitleg": "een regel die zegt: neem deze pagina niet op in de zoekresultaten." }
+  ],
+  "uitleg": "**De instelling**\nSinds 31 augustus 2026 heeft elke site in Search Console onder Instellingen > Search generative AI drie keuzes: opnemen (de standaard), uitsluiten, of de keuze van een bovenliggende property overnemen. Uitsluiten houdt links en content uit AI Overviews, AI Mode en de AI-functies in Discover.\n- Volgens Google is de keuze geen signaal voor ranking of opname elders in Search.\n- Een wijziging werkt meestal binnen een paar dagen.\n- AI-training regel je er niet mee; daarvoor verwijst Google naar Google-Extended.\n\n**De afweging**\nUitsluiten betekent ook: geen vertoningen en geen verkeer meer uit die AI-functies. Bekijk daarom eerst in het rapport over generatieve AI hoeveel klikken de site daar nu krijgt.\n\n**Andere knoppen**\nVolgens Googles overzicht 'Control how your content is used for generative AI at Google' kunnen nosnippet en max-snippet voorkomen dat content directe input voor AI Overviews en AI Mode is. Ze werken dan wel ook op de gewone snippets.",
+  "kernpunt": "Wil een klant alleen uit de AI-antwoorden van Google, kies dan de AI-instelling in Search Console en laat snippets en indexering met rust.",
+  "toepassing": "Open vandaag bij één klant in Search Console Instellingen > Search generative AI en noteer wat er staat. Zet ernaast hoeveel klikken het rapport over generatieve AI de laatste drie maanden laat zien.",
+  "bron": {
+    "titel": "Search generative AI control - Search Console Help",
+    "url": "https://support.google.com/webmasters/answer/16908024"
+  }
+}

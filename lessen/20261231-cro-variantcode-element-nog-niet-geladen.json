@@ -1,0 +1,43 @@
+{
+  "id": "20261231-cro-variantcode-element-nog-niet-geladen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "JavaScript voor varianten: code die te vroeg draait",
+  "matrix": ["cro:3.2.2"],
+  "cel": "ecom",
+  "titel": "In de console werkt je variant, live geeft hij 'null'",
+  "intro": "Voor een webshop in speelgoed bouw je een variant. Onder de productnaam moet 'Voor 22:00 besteld, morgen in huis' komen. Je code:\n\ndocument.querySelector('.levertijd').textContent = 'Voor 22:00 besteld, morgen in huis';\n\nPlak je dit in de console van een geladen productpagina, dan werkt het. Live staat het testscript bovenaan de pagina. De console meldt: 'Cannot read properties of null'. De oude tekst blijft staan.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de meest waarschijnlijke oorzaak?",
+    "opties": [
+      "De klasse .levertijd staat twee keer op de pagina, dus querySelector weet niet welke hij moet nemen.",
+      "Een script bovenaan de pagina kan nooit iets op de pagina aanpassen, dus de code moet naar de footer.",
+      "De code draait voordat het element op de pagina staat, dus querySelector vindt nog niets en geeft null.",
+      "De browser blokkeert testscripts op een live pagina, dus de code werkt alleen als je hem zelf plakt."
+    ],
+    "juist": 2
+  },
+  "kern": "querySelector geeft null als het element er nog niet is. Je code moet wachten tot de browser dat stuk van de pagina heeft gelezen.",
+  "afleiders": [
+    "**Twee keer dezelfde klasse:** volgens MDN geeft querySelector dan gewoon het eerste element terug, geen null.",
+    "**Nooit vanaf bovenaan:** onderaan zetten is één oplossing, maar MDN toont ook een andere: wachten op DOMContentLoaded voordat je code draait.",
+    "",
+    "**De browser blokkeert het script:** de foutmelding laat juist zien dat je code wel draaide. Hij vond alleen het element niet."
+  ],
+  "kort": "Stel dat je een cadeautje op het bureau van een nieuwe collega wilt leggen. Je komt om zeven uur binnen, maar het bureau wordt pas om acht uur bezorgd. Je hand grijpt in het niets. Later op de dag lukt het wel, want dan staat het bureau er. Zo werkt je code ook: in de console is de pagina al klaar, bovenaan de pagina nog niet.",
+  "begrippen": [
+    { "term": "querySelector", "uitleg": "een JavaScript-opdracht die het eerste element zoekt dat bij een CSS-selector past." },
+    { "term": "null", "uitleg": "de waarde 'niets': querySelector vond geen element." },
+    { "term": "DOMContentLoaded", "uitleg": "het moment waarop de browser alle HTML van de pagina heeft gelezen." },
+    { "term": "Console", "uitleg": "het venster in de developer tools van de browser waar je code kunt draaien en foutmeldingen ziet." }
+  ],
+  "uitleg": "MDN over querySelector: hij geeft het eerste element dat bij de selector past, of null als er geen match is. Op null kun je geen textContent zetten, vandaar de foutmelding.\n\nMDN noemt twee manieren om te wachten tot de HTML er is:\n- Zet het script onderaan de body, vlak voor </body>.\n- Laat je code wachten op het event DOMContentLoaded. Kan dat event al geweest zijn, check dan eerst document.readyState. Anders draait je code misschien nooit.\n\nIn de praktijk staat een testscript juist bovenaan om flikkering te beperken. Wachten op de hele pagina kan dan zichtbaar later wisselen. Veel testtools hebben daarom een eigen functie die wacht tot één element bestaat. Kijk in de documentatie van je tool welke dat is.",
+  "kernpunt": "Test variantcode niet alleen in de console van een geladen pagina. Laat hem draaien zoals hij live draait, en check of hij op het element wacht.",
+  "toepassing": "Open vandaag de code van een lopende of geplande variant. Zoek elke querySelector op en controleer of de code wacht tot dat element bestaat.",
+  "bron": {
+    "titel": "MDN Web Docs: Document: querySelector() method",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector"
+  }
+}

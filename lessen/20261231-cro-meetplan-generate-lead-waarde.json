@@ -1,0 +1,43 @@
+{
+  "id": "20261231-cro-meetplan-generate-lead-waarde",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Meetplan: een offerteaanvraag meten met een aanbevolen event",
+  "matrix": ["cro:1.3.2"],
+  "cel": "leadgen",
+  "titel": "'offerte_verstuurd' of generate_lead: wat komt in het meetplan?",
+  "intro": "Voor een hoveniersbedrijf schrijf je een meetplan. De klant wil weten welke pagina's offerteaanvragen opleveren, en wil per aanvraag een waarde van €400 meten. De developer stelt voor om bij het verzenden van het formulier een event 'offerte_verstuurd' te sturen, zonder parameters.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je in het meetplan?",
+    "opties": [
+      "Het event offerte_verstuurd zoals voorgesteld, zodat de naam voor de klant herkenbaar is in elk rapport.",
+      "Het event generate_lead met value 400 en currency EUR, zodat GA4 het als lead met een waarde verwerkt.",
+      "Het event generate_lead met alleen value 400, zodat GA4 het bedrag toont in de valuta van de property.",
+      "Een event per ingevuld formulierveld, zodat GA4 per veld laat zien hoeveel waarde er binnenkwam."
+    ],
+    "juist": 1
+  },
+  "kern": "Een aanbevolen event met de voorgeschreven parameters geeft de meeste details in GA4. Bij een waarde hoort altijd ook de valuta.",
+  "afleiders": [
+    "**offerte_verstuurd zonder parameters:** dan meet je wel een aanvraag, maar geen waarde. En volgens Google vullen juist de events voor leadgeneratie het rapport Lead acquisition.",
+    "",
+    "**Alleen value:** volgens de event-referentie van Google is currency verplicht zodra je value meestuurt. Anders worden omzetcijfers niet goed berekend.",
+    "**Een event per veld:** de vraag is welke pagina's aanvragen opleveren. Een ingevuld veld is geen aanvraag, en de waarde hoort bij de verzonden aanvraag."
+  ],
+  "kort": "Stel dat je een pakket verstuurt. Met een standaard verzendlabel weet de sorteermachine meteen waar het heen moet. Met een handgeschreven briefje moet iemand het eerst lezen en uitzoeken. Een aanbevolen event is dat standaardlabel: GA4 herkent de naam en weet wat het ermee moet. De parameters zijn de adresregels: zonder valuta weet GA4 niet wat '400' betekent.",
+  "begrippen": [
+    { "term": "Event", "uitleg": "een meting van één handeling op de site, zoals een verzonden formulier." },
+    { "term": "Parameter", "uitleg": "extra informatie die je met een event meestuurt, zoals de waarde of de valuta." },
+    { "term": "Aanbevolen event", "uitleg": "een eventnaam die Google zelf voorschrijft, met vaste parameters." },
+    { "term": "Meetplan", "uitleg": "het document waarin staat welke events en parameters je meet en waarom." }
+  ],
+  "uitleg": "Google noemt aanbevolen events events die je zelf moet instellen, omdat ze context nodig hebben. Je stuurt ze met de voorgeschreven parameters om de meeste details in je rapporten te krijgen. Events voor leadgeneratie vullen het rapport Lead acquisition.\n\ngenerate_lead meet volgens Google wanneer een lead is gegenereerd, bijvoorbeeld via een formulier. De parameters volgens de event-referentie voor ontwikkelaars:\n- **value:** de geldwaarde van het event.\n- **currency:** de valuta van die waarde. Stuur je value mee, dan is currency verplicht.\n- **lead_source:** de bron van de lead (niet verplicht).\n\nIn de praktijk zet je in het meetplan per event: de naam, wanneer hij afgaat (na een geslaagde verzending, niet bij de klik) en welke parameters met welke waarde.",
+  "kernpunt": "Kijk eerst of er een aanbevolen event bestaat voordat je een eigen eventnaam bedenkt, en stuur bij elke waarde de valuta mee.",
+  "toepassing": "Open vandaag in GA4 van één leadklant de lijst met events. Staat de aanvraag er onder een eigen naam of zonder currency, noteer dat als verbeterpunt in het meetplan.",
+  "bron": {
+    "titel": "Google Analytics Help: [GA4] Recommended events",
+    "url": "https://support.google.com/analytics/answer/9267735"
+  }
+}

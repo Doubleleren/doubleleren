@@ -1,0 +1,47 @@
+{
+  "id": "20261231-hypotheekblog-schrijver-en-controleur",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "E-E-A-T: schrijver en deskundige controleur eerlijk vermelden bij YMYL-blogs",
+  "matrix": ["11.1.6", "11.1.3"],
+  "cel": "leadgen",
+  "titel": "De blog is van marketing, de adviseur leest na: wiens naam erboven?",
+  "intro": "Een hypotheekadvieskantoor publiceert elke maand een blog over hypotheekregels. Een marketingmedewerker schrijft ze. Vanaf januari leest een erkend hypotheekadviseur van het kantoor elke nieuwe blog na en verbetert hij de cijfers waar nodig. De oude blogs heeft hij niet gelezen. Er staat nu nergens een naam bij. De klant vraagt hoe hij dat het best vermeldt.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke vermelding adviseer je voor de blogs?",
+    "opties": [
+      "Alleen de adviseur als auteur noemen, want bij geldzaken telt voor Google alleen wie de deskundige is.",
+      "De schrijver als auteur en de adviseur als controleur noemen, want Google vraagt of een deskundige schreef of nalas.",
+      "Geen namen noemen, want E-E-A-T is geen rankingfactor en een naam onder een blog doet er dus niet toe.",
+      "De adviseur als controleur ook bij alle oude blogs zetten, want dan staat er overal dezelfde deskundige."
+    ],
+    "juist": 1
+  },
+  "kern": "Een naamregel vertelt eerlijk wie wat deed. Google vraagt of content geschreven óf nagelezen is door iemand die aantoonbaar verstand van het onderwerp heeft.",
+  "afleiders": [
+    "**Alleen de adviseur:** zijn naam oogt het sterkst. Maar hij schreef de tekst niet. Google vraagt of het voor bezoekers duidelijk is wie de content maakte, en een verkeerde naam geeft een vals beeld.",
+    "",
+    "**Geen namen:** het klopt dat E-E-A-T zelf geen rankingfactor is. Maar Google vraagt wel of bezoekers kunnen zien wie een tekst schreef, en geeft bij geldzaken extra gewicht aan betrouwbare content.",
+    "**Ook bij oude blogs:** één vaste naam lijkt overzichtelijk. Maar de adviseur las die blogs niet. Dan klopt de vermelding niet meer, en juist op vertrouwen let Google het meest."
+  ],
+  "kort": "Denk aan een verbouwing. De aannemer bouwt, en een bouwkundige keurt het werk. Op het rapport staan ze allebei, elk met hun eigen rol. Zet je alleen de naam van de keurder erop, dan lijkt het alsof hij zelf bouwde. Zet je niemand erop, dan weet de koper niet wie ervoor instaat.",
+  "begrippen": [
+    { "term": "Byline", "uitleg": "de regel boven of onder een artikel met de naam van de schrijver, en soms van wie het nalas." },
+    { "term": "E-E-A-T", "uitleg": "ervaring, deskundigheid, gezag en betrouwbaarheid: waar Google op let om de kwaliteit van content in te schatten." },
+    { "term": "YMYL", "uitleg": "'Your Money or Your Life': onderwerpen die iemands gezondheid, geld, veiligheid of welzijn kunnen raken." }
+  ],
+  "uitleg": "**Wat Google schrijft** (pagina over nuttige, betrouwbare content)\n- Bij de 'Wie'-vraag: is het voor bezoekers duidelijk wie de content schreef? Staat er een byline waar je die verwacht, met een link naar achtergrond over de auteur?\n- Een van Googles vragen over kwaliteit: is de content geschreven of nagelezen door een expert of liefhebber die het onderwerp aantoonbaar goed kent?\n- E-E-A-T is zelf geen rankingfactor. Van de vier onderdelen is vertrouwen het belangrijkst.\n- Bij YMYL-onderwerpen, zoals geldzaken, geven Googles systemen extra gewicht aan content met sterke E-E-A-T.\n\n**Aanpak** (eigen advies)\n- Vermeld: 'Geschreven door [schrijver], gecontroleerd door [adviseur]', met de datum van controle.\n- Geef beiden een korte profielpagina en link de namen daarheen.\n- Zet 'gecontroleerd door' alleen bij blogs die de adviseur echt nalas. Laat hem de oude blogs eerst nalezen.",
+  "kernpunt": "Noem bij geld- of gezondheidsonderwerpen wie schreef en welke deskundige nalas, en dat laatste alleen als die deskundige de tekst echt las.",
+  "toepassing": "Kijk vandaag bij één klant met een blog of kennisbank bij drie artikelen of er staat wie schreef en wie nalas, en of die namen naar een pagina met achtergrond leiden.",
+  "bron": {
+    "titel": "Creating helpful, reliable, people-first content | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  },
+  "video": {
+    "titel": "Author SEO: Optimize Your Site for Google E-E-A-T",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=D9hyyjQ-t90"
+  }
+}

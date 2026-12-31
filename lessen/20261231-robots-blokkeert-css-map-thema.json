@@ -1,0 +1,43 @@
+{
+  "id": "20261231-robots-blokkeert-css-map-thema",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "CSS en JavaScript geblokkeerd in robots.txt: wat Google dan van een pagina ziet",
+  "matrix": ["5.3.6", "1.3.6"],
+  "cel": "ecom",
+  "titel": "Nieuw thema, en Google ziet de productpagina als kale tekst",
+  "intro": "Een webshop in badkamermeubels kreeg een nieuw thema. Sindsdien staat in robots.txt de regel Disallow: /assets/. In die map staan alle CSS- en JavaScript-bestanden van het thema. In de live test van de URL-inspectie toont de screenshot van een productpagina alleen tekst onder elkaar, zonder opmaak. Voor bezoekers ziet de pagina er normaal uit.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je?",
+    "opties": [
+      "Niets doen, want Google leest alleen de tekst in de HTML en heeft de opmaak niet nodig om een pagina te begrijpen.",
+      "De productpagina's opnieuw indienen via de URL-inspectie, want de screenshot toont nog een oude versie van de pagina.",
+      "De regel laten staan, want robots.txt houdt alleen de geblokkeerde map uit Google en raakt de productpagina's niet.",
+      "De blokkade op /assets/ weghalen, want Google kan pagina's die op die bestanden leunen dan slecht beoordelen."
+    ],
+    "juist": 3
+  },
+  "kern": "Zonder de CSS- en JavaScript-bestanden ziet Google de pagina anders dan bezoekers, en Google waarschuwt dat het zulke pagina's dan minder goed analyseert.",
+  "afleiders": [
+    "**Alleen de tekst:** de woorden staan inderdaad in de HTML. Maar Google zegt: blokkeer zulke bestanden niet als de pagina zonder ze moeilijker te begrijpen is. Een productpagina zonder opmaak en scripts is dat.",
+    "**Oude versie:** dat speelt bij de geïndexeerde versie. Maar een screenshot krijg je alleen bij een live test, en die haalt de pagina nu op. De kale screenshot is dus de huidige stand.",
+    "**Alleen de map:** het klopt dat de regel geen productpagina noemt. Maar die pagina's hebben de bestanden uit de map nodig. Blokkeer je de bestanden, dan raak je hoe Google de pagina's beoordeelt.",
+    ""
+  ],
+  "kort": "Stel dat je een huis moet taxeren, maar je krijgt alleen een lijst met kamers en geen plattegrond of foto's. Je weet dat er een keuken is, maar niet hoe groot hij is of waar hij zit. Zo gaat het Google als de bestanden voor opmaak en werking geblokkeerd zijn. Google krijgt de tekst, maar niet hoe de pagina in elkaar zit.",
+  "begrippen": [
+    { "term": "CSS", "uitleg": "de bestanden die bepalen hoe een pagina eruitziet: kleuren, kolommen, wat waar staat en wat verborgen is." },
+    { "term": "robots.txt", "uitleg": "een tekstbestand op je site met regels voor crawlers over wat ze mogen ophalen." },
+    { "term": "Disallow", "uitleg": "de regel in robots.txt die zegt: deze map of pagina niet ophalen." },
+    { "term": "Live test", "uitleg": "een knop in de URL-inspectie van Search Console die de pagina nu ophaalt, zoals Google hem ziet." }
+  ],
+  "uitleg": "**Wat Google zegt over bestanden blokkeren**\nIn de introductie tot robots.txt schrijft Google: je mag onbelangrijke afbeeldingen, scripts of stijlbestanden blokkeren als de pagina zonder die bestanden niet wezenlijk anders wordt. Wordt de pagina zonder die bestanden moeilijker te begrijpen, blokkeer ze dan niet. Anders kan Google pagina's die ervan afhangen niet goed analyseren.\n\n**Wat de URL-inspectie laat zien**\nEen screenshot krijg je alleen bij een geslaagde live test. Volgens de hulppagina over de URL-inspectie kan een afwijkende screenshot komen door bestanden die voor de inspectietool geblokkeerd zijn.\n\n**Aanpak** (eigen advies)\n- Haal de regel weg, of maak een uitzondering met Allow voor de CSS- en JavaScript-bestanden.\n- Doe daarna opnieuw een live test en vergelijk de screenshot met wat een bezoeker ziet.\n- Vraag bij elke themawissel of de developer robots.txt heeft aangepast.",
+  "kernpunt": "Ziet de screenshot in de live test er anders uit dan de pagina voor bezoekers, kijk dan eerst in robots.txt of er CSS of scripts geblokkeerd zijn.",
+  "toepassing": "Doe vandaag bij één webshopklant een live test van een productpagina in de URL-inspectie en vergelijk de screenshot met de pagina in je eigen browser.",
+  "bron": {
+    "titel": "Introduction to robots.txt | Google Search Central",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+  }
+}

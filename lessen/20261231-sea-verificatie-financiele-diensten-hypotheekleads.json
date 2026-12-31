@@ -1,0 +1,43 @@
+{
+  "id": "20261231-sea-verificatie-financiele-diensten-hypotheekleads",
+  "type": "verdieping",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads-beleid voor financiële diensten: verificatie in Nederland voor een leadsite zonder eigen vergunning",
+  "matrix": ["sea:1.10.1"],
+  "cel": "leadgen",
+  "titel": "Hypotheekleads zonder eigen vergunning: wie start de verificatie?",
+  "intro": "Een website verzamelt aanvragen voor een gratis hypotheekgesprek en stuurt die door naar één bank. De site heeft zelf geen vergunning. De bank wel, en die is bij Google al geverifieerd. Sinds deze zomer zijn de advertenties op Nederland beperkt, met een melding over de verificatie van financiële diensten. De eigenaar wil zelf een aanvraag bij G2 starten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke route adviseer je?",
+    "opties": [
+      "Zelf de aanvraag bij G2 starten, want elke adverteerder met financiële advertenties begint de verificatie bij die partner.",
+      "De bank laat de domeinen en het account-ID van de site via Google's formulier goedkeuren, want de site heeft zelf geen vergunning.",
+      "Het bureau laat het account verifiëren als First Party, want wie het account beheert, kan de verificatie voor de klant overnemen.",
+      "Hypotheek en lening uit de advertenties halen, want de verificatie geldt alleen voor advertenties die een financieel product noemen."
+    ],
+    "juist": 1
+  },
+  "kern": "De site promoot een financiële dienst met toestemming van een bank, maar heeft zelf geen vergunning. Dan start de geverifieerde bank de verificatie, niet de site.",
+  "afleiders": [
+    "**Zelf bij G2:** een adverteerder zonder eigen vergunning kan zelf geen verificatie aanvragen. Volgens Google hoeft hij ook niet bij G2 te beginnen.",
+    "",
+    "**Bureau als First Party:** een bureau mag een aanvraag indienen namens een klant. Maar First Party is alleen wie zelf door een toezichthouder erkend is.",
+    "**Woorden weglaten:** de beperking geldt ook voor advertenties die mensen bereiken die zulke diensten zoeken. Andere woorden veranderen niets aan de dienst."
+  ],
+  "kort": "Denk aan een standhouder op de markt die autoverzekeringen aanprijst. Zelf heeft hij geen vergunning. Hij mag er alleen staan als de verzekeraar met vergunning voor hem tekent. Gaat hij zelf naar het loket, dan wordt hij teruggestuurd. Google werkt net zo: wie de financiële dienst van een ander aanprijst, heeft de handtekening van die partij nodig.",
+  "begrippen": [
+    { "term": "Verificatie financiële diensten", "uitleg": "een controle van Google of een adverteerder financiële diensten mag aanbieden of promoten, per land." },
+    { "term": "G2", "uitleg": "de externe partij die voor Google controleert of een financiële adverteerder een vergunning heeft." },
+    { "term": "First Party", "uitleg": "een adverteerder die zelf erkend is door een financiële toezichthouder, zoals een bank of verzekeraar." },
+    { "term": "Approved Third Party", "uitleg": "een adverteerder zonder eigen erkenning die financiële diensten promoot met goedkeuring van een First Party." }
+  ],
+  "uitleg": "Volgens Google's pagina over de verificatie van financiële diensten in Nederland:\n- **Authorized Advertiser (First Party):** erkend door een financiële toezichthouder.\n- **Approved Third Party:** promoot financiële diensten met goedkeuring van een Authorized Advertiser, maar is zelf niet erkend. Voorbeelden: brokers, wederverkopers en affiliates.\n\nEen Approved Third Party vraagt zelf niets aan en hoeft niet naar G2. De Authorized Advertiser, die zelf al geverifieerd moet zijn, dient het formulier in. Daarin staan de domeinen en account-ID's van de derde, plus een verklaring dat hij diens financiële promoties goedkeurt.\n\nGeen verificatie betekent volgens Google geen pauze of schorsing van het account. Wel worden de financiële advertenties en advertenties gericht op mensen die zulke diensten zoeken beperkt.\n\nVolgens Google's aankondiging van juni 2026 geldt dit vanaf 23 juli 2026 gefaseerd in 24 Europese landen, waaronder Nederland.\n\nIn de praktijk: vraag de bank eerst of zij voor de site wil tekenen. Zonder die handtekening is er geen route.",
+  "kernpunt": "Heeft een financiële klant zelf geen vergunning, zoek dan eerst de geverifieerde partij die voor hem tekent, niet het G2-formulier.",
+  "toepassing": "Kijk vandaag in het account van één financiële klant of er een melding over de verificatie van financiële diensten staat, en noteer of de klant zelf een vergunning heeft of via een partner werkt.",
+  "bron": {
+    "titel": "Financial Services Verification - Netherlands - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/15332527?hl=en&co=GENIE.CountryCode%3DNL"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20261231-social-meta-instant-form-hogere-intentie",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta-leadgeneratie: Instant Forms bouwen",
+  "matrix": ["social-ads:1.6.1"],
+  "cel": "ecom",
+  "titel": "Offerteaanvragen vol tikfouten: welke formulierinstelling pak je aan?",
+  "intro": "Een webshop in bedrijfskleding verzamelt via een Meta-leadadvertentie offerteaanvragen voor grote bestellingen. Het formulier (een Instant Form) staat op het standaardtype. Sales klaagt: veel aanvragen hebben een verkeerd e-mailadres. En een deel van de mensen weet bij het terugbellen niet meer dat ze iets hebben aangevraagd.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke instelling van het formulier pak je als eerste aan?",
+    "opties": [
+      "Je kiest het type voor hogere intentie, want dan controleren mensen hun gegevens vóór het verzenden.",
+      "Je voegt een vraag naar een nationaal ID-nummer toe, want Meta controleert dan of de aanvrager bestaat.",
+      "Je zet open delen aan voor het formulier, want dan zien alleen mensen uit je doelgroep het formulier.",
+      "Je voegt een bedankpagina met downloadknop toe, want die laat de gegevens vóór verzenden controleren."
+    ],
+    "juist": 0
+  },
+  "kern": "Het type voor hogere intentie voegt vóór het verzenden een stap toe waarin mensen hun antwoorden bekijken en bevestigen.",
+  "afleiders": [
+    "",
+    "**Nationaal ID-nummer:** Meta controleert alleen of het nummer de juiste vorm heeft, niet of iemand bestaat. En de ID-vragen bestaan alleen voor enkele landen, niet voor Nederland.",
+    "**Open delen:** dat doet het omgekeerde. Het formulier is dan ook te zien voor mensen buiten je doelgroep. Organische leads filter je juist weg door open delen uit te laten.",
+    "**Bedankpagina:** die verschijnt pas ná het verzenden. Een downloadknop is bedoeld voor content die je na het invullen weggeeft."
+  ],
+  "kort": "Vergelijk het met een webwinkel die je bestelling nog één keer laat zien voordat je op 'betalen' drukt. Die extra stap kost een klik, maar je ziet de typfout in je adres nog. Het standaardformulier stuurt op zoveel mogelijk aanvragen. Het type voor hogere intentie laat mensen eerst bewust kijken wat ze versturen.",
+  "begrippen": [
+    { "term": "Instant Form", "uitleg": "een formulier dat binnen Facebook of Instagram opent, zonder dat iemand naar je website gaat." },
+    { "term": "Leadadvertentie", "uitleg": "een advertentie die mensen een Instant Form laat invullen om een aanvraag te doen." },
+    { "term": "Organische lead", "uitleg": "een aanvraag van iemand die het formulier niet via je advertentie zag, maar bijvoorbeeld via een gedeeld bericht." }
+  ],
+  "uitleg": "Volgens de Meta-documentatie over leadformulieren:\n- **Formuliertype:** het standaardtype (volume) optimaliseert op het aantal leads. Hogere intentie (is_optimized_for_quality) voegt een stap toe om te bekijken en te bevestigen.\n- **Vragen:** standaardvelden zoals naam, e-mail en telefoon. Eigen vragen kunnen een keuzelijst krijgen. Er zijn ook een vraag voor een afspraak (datum en tijd) en een winkelzoeker op postcode (die vraagt een Store Pages-structuur).\n- **Nationaal ID:** alleen voor enkele landen in Zuid-Amerika, één per formulier, en alleen een controle op de vorm.\n- **Organische leads:** met block_display_for_non_targeted_viewer op true filter je ze weg. Op false is het formulier 'Open Sharing'; dat is verplicht voor Messenger-formulieren.\n- Een formulier kun je niet verwijderen, alleen archiveren. Een gearchiveerd formulier gebruik je niet meer in nieuwe advertenties.\n\nIn de praktijk: vraag sales na een paar weken of de aanvragen beter zijn, niet alleen of het er minder zijn.",
+  "kernpunt": "Klaagt sales over slordige of vergeten aanvragen, kijk dan eerst naar het formuliertype voordat je extra vragen toevoegt.",
+  "toepassing": "Open vandaag bij één klant met leadadvertenties de formulierbibliotheek en noteer per actief formulier welk type het heeft.",
+  "bron": {
+    "titel": "Lead Forms for Ads - Marketing API - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create"
+  }
+}

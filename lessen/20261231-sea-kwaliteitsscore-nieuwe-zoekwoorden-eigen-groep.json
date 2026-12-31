@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-kwaliteitsscore-nieuwe-zoekwoorden-eigen-groep",
+  "type": "herhaling",
+  "niveau": "expert",
+  "vakgebied": "SEA",
+  "onderwerp": "De onderdelen van de kwaliteitsscore analyseren: nieuwe zoekwoorden in een advertentiegroep met een ander thema",
+  "matrix": ["sea:1.5.3"],
+  "cel": "leadgen",
+  "titel": "Nieuwe zoekwoorden, oude advertenties: waar zit het lek in de score?",
+  "intro": "Een kantoor voor arbeidsrecht adverteert in de advertentiegroep 'Ontslag'. De advertenties beloven 'Ontslagen? Gratis eerste gesprek'. Vorige maand kwamen er zoekwoorden bij zoals [vaststellingsovereenkomst laten checken]. Die linken naar de eigen pagina over dat onderwerp. Hun onderdelen: verwachte CTR Gemiddeld, advertentierelevantie Onder gemiddeld, landingspagina Gemiddeld. De oude zoekwoorden scoren overal Boven gemiddeld.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst voor de nieuwe zoekwoorden?",
+    "opties": [
+      "De nieuwe zoekwoorden omzetten naar exact match, want een ruimer zoektype drukt de kwaliteitsscore van een zoekwoord omlaag.",
+      "Het bod op de nieuwe zoekwoorden verhogen, want de kwaliteitsscore weegt mee in de veiling en een hoger bod maakt dat goed.",
+      "De nieuwe zoekwoorden in een eigen advertentiegroep zetten met eigen advertenties, want de tekst past niet bij die zoekopdracht.",
+      "De nieuwe zoekwoorden naar de ontslagpagina laten linken, want die pagina scoort bij de oude zoekwoorden boven gemiddeld."
+    ],
+    "juist": 2
+  },
+  "kern": "Het zwakke punt is de advertentierelevantie: een tekst over ontslag past niet bij iemand die een vaststellingsovereenkomst wil laten checken.",
+  "afleiders": [
+    "**Exact match:** volgens Google verandert een ander zoektype niets aan de kwaliteitsscore. De score kijkt naar zoekopdrachten die precies gelijk zijn aan het zoekwoord.",
+    "**Bod verhogen:** de kwaliteitsscore is volgens Google geen input in de veiling. En een hoger bod maakt de tekst niet beter passend.",
+    "",
+    "**Naar de ontslagpagina:** de landingspagina is hier niet het zwakke punt. Een pagina over ontslag past bovendien slechter bij deze zoekopdracht dan de eigen pagina."
+  ],
+  "kort": "Denk aan een fietsenwinkel met één bord in de etalage: 'Alles voor je fiets'. Iemand die een nieuw slot zoekt, loopt misschien binnen, maar voelt zich niet aangesproken. Hang je er een tweede bord bij met 'Fietssloten', dan herkent hij meteen zijn vraag. Eén advertentie kan niet twee verschillende vragen tegelijk goed beantwoorden. Daarom krijgt elke vraag een eigen groep met eigen tekst.",
+  "begrippen": [
+    { "term": "Advertentierelevantie", "uitleg": "hoe goed de tekst van je advertentie past bij waar iemand naar zoekt. Een van de drie onderdelen van de kwaliteitsscore." },
+    { "term": "Zoektype", "uitleg": "de instelling die bepaalt bij welke zoekopdrachten een zoekwoord meedoet, zoals exact match of broad match." },
+    { "term": "Veiling", "uitleg": "het moment waarop Google bij elke zoekopdracht bepaalt welke advertenties verschijnen en in welke volgorde." }
+  ],
+  "uitleg": "**Hoe de score werkt** (hulppagina over de kwaliteitsscore): elk onderdeel krijgt 'Boven gemiddeld', 'Gemiddeld' of 'Onder gemiddeld'. Google vergelijkt je met adverteerders die de afgelopen 90 dagen op precies dezelfde zoekopdracht verschenen. De score is een diagnosehulpmiddel en geen input in de veiling. Een ander zoektype verandert hem niet.\n\n**Wat Google per onderdeel aanraadt** (hulppagina '5 ways to use Quality Score'):\n- Advertentierelevantie: de tekst dichter bij de zoekopdracht brengen en advertentiegroepen splitsen in groepen die beter bij de zoekopdrachten passen.\n- Verwachte CTR: het aanbod aantrekkelijker en specifieker maken.\n- Landingspagina: geven wat iemand zoekt, met dezelfde boodschap van advertentie tot pagina.\n\n**Expertnuance:** volgens Google kan een specifiekere advertentie een lagere CTR geven, maar een hogere conversieratio. Beoordeel de splitsing daarom op de kosten per aanvraag, niet op het cijfer alleen.",
+  "kernpunt": "Zakt alleen de advertentierelevantie bij een nieuwe groep zoekwoorden, geef die zoekwoorden dan een eigen groep met eigen tekst.",
+  "toepassing": "Zet vandaag bij één leadgenklant de kolom 'Advertentierelevantie' aan en zoek een advertentiegroep waarin 'Onder gemiddeld' naast 'Boven gemiddeld' staat.",
+  "bron": {
+    "titel": "5 ways to use Quality Score to improve your performance - Google Ads Help",
+    "url": "https://support.google.com/google-ads/answer/6167130?hl=en"
+  }
+}

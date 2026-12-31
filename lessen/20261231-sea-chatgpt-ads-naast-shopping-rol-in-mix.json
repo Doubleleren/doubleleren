@@ -1,0 +1,42 @@
+{
+  "id": "20261231-sea-chatgpt-ads-naast-shopping-rol-in-mix",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "De rol van ChatGPT Ads in de totale mix duiden: aanvullend of overlappend met Google Shopping",
+  "matrix": ["sea:3.5.4"],
+  "cel": "ecom",
+  "titel": "ROAS 8 in ChatGPT, 4 in Shopping: alles naar ChatGPT?",
+  "intro": "Een webshop in buitensportkleding adverteert met Google Shopping en sinds twee maanden met ChatGPT Ads. Ads Manager toont een ROAS van 8, Google Ads een ROAS van 4. De eigenaar wil het hele Shopping-budget naar ChatGPT verplaatsen: 'Daar haal ik toch twee keer zoveel uit?'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk argument klopt als je de rol van ChatGPT Ads in de mix bepaalt?",
+    "opties": [
+      "ChatGPT Ads kan Shopping vervangen, want het toont advertenties aan alle ChatGPT-gebruikers bij zoekwoorden die je zelf kiest.",
+      "Je kunt beide ROAS-cijfers zo vergelijken, want elk platform telt alleen de aankopen die het als enige heeft veroorzaakt.",
+      "ChatGPT Ads kan Shopping vervangen, want de advertentie verschijnt als productaanbeveling in het antwoord van ChatGPT zelf.",
+      "ChatGPT Ads vervangt Shopping niet zomaar, want het bereikt niet iedereen en dezelfde aankoop kan op beide platforms meetellen."
+    ],
+    "juist": 3
+  },
+  "kern": "ChatGPT Ads bereikt geen gebruikers met Plus, Pro of een zakelijk abonnement, en beide platforms kunnen dezelfde aankoop claimen. Een hogere ROAS bewijst dus niet dat het Shopping kan vervangen.",
+  "afleiders": [
+    "**Alle gebruikers, eigen zoekwoorden:** OpenAI toont geen advertenties aan gebruikers met Plus, Pro of een zakelijk abonnement. En contexthints zijn geen exacte zoekwoorden.",
+    "**Elk telt alleen zijn eigen aankopen:** volgens OpenAI kan meer dan één platform dezelfde aankoop claimen. Elk platform heeft eigen regels en vensters.",
+    "**In het antwoord zelf:** advertenties verschijnen volgens OpenAI onder het antwoord van ChatGPT, niet erin.",
+    ""
+  ],
+  "kort": "Denk aan twee verkopers die allebei met dezelfde klant praatten. Na de aankoop schrijven ze allebei de verkoop op hun naam. Tel je hun lijstjes op, dan lijkt er meer verkocht dan er in de kassa zit. Vergelijk je ze, dan lijkt misschien juist de verkoper die het minst deed de beste. Daarom bepaal je de rol van een kanaal niet op zijn eigen rapport alleen.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "omzet gedeeld door advertentiekosten. Een ROAS van 8 betekent €8 omzet per €1 advertentiekosten, volgens dat platform." },
+    { "term": "Contexthint", "uitleg": "een korte omschrijving die ChatGPT Ads helpt inschatten wanneer je advertentie past. Het is geen exact zoekwoord." },
+    { "term": "Toeschrijving", "uitleg": "de regels waarmee een platform een aankoop aan een advertentie koppelt, bijvoorbeeld binnen een aantal dagen na een klik." }
+  ],
+  "uitleg": "Wat de OpenAI-hulppagina's zeggen:\n- Advertenties verschijnen **onder** de antwoorden van ChatGPT. Het systeem kijkt naar de context en de intentie van het gesprek. Contexthints zijn geen exacte zoekwoorden en garanderen geen vertoning.\n- OpenAI toont geen advertenties aan gebruikers met Plus, Pro of een Business-abonnement, en niet aan gebruikers onder de 18.\n- Volgens de pagina over het vergelijken van conversietotalen heeft elk platform eigen toeschrijvingsregels en vensters. Meer dan één platform kan dezelfde aankoop claimen.\n\nIn de praktijk bepaal je de rol zo:\n- Leg beide platforms naast de echte orders uit de webshop, over dezelfde periode.\n- Kijk of het aantal orders stijgt als ChatGPT Ads aan staat, of dat alleen de toeschrijving verschuift.\n- Verschuif budget stap voor stap, niet in één keer.",
+  "kernpunt": "Een hoge ROAS in één platform zegt nog niet of een kanaal aanvult of overlapt: kijk naar de echte orders.",
+  "toepassing": "Leg vandaag bij één webshop met ChatGPT Ads de aankopen uit Ads Manager en Google Ads van vorige maand naast het aantal orders in de webshop.",
+  "bron": {
+    "titel": "ChatGPT Ads overview for advertisers | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics"
+  }
+}
