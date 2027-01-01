@@ -1,0 +1,42 @@
+{
+  "id": "20270101-social-meta-catalogus-actieprijs-current-price",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta-catalogus: catalogusadvertenties verrijken met prijs en extra kaarten",
+  "matrix": ["social-ads:1.7.2"],
+  "cel": "ecom",
+  "titel": "Actie op de site, oude prijs in de catalogusadvertentie",
+  "intro": "Een webshop in tuingereedschap houdt in maart een actie. In de catalogus staat bij de producten nu een actieprijs met een start- en einddatum. De kop van de catalogusadvertenties toont de prijs via {{product.price}}. Bezoekers zien in de advertentie de oude prijs en op de site de lagere actieprijs.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpassing laat de advertentie tijdens de actie de actieprijs tonen?",
+    "opties": [
+      "De gewone prijs in de feed overschrijven met de actieprijs, want Meta kent in advertenties geen apart veld voor actieprijzen.",
+      "In de kop {{product.current_price}} gebruiken, want die toont de actieprijs zolang die geldt en anders de gewone prijs.",
+      "In de kop {{product.current_price}} gebruiken, want die toont altijd de laagste prijs die het product ooit in de catalogus had.",
+      "Een losse kaart met de actie vooraan in de carrousel zetten, want die vervangt de prijs op alle productkaarten erna."
+    ],
+    "juist": 1
+  },
+  "kern": "{{product.current_price}} toont de actieprijs als die is ingesteld en nog geldt. Zijn de actiedatums voorbij, dan toont hij vanzelf weer de gewone prijs.",
+  "afleiders": [
+    "**Prijs in de feed overschrijven:** Meta heeft er wel een sjabloonveld voor: current_price. En na de actie moet je de feed dan weer terugzetten.",
+    "",
+    "**Altijd de laagste prijs ooit:** zo werkt current_price niet. Hij toont de actieprijs alleen zolang die geldt, daarna de gewone prijs.",
+    "**Losse kaart vooraan:** zo'n statische kaart staat vóór of na de productkaarten. Hij verandert de prijs op die productkaarten niet."
+  ],
+  "kort": "Vergelijk het met een elektronisch prijskaartje in de supermarkt. Dat toont automatisch de actieprijs zolang de actie loopt, en daarna weer de gewone prijs. Een papieren kaartje met de gewone prijs blijft hangen, wat er ook in de kassa staat. {{product.price}} is dat papieren kaartje.",
+  "begrippen": [
+    { "term": "Catalogusadvertentie", "uitleg": "een advertentie die Meta automatisch vult met producten uit je catalogus, met foto, naam en prijs." },
+    { "term": "Sjabloonveld", "uitleg": "een stukje tekst tussen dubbele accolades, zoals {{product.price}}, dat Meta per product vervangt door de waarde uit de catalogus." },
+    { "term": "Carrousel", "uitleg": "een advertentie met meerdere kaarten naast elkaar waar je doorheen kunt vegen." }
+  ],
+  "uitleg": "Volgens de Marketing API-gids voor Advantage+ catalog ads:\n- **{{product.price}}** toont de opgemaakte prijs uit de kolom price.\n- **{{product.current_price}}** toont de opgemaakte actieprijs als het product er een heeft. Is er geen actieprijs of zijn de actiedatums voorbij, dan toont hij de gewone prijs.\n- Je kunt bij een product een start- en einddatum voor de actie opgeven.\n- Met **child_attachments** voeg je in een carrousel statische kaarten toe, vóór of na alle productkaarten (static_card op true).\n- Met **image_layer_specs** bouw je lagen op de productfoto, zoals een eigen kader (frame_overlay) en een tekstlaag met de prijs. De lagen worden getoond in de volgorde van de lijst. Volgens de gids is dit beperkt beschikbaar.\n\nIn de praktijk: gebruik current_price standaard in sjablonen, dan hoef je bij een actie niets aan de advertentie te veranderen.",
+  "kernpunt": "Zet in catalogussjablonen current_price in plaats van price, zodat acties vanzelf goed in beeld komen.",
+  "toepassing": "Open vandaag bij één klant met catalogusadvertenties de advertentietekst en kijk of daar {{product.price}} of {{product.current_price}} in staat.",
+  "bron": {
+    "titel": "Get Started with Advantage+ Catalog Ads - Marketing API - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-catalog-ads/get-started"
+  }
+}

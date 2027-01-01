@@ -1,0 +1,42 @@
+{
+  "id": "20270101-social-cac-plafond-koffieabonnement",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Business economics: CAC en LTV meenemen in doelstellingen",
+  "matrix": ["social-ads:4.4.2"],
+  "cel": "ecom",
+  "titel": "Koffieabonnement: hoeveel mag een nieuwe klant via Meta kosten?",
+  "intro": "Een webshop in koffie werkt met abonnementen. Een nieuwe klant levert in de eerste twaalf maanden gemiddeld €120 marge op: omzet min inkoop, verzending, betaalkosten, retouren en kortingen. De klant wil een verhouding van 3 op 1 tussen die waarde en de kosten om een klant te werven. Meta rapporteert nu €55 per eerste aankoop.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat betekent dat voor de kosten per nieuwe klant?",
+    "opties": [
+      "Maximaal €120 per nieuwe klant, want zolang de werving minder kost dan de marge in een jaar, is de verhouding goed.",
+      "Maximaal €360 per nieuwe klant, want bij 3 op 1 mag de werving drie keer de marge kosten die een klant oplevert.",
+      "Maximaal €55 per nieuwe klant, want de kosten per eerste aankoop in Meta zijn al het doel dat je moet halen.",
+      "Maximaal €40 per nieuwe klant, want €120 marge gedeeld door 3 geeft het plafond; de huidige €55 is dus te duur."
+    ],
+    "juist": 3
+  },
+  "kern": "Bij 3 op 1 mag werving een derde van de klantwaarde kosten: €120 / 3 = €40. Met €55 per nieuwe klant haal je de afgesproken verhouding niet.",
+  "afleiders": [
+    "**Maximaal €120:** dan is de verhouding 1 op 1. De werving slokt dan de hele marge van een jaar op.",
+    "**Maximaal €360:** de verhouding is andersom. Bij 3 op 1 is de waarde drie keer de wervingskosten, niet de wervingskosten drie keer de waarde.",
+    "**Maximaal €55:** dat is wat het nu kost, geen doel. Het plafond volgt uit de klantwaarde en de gewenste verhouding.",
+    ""
+  ],
+  "kort": "Vergelijk het met een sportschool die een wervingsactie betaalt. Levert een lid in een jaar €120 op, dan kun je niet €120 per nieuw lid uitgeven aan flyers. Dan houd je niets over voor huur en personeel. Je kiest vooraf welk deel van die €120 de werving mag kosten. Dat bedrag is je plafond.",
+  "begrippen": [
+    { "term": "LTV of CLV", "uitleg": "customer lifetime value: wat een klant over een bepaalde periode gemiddeld oplevert. Hier: de marge in twaalf maanden." },
+    { "term": "CAC", "uitleg": "customer acquisition cost: wat het kost om één nieuwe klant binnen te halen." },
+    { "term": "Marge", "uitleg": "wat er van de omzet overblijft na kosten per bestelling, zoals inkoop, verzending en retouren." }
+  ],
+  "uitleg": "Volgens het Shopify-artikel over customer lifetime value:\n- Op omzet: CLV = gemiddelde orderwaarde × aankoopfrequentie × gemiddelde klantduur.\n- Op marge trek je ook verzending, betaalkosten, retouren en kortingen af.\n- Voorbeeld: levert een klant uit betaald zoeken $90 marge op in twaalf maanden en mik je op 3:1, dan is het plafond $30.\n- 3:1 is een gangbaar ijkpunt, maar past niet bij elk bedrijf. Kijk ook naar marges, terugverdientijd en cashpositie.\n- Een gemiddelde CLV kan verschillen verbergen tussen trouwe kopers en actiekopers die na één bestelling weggaan.\n- Loopt een groep klanten uit betaalde social na 30 dagen gelijk met zoeken, maar na 180 dagen achter, dan haal je eenmalige kopers binnen. Vergelijk groepen alleen op dezelfde leeftijd.\n\nIn de praktijk: de kosten per aankoop in Meta zijn niet hetzelfde als de CAC. Daarin zitten ook aankopen van bestaande klanten. Haal nieuwe en bestaande klanten eerst uit elkaar.",
+  "kernpunt": "Bepaal het plafond per nieuwe klant vooraf: de klantwaarde gedeeld door de gewenste verhouding.",
+  "toepassing": "Vraag vandaag bij één webshopklant wat een nieuwe klant in twaalf maanden oplevert, en reken uit hoeveel een nieuwe klant bij 3 op 1 mag kosten.",
+  "bron": {
+    "titel": "Customer Lifetime Value: How to Calculate and Use CLV - Shopify",
+    "url": "https://www.shopify.com/blog/customer-lifetime-value"
+  }
+}

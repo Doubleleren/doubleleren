@@ -1,0 +1,42 @@
+{
+  "id": "20270101-social-meta-productset-leeg-geen-levering",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Meta-catalogus: productsets met filters maken",
+  "matrix": ["social-ads:1.7.1"],
+  "cel": "ecom",
+  "titel": "Alleen rugzakken adverteren, maar de campagne geeft niets uit",
+  "intro": "Een webshop in tassen wil met Meta-catalogusadvertenties alleen rugzakken promoten. Je maakt in de catalogus een productset met het filter: category is gelijk aan 'Rugzakken'. De campagne staat aan, maar geeft na een dag nog niets uit. In de productfeed staat bij de rugzakken als categorie 'Tassen > Rugzakken'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "Het filter in kleine letters zetten ('rugzakken'), want productsetfilters maken onderscheid tussen hoofdletters en kleine letters.",
+      "Het filter leeg laten, want een productset zonder filter bevat dan alleen de producten die bij de campagne passen.",
+      "Het filter veranderen in 'bevat Rugzakken', want met 'is gelijk aan' past geen product en een lege set levert niet uit.",
+      "De campagne een week laten doorlopen, want een nieuwe productset moet eerst leren voordat Meta advertenties uitlevert."
+    ],
+    "juist": 2
+  },
+  "kern": "'Is gelijk aan' zoekt de hele waarde, en die is 'Tassen > Rugzakken'. Daardoor is de productset leeg, en advertenties met een lege set worden niet uitgeleverd.",
+  "afleiders": [
+    "**Kleine letters:** volgens Meta maken de filteroperators geen onderscheid tussen hoofdletters en kleine letters. Dat is hier dus niet het probleem.",
+    "**Filter leeg laten:** een productset zonder filter bevat juist álle producten uit de catalogus. Dan adverteer je ook de schoudertassen en koffers.",
+    "",
+    "**Een week wachten:** de set blijft leeg zolang het filter niets vindt. Volgens Meta levert een advertentie met een lege productset niet uit, hoe lang je ook wacht."
+  ],
+  "kort": "Vergelijk het met de zoekfunctie in een webwinkel waarin je 'precies deze woorden' aanvinkt. Zoek je dan op 'Rugzakken' en heet de categorie 'Tassen > Rugzakken', dan krijg je nul resultaten. Zoek je op 'bevat', dan vind je ze wel. Een productset is zo'n opgeslagen zoekopdracht in je catalogus.",
+  "begrippen": [
+    { "term": "Catalogus", "uitleg": "de lijst van je producten in Meta, met prijs, foto en link, waaruit Meta automatisch advertenties maakt." },
+    { "term": "Productset", "uitleg": "een selectie uit de catalogus, bepaald door een filter, die je in een campagne gebruikt." },
+    { "term": "Productfeed", "uitleg": "het bestand of de koppeling waarmee de webshop zijn producten aan de catalogus doorgeeft." }
+  ],
+  "uitleg": "Volgens de Marketing API-referentie over productsets:\n- Een productset maak je in de catalogus met een **naam** (verplicht) en een **filter**.\n- Een leeg filter ({}) betekent: alle producten uit de catalogus.\n- Operators zijn onder meer eq, neq, contains, not_contains, is_any, is_not_any, lt, lte, gt, gte en starts_with. Ze zijn niet hoofdlettergevoelig.\n- De contains-operators zijn alleen voor tekst. Voor vaste keuzewaarden gebruik je eq.\n- starts_with is nu alleen beschikbaar voor de productcategorie.\n- Leveren de regels een lege set op, dan worden advertenties met die set **niet uitgeleverd**.\n- Voorbeeld: {\"category\": {\"eq\": \"Luggage & Bags\"}}.\n\nIn de praktijk: kijk na het maken van een productset meteen hoeveel producten erin zitten. Nul of verdacht weinig? Vergelijk het filter dan met de echte waarden in de feed.",
+  "kernpunt": "Controleer na elk nieuw filter hoeveel producten er in de set zitten, vóór je de campagne start.",
+  "toepassing": "Open vandaag bij één klant met catalogusadvertenties de productsets en controleer bij elke set of er producten in zitten.",
+  "bron": {
+    "titel": "Product Catalog Product Sets - Marketing API - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/product_sets"
+  }
+}

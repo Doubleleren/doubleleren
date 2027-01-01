@@ -1,0 +1,41 @@
+{
+  "id": "20270101-cro-redesign-productpagina-in-fasen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Varianten ontwerpen: een redesign in fasen testen",
+  "matrix": ["cro:5.2.2"],
+  "cel": "ecom",
+  "titel": "Vijf wijzigingen op de productpagina: welke werkt er nou?",
+  "intro": "Een webshop in matrassen heeft een nieuwe productpagina laten ontwerpen. Er verandert veel tegelijk: andere foto's, reviews hoger op de pagina, een nieuwe prijsweergave, een kortere tekst en een andere bestelknop. De klant wil straks ook weten welke van die wijzigingen iets opleveren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je de tests op?",
+    "opties": [
+      "Oude tegen nieuwe pagina in één A/B-test, want de winnaar laat vanzelf zien welke wijziging werkte.",
+      "In fasen: eerst de wijzigingen los testen, want zo zie je wat elke wijziging doet, en daarna combinaties.",
+      "Alles tegelijk live en vergelijken met de maand ervoor, want zo zie je het totale effect zonder te wachten.",
+      "Alleen de nieuwe foto's testen en de rest direct live zetten, want foto's bepalen het meest of iemand koopt."
+    ],
+    "juist": 1
+  },
+  "kern": "Alleen losse tests laten per wijziging zien wat hij doet. Een test van de hele pagina geeft je alleen het totaal.",
+  "afleiders": [
+    "**Oud tegen nieuw:** dat toont het totale effect, niet per wijziging. Wint de nieuwe pagina, dan weet je nog steeds niet of de prijsweergave hielp of juist remde. Optimizely noemt zo'n test pas als laatste stap.",
+    "",
+    "**Voor en na vergelijken:** dan zie je alleen het totaal, niet per wijziging. En ook dat niet zuiver: je vergelijkt twee periodes, dus seizoen, acties en ander verkeer lopen door het effect heen.",
+    "**Alleen de foto's:** de klant wil juist per wijziging weten wat werkt. Vier wijzigingen gaan nu ongetest live."
+  ],
+  "kort": "Stel dat je vijf dingen aan je fiets verandert en hij rijdt lichter. Kwam het door de banden, het zadel of de ketting? Dat weet je pas als je ze één voor één probeert. Met een productpagina is het hetzelfde: stapel je alles, dan zie je alleen het eindresultaat.",
+  "begrippen": [
+    { "term": "Multivariate test", "uitleg": "een test die combinaties van wijzigingen tegelijk meet, zodat je ziet hoe ze elkaar beïnvloeden." },
+    { "term": "Interactie-effect", "uitleg": "twee wijzigingen die samen anders werken dan elk apart. Een nieuwe foto kan bijvoorbeeld alleen helpen als de tekst ook korter is." }
+  ],
+  "uitleg": "Optimizely beschrijft testen tijdens een redesign in stappen:\n\n1. Test grote veranderingen in fasen in plaats van allemaal tegelijk. Dat helpt om de impact van elke wijziging te isoleren en te beperken.\n2. Test daarna combinaties van die wijzigingen in een multivariate test, om interactie-effecten te zien.\n3. Test tot slot eventueel hele ervaringen tegen elkaar, voor het totale effect.\n\nEen heel ontwerp in één keer testen helpt wel om concepten te verkennen. Maar volgens Optimizely kan bezoekersbias meespelen: bezoekers reageren soms negatief op een volledig andere ervaring.\n\nIn de praktijk: begin met de wijziging waarvan je de grootste impact verwacht, en reken per fase uit of je genoeg verkeer hebt. Een multivariate test heeft meer bezoekers nodig dan een gewone A/B-test, omdat het verkeer over meer combinaties wordt verdeeld.",
+  "kernpunt": "Wil je weten wat een wijziging doet, test hem dan los. Een hele nieuwe pagina laat alleen het totaal zien.",
+  "toepassing": "Pak vandaag één redesignplan van een webshopklant en schrijf per wijziging op of de klant die los wil kunnen beoordelen.",
+  "bron": {
+    "titel": "Optimizely: Site redesigns: Test through the design process",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/site-redesigns-test-through-the-design-process"
+  }
+}

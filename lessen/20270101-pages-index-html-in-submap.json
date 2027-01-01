@@ -1,0 +1,43 @@
+{
+  "id": "20270101-pages-index-html-in-submap",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Iets live zetten met GitHub Pages: waar het startbestand moet staan",
+  "matrix": ["coderen-met-ai:7.2.3", "coderen-met-ai:7.2.1"],
+  "cel": "ecom",
+  "titel": "De maatadviseur staat op GitHub, maar Pages toont een 404",
+  "intro": "Voor een schoenenwebshop liet je Claude Code een kleine maatadviseur bouwen, als demo voor de klant. Claude zette de bestanden in de map maatadviseur: index.html, style.css en script.js. Je zet GitHub Pages aan met 'Deploy from a branch', branch main en map / (root). Op het adres van de site krijg je een 404.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat pas je aan?",
+    "opties": [
+      "Het bestand hernoemen naar Index.html, want Pages verwacht het startbestand met een hoofdletter in de naam.",
+      "Een dag wachten en dan opnieuw kijken, want een nieuwe Pages-site geeft de eerste dag nog altijd een 404.",
+      "De map hernoemen naar docs en /docs als bron kiezen, want Pages zoekt index.html alleen bovenin de bron.",
+      "Een andere branch dan main als bron kiezen, want vanaf main publiceert Pages alleen een map die docs heet."
+    ],
+    "juist": 2
+  },
+  "kern": "Pages zoekt index.html in de bovenste laag van de bron die je kiest. Staat het een map dieper, dan vindt Pages op het hoofdadres geen startpagina.",
+  "afleiders": [
+    "**Index.html met hoofdletter:** sommige systemen maken geen verschil tussen hoofdletters en kleine letters. Pages wel: volgens GitHub werkt Index.html niet. Het moet precies index.html zijn.",
+    "**Een dag wachten:** bij een nieuwe site lijkt wat geduld logisch. Maar de pagina over 404-fouten noemt hier een vaste oorzaak: index.html moet bovenin de bron staan. Zolang het in een submap staat, blijft de 404.",
+    "",
+    "**Andere branch:** dat lijkt logisch als main niet werkt. Maar vanaf elke branch kies je zelf tussen de hoofdmap en /docs. Het probleem is niet de branch, maar waar index.html staat."
+  ],
+  "kort": "Vergelijk het met een postbode die alleen de brievenbus bij de voordeur gebruikt. Leg je de post in de schuur achter het huis, dan vindt hij niets, ook al ligt het er echt. Pages kijkt net zo alleen bovenin de map die je als bron kiest. Staat index.html een map dieper, dan is er voor Pages geen voordeur.",
+  "begrippen": [
+    { "term": "GitHub Pages", "uitleg": "een dienst van GitHub die bestanden uit je repository als website online zet." },
+    { "term": "Publicatiebron", "uitleg": "de branch en map waaruit Pages de site haalt: de hoofdmap van de repository of de map /docs." },
+    { "term": "index.html", "uitleg": "het startbestand van een website: de pagina die je ziet als je alleen het adres van de site opent." },
+    { "term": "404", "uitleg": "de melding dat er op dat adres geen pagina gevonden is." }
+  ],
+  "uitleg": "**Wat GitHub zegt** (pagina over 404-fouten bij Pages):\n- Pages zoekt een index.html als startbestand van je site.\n- Dat bestand moet in de bovenste laag van je publicatiebron staan. Kies je main en /docs, dan moet het in de map docs staan.\n- De naam is hoofdlettergevoelig: index.html, niet Index.html of index.HTML.\n\n**Twee keuzes** bij 'Deploy from a branch' (pagina over de publicatiebron): de hoofdmap van de repository of een map /docs op die branch. Haal je die map docs later weg, dan bouwt de site niet meer.\n\n**In de praktijk:** zeg het Claude vooraf. Bijvoorbeeld: 'Zet de site in de map docs, met index.html bovenin. We publiceren met GitHub Pages vanaf /docs.' Dan klopt de mappenstructuur meteen, en staat de rest van je project er los naast.",
+  "kernpunt": "Zet index.html altijd bovenin de map die je bij Pages als bron kiest.",
+  "toepassing": "Open vandaag bij een repository met een Pages-site Settings en dan Pages. Kijk welke bron er staat en of index.html precies daar bovenin staat.",
+  "bron": {
+    "titel": "Troubleshooting 404 errors for GitHub Pages sites | GitHub Docs",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites"
+  }
+}

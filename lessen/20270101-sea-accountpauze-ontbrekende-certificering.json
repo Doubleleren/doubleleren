@@ -1,0 +1,42 @@
+{
+  "id": "20270101-sea-accountpauze-ontbrekende-certificering",
+  "type": "nieuws",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "Google Ads pauzeert vanaf januari 2027 hele accounts bij advertenties zonder vereiste certificering, niet meer alleen bij gokken",
+  "matrix": ["sea:1.10.1", "sea:9.2.2"],
+  "cel": "alle",
+  "titel": "Eén campagne zonder certificering: wat riskeert de klant vanaf januari?",
+  "intro": "Een klant adverteert al jaren in Google Ads met zes campagnes. Sinds kort loopt er ook één campagne voor een product waarvoor het Google Ads-beleid een certificering vraagt. Die certificering heeft de klant niet, en de advertenties lopen nog. Een collega zegt: 'Als Google moeilijk gaat doen, halen we die advertenties gewoon weg.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je, nu Google de regels voor het pauzeren van accounts uitbreidt?",
+    "opties": [
+      "Nu niets doen, want als Google het account pauzeert, loopt het weer zodra je de foute advertenties verwijdert.",
+      "Nu niets doen, want de nieuwe pauzeregel geldt alleen voor gokken en niet voor andere producten met certificering.",
+      "Vóór 30 januari de advertenties weghalen of certificering aanvragen, want een gepauzeerd account loopt pas na goedkeuring.",
+      "Doorlaten en afwachten, want Google pauzeert bij een ontbrekende certificering alleen die ene campagne en niet het account."
+    ],
+    "juist": 2
+  },
+  "kern": "Vanaf januari 2027 kan Google het account pauzeren bij advertenties zonder vereiste certificering. Is het zover, dan helpt verwijderen niet meer: alleen een goedgekeurde certificering.",
+  "afleiders": [
+    "**Weghalen als het zover is:** volgens Google heft het verwijderen of aanpassen van de foute advertenties een pauze niet op. Het account blijft stil tot de certificering is goedgekeurd.",
+    "**Alleen gokken:** zo was het tot nu toe. De uitbreiding gaat juist over alle beperkte inhoud waarvoor een certificering of verificatie nodig is.",
+    "",
+    "**Alleen die campagne:** Google pauzeert het account, niet één campagne. Dan stoppen ook de vijf campagnes die niets met het product te maken hebben."
+  ],
+  "kort": "Denk aan een café dat zonder vergunning sterke drank schenkt. Sluit de gemeente het café, dan helpt het niet meer om de flessen weg te zetten. Het gaat pas weer open als de vergunning er is. Daarom regel je het vóór de controle: flessen weg, of de vergunning aanvragen. Bij Google Ads staat dan niet alleen die ene campagne stil, maar het hele account.",
+  "begrippen": [
+    { "term": "Certificering", "uitleg": "toestemming die een adverteerder bij Google aanvraagt voordat hij mag adverteren voor bepaalde producten of diensten, zoals sommige medicijnen of cryptodiensten." },
+    { "term": "Accountpauze", "uitleg": "Google zet het hele Google Ads-account stil. Er draait dan geen enkele advertentie meer." },
+    { "term": "Beperkte inhoud", "uitleg": "producten en diensten die je alleen onder voorwaarden mag adverteren, bijvoorbeeld met certificering of alleen in bepaalde landen." }
+  ],
+  "uitleg": "Volgens de beleidsupdate van Google (geplaatst op 30 december 2026):\n- Tot nu toe pauzeerde Google accounts op deze manier alleen bij online gokken en content die gokken promoot.\n- Nu geldt het voor alle beleid over **beperkte inhoud en functies** waarvoor een certificering of verificatie nodig is.\n- De handhaving begint in **januari 2027** en wordt in de weken daarna geleidelijk uitgerold.\n- Haal de betrokken advertenties weg of vraag de certificering aan vóór **30 januari 2027**.\n- Een gepauzeerd account blijft stil tot je de certificering voor dat beleid aanvraagt en krijgt, via de beleidspagina van de branche. Het moet ook aan de overige regels voldoen.\n- Advertenties verwijderen of aanpassen heft de pauze niet op.\n\nVolgens Search Engine Journal gaat het onder meer om gezondheid en medicijnen, crypto, datingdiensten en auteursrechtelijk beschermde content.\n\nWat Google niet zegt: hoe lang een beoordeling duurt. Reken dus niet op een snelle goedkeuring.",
+  "kernpunt": "Vraagt het beleid een certificering, regel die dan vóór de handhaving; daarna staat het hele account stil tot de goedkeuring er is.",
+  "toepassing": "Kijk vandaag bij één klant in Google Ads welke advertenties een beleidsbeperking hebben die om certificering vraagt, en zet een actie vóór 30 januari in de planning.",
+  "bron": {
+    "titel": "Update to Google Ads Account Pausing - Advertising Policies Help",
+    "url": "https://support.google.com/adspolicy/answer/19018884?hl=en"
+  }
+}

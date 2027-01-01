@@ -1,0 +1,43 @@
+{
+  "id": "20270101-youtube-kanaal-platformproperty-merktotaal",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Search Console: platformproperty's en propertygroepen voor één merktotaal van site en kanalen",
+  "matrix": ["12.1.6", "4.1.2"],
+  "cel": "ecom",
+  "titel": "Site plus YouTube-kanaal in één cijfer: wat is de eerste stap?",
+  "intro": "Een webshop in fietsonderdelen heeft een YouTube-kanaal met reparatievideo's. De klant wil in het maandrapport één cijfer: hoeveel klikken en vertoningen het merk in totaal uit Google Search haalt, van de site én van de video's. In Search Console staat nu alleen de website als property.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de eerste stap om dat totaal uit Search Console te halen?",
+    "opties": [
+      "Koppel Google Ads aan de property, want dan telt Search Console de YouTube-vertoningen van de advertenties mee.",
+      "Maak zelf een propertygroep met de website erin, want een groep stel je handmatig samen in de instellingen.",
+      "Voeg YouTube Studio-cijfers toe aan de property, want Search Console toont dan ook hoe vaak een video is bekeken.",
+      "Voeg het kanaal toe als platformproperty en verifieer het, want een groep ontstaat pas met zo'n property erbij."
+    ],
+    "juist": 3
+  },
+  "kern": "Een propertygroep maakt Search Console zelf. Dat gebeurt pas als naast de site ook een geverifieerd kanaal als platformproperty bestaat.",
+  "afleiders": [
+    "**Google Ads koppelen:** die koppeling bestaat, dus het lijkt een snelle weg. Maar een property telt hoe je content het doet in Google Search, Discover en Nieuws. Advertenties op YouTube horen daar niet bij.",
+    "**Zelf een groep maken:** zo werken veel tools. Maar Search Console stelt propertygroepen automatisch samen uit verwante geverifieerde properties. Met alleen de website ontstaat er geen groep.",
+    "**Kijkcijfers van YouTube:** het lijkt logisch dat alle cijfers van het kanaal meekomen. Maar een platformproperty toont alleen prestaties in Google, niet hoe vaak een video op YouTube zelf is bekeken.",
+    ""
+  ],
+  "kort": "Denk aan een bank die je saldo van twee rekeningen pas kan optellen als ze allebei op jouw naam staan. Zolang de tweede rekening niet aan jou gekoppeld is, ziet de bank er één. Search Console werkt net zo. Het telt site en kanaal pas samen als je van allebei hebt laten zien dat ze van jou zijn.",
+  "begrippen": [
+    { "term": "Property", "uitleg": "een site of kanaal dat je in Search Console hebt toegevoegd en waarvan je de cijfers ziet." },
+    { "term": "Platformproperty", "uitleg": "een property voor één account of kanaal op YouTube, Instagram, TikTok of X." },
+    { "term": "Propertygroep", "uitleg": "een groep verwante properties van hetzelfde merk, met opgetelde cijfers. Search Console maakt hem zelf." },
+    { "term": "Verifiëren", "uitleg": "aantonen dat een site of kanaal van jou is, zodat je de cijfers mag zien." }
+  ],
+  "uitleg": "**Platformproperty's** (Search Console Help)\n- Voor één account of kanaal op Instagram, TikTok, X of YouTube. Elk kanaal voeg je apart toe via Property toevoegen, en je verifieert het eigendom.\n- Je ziet klikken, vertoningen, CTR en positie in Google Search, plus Discover en Nieuws als daar verkeer vandaan komt. Er is ook een rapport over generatieve AI-functies.\n- De eerste data verschijnt na een paar dagen. Google controleert het eigendom regelmatig opnieuw.\n\n**Propertygroepen** (blog van Google, 1 december 2026)\n- Search Console groepeert verwante geverifieerde properties van hetzelfde merk automatisch. Er zijn minstens twee nodig, waarvan minstens één platformproperty.\n- De groep toont totale klikken en vertoningen over Search, Discover en Google News, en een apart totaal voor generatieve AI-functies, met de bijdrage per property.\n- De functie komt geleidelijk beschikbaar, eerst voor een deel van de gebruikers. Zie je hem nog niet, rapporteer dan per property.\n\n**In het rapport** (eigen advies)\nZet erbij dat dit alleen verkeer uit Google is, geen kijkcijfers.",
+  "kernpunt": "Wil een klant één totaal voor site en kanalen, verifieer dan eerst elk kanaal als platformproperty en kijk daarna of er een groep verschijnt.",
+  "toepassing": "Kijk vandaag bij één klant met een YouTube- of Instagram-account of dat kanaal al als property in Search Console staat. Zo niet, voeg het toe.",
+  "bron": {
+    "titel": "Deeper insights into your Search generative AI and property group performance in Search Console | Google Search Central Blog",
+    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+  }
+}

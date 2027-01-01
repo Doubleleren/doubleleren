@@ -1,0 +1,42 @@
+{
+  "id": "20270101-sea-chatgpt-app-aanvragen-alleen-na-klik",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: app-meting via een meetpartner telt alleen conversies na een klik, anders dan de websitemeting",
+  "matrix": ["sea:3.4.6"],
+  "cel": "leadgen",
+  "titel": "Website telt aanvragen na alleen zien, de app niet: instelling vergeten?",
+  "intro": "Een energieadviesbureau adverteert in ChatGPT Ads voor de website en voor de eigen app. In beide kun je een gratis adviesgesprek over zonnepanelen aanvragen. De app meet met Adjust en stuurt aanvragen door naar ChatGPT Ads. Voor de website ziet de klant ook aanvragen na alleen een vertoning. Voor de app niet één. Hij vraagt of je dat voor de app ook kunt aanzetten.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant?",
+    "opties": [
+      "Dat kan, want het venster in Ads Manager bepaalt ook welke app-aanvragen Adjust aan ChatGPT Ads toekent.",
+      "Dat kan, want zodra je in Adjust meten na zien aanzet, telt ChatGPT Ads ook app-aanvragen na alleen zien.",
+      "Dat kan niet, want app-meting via Adjust werkt alleen op klikken, en het app-venster stel je in Adjust in.",
+      "Dat hoeft niet, want na 24 tot 48 uur komen de app-aanvragen na alleen zien vanzelf in de rapportage erbij."
+    ],
+    "juist": 2
+  },
+  "kern": "De app-meting via een meetpartner telt alleen aanvragen na een klik. Een app-aanvraag na alleen zien komt dus niet in beeld, welke instelling je ook kiest.",
+  "afleiders": [
+    "**Venster in Ads Manager:** volgens OpenAI stel je de vensters van de meetpartner in de meetpartner in. Ads Manager gebruikt zijn eigen instellingen alleen voor zijn rapportage.",
+    "**Meten na zien in Adjust:** volgens OpenAI werkt de app-meting via deze koppelingen op basis van klikken. Een instelling bij de partner verandert dat niet.",
+    "",
+    "**Vanzelf na 24 tot 48 uur:** die wachttijd geldt voor de rapportage van app-events na een klik. Aanvragen na alleen zien komen er voor de app niet bij."
+  ],
+  "kort": "Denk aan een winkel met twee ingangen. Bij de hoofdingang hangt een camera die ook voorbijgangers onthoudt die later terugkomen. Bij de zij-ingang staat alleen een poortje dat telt wie echt naar binnen loopt. Hoe je de camera ook afstelt, het poortje telt alleen wie erdoorheen gaat. Zo telt de website ook aanvragen na alleen zien, en de app alleen aanvragen na een klik.",
+  "begrippen": [
+    { "term": "Meetpartner", "uitleg": "een programma zoals Adjust of AppsFlyer dat bijhoudt via welke advertentie iemand in een app komt en wat hij daar doet." },
+    { "term": "Aanvraag na alleen zien", "uitleg": "een aanvraag van iemand die de advertentie zag maar er niet op klikte. Ook wel view-through genoemd." },
+    { "term": "Venster", "uitleg": "de periode waarin een aanvraag nog aan een klik of vertoning wordt toegekend, bijvoorbeeld 1 dag." }
+  ],
+  "uitleg": "Website en app worden verschillend gemeten.\n\n**App** (volgens de OpenAI-hulppagina over meetpartners):\n- De meting via partners als Adjust en AppsFlyer werkt **op basis van klikken**.\n- Vensters en het doorsturen van events stel je in de meetpartner in. Ads Manager gebruikt zijn eigen instellingen voor de rapportage.\n- Reken op 24 tot 48 uur vertraging.\n\n**Website** (volgens de OpenAI-hulppagina over conversiegerichte campagnes):\n- Bij betalen per vertoning telt het venster van 1 dag ook vertoningen mee in de dag voor de aanvraag.\n- Een klik gaat voor een vertoning bij dezelfde aanvraag.\n\nIn de praktijk: rapporteer app en website apart. Wil je ze vergelijken, leg dan alleen de aanvragen na een klik naast elkaar. Anders lijkt de website beter dan hij is.",
+  "kernpunt": "Vergelijk app en website in ChatGPT Ads alleen op aanvragen na een klik; de app kent geen aanvragen na alleen zien.",
+  "toepassing": "Zet vandaag in de rapportage van één klant met app en website in ChatGPT Ads de aanvragen na een klik apart, zodat app en website eerlijk naast elkaar staan.",
+  "bron": {
+    "titel": "Connecting mobile measurement partners to ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001372-set-up-mobile-measurement-partner-integrations"
+  }
+}

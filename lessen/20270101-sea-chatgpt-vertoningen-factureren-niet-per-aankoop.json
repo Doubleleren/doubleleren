@@ -1,0 +1,43 @@
+{
+  "id": "20270101-sea-chatgpt-vertoningen-factureren-niet-per-aankoop",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: ook bij facturering op vertoningen betaal je niet per conversie",
+  "matrix": ["sea:3.2.2"],
+  "cel": "ecom",
+  "titel": "'Zet het op vertoningen, dan betalen we alleen nog voor verkopen'",
+  "intro": "Een webshop in hardloopschoenen draait in ChatGPT Ads een conversiegerichte campagne op aankopen, met betalen per klik. De marketingmanager ziet dat veel mensen niet klikken en later toch kopen. Hij wil de facturering op vertoningen zetten: 'Dan betalen we niet meer voor klikken zonder aankoop, maar alleen voor verkopen.'",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de marketingmanager?",
+    "opties": [
+      "Je zet de facturering in de lopende campagne om, want alleen het doel ligt na het aanmaken vast en de facturering niet.",
+      "Je betaalt dan voor aankopen die na een vertoning komen, want bij vertoningen telt het systeem ook aankopen zonder klik.",
+      "Je betaalt dan voortaan per vertoning in plaats van per klik, want ook bij deze facturering betaal je nooit per aankoop.",
+      "Je betaalt dan per aankoop de ingestelde Bid Cap, want bij facturering op vertoningen wordt de Bid Cap een vaste prijs."
+    ],
+    "juist": 2
+  },
+  "kern": "Met vertoningen ruil je betalen per klik in voor betalen per vertoning. Het systeem stuurt dan ook op aankopen na alleen zien, maar per aankoop betalen kan bij geen van beide.",
+  "afleiders": [
+    "**Omzetten in de lopende campagne:** doel én facturering liggen na het aanmaken vast. Wil je wisselen, dan kloon je de campagne en kies je bij de kloon voor vertoningen.",
+    "**Betalen voor aankopen na een vertoning:** het systeem telt dan inderdaad ook aankopen zonder klik mee. Maar dat gaat over waarop het stuurt, niet over waarvoor je betaalt: elke vertoning kost geld.",
+    "",
+    "**Bid Cap als vaste prijs:** de Bid Cap is het hoogste bod per conversie. Wat een aankoop werkelijk kost, bepaalt de veiling."
+  ],
+  "kort": "Denk aan een reclamebord langs de weg tegenover een folderactie. Het bord betaal je per dag dat het er hangt, de folders per stuk dat iemand er een aanneemt. In beide gevallen betaal je voor de kans op een klant, niet voor de klant zelf. Kies je het bord, dan telt ook de voorbijganger mee die pas later langskomt. Zo ruil je hier betalen per klik in voor betalen per vertoning, nooit voor betalen per aankoop.",
+  "begrippen": [
+    { "term": "Facturering", "uitleg": "waarvoor je betaalt: per geldige klik of per vertoning. Dat staat los van het doel waarop de campagne stuurt." },
+    { "term": "Vertoning", "uitleg": "één keer dat je advertentie in beeld komt, ook als niemand erop klikt." },
+    { "term": "Klonen", "uitleg": "een kopie van een campagne maken, waarbij je instellingen kunt kiezen die je in het origineel niet meer kunt wijzigen." },
+    { "term": "Bid Cap", "uitleg": "het hoogste bedrag dat je wilt bieden voor een conversie. Geen vaste prijs." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over conversiegerichte campagnes:\n- **Betalen per klik:** je betaalt voor geldige klikken en het systeem stuurt op conversies na een klik.\n- **Betalen per vertoning:** je betaalt voor vertoningen en het systeem stuurt op een bredere groep conversies, ook na alleen zien. Volgens OpenAI omdat mensen een advertentie zien, later terugkomen en dan zonder klik kopen.\n- De keuze garandeert niet meer of minder conversies.\n- Doel en facturering zijn niet te wijzigen. Kloon de campagne en controleer bij de kloon het budgettype en bedrag.\n\nWaar je dan op let:\n- Bij vertoningen zijn gemiddelde CPM en vertoningen de kostencijfers. Kijk ook naar conversies na een klik en na zien apart.\n- Kosten per conversie = uitgaven gedeeld door conversies.\n\nIn de praktijk: vergelijk oude en nieuwe campagne op kosten per aankoop over een even lange periode.",
+  "kernpunt": "Wisselt een klant van facturering, beoordeel de campagne dan op kosten per aankoop, niet op de prijs per klik of per vertoning.",
+  "toepassing": "Zoek vandaag bij één webshopklant met ChatGPT Ads op welke facturering elke conversiegerichte campagne heeft, en zet de kosten per aankoop ernaast.",
+  "bron": {
+    "titel": "Conversion-optimized Campaigns | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+  }
+}

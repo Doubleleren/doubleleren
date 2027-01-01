@@ -1,0 +1,43 @@
+{
+  "id": "20270101-social-funnel-klikken-landingspagina-verlies",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Data-analyse: de funnel doorlopen om het knelpunt te vinden",
+  "matrix": ["social-ads:4.2.4", "social-ads:4.2.5"],
+  "cel": "ecom",
+  "titel": "Evenveel klikken, minder dan de helft van de aankopen: waar zit het lek?",
+  "intro": "Een sieradenwebshop vergelijkt twee weken van dezelfde Meta-campagne, met hetzelfde budget. Vorige week: 200.000 vertoningen, 4.000 linkklikken, 3.400 weergaven van de landingspagina en 102 aankopen. Deze week: 200.000 vertoningen, 4.000 linkklikken, 1.400 weergaven van de landingspagina en 42 aankopen. De klant vraagt waar het misgaat.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Waar zoek je het probleem?",
+    "opties": [
+      "Bij de advertentie, want minder mensen klikken door en dus komen er minder bezoekers op de website terecht.",
+      "Bij het aanbod, want het deel van de bezoekers op de pagina dat iets koopt, is deze week flink gedaald.",
+      "Bij de doelgroep, want de kosten per duizend vertoningen zijn gestegen en dus bereik je duurdere mensen.",
+      "Tussen klik en pagina, want veel minder klikkers laden de landingspagina, terwijl de rest gelijk bleef."
+    ],
+    "juist": 3
+  },
+  "kern": "Vertoningen, klikken en het aankooppercentage op de pagina (3%) zijn gelijk. Alleen het aantal klikkers dat de pagina laadt, zakte van 85% naar 35%.",
+  "afleiders": [
+    "**De advertentie:** het aantal linkklikken is beide weken 4.000. De advertentie trekt dus even goed.",
+    "**Het aanbod:** van de landingspaginaweergaven koopt beide weken 3% (102 van 3.400 en 42 van 1.400).",
+    "**De doelgroep:** zelfde budget en evenveel vertoningen betekent dezelfde kosten per duizend vertoningen. Daar veranderde niets.",
+    ""
+  ],
+  "kort": "Denk aan een winkel waar evenveel mensen de deurklink pakken als vorige week. Toch staan er binnen veel minder mensen. Dan kijk je niet naar de etalage of de prijzen, maar naar de deur: klemt hij? Loop elke stap van de funnel af en zoek de stap die als enige veranderde.",
+  "begrippen": [
+    { "term": "Funnel", "uitleg": "de stappen van vertoning tot aankoop. Bij elke stap haakt een deel van de mensen af." },
+    { "term": "Linkklik", "uitleg": "een klik op de link in de advertentie naar de website." },
+    { "term": "Landingspaginaweergave", "uitleg": "iemand klikte op de advertentie en de pagina laadde ook echt." },
+    { "term": "CPM", "uitleg": "kosten per duizend vertoningen van je advertentie." }
+  ],
+  "uitleg": "Volgens de Marketing API-referentie over advertentiesets:\n- **LINK_CLICKS** optimaliseert voor mensen die waarschijnlijk op de link in de advertentie klikken.\n- **LANDING_PAGE_VIEWS** optimaliseert voor mensen die waarschijnlijk klikken **en** de gekozen landingspagina laden.\n\nIn de praktijk lees je het verschil tussen linkklikken en landingspaginaweergaven als het deel van de klikkers waarvan de pagina niet laadde.\n\nIn de praktijk loop je de funnel zo af:\n- CPM: wat kost het om gezien te worden?\n- CTR: klikt men door?\n- Landingspaginaweergaven per klik: laadt de pagina?\n- Conversieratio: koopt men op de pagina?\n- CPA en gemiddelde orderwaarde: wat kost een aankoop en wat levert hij op?\n\nZakt alleen de stap van klik naar paginaweergave, kijk dan naar laadtijd, redirects, een kapotte link of een pixel die op de landingspagina niet meer laadt. Vraag ook of er iets aan de site veranderd is.",
+  "kernpunt": "Zet de funnelstappen van twee periodes naast elkaar en zoek de ene stap die veranderde; daar begin je.",
+  "toepassing": "Zet vandaag voor één campagne van een klant linkklikken en landingspaginaweergaven van de laatste twee weken naast elkaar, en reken uit welk deel van de klikkers de pagina laadt.",
+  "bron": {
+    "titel": "Ad Set - Marketing API reference - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign/"
+  }
+}

@@ -13,13 +13,13 @@
     "vraag": "Hoe meet je alleen de aanvragen die echt verstuurd zijn?",
     "opties": [
       "Een klik-trigger op de knop 'Verstuur', want elke klik op die knop is een aanvraag die je wilt tellen.",
-      "De developer pusht na succes een event naar de dataLayer, en daarop zet je een trigger voor aangepast event.",
+      "Een trigger voor aangepast event op een dataLayer-push na succes, want die komt pas als de aanvraag weg is.",
       "Een paginaweergave-trigger op de URL van het formulier, want daar verschijnt na het versturen het bedankje.",
       "Een trigger voor aangepast event met regex '.*', want die vangt elk event, dus ook de verstuurde aanvragen."
     ],
     "juist": 1
   },
-  "kern": "Het event komt pas als de verzending gelukt is. Zo tel je geen pogingen met foutmeldingen mee.",
+  "kern": "Pogingen met een foutmelding sturen geen event, dus je telt alleen aanvragen die echt binnenkomen.",
   "afleiders": [
     "**Klik op 'Verstuur':** een klik is nog geen aanvraag. Wie een fout veld heeft, klikt ook, en soms drie keer. Die pogingen tel je dan allemaal mee.",
     "",
@@ -38,5 +38,7 @@
   "bron": {
     "titel": "Tag Manager Help: Custom event trigger",
     "url": "https://support.google.com/tagmanager/answer/7679219"
-  }
+  },
+  "herzien": "2027-01-01",
+  "wijziging": "Opties dezelfde vorm gegeven."
 }

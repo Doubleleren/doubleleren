@@ -1,6 +1,6 @@
 {
     "v":  1,
-    "bijgewerkt":  "2026-12-31T05:32:41",
+    "bijgewerkt":  "2027-01-01T05:30:29",
     "lessen":  [
                    {
                        "id":  "20261019-chatgpt-verkeer-als-direct",
@@ -1234,7 +1234,7 @@
                                       "8.1.2",
                                       "8.1.1"
                                   ],
-                       "kernpunt":  "Google indexeert en rankt op de mobiele versie, ook als je bezoekers vooral op desktop zitten. Wat op mobiel ontbreekt of pas na een tik laadt, bestaat voor Google niet.",
+                       "kernpunt":  "Inklappen op mobiel mag, weglaten niet: controleer bij een ingekorte mobiele versie altijd wat Google nog ziet.",
                        "bron":  {
                                     "titel":  "Mobile-first indexing best practices | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
@@ -1246,7 +1246,8 @@
                                  },
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "leadgen"
+                       "cel":  "leadgen",
+                       "herzien":  "2027-01-01"
                    },
                    {
                        "id":  "20261022-noindex-geblokkeerd-door-robots",
@@ -2066,7 +2067,7 @@
                        "matrix":  [
                                       "2.1.6"
                                   ],
-                       "kernpunt":  "Je kunt featured snippets beperken (nosnippet voor alles, max-snippet zonder garantie, data-nosnippet voor een stuk tekst), maar niet aanwijzen welke pagina of tekst Google kiest. Een verkeerde featured snippet los je meestal op in de content.",
+                       "kernpunt":  "Staat er een verkeerde tekst in de featured snippet, verbeter dan eerst de pagina en scherm pas daarna losse stukken af met data-nosnippet.",
                        "bron":  {
                                     "titel":  "Featured Snippets and Your Website | Google Search Central",
                                     "url":  "https://developers.google.com/search/docs/appearance/featured-snippets"
@@ -2074,7 +2075,8 @@
                        "video":  null,
                        "soort":  "zoek-op",
                        "herkomst":  "generator",
-                       "cel":  "alle"
+                       "cel":  "alle",
+                       "herzien":  "2027-01-01"
                    },
                    {
                        "id":  "20261028-heuristische-analyse-claude",
@@ -17362,7 +17364,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen",
-                       "vormAfwijkend":  true
+                       "herzien":  "2027-01-01"
                    },
                    {
                        "id":  "20261230-cro-nieuwspiek-tijdens-test-opnieuw",
@@ -18149,7 +18151,7 @@
                        "soort":  "meerkeuze",
                        "herkomst":  "generator",
                        "cel":  "leadgen",
-                       "juistLangst":  true
+                       "herzien":  "2027-01-01"
                    },
                    {
                        "id":  "20261231-kostenpagina-uit-ai-overviews-snippet-houden",
@@ -18529,6 +18531,543 @@
                        "bron":  {
                                     "titel":  "Review ad specs - Pinterest Help",
                                     "url":  "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-airco-zoekwoordvarianten-een-dienstpagina",
+                       "titel":  "Vier zoekwoorden voor dezelfde airco-dienst: vier pagina\u0027s of één?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Zoekwoordonderzoek vertalen naar de opbouw van de site: varianten van één dienst op één pagina",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "2.1.2",
+                                      "2.1.4"
+                                  ],
+                       "kernpunt":  "Groepeer zoekwoorden op de taak van de zoeker, niet op de schrijfwijze: één taak, één pagina.",
+                       "bron":  {
+                                    "titel":  "SEO Starter Guide: The Basics | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+                                },
+                       "video":  {
+                                     "titel":  "Keyword Research for 2026: 3-Step Tutorial To Research Like A Pro",
+                                     "kanaal":  "Ahrefs Tutorials",
+                                     "url":  "https://www.youtube.com/watch?v=XfO6lmlxh0M"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-cro-concurrentievergelijking-offertetraject",
+                       "titel":  "Twaalf concurrenten op de lijst: welk formulier bouw je na?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Concurrentievergelijking: welke sites en met welk doel",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.4.1"
+                                  ],
+                       "kernpunt":  "Vergelijk met een paar sterke voorbeelden en zoek waar de klant kan opvallen, niet wat je kunt overnemen.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: Competitive Usability Evaluations",
+                                    "url":  "https://www.nngroup.com/articles/competitive-usability-evaluations/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-cro-heuristische-scan-ieder-eerst-alleen",
+                       "titel":  "Drie collega\u0027s, twee uur elk: hoe scan je de checkout?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Heuristische scan: met meerdere mensen dezelfde pagina\u0027s beoordelen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:2.1.1"
+                                  ],
+                       "kernpunt":  "Laat iedereen eerst alleen scannen en voeg de lijsten pas samen als alle scans af zijn.",
+                       "bron":  {
+                                    "titel":  "Nielsen Norman Group: How to Conduct a Heuristic Evaluation",
+                                    "url":  "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-cro-hypothese-groene-knop-zonder-probleem",
+                       "titel":  "\u0027Groen converteert beter\u0027: klaar voor de test?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Hypothese onderbouwen: het probleem uit data halen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:4.1.2"
+                                  ],
+                       "kernpunt":  "Zet bij elke hypothese de data die het probleem laat zien. Kun je die niet vinden, dan is het nog een idee, geen hypothese.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Design an effective hypothesis",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-cro-offertecalculator-server-side-test",
+                       "titel":  "Een nieuwe prijsformule in de offertecalculator testen: waar?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Testinfrastructuur kiezen: client-side of server-side",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "cro:3.2.3"
+                                  ],
+                       "kernpunt":  "Test je hoe iets eruitziet, dan kan het in de browser. Test je hoe de site rekent of beslist, dan test je op de server.",
+                       "bron":  {
+                                    "titel":  "Optimizely: What to expect when you migrate from Optimizely Web Experimentation to Optimizely Feature Experimentation",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/what-to-expect-when-you-migrate-from-optimizely-web-experimentation-to-optimizely-feature-experimentation"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-cro-redesign-productpagina-in-fasen",
+                       "titel":  "Vijf wijzigingen op de productpagina: welke werkt er nou?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Varianten ontwerpen: een redesign in fasen testen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:5.2.2"
+                                  ],
+                       "kernpunt":  "Wil je weten wat een wijziging doet, test hem dan los. Een hele nieuwe pagina laat alleen het totaal zien.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Site redesigns: Test through the design process",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/site-redesigns-test-through-the-design-process"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-cro-verloren-test-bundelblok-learning",
+                       "titel":  "\u0027Verloren, idee werkt niet\u0027: klaar voor het archief?",
+                       "vakgebied":  "CRO",
+                       "onderwerp":  "Learnings formuleren: wat een verliezende variant je leert",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "cro:6.3.2"
+                                  ],
+                       "kernpunt":  "Sluit elke test af met een zin over de bezoeker en een vervolgstap, ook als de variant verloor.",
+                       "bron":  {
+                                    "titel":  "Optimizely: Take action based on the results of an experiment",
+                                    "url":  "https://docs.optimizely.com/experimentation-strategy/docs/take-action-based-on-the-results-of-an-experiment"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-dubbele-uitverkooppagina-geen-straf",
+                       "titel":  "Twee uitverkooppagina\u0027s met dezelfde tekst: \u0027straf\u0027 of opruimen?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Duplicate content: geen straf, wel verspilling; één URL per stuk content",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "1.3.3",
+                                      "2.1.7"
+                                  ],
+                       "kernpunt":  "Hoor je \u0027straf voor dubbele content\u0027, kies dan rustig één URL, stuur de rest door en pas je interne links aan.",
+                       "bron":  {
+                                    "titel":  "SEO Starter Guide: The Basics | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-favorieten-kennisbank-submap",
+                       "titel":  "Vaste lezers de kennisbank als favoriet laten kiezen: kan dat?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Favorieten in Google Search: wat een site als favoriet oplevert en wat in aanmerking komt",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "12.1.1",
+                                      "12.1.3"
+                                  ],
+                       "kernpunt":  "Wil een klant vaste lezers vasthouden in Google, laat ze dan de hele site als favoriet kiezen en verwacht het effect alleen bij die lezers.",
+                       "bron":  {
+                                    "titel":  "Favorites in Google Search | Google Search Central",
+                                    "url":  "https://developers.google.com/search/docs/appearance/favorites"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-hooks-opruimen-voorkeur-terug",
+                       "titel":  "Veertig hooks en deny-regels: welke mag terug naar CLAUDE.md?",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Kiezen tussen CLAUDE.md en een hook: een voorkeur niet afdwingen",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:4.5.2",
+                                      "coderen-met-ai:4.5.1"
+                                  ],
+                       "kernpunt":  "Dwing alleen af wat nooit een uitzondering heeft. Een voorkeur schrijf je op en laat je Claude afwegen.",
+                       "bron":  {
+                                    "titel":  "Best practices for Claude Code | Claude Code Docs",
+                                    "url":  "https://code.claude.com/docs/en/best-practices"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-ls-toont-claude-map-niet",
+                       "titel":  "\u0027Er staat al een map .claude in\u0027, maar ls laat hem niet zien",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "In de terminal zien wat er in een map staat: ook de namen met een punt ervoor",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:2.1.1"
+                                  ],
+                       "kernpunt":  "Zie je met ls een bestand niet dat er wel zou moeten zijn, kijk dan eerst met ls -a.",
+                       "bron":  {
+                                    "titel":  "ls(1) - Linux manual page",
+                                    "url":  "https://man7.org/linux/man-pages/man1/ls.1.html"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20270101-pages-index-html-in-submap",
+                       "titel":  "De maatadviseur staat op GitHub, maar Pages toont een 404",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Iets live zetten met GitHub Pages: waar het startbestand moet staan",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.3",
+                                      "coderen-met-ai:7.2.1"
+                                  ],
+                       "kernpunt":  "Zet index.html altijd bovenin de map die je bij Pages als bron kiest.",
+                       "bron":  {
+                                    "titel":  "Troubleshooting 404 errors for GitHub Pages sites | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-pages-workflowcommit-geen-nieuwe-build",
+                       "titel":  "De workflow werkt de levertijden elke ochtend bij, de site niet",
+                       "vakgebied":  "Coderen met AI",
+                       "onderwerp":  "Een Pages-site die een geplande workflow bijwerkt: waarom de site niet meegaat",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "coderen-met-ai:7.2.3",
+                                      "coderen-met-ai:5.1.1"
+                                  ],
+                       "kernpunt":  "Werkt een workflow de bestanden van een Pages-site bij, laat diezelfde workflow de site dan ook publiceren.",
+                       "bron":  {
+                                    "titel":  "Configuring a publishing source for your GitHub Pages site | GitHub Docs",
+                                    "url":  "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-sea-accountpauze-ontbrekende-certificering",
+                       "titel":  "Eén campagne zonder certificering: wat riskeert de klant vanaf januari?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "Google Ads pauzeert vanaf januari 2027 hele accounts bij advertenties zonder vereiste certificering, niet meer alleen bij gokken",
+                       "type":  "nieuws",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:1.10.1",
+                                      "sea:9.2.2"
+                                  ],
+                       "kernpunt":  "Vraagt het beleid een certificering, regel die dan vóór de handhaving; daarna staat het hele account stil tot de goedkeuring er is.",
+                       "bron":  {
+                                    "titel":  "Update to Google Ads Account Pausing - Advertising Policies Help",
+                                    "url":  "https://support.google.com/adspolicy/answer/19018884?hl=en"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "alle"
+                   },
+                   {
+                       "id":  "20270101-sea-chatgpt-app-aanvragen-alleen-na-klik",
+                       "titel":  "Website telt aanvragen na alleen zien, de app niet: instelling vergeten?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: app-meting via een meetpartner telt alleen conversies na een klik, anders dan de websitemeting",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.4.6"
+                                  ],
+                       "kernpunt":  "Vergelijk app en website in ChatGPT Ads alleen op aanvragen na een klik; de app kent geen aanvragen na alleen zien.",
+                       "bron":  {
+                                    "titel":  "Connecting mobile measurement partners to ChatGPT Ads | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001372-set-up-mobile-measurement-partner-integrations"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "leadgen"
+                   },
+                   {
+                       "id":  "20270101-sea-chatgpt-app-installaties-via-meetpartner",
+                       "titel":  "Dierenvoer-app in ChatGPT Ads: hoe tel je installaties en bestellingen?",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: app-installaties en bestellingen in de app meten via een meetpartner zoals AppsFlyer",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "sea:3.4.6"
+                                  ],
+                       "kernpunt":  "Adverteer je voor een app, laat de klik dan altijd via de link van de meetpartner lopen.",
+                       "bron":  {
+                                    "titel":  "Connecting mobile measurement partners to ChatGPT Ads | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001372-set-up-mobile-measurement-partner-integrations"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-sea-chatgpt-vertoningen-factureren-niet-per-aankoop",
+                       "titel":  "\u0027Zet het op vertoningen, dan betalen we alleen nog voor verkopen\u0027",
+                       "vakgebied":  "SEA",
+                       "onderwerp":  "ChatGPT Ads: ook bij facturering op vertoningen betaal je niet per conversie",
+                       "type":  "basis",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "sea:3.2.2"
+                                  ],
+                       "kernpunt":  "Wisselt een klant van facturering, beoordeel de campagne dan op kosten per aankoop, niet op de prijs per klik of per vertoning.",
+                       "bron":  {
+                                    "titel":  "Conversion-optimized Campaigns | OpenAI Help Center",
+                                    "url":  "https://help.openai.com/en/articles/20001412-conversion-optimized-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-break-even-roas-fietstassen",
+                       "titel":  "ROAS van 2,0 op fietstassen: verdient de klant er geld aan?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Business economics: marge en break-even ROAS bespreken met de klant",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.4.1"
+                                  ],
+                       "kernpunt":  "Reken bij elke webshopklant eerst het omslagpunt uit (1 gedeeld door de marge) en beoordeel de ROAS pas daarna.",
+                       "bron":  {
+                                    "titel":  "Break-Even ROAS Calculator: How To Measure Break-Even ROAS - Shopify",
+                                    "url":  "https://www.shopify.com/blog/break-even-roas-calculator"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-cac-plafond-koffieabonnement",
+                       "titel":  "Koffieabonnement: hoeveel mag een nieuwe klant via Meta kosten?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Business economics: CAC en LTV meenemen in doelstellingen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.4.2"
+                                  ],
+                       "kernpunt":  "Bepaal het plafond per nieuwe klant vooraf: de klantwaarde gedeeld door de gewenste verhouding.",
+                       "bron":  {
+                                    "titel":  "Customer Lifetime Value: How to Calculate and Use CLV - Shopify",
+                                    "url":  "https://www.shopify.com/blog/customer-lifetime-value"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-funnel-klikken-landingspagina-verlies",
+                       "titel":  "Evenveel klikken, minder dan de helft van de aankopen: waar zit het lek?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Data-analyse: de funnel doorlopen om het knelpunt te vinden",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.2.4",
+                                      "social-ads:4.2.5"
+                                  ],
+                       "kernpunt":  "Zet de funnelstappen van twee periodes naast elkaar en zoek de ene stap die veranderde; daar begin je.",
+                       "bron":  {
+                                    "titel":  "Ad Set - Marketing API reference - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/docs/marketing-api/reference/ad-campaign/"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-meta-bestaande-klanten-vastleggen",
+                       "titel":  "Mooie ROAS, maar komen de aankopen van vaste klanten?",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Data-analyse: resultaten van nieuwe en bestaande klanten uit elkaar halen",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.2.2"
+                                  ],
+                       "kernpunt":  "Leg eerst vast wie al klant is; pas dan kun je nieuwe klanten meten en het budget voor vaste klanten begrenzen.",
+                       "bron":  {
+                                    "titel":  "Advantage+ Shopping Campaigns - Marketing API - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/docs/marketing-api/advantage-shopping-campaigns"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-meta-catalogus-actieprijs-current-price",
+                       "titel":  "Actie op de site, oude prijs in de catalogusadvertentie",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Meta-catalogus: catalogusadvertenties verrijken met prijs en extra kaarten",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:1.7.2"
+                                  ],
+                       "kernpunt":  "Zet in catalogussjablonen current_price in plaats van price, zodat acties vanzelf goed in beeld komen.",
+                       "bron":  {
+                                    "titel":  "Get Started with Advantage+ Catalog Ads - Marketing API - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-catalog-ads/get-started"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-meta-pixel-consent-revoke-voor-init",
+                       "titel":  "De cookiebanner staat er, maar de pixel vuurt al bij binnenkomst",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Privacy en consent: de Meta Pixel laten wachten op toestemming",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:4.9.2"
+                                  ],
+                       "kernpunt":  "Laat de pixel standaard dicht beginnen en zet hem pas open na toestemming, op elke pagina.",
+                       "bron":  {
+                                    "titel":  "General Data Protection Regulation - Meta Pixel - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/docs/meta-pixel/implementation/gdpr"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-social-meta-productset-leeg-geen-levering",
+                       "titel":  "Alleen rugzakken adverteren, maar de campagne geeft niets uit",
+                       "vakgebied":  "Social ads",
+                       "onderwerp":  "Meta-catalogus: productsets met filters maken",
+                       "type":  "basis",
+                       "niveau":  "basis",
+                       "matrix":  [
+                                      "social-ads:1.7.1"
+                                  ],
+                       "kernpunt":  "Controleer na elk nieuw filter hoeveel producten er in de set zitten, vóór je de campagne start.",
+                       "bron":  {
+                                    "titel":  "Product Catalog Product Sets - Marketing API - Meta for Developers",
+                                    "url":  "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/product-catalog/product_sets"
+                                },
+                       "video":  null,
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-twee-updates-tegelijk-daling-december",
+                       "titel":  "Daling op 9 december: was het de spam update of de core update?",
+                       "vakgebied":  "SEO",
+                       "onderwerp":  "Core update en spam update die tegelijk lopen: een daling niet te snel aan één update toeschrijven",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "10.1.1"
+                                  ],
+                       "kernpunt":  "Noem bij een daling pas een update als oorzaak als je op het Search Status Dashboard hebt gekeken wat er in dezelfde dagen nog meer liep.",
+                       "bron":  {
+                                    "titel":  "Google Search Status Dashboard: December 2026 core update",
+                                    "url":  "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+                                },
+                       "video":  {
+                                     "titel":  "Recover From ANY Google Algorithm Update",
+                                     "kanaal":  "Rank Math SEO",
+                                     "url":  "https://www.youtube.com/watch?v=Qcd_2W5na60"
+                                 },
+                       "soort":  "meerkeuze",
+                       "herkomst":  "generator",
+                       "cel":  "ecom"
+                   },
+                   {
+                       "id":  "20270101-youtube-kanaal-platformproperty-merktotaal",
+                       "titel":  "Site plus YouTube-kanaal in één cijfer: wat is de eerste stap?",
+                       "vakgebied":  "SEO / AI-search",
+                       "onderwerp":  "Search Console: platformproperty\u0027s en propertygroepen voor één merktotaal van site en kanalen",
+                       "type":  "verdieping",
+                       "niveau":  "gevorderd",
+                       "matrix":  [
+                                      "12.1.6",
+                                      "4.1.2"
+                                  ],
+                       "kernpunt":  "Wil een klant één totaal voor site en kanalen, verifieer dan eerst elk kanaal als platformproperty en kijk daarna of er een groep verschijnt.",
+                       "bron":  {
+                                    "titel":  "Deeper insights into your Search generative AI and property group performance in Search Console | Google Search Central Blog",
+                                    "url":  "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
                                 },
                        "video":  null,
                        "soort":  "meerkeuze",

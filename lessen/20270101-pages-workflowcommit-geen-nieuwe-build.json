@@ -1,0 +1,42 @@
+{
+  "id": "20270101-pages-workflowcommit-geen-nieuwe-build",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Een Pages-site die een geplande workflow bijwerkt: waarom de site niet meegaat",
+  "matrix": ["coderen-met-ai:7.2.3", "coderen-met-ai:5.1.1"],
+  "cel": "leadgen",
+  "titel": "De workflow werkt de levertijden elke ochtend bij, de site niet",
+  "intro": "Een installatiebedrijf toont de levertijden van warmtepompen op een pagina via GitHub Pages, gepubliceerd vanaf main. Een geplande GitHub Actions-workflow werkt elke ochtend levertijden.json bij en pusht dat met de sleutel die GitHub elke workflowjob zelf geeft. De commit staat op main, maar de site toont nog de cijfers van vorige week. Push jij zelf iets, dan werkt de site wel bij.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat is de oorzaak?",
+    "opties": [
+      "Pages bouwt hooguit tien keer per uur, dus de commit van de workflow wacht tot eerdere builds klaar zijn.",
+      "Een commit die een workflow met de GITHUB_TOKEN pusht, start geen Pages-build, dus de site blijft oud.",
+      "levertijden.json staat niet bovenin de bron, dus Pages neemt juist dat ene bestand niet mee in de site.",
+      "Een Pages-build stopt na tien minuten, dus de build na de workflowcommit is elke ochtend afgebroken."
+    ],
+    "juist": 1
+  },
+  "kern": "GitHub start geen Pages-build voor een commit die een workflow met de GITHUB_TOKEN pusht. De nieuwe cijfers staan dus op main, maar de site wordt niet opnieuw gebouwd.",
+  "afleiders": [
+    "**Tien builds per uur:** die grens bestaat, als zachte limiet. Maar één commit per ochtend komt daar nooit bij in de buurt. En jouw eigen push komt wel door.",
+    "",
+    "**Bestand niet bovenin:** de regel over de bovenste laag gaat over index.html, het startbestand. En als jij zelf pusht, werkt de site met hetzelfde bestand gewoon bij.",
+    "**Na tien minuten gestopt:** een deployment die te lang duurt, loopt inderdaad af na tien minuten. Maar dan was er een build gestart. Hier gaat het erom dat er na de workflowcommit geen build start."
+  ],
+  "kort": "Vergelijk het met een deurbel die niet afgaat als je huisgenoot zelf binnenkomt met zijn sleutel. De boodschappen staan binnen, maar niemand hoorde de bel, dus niemand pakt ze uit. De GITHUB_TOKEN is de sleutel van de workflow zelf. Een push met die sleutel laat de bel voor Pages niet gaan. Ook voor gewone workflows start zo'n push geen nieuwe run, zodat ze elkaar niet eindeloos starten.",
+  "begrippen": [
+    { "term": "GITHUB_TOKEN", "uitleg": "een sleutel die GitHub aan het begin van elke job van een workflow zelf aanmaakt. Hij vervalt als de job klaar is." },
+    { "term": "Pages-build", "uitleg": "de run waarin GitHub je site opnieuw opbouwt en online zet. Ook bij publiceren vanaf een branch is dat een run in GitHub Actions." },
+    { "term": "Geplande workflow", "uitleg": "een workflow in GitHub Actions die op vaste tijden vanzelf draait, bijvoorbeeld elke ochtend." }
+  ],
+  "uitleg": "**Wat GitHub zegt:**\n- Op de pagina over de publicatiebron staat: commits die een workflow met de GITHUB_TOKEN pusht, starten geen Pages-build.\n- Dezelfde pagina zegt dat een Pages-site altijd via een run in GitHub Actions wordt gepubliceerd, ook vanaf een branch.\n- Volgens de pagina over de GITHUB_TOKEN maken gebeurtenissen van die sleutel geen nieuwe workflowrun, om te voorkomen dat workflows elkaar eindeloos starten. Uitzonderingen zijn onder meer workflow_dispatch en repository_dispatch.\n\n**In de praktijk:** laat de workflow de site zelf publiceren. Zet bij Settings en dan Pages de bron op GitHub Actions. Laat Claude Code de workflow uitbreiden met configure-pages, upload-pages-artifact en deploy-pages. Volgens de pagina over eigen Pages-workflows heeft die job minstens de rechten pages: write en id-token: write nodig.\n\n**Controleer daarna** in het tabblad Actions of er na de ochtendrun ook echt een deployment staat.",
+  "kernpunt": "Werkt een workflow de bestanden van een Pages-site bij, laat diezelfde workflow de site dan ook publiceren.",
+  "toepassing": "Kies vandaag een repository met een Pages-site en een geplande workflow. Kijk in het tabblad Actions of er na de laatste automatische commit een deployment van Pages volgde.",
+  "bron": {
+    "titel": "Configuring a publishing source for your GitHub Pages site | GitHub Docs",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+  }
+}

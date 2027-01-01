@@ -1,0 +1,48 @@
+{
+  "id": "20270101-twee-updates-tegelijk-daling-december",
+  "type": "verdieping",
+  "niveau": "gevorderd",
+  "vakgebied": "SEO",
+  "onderwerp": "Core update en spam update die tegelijk lopen: een daling niet te snel aan één update toeschrijven",
+  "matrix": ["10.1.1"],
+  "cel": "ecom",
+  "titel": "Daling op 9 december: was het de spam update of de core update?",
+  "intro": "Een webshop in tuinmeubelen ziet vanaf 9 december 2026 zo'n 30% minder klikken uit Google. Op 10 december mailt de klant: 'Dat is de spam update. Laat het team vandaag alle pagina's op spam nalopen.' Volgens het Search Status Dashboard liep de spam update van 8 tot 9 december. De core update van december was op 2 december gestart en kon drie weken duren.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat antwoord je de klant op 10 december?",
+    "opties": [
+      "Het komt door de spam update, want een daling een dag na de start past alleen bij die update.",
+      "Het komt door de core update, want een spam update raakt alleen sites met een handmatige actie.",
+      "Dat is nog niet te zeggen, want de core update liep toen ook; vergelijk pas na de uitrol van beide.",
+      "Het maakt niet uit welke het was, want bij beide updates komt het verkeer na een tijdje vanzelf terug."
+    ],
+    "juist": 2
+  },
+  "kern": "Er liepen twee updates tegelijk. Welke de daling veroorzaakte, zie je pas als beide klaar zijn en je weet welke pagina's verloren.",
+  "afleiders": [
+    "**Alleen de spam update:** de datum lijkt het bewijs. Maar de core update liep van 2 tot 18 december, dus een daling op 9 december valt in beide periodes.",
+    "**Alleen bij een handmatige actie:** een straf klinkt als handwerk. Maar een spam update verbetert de automatische systemen van Google. Een handmatige actie komt van een medewerker van Google en staat in een apart rapport.",
+    "",
+    "**Het komt vanzelf terug:** afwachten lijkt veilig. Maar na een spam update vraagt Google om de spamregels na te lopen, en na een core update om de geraakte pagina's kritisch te bekijken. Herstel kan maanden duren."
+  ],
+  "kort": "Stel dat je op één dag twee nieuwe medicijnen begint en de volgende ochtend misselijk wakker wordt. Dan weet je niet welk van de twee het was. Je kijkt eerst of de klachten blijven en welke klachten het precies zijn. Bij Google werkt het net zo. Lopen twee updates tegelijk, dan zegt de datum alleen niets. Pas het patroon van de geraakte pagina's wijst de oorzaak aan.",
+  "begrippen": [
+    { "term": "Core update", "uitleg": "een brede aanpassing van de manier waarop Google alle zoekresultaten rangschikt, een paar keer per jaar." },
+    { "term": "Spam update", "uitleg": "een verbetering van de systemen die Google automatisch gebruikt om spam te herkennen." },
+    { "term": "Handmatige actie", "uitleg": "een maatregel die een medewerker van Google oplegt als pagina's tegen het spambeleid ingaan. Je ziet hem in Search Console." },
+    { "term": "Uitrol", "uitleg": "de periode waarin Google een update stap voor stap invoert. Pas daarna is het effect compleet." }
+  ],
+  "uitleg": "**De tijdlijn (Search Status Dashboard)**\n- December 2026 core update: aangekondigd op 24 november, uitgebracht op 2 december, klaar op 18 december.\n- December 2026 spam update: gestart op 8 december, klaar op 9 december.\n\n**Wat Google per soort update adviseert**\n- Core update (pagina over core updates): controleer of de uitrol klaar is en wacht daarna minstens een volle week. Vergelijk dan een week na de update met een week ervoor en bekijk de pagina's die het meest geraakt zijn. Geen snelle 'quick fixes'.\n- Spam update (pagina over spam updates): loop het spambeleid na. Herstel kan maanden duren, omdat de systemen moeten leren dat de site zich eraan houdt.\n\n**Aanpak** (eigen advies)\nKijk eerst in het rapport Handmatige acties. Zitten de verliezen daarna vooral bij pagina's die tegen het spambeleid kunnen ingaan, dan ligt de spam update voor de hand. Gaat het vooral om dunne of verouderde pagina's, dan eerder de core update.",
+  "kernpunt": "Noem bij een daling pas een update als oorzaak als je op het Search Status Dashboard hebt gekeken wat er in dezelfde dagen nog meer liep.",
+  "toepassing": "Open vandaag het Search Status Dashboard. Zet bij één klant met een daling in december de start- en einddatum van beide updates naast de dag waarop de daling begon.",
+  "bron": {
+    "titel": "Google Search Status Dashboard: December 2026 core update",
+    "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+  },
+  "video": {
+    "titel": "Recover From ANY Google Algorithm Update",
+    "kanaal": "Rank Math SEO",
+    "url": "https://www.youtube.com/watch?v=Qcd_2W5na60"
+  }
+}

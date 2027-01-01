@@ -1,0 +1,43 @@
+{
+  "id": "20270101-social-meta-bestaande-klanten-vastleggen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Data-analyse: resultaten van nieuwe en bestaande klanten uit elkaar halen",
+  "matrix": ["social-ads:4.2.2"],
+  "cel": "ecom",
+  "titel": "Mooie ROAS, maar komen de aankopen van vaste klanten?",
+  "intro": "Een webshop in huisdiervoeding draait een Advantage+-campagne op aankopen, met een mooie ROAS. De klant vermoedt dat veel aankopen van vaste klanten komen, die toch wel hadden besteld. Hij wil weten hoeveel resultaat bij nieuwe klanten zit. Later wil hij misschien minder budget aan vaste klanten besteden. In het advertentieaccount is nog niets over bestaande klanten ingesteld.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je eerst?",
+    "opties": [
+      "Vastleggen wie bestaande klant is, met doelgroepen uit de klantenlijst en websiteaankopen, zodat Meta apart rapporteert.",
+      "Het maximum voor bestaande klanten meteen op 20% zetten, want dat werkt ook als je nog niet hebt vastgelegd wie klant is.",
+      "Een lookalike van de klantenlijst aan de campagne toevoegen, want Meta splitst de resultaten dan zelf in nieuw en bestaand.",
+      "De frequentie per advertentie bekijken, want een hoge frequentie laat zien dat vooral vaste klanten de advertentie zien."
+    ],
+    "juist": 0
+  },
+  "kern": "Leg in het advertentieaccount met aangepaste doelgroepen vast wie bestaande klant is. Daarna rapporteert Meta per segment en kun je het budget voor bestaande klanten begrenzen.",
+  "afleiders": [
+    "",
+    "**Meteen een maximum van 20%:** volgens Meta heb je de definitie van bestaande klanten juist nodig om zo'n maximum te gebruiken. Zonder definitie weet Meta niet voor wie het maximum geldt.",
+    "**Lookalike toevoegen:** een lookalike is een doelgroep om nieuwe mensen te bereiken die op je klanten lijken. Het legt niet vast wie al klant is.",
+    "**Frequentie bekijken:** frequentie zegt hoe vaak iemand de advertentie gemiddeld zag. Of die persoon al klant is, staat er niet in."
+  ],
+  "kort": "Denk aan een bakker die wil weten hoeveel nieuwe klanten zijn folder oplevert. Dan moet hij eerst weten wie zijn vaste klanten zijn. Anders telt hij de buurvrouw die elke ochtend komt ook als 'nieuw'. Meta werkt net zo: zonder lijst van bestaande klanten is elke koper gewoon een koper.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "return on ad spend: de omzet uit advertenties gedeeld door wat de advertenties kostten." },
+    { "term": "Aangepaste doelgroep", "uitleg": "een doelgroep die je zelf maakt uit eigen data, zoals een klantenlijst of mensen die op je website iets kochten." },
+    { "term": "Lookalike", "uitleg": "een doelgroep van nieuwe mensen die Meta zoekt omdat ze lijken op een bestaande groep, bijvoorbeeld je klanten." },
+    { "term": "Frequentie", "uitleg": "hoe vaak iemand je advertentie gemiddeld zag." }
+  ],
+  "uitleg": "Volgens de Marketing API-documentatie over Advantage+ shopping campaigns:\n- Je legt bestaande klanten vast op het advertentieaccount, als een lijst van **aangepaste doelgroepen** (het veld existing_customers).\n- Toegestane bronnen: website, app-activiteit, klantenlijst, catalogus en offline activiteit.\n- Meta rapporteert daarna de prestaties van je campagnes per segment.\n- Met **existing_customer_budget_percentage** stel je in welk deel van het budget maximaal naar bestaande klanten mag (0 tot 100). Lagere waarden kunnen volgens Meta tot hogere kosten per conversie leiden.\n- De definitie is alleen nodig als je dat maximum wilt gebruiken. Voor een eerlijke analyse is hij in de praktijk ook onmisbaar.\n\nIn de praktijk: combineer een klantenlijst uit de webshop (volgens de AVG geüpload) met een websitedoelgroep van kopers. Kijk eerst een paar weken naar de cijfers per segment voordat je een maximum instelt.",
+  "kernpunt": "Leg eerst vast wie al klant is; pas dan kun je nieuwe klanten meten en het budget voor vaste klanten begrenzen.",
+  "toepassing": "Kijk vandaag bij één webshopklant in de instellingen van het advertentieaccount of bestaande klanten zijn vastgelegd, en met welke doelgroepen.",
+  "bron": {
+    "titel": "Advantage+ Shopping Campaigns - Marketing API - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/marketing-api/advantage-shopping-campaigns"
+  }
+}

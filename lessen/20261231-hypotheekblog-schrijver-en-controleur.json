@@ -12,10 +12,10 @@
     "soort": "meerkeuze",
     "vraag": "Welke vermelding adviseer je voor de blogs?",
     "opties": [
-      "Alleen de adviseur als auteur noemen, want bij geldzaken telt voor Google alleen wie de deskundige is.",
+      "Alleen de adviseur als auteur noemen, want bij geldzaken kijkt Google alleen naar wie de deskundige achter de tekst is.",
       "De schrijver als auteur en de adviseur als controleur noemen, want Google vraagt of een deskundige schreef of nalas.",
-      "Geen namen noemen, want E-E-A-T is geen rankingfactor en een naam onder een blog doet er dus niet toe.",
-      "De adviseur als controleur ook bij alle oude blogs zetten, want dan staat er overal dezelfde deskundige."
+      "Geen namen noemen, want E-E-A-T is geen rankingfactor en een naam onder een blog verandert dus niets aan de kwaliteit.",
+      "De adviseur als controleur ook bij alle oude blogs zetten, want dan staat overal dezelfde deskundige onder de tekst."
     ],
     "juist": 1
   },
@@ -35,6 +35,8 @@
   "uitleg": "**Wat Google schrijft** (pagina over nuttige, betrouwbare content)\n- Bij de 'Wie'-vraag: is het voor bezoekers duidelijk wie de content schreef? Staat er een byline waar je die verwacht, met een link naar achtergrond over de auteur?\n- Een van Googles vragen over kwaliteit: is de content geschreven of nagelezen door een expert of liefhebber die het onderwerp aantoonbaar goed kent?\n- E-E-A-T is zelf geen rankingfactor. Van de vier onderdelen is vertrouwen het belangrijkst.\n- Bij YMYL-onderwerpen, zoals geldzaken, geven Googles systemen extra gewicht aan content met sterke E-E-A-T.\n\n**Aanpak** (eigen advies)\n- Vermeld: 'Geschreven door [schrijver], gecontroleerd door [adviseur]', met de datum van controle.\n- Geef beiden een korte profielpagina en link de namen daarheen.\n- Zet 'gecontroleerd door' alleen bij blogs die de adviseur echt nalas. Laat hem de oude blogs eerst nalezen.",
   "kernpunt": "Noem bij geld- of gezondheidsonderwerpen wie schreef en welke deskundige nalas, en dat laatste alleen als die deskundige de tekst echt las.",
   "toepassing": "Kijk vandaag bij één klant met een blog of kennisbank bij drie artikelen of er staat wie schreef en wie nalas, en of die namen naar een pagina met achtergrond leiden.",
+  "herzien": "2027-01-01",
+  "wijziging": "Opties even lang gemaakt.",
   "bron": {
     "titel": "Creating helpful, reliable, people-first content | Google Search Central",
     "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"

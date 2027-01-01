@@ -1,0 +1,43 @@
+{
+  "id": "20270101-dubbele-uitverkooppagina-geen-straf",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Duplicate content: geen straf, wel verspilling; één URL per stuk content",
+  "matrix": ["1.3.3", "2.1.7"],
+  "cel": "ecom",
+  "titel": "Twee uitverkooppagina's met dezelfde tekst: 'straf' of opruimen?",
+  "intro": "Een webshop in keukenapparatuur heeft de uitverkoop op twee URL's: /sale en /acties/uitverkoop. Tekst en producten zijn precies gelijk, en beide staan in Google. Een ander bureau mailde de klant dat dit 'duplicate content' is waarvoor Google een straf geeft. De klant wil een van de twee vandaag weghalen met een 404.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de klant?",
+    "opties": [
+      "Verwijder één pagina met een 404, want dubbele content is spam en Google legt daar een handmatige actie voor op.",
+      "Stuur één URL door naar de andere, want dubbele content is geen spam maar verspilt crawlen en verwart bezoekers.",
+      "Laat beide staan, want Google toont bij dubbele content beide URL's en dat levert dubbel zoveel klikken op.",
+      "Zet op beide pagina's een noindex, want zo ziet Google de dubbele tekst niet meer en vervalt de straf meteen."
+    ],
+    "juist": 1
+  },
+  "kern": "Dubbele content is geen overtreding, wel inefficiënt. Eén URL per stuk content, met een redirect vanaf de andere, lost het netjes op.",
+  "afleiders": [
+    "**Straf, dus 404:** 'duplicate content' klinkt als een overtreding. Maar Google schrijft dat het niet tegen het spambeleid ingaat en geen handmatige actie oplevert. Er is dus niets om snel weg te halen.",
+    "",
+    "**Dubbele klikken:** twee URL's lijken twee kansen. Maar Google kiest per stuk content één URL om te tonen. De tweede levert dus niets extra's op.",
+    "**Noindex op beide:** het lijkt de dubbele tekst te verbergen. Maar dan verdwijnen beide pagina's uit Google, en er is geen straf die moet vervallen."
+  ],
+  "kort": "Stel dat een winkel dezelfde folder bij twee ingangen ophangt. Niemand krijgt een boete, maar klanten vragen zich af welke folder klopt. En de folderbezorger loopt twee keer hetzelfde rondje. Haal je er één weg en hang je bij die ingang een bordje 'folder bij de hoofdingang', dan is het opgelost. Zo werkt een redirect ook.",
+  "begrippen": [
+    { "term": "Duplicate content", "uitleg": "dezelfde inhoud die op twee of meer URL's staat." },
+    { "term": "Redirect", "uitleg": "een doorverwijzing: wie de oude URL opent, komt automatisch op de nieuwe uit." },
+    { "term": "Handmatige actie", "uitleg": "een maatregel die een medewerker van Google oplegt als pagina's tegen het spambeleid ingaan." },
+    { "term": "Crawlen", "uitleg": "het ophalen van pagina's door Googlebot, om ze te kunnen opnemen in Google." }
+  ],
+  "uitleg": "**Wat Google schrijft** (SEO-starthandleiding)\n- Duplicate content is dezelfde content onder verschillende URL's. Zoekmachines kiezen per stuk content één URL om te tonen: de canonieke URL.\n- Het gaat niet tegen het spambeleid in en leidt niet tot een handmatige actie. Het is wel inefficiënt: zoekmachines kunnen crawlcapaciteit verspillen aan URL's die je niet belangrijk vindt.\n- Twee pagina's met dezelfde actie-informatie zijn verwarrend voor bezoekers: welke klopt, en is er verschil?\n\n**Wat Google aanraadt**\n- Zorg dat elk stuk content via één URL bereikbaar is.\n- Stuur de andere URL's door naar de URL die de content het best vertegenwoordigt.\n- Kan doorsturen niet, gebruik dan rel=\"canonical\".\n\n**Aanpak** (eigen advies)\nKies de URL met de meeste klikken en links. Stuur de andere daarheen door met een 301 en pas de interne links aan, zodat het menu en de banners naar één URL wijzen.",
+  "kernpunt": "Hoor je 'straf voor dubbele content', kies dan rustig één URL, stuur de rest door en pas je interne links aan.",
+  "toepassing": "Zoek vandaag bij één webshopklant in het prestatierapport van Search Console op 'sale' of 'actie' in de pagina's. Staan er twee URL's met dezelfde actie, noteer welke je behoudt.",
+  "bron": {
+    "titel": "SEO Starter Guide: The Basics | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  }
+}

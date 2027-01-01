@@ -1,0 +1,41 @@
+{
+  "id": "20270101-cro-hypothese-groene-knop-zonder-probleem",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Hypothese onderbouwen: het probleem uit data halen",
+  "matrix": ["cro:4.1.2"],
+  "cel": "ecom",
+  "titel": "'Groen converteert beter': klaar voor de test?",
+  "intro": "In de backlog van een webshop in sportvoeding staat deze hypothese: 'Als we de bestelknop groen maken, dan stijgt het aantal bestellingen, want groen converteert beter.' De klant wil de test volgende week live hebben. Jij bereidt hem voor.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welk onderdeel van een sterke hypothese ontbreekt hier nog?",
+    "opties": [
+      "Een tweede variant met een oranje knop, zodat je ziet welke kleur het best presteert.",
+      "Een berekening van de looptijd, zodat de klant weet wanneer de uitslag binnen is.",
+      "Een screenshot van de nieuwe knop, zodat iedereen in het team ziet wat er verandert.",
+      "Data waaruit blijkt dat bezoekers nu vastlopen, zodat het probleem geen aanname is."
+    ],
+    "juist": 3
+  },
+  "kern": "Zonder probleem uit data is 'groen converteert beter' een gok. Eerst moet blijken wat bezoekers nu hindert.",
+  "afleiders": [
+    "**Tweede kleur erbij:** dat is een extra oplossing, geen onderbouwing. Je test dan twee gokken in plaats van één.",
+    "**Looptijd berekenen:** nodig voor de testopzet, maar geen deel van de hypothese zelf. Die bestaat uit probleem, oplossing en verwacht resultaat.",
+    "**Screenshot:** Optimizely raadt juist aan de wijziging zo te beschrijven dat je hem zonder screenshots begrijpt.",
+    ""
+  ],
+  "kort": "Denk aan een dokter die een medicijn voorschrijft zonder te vragen waar het pijn doet. Misschien helpt het, maar je weet niet waarom. Een hypothese zonder probleem werkt net zo. Verliest de test, dan weet je ook niet wat je daarna moet proberen.",
+  "begrippen": [
+    { "term": "Hypothese", "uitleg": "een voorspelling vóór de test: wat je verandert, wat je verwacht dat er gebeurt en waarom." },
+    { "term": "Kwantitatief en kwalitatief", "uitleg": "cijfers (zoals uit GA4) en waarnemingen of woorden van bezoekers (zoals opnames of enquêtes)." }
+  ],
+  "uitleg": "Optimizely gebruikt het format 'Als [oorzaak], dan [effect], omdat [reden]' en noemt drie delen: een **probleem**, een **oplossing** en een **resultaat**.\n\n- **Probleem:** start bij iets wat bezoekers hindert. Bevestig het met data in plaats van een aanname, en gebruik daarvoor kwalitatieve en kwantitatieve bronnen. Direct, zoals webanalytics, of indirect, zoals een overzicht van concurrenten.\n- **Oplossing:** beschrijf de wijziging zo dat iemand hem zonder screenshots begrijpt.\n- **Resultaat:** voorspel het effect op een belangrijke maat, en noem de maat die over succes beslist.\n\nOptimizely: 'The difference between a well-formulated hypothesis and a guess is data.' Het voorbeeld in de documentatie: bezoekers zien de filters op de zoekresultatenpagina niet. De oplossing zet ze links, waar bezoekers ze verwachten. De maat is het deel van de bezoekers dat filters gebruikt.\n\nIn de praktijk: zet in de backlog bij elke hypothese een link naar de analyse of opname waar hij vandaan komt.",
+  "kernpunt": "Zet bij elke hypothese de data die het probleem laat zien. Kun je die niet vinden, dan is het nog een idee, geen hypothese.",
+  "toepassing": "Open vandaag de backlog van een klant en kies drie hypotheses. Staat er geen bron bij, zoek die op of zet er 'aanname' bij.",
+  "bron": {
+    "titel": "Optimizely: Design an effective hypothesis",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/design-an-effective-hypothesis"
+  }
+}

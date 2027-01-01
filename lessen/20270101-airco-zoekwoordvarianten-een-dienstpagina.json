@@ -1,0 +1,47 @@
+{
+  "id": "20270101-airco-zoekwoordvarianten-een-dienstpagina",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO",
+  "onderwerp": "Zoekwoordonderzoek vertalen naar de opbouw van de site: varianten van één dienst op één pagina",
+  "matrix": ["2.1.2", "2.1.4"],
+  "cel": "leadgen",
+  "titel": "Vier zoekwoorden voor dezelfde airco-dienst: vier pagina's of één?",
+  "intro": "Een airco-installateur liet zoekwoordonderzoek doen. Bovenaan de lijst staan 'airco installeren', 'airco laten installeren', 'airco plaatsen' en 'airco montage'. De klant wil voor elk van de vier een eigen pagina, met bijna dezelfde tekst, 'zodat we op alles scoren'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe vertaal je deze vier zoekwoorden naar de opbouw van de site?",
+    "opties": [
+      "Vier pagina's met bijna dezelfde tekst, want Google rankt een pagina alleen op de exacte woorden die erop staan.",
+      "Vier pagina's op vier losse domeinen, want zo telt elk zoekwoord als een eigen site en is er geen dubbele content.",
+      "Eén dienstpagina voor alle vier, want Google snapt varianten van dezelfde vraag ook zonder een pagina per woord.",
+      "Eén pagina per zoekwoord in een aparte map, want met een map per variant ziet Google het als een nette structuur."
+    ],
+    "juist": 2
+  },
+  "kern": "De vier woorden vragen om dezelfde dienst, en Google begrijpt dat. Eén sterke dienstpagina dekt ze alle vier; bijna gelijke kopieën kunnen als spam tellen.",
+  "afleiders": [
+    "**Exacte woorden:** zo leek SEO vroeger te werken. Maar Google schrijft dat zijn taalsystemen snappen bij welke zoekopdrachten een pagina past, ook zonder de exacte woorden.",
+    "**Losse domeinen:** het lijkt de dubbele content te omzeilen. Maar meerdere sites met kleine variaties om op elke zoekopdracht te scoren, noemt Google letterlijk als voorbeeld van doorway-misbruik.",
+    "",
+    "**Een map per variant:** een map klinkt als structuur. Maar bijna gelijke pagina's die meer op zoekresultaten lijken dan op een duidelijke opbouw, noemt Google doorway-misbruik. Een eigen map verandert dat niet."
+  ],
+  "kort": "Denk aan een bakker die vier bordjes ophangt: 'brood', 'broden', 'vers brood' en 'brood kopen'. Klanten vinden hem er niet beter door, ze raken alleen in de war. Google luistert naar een zoekopdracht zoals een goede verkoper naar een klant: hij hoort dat vier zinnen om hetzelfde vragen. Eén goede pagina geeft dan op alle vier antwoord.",
+  "begrippen": [
+    { "term": "Dienstpagina", "uitleg": "de pagina op de site die één dienst uitlegt en waar je een offerte of afspraak kunt aanvragen." },
+    { "term": "Zoekwoordvariant", "uitleg": "een andere schrijfwijze of formulering van dezelfde vraag, zoals 'plaatsen' en 'installeren'." },
+    { "term": "Doorway-misbruik", "uitleg": "pagina's of sites die alleen bestaan om op vergelijkbare zoekopdrachten te scoren en bezoekers door te sturen. Google ziet dat als spam." }
+  ],
+  "uitleg": "**Wat Google schrijft**\n- SEO-starthandleiding: de taalsystemen van Google begrijpen hoe een pagina past bij veel zoekopdrachten, ook als de exacte woorden er niet op staan. Je hoeft niet elke variant te voorzien.\n- Dezelfde woorden steeds herhalen, ook in varianten, is vermoeiend voor lezers.\n- Spambeleid, doorway-misbruik: sites of pagina's maken om te ranken op specifieke, vergelijkbare zoekopdrachten. Voorbeelden zijn meerdere sites met kleine variaties, en bijna gelijke pagina's die meer op zoekresultaten lijken dan op een duidelijke, doorklikbare opbouw.\n\n**Van zoekwoordlijst naar opbouw** (eigen advies)\n- Groepeer zoekwoorden eerst op de taak van de zoeker: installeren, onderhoud, reparatie, kosten.\n- Elke taak krijgt één pagina. Varianten van dezelfde taak verwerk je op die pagina, in koppen, tekst en veelgestelde vragen.\n- Twijfel je of twee woorden één taak zijn, kijk dan of Google voor beide grotendeels dezelfde resultaten toont.",
+  "kernpunt": "Groepeer zoekwoorden op de taak van de zoeker, niet op de schrijfwijze: één taak, één pagina.",
+  "toepassing": "Neem vandaag de zoekwoordlijst van één leadgen-klant en zet naast elk zoekwoord de taak (bijv. installeren, onderhoud, kosten). Tel daarna hoeveel pagina's je echt nodig hebt.",
+  "bron": {
+    "titel": "SEO Starter Guide: The Basics | Google Search Central",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  "video": {
+    "titel": "Keyword Research for 2026: 3-Step Tutorial To Research Like A Pro",
+    "kanaal": "Ahrefs Tutorials",
+    "url": "https://www.youtube.com/watch?v=XfO6lmlxh0M"
+  }
+}

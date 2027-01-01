@@ -1,0 +1,41 @@
+{
+  "id": "20270101-cro-heuristische-scan-ieder-eerst-alleen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Heuristische scan: met meerdere mensen dezelfde pagina's beoordelen",
+  "matrix": ["cro:2.1.1"],
+  "cel": "ecom",
+  "titel": "Drie collega's, twee uur elk: hoe scan je de checkout?",
+  "intro": "Een webshop in tuinmeubelen wil dat jullie de checkout doorlichten met een heuristische scan: je loopt de schermen na tegen een vaste lijst ontwerpregels. Drie collega's hebben er elk ongeveer twee uur voor. De checkout telt vier schermen. De projectleider vraagt hoe jullie het werk aanpakken.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak kies je?",
+    "opties": [
+      "Samen in één sessie achter de beamer, want dan ziet iedereen dezelfde problemen en bespreek je ze meteen.",
+      "De meest ervaren collega scant en de andere twee controleren zijn lijst, want een ervaren oog mist weinig.",
+      "Ieder scant eerst alleen en leest de lijsten van de anderen pas daarna, want ieder mist andere dingen.",
+      "Ieder scant een ander deel van de checkout, want zo dek je met dezelfde uren meer schermen af."
+    ],
+    "juist": 2
+  },
+  "kern": "Elke beoordelaar mist andere problemen. Door eerst los te werken, vullen jullie elkaars blinde vlekken aan.",
+  "afleiders": [
+    "**Samen achter de beamer:** het voelt efficiënt, maar NN/g raadt aan dat niemand de lijst van een ander ziet voordat de eigen scan af is. Samen kijken doorbreekt dat vanaf de eerste minuut.",
+    "**Alleen de ervaren collega:** ervaring helpt, maar volgens NN/g mist ook een expert altijd een deel van de problemen.",
+    "",
+    "**Ieder een eigen deel:** dan kijkt maar één paar ogen naar elk scherm. NN/g raadt juist aan dat drie tot vijf mensen dezelfde interface beoordelen."
+  ],
+  "kort": "Denk aan drie mensen die een kwijtgeraakte sleutel zoeken. Lopen ze als groepje, dan kijkt iedereen waar de eerste wijst. Zoekt ieder los het hele huis door, dan kijken ze op veel meer plekken. Bij een scan werkt het net zo: iedereen heeft een eigen blinde vlek, en die vul je alleen aan als je eerst los kijkt.",
+  "begrippen": [
+    { "term": "Heuristische scan", "uitleg": "je loopt een pagina na tegen een vaste lijst ontwerpregels, zoals de tien vuistregels van Jakob Nielsen, en noteert waar de pagina ertegenin gaat." },
+    { "term": "Samenvoegen", "uitleg": "na afloop leg je alle losse lijsten naast elkaar, haalt dubbele punten weg en groepeert wat bij elkaar hoort." }
+  ],
+  "uitleg": "NN/g omschrijft een heuristische evaluatie als een methode om ontwerpproblemen in een interface te vinden. De aanbevolen opzet:\n\n- **Drie tot vijf beoordelaars** bekijken onafhankelijk dezelfde interface. Eén persoon, hoe ervaren ook, mist een deel van de problemen.\n- **Eerst een oefenronde** op een eenvoudig ontwerp, zodat iedereen de methode op dezelfde manier toepast.\n- **Ongeveer 1 tot 2 uur** per beoordelaar.\n- **Niet spieken:** niemand ziet de bevindingen van een ander tot de eigen scan klaar is.\n- **Daarna samenvoegen**, bijvoorbeeld door gelijke bevindingen te groeperen (affinity diagramming). Bespreek welke problemen gebruikers en de bedrijfsdoelen het meest schaden.\n\nNoteer elke bevinding bij de regel waar hij tegenin gaat, in een spreadsheet of op een digitaal whiteboard.\n\nLet op: NN/g zegt ook dat een heuristische evaluatie gebruikersonderzoek niet vervangt. Gebruik de scan om snel problemen te vinden, en toets de belangrijkste daarna bij echte bezoekers.",
+  "kernpunt": "Laat iedereen eerst alleen scannen en voeg de lijsten pas samen als alle scans af zijn.",
+  "toepassing": "Open vandaag de laatste scan van een webshopklant en tel hoeveel mensen elk scherm bekeken. Keek er maar één, zet dan een tweede, losse scan van de checkout in de planning.",
+  "bron": {
+    "titel": "Nielsen Norman Group: How to Conduct a Heuristic Evaluation",
+    "url": "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/"
+  }
+}

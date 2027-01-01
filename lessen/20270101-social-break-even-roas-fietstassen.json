@@ -1,0 +1,42 @@
+{
+  "id": "20270101-social-break-even-roas-fietstassen",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Business economics: marge en break-even ROAS bespreken met de klant",
+  "matrix": ["social-ads:4.4.1"],
+  "cel": "ecom",
+  "titel": "ROAS van 2,0 op fietstassen: verdient de klant er geld aan?",
+  "intro": "Een webshop in fietstassen krijgt per bestelling gemiddeld €100 omzet (zonder btw). Per bestelling kost de tas zelf €45, de verzending €8 en de betaalprovider €2. Meta rapporteert voor de campagne een ROAS van 2,0. De klant vraagt of de campagne winst maakt op deze bestellingen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat vertel je de klant?",
+    "opties": [
+      "De campagne verdient geld, want elke ROAS boven 1,0 betekent dat de advertenties meer opleveren dan ze aan budget kosten.",
+      "De campagne kost geld op deze bestellingen, want bij 45% marge ligt het omslagpunt bij een ROAS van ongeveer 2,2.",
+      "De campagne speelt quitte, want een ROAS van 2,0 betekent dat precies de helft van de omzet naar advertenties gaat.",
+      "De campagne verdient geld, want je rekent het omslagpunt met alleen de inkoop: 1 / 0,55 geeft een ROAS van 1,8."
+    ],
+    "juist": 1
+  },
+  "kern": "Na inkoop, verzending en betaalkosten blijft 45% over. Het omslagpunt is 1 / 0,45 = 2,2. Met 2,0 kosten de advertenties meer dan de marge oplevert.",
+  "afleiders": [
+    "**Elke ROAS boven 1,0:** dan dekt de omzet alleen het advertentiebudget. De tas, de verzending en de betaalkosten moeten ook nog betaald worden.",
+    "",
+    "**Quitte bij 2,0:** het klopt dat de helft van de omzet naar advertenties gaat. Maar er blijft maar 45% marge over, dus dat is 5% te weinig.",
+    "**Alleen de inkoop:** verzending en betaalkosten horen ook bij de variabele kosten. Laat je ze weg, dan lijkt de marge groter dan hij is."
+  ],
+  "kort": "Vergelijk het met een marktkoopman. Van elke €100 die hij ontvangt, gaat €55 naar de groothandel, benzine en het pinapparaat. Er blijft €45 over om de kraamhuur te betalen. Kost de kraam €50 per €100 omzet, dan legt hij er elke keer geld bij. Het advertentiebudget is die kraamhuur.",
+  "begrippen": [
+    { "term": "ROAS", "uitleg": "return on ad spend: de omzet uit advertenties gedeeld door wat de advertenties kostten. Een ROAS van 2,0 betekent €2 omzet per €1 advertentiekosten." },
+    { "term": "Marge", "uitleg": "het deel van de omzet dat overblijft na de kosten per bestelling, zoals inkoop, verzending en betaalkosten." },
+    { "term": "Break-even ROAS", "uitleg": "het omslagpunt: de ROAS waarbij de advertenties precies worden terugverdiend uit de marge." }
+  ],
+  "uitleg": "Volgens het Shopify-artikel over break-even ROAS:\n- **Marge** = (omzet − variabele kosten) / omzet.\n- **Break-even ROAS** = 1 / marge. Voorbeeld: $100 omzet, $60 kosten, 40% marge, omslagpunt 2,5.\n- Variabele kosten zijn onder meer inkoop, verzending en verpakking, transactiekosten en pick-and-pack.\n- Vaste kosten zoals huur en salarissen laat je er meestal buiten.\n- Een ROAS boven het omslagpunt betekent winst.\n\nVolgens de Meta-documentatie over biedstrategieën is ROAS de totale aankoopwaarde gedeeld door de totale uitgaven. Bij het biedtype met een minimale ROAS kan een te hoge drempel tot minder uitlevering leiden.\n\nIn de praktijk: zorg dat omzet en marge op dezelfde basis staan (met of zonder btw). En bedenk dat de ROAS in Meta de door Meta toegeschreven omzet is, niet de omzet uit de webshop.",
+  "kernpunt": "Reken bij elke webshopklant eerst het omslagpunt uit (1 gedeeld door de marge) en beoordeel de ROAS pas daarna.",
+  "toepassing": "Vraag vandaag bij één webshopklant de gemiddelde orderwaarde en de kosten per bestelling op, en reken de break-even ROAS uit.",
+  "bron": {
+    "titel": "Break-Even ROAS Calculator: How To Measure Break-Even ROAS - Shopify",
+    "url": "https://www.shopify.com/blog/break-even-roas-calculator"
+  }
+}

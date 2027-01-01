@@ -1,0 +1,42 @@
+{
+  "id": "20270101-sea-chatgpt-app-installaties-via-meetpartner",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEA",
+  "onderwerp": "ChatGPT Ads: app-installaties en bestellingen in de app meten via een meetpartner zoals AppsFlyer",
+  "matrix": ["sea:3.4.6"],
+  "cel": "ecom",
+  "titel": "Dierenvoer-app in ChatGPT Ads: hoe tel je installaties en bestellingen?",
+  "intro": "Een webshop in dierenvoer heeft ook een eigen app voor iOS en Android. Die app meet installaties en bestellingen al met AppsFlyer, een programma dat bijhoudt waar appgebruikers vandaan komen. De klant wil in ChatGPT Ads adverteren voor de app. Hij wil weten hoeveel installaties en eerste bestellingen dat oplevert.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Hoe zet je de meting op?",
+    "opties": [
+      "Je zet de OpenAI-pixel in de app-code, want die JavaScript-pixel meet installaties en bestellingen ook in een app.",
+      "Je hoeft niets in te stellen, want ChatGPT Ads haalt de installaties zelf uit de App Store en de Play Store.",
+      "Je zet in AppsFlyer ook meten na alleen zien aan, want de meeste installaties volgen op een vertoning zonder klik.",
+      "Je koppelt ChatGPT Ads in AppsFlyer en zet de AppsFlyer-link als bestemming, want de meting loopt via die partner."
+    ],
+    "juist": 3
+  },
+  "kern": "Voor een app meet ChatGPT Ads via een meetpartner. Je koppelt die aan Ads Manager, en de link van de partner wordt de bestemming van de advertentie.",
+  "afleiders": [
+    "**Pixel in de app:** de OpenAI-pixel is JavaScript voor websites. Voor apps werkt OpenAI met meetpartners zoals AppsFlyer en Adjust.",
+    "**Niets instellen:** volgens OpenAI richt je de koppeling zelf in, met een Pixel ID, een Conversions API-sleutel en de app in je meetpartner. Zonder die koppeling komt er niets binnen.",
+    "**Meten na alleen zien:** volgens OpenAI werkt de app-meting via deze partners alleen op basis van klikken. Een vertoning zonder klik telt niet mee.",
+    ""
+  ],
+  "kort": "Denk aan een pakket dat je via een afhaalpunt laat bezorgen. De winkel ziet niet wanneer je het ophaalt, het afhaalpunt wel. Dat stuurt een seintje terug naar de winkel. AppsFlyer is hier het afhaalpunt: het ziet de installatie en de bestelling in de app en meldt die aan ChatGPT Ads. Daarom moet de klik via de link van AppsFlyer lopen, anders weet niemand waar het seintje heen moet.",
+  "begrippen": [
+    { "term": "Meetpartner", "uitleg": "een programma zoals AppsFlyer of Adjust dat bijhoudt via welke advertentie iemand een app installeert en wat hij daarna in de app doet. Ook wel MMP genoemd." },
+    { "term": "Attributielink", "uitleg": "een link van de meetpartner die je als bestemming in de advertentie zet. Zo weet de partner dat een installatie bij die advertentie hoort." },
+    { "term": "Pixel ID en Conversions API-sleutel", "uitleg": "twee gegevens uit Ads Manager waarmee de meetpartner zijn metingen aan jouw ChatGPT Ads-account doorgeeft." }
+  ],
+  "uitleg": "Volgens de OpenAI-hulppagina over meetpartners:\n- Ondersteund zijn onder meer **Adjust, Airbridge, AppsFlyer, Branch, Kochava, Singular en Tenjin**.\n- Je hebt nodig: een actief Ads Manager-account, een **Pixel ID** van een webdatabron en een **Conversions API-sleutel** (beide onder Conversies in Ads Manager), de app in je meetpartner, de juiste rechten daar en een lijst van events die je wilt doorsturen.\n- In de meetpartner kies je welke standaard- of eigen events je doorstuurt. Daarna maak je een attributielink en zet je die als bestemming in de campagne.\n- De app-meting via deze koppelingen werkt **op basis van klikken**.\n- Toegekende events verschijnen bij Conversies in Ads Manager. Reken op **24 tot 48 uur** vertraging.\n\nDe stappen verschillen per partner. In de praktijk: stuur naast de installatie ook de eerste bestelling door, anders zie je alleen downloads en geen omzet.",
+  "kernpunt": "Adverteer je voor een app, laat de klik dan altijd via de link van de meetpartner lopen.",
+  "toepassing": "Vraag vandaag bij één webshopklant met een eigen app na welke meetpartner de app gebruikt, en kijk of die partner in de lijst van OpenAI staat.",
+  "bron": {
+    "titel": "Connecting mobile measurement partners to ChatGPT Ads | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001372-set-up-mobile-measurement-partner-integrations"
+  }
+}

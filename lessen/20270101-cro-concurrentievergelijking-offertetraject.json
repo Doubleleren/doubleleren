@@ -1,0 +1,41 @@
+{
+  "id": "20270101-cro-concurrentievergelijking-offertetraject",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Concurrentievergelijking: welke sites en met welk doel",
+  "matrix": ["cro:2.4.1"],
+  "cel": "leadgen",
+  "titel": "Twaalf concurrenten op de lijst: welk formulier bouw je na?",
+  "intro": "Een installateur van warmtepompen vraagt om een concurrentieanalyse van het offertetraject. Op de lijst van de klant staan twaalf andere installateurs. Het plan van de klant: 'Kijk welk offerteformulier het beste is en bouw dat bij ons na.' Je hebt er twee dagen voor.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke aanpak kies je voor de vergelijking?",
+    "opties": [
+      "Twee tot vier sterke sites, ook uit een verwante branche, want je zoekt waar de klant zich kan onderscheiden.",
+      "Alle twaalf installateurs kort langs, want hoe meer sites je vergelijkt, hoe betrouwbaarder de conclusie wordt.",
+      "Alleen de zwakste concurrenten, want zo laat je de klant zien waar zijn eigen formulier al beter is.",
+      "Het beste formulier van de twaalf kiezen en nabouwen, want wat bij hen werkt, werkt bij deze klant ook."
+    ],
+    "juist": 0
+  },
+  "kern": "Van een paar sterke voorbeelden leer je het meest, en het doel is dat de klant opvalt, niet dat hij een kopie krijgt.",
+  "afleiders": [
+    "",
+    "**Alle twaalf:** meer sites geeft geen betere conclusie, wel meer werk. NN/g noemt twee tot vier concurrenten gebruikelijk; meer wordt te duur en te veel om te analyseren.",
+    "**De zwakste:** dat bevestigt alleen wat je al dacht. Volgens NN/g is het net zo belangrijk om sites te bekijken die het beter doen dan jij.",
+    "**Nabouwen:** NN/g zegt het kort: je wilt de concurrent verslaan, niet kopiëren. Een kopie maakt de klant hooguit even goed als de rest."
+  ],
+  "kort": "Stel dat een restaurant de kaart van de buren overneemt. Dan is het nooit beter dan de buren, hooguit hetzelfde. Wie een paar goede zaken bekijkt, ook een hotel of een lunchroom, ziet ideeën die de buren nog niet hebben. Daar zit de voorsprong.",
+  "begrippen": [
+    { "term": "Concurrentievergelijking", "uitleg": "je zet de ervaring op de site van de klant naast die van een paar andere sites, op dezelfde taken, zoals een offerte aanvragen." },
+    { "term": "Verwante branche", "uitleg": "een sector die niet direct concurreert, maar waar bezoekers een vergelijkbare taak doen, zoals een offerte aanvragen bij een dakdekker." }
+  ],
+  "uitleg": "Volgens NN/g kan een concurrentievergelijking breed zijn (hele sites rangschikken op bruikbaarheid) of smal (één functie of onderdeel, zoals het offerteformulier). Je doet hem als expertreview, waarbij een ervaren specialist de ontwerpen beoordeelt, of als test waarin gebruikers taken doen op twee of meer sites.\n\nWelke sites kies je?\n- Sites met een vergelijkbaar aanbod, of waarmee klanten de klant het meest vergelijken.\n- Sites die het beter doen dan de klant. Van zwakke sites leer je wat je moet vermijden, maar sterke sites zijn net zo belangrijk.\n- Een site uit een verwante branche, voor een frisse blik.\n\nEen gebruikelijke vergelijking gaat over 2 tot 4 sites. Meer wordt te duur en te veel om te analyseren.\n\nHet doel is je eigen ontwerp verbeteren, niet een winnaar aanwijzen of een concurrent kopiëren.",
+  "kernpunt": "Vergelijk met een paar sterke voorbeelden en zoek waar de klant kan opvallen, niet wat je kunt overnemen.",
+  "toepassing": "Kies vandaag voor één leadgenklant drie sites voor een vergelijking van het aanvraagformulier: twee sterke directe concurrenten en één uit een verwante branche.",
+  "bron": {
+    "titel": "Nielsen Norman Group: Competitive Usability Evaluations",
+    "url": "https://www.nngroup.com/articles/competitive-usability-evaluations/"
+  }
+}

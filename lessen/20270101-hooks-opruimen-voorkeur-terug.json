@@ -1,0 +1,42 @@
+{
+  "id": "20270101-hooks-opruimen-voorkeur-terug",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "Kiezen tussen CLAUDE.md en een hook: een voorkeur niet afdwingen",
+  "matrix": ["coderen-met-ai:4.5.2", "coderen-met-ai:4.5.1"],
+  "cel": "leadgen",
+  "titel": "Veertig hooks en deny-regels: welke mag terug naar CLAUDE.md?",
+  "intro": "De repository met dienstpagina's van een installatiebedrijf heeft veertig hooks en deny-regels. Sommige slaan aan waar het niet hoort, en elke regel moet iemand bijhouden. Je ruimt op. De map gen wordt elke nacht opnieuw gemaakt vanuit het CMS. In .env staat de sleutel van het CMS.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke van deze vier haal je weg en zet je als gewone regel in CLAUDE.md?",
+    "opties": [
+      "De deny-regel op .env, want het script leest de sleutel daar toch zelf uit, dus de regel beschermt niets.",
+      "De hook die na elke bewerking de opmaak gelijktrekt, want Claude onthoudt na een paar sessies zelf dat het moet.",
+      "De hook die elk uitroepteken blokkeert, want de klant wil ze liever niet, maar bij een actie mogen ze wel.",
+      "De hook die bewerkingen in de map gen blokkeert, want Claude ziet aan de bestanden zelf dat ze gegenereerd zijn."
+    ],
+    "juist": 2
+  },
+  "kern": "Een hook of deny-regel is voor een regel zonder uitzonderingen. Een voorkeur met uitzonderingen hoort in CLAUDE.md, zodat Claude per geval kan oordelen.",
+  "afleiders": [
+    "**Deny-regel op .env:** het klopt dat het script de sleutel zelf inleest, en daar geldt de regel ook niet voor. Maar hij houdt Claude weg bij de sleutel, in elke permissiestand. Dat blijft nodig.",
+    "**Opmaakhook:** Claude volgt zo'n regel inderdaad bijna altijd. Maar 'bijna' is hier het punt: de hook draait elke keer, of Claude eraan denkt of niet.",
+    "",
+    "**Map gen:** Claude leest code goed, dus dat lijkt logisch. Maar wat daar met de hand verandert, is de volgende nacht weg. Een regel zonder uitzondering laat je niet aan Claudes oordeel over."
+  ],
+  "kort": "Vergelijk het met een slagboom en een verkeersbord. Een slagboom laat niemand door, ook niet wie een goede reden heeft. Daarom zet je hem alleen waar echt nooit iemand door mag. Een bord 'liever niet parkeren' laat ruimte voor de uitzondering. Een hook is de slagboom, een regel in CLAUDE.md het bord.",
+  "begrippen": [
+    { "term": "Hook", "uitleg": "een commando dat Claude Code zelf uitvoert op een vast moment, bijvoorbeeld na elke bewerking of vóór een actie." },
+    { "term": "Deny-regel", "uitleg": "een instelling die Claude Code verbiedt iets te doen, zoals een bestand lezen. Die geldt in elke permissiestand." },
+    { "term": "CLAUDE.md", "uitleg": "een bestand met richtlijnen die Claude aan het begin van elke sessie leest. Claude volgt ze bijna altijd, maar weegt ze zelf af." }
+  ],
+  "uitleg": "**Twee soorten instructies** (pagina over best practices):\n- Niet afgedwongen: je prompt, CLAUDE.md en skills. Claude leest ze en beslist zelf.\n- Afgedwongen: hooks, deny-regels en beheerde instellingen. Claude Code past ze elke keer toe.\n\n**Wanneer afdwingen?** Voor een regel die je niet aan Claudes oordeel wilt overlaten, zoals nooit .env lezen, altijd de formatter draaien of nooit de gegenereerde bestanden aanpassen. Een hook is voor een regel met nul uitzonderingen. De pagina noemt 'Prefer named exports' als regel met genoeg uitzonderingen: die blijft in CLAUDE.md.\n\n**Houd het afgedwongen deel klein.** Elke hook en deny-regel slaat soms aan waar het niet moet, en iemand moet hem onderhouden. Kom je op veertig, dan zijn de meeste waarschijnlijk voorkeuren die Claude zelf had kunnen afwegen.\n\n**Andersom:** blijf je nadruk toevoegen aan een regel in CLAUDE.md en mist Claude hem toch, dan hoort hij in een hook.",
+  "kernpunt": "Dwing alleen af wat nooit een uitzondering heeft. Een voorkeur schrijf je op en laat je Claude afwegen.",
+  "toepassing": "Open vandaag /hooks in een project waar je vaak werkt. Kies één hook en vraag je af: is er ooit een goede reden om hiervan af te wijken? Zo ja, zet hem om naar een zin in CLAUDE.md.",
+  "bron": {
+    "titel": "Best practices for Claude Code | Claude Code Docs",
+    "url": "https://code.claude.com/docs/en/best-practices"
+  }
+}

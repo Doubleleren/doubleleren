@@ -1,0 +1,43 @@
+{
+  "id": "20270101-social-meta-pixel-consent-revoke-voor-init",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Social ads",
+  "onderwerp": "Privacy en consent: de Meta Pixel laten wachten op toestemming",
+  "matrix": ["social-ads:4.9.2"],
+  "cel": "ecom",
+  "titel": "De cookiebanner staat er, maar de pixel vuurt al bij binnenkomst",
+  "intro": "Een webshop in natuurlijke cosmetica heeft een cookiebanner. De Meta Pixel laadt los daarvan op elke pagina en stuurt meteen een PageView, ook als de bezoeker nog niets heeft gekozen. De klant wil dat de pixel pas iets naar Meta stuurt na 'Accepteren'. De pixel kent twee opdrachten: fbq('consent', 'revoke') pauzeert het versturen, fbq('consent', 'grant') hervat het.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de developer?",
+    "opties": [
+      "Alleen op de homepage revoke aanroepen vóór init, want de pixel onthoudt die keuze daarna voor de hele site.",
+      "Grant aanroepen vóór init, want dan vraagt de pixel de bezoeker zelf om toestemming in een venster van Meta.",
+      "Op elke pagina revoke aanroepen vóór init, en grant na 'Accepteren', zodat events pas na toestemming gaan.",
+      "Niets aanpassen, want Meta regelt zelf dat de pixel in de EU pas events verstuurt als de bezoeker akkoord is."
+    ],
+    "juist": 2
+  },
+  "kern": "Revoke moet vóór het starten van de pixel staan, op elke pagina. Grant roep je pas aan als de bezoeker echt toestemming gaf.",
+  "afleiders": [
+    "**Alleen op de homepage:** Meta schrijft dat je revoke op elke pagina moet aanroepen. Komt iemand binnen op een productpagina, dan vuurt de pixel daar anders gewoon.",
+    "**Grant vóór init:** grant hervat het versturen. Het toont geen venster en vraagt niemand iets; de banner blijft jouw taak.",
+    "",
+    "**Niets aanpassen:** volgens Meta is elk bedrijf zelf verantwoordelijk om aan de AVG te voldoen. De pixel wacht niet vanzelf op je banner."
+  ],
+  "kort": "Zie revoke als een slagboom bij een parkeergarage. Die moet dicht zijn vóór de eerste auto komt, niet pas als er al auto's binnen staan. Zegt de bezoeker 'ja', dan gaat de slagboom open met grant. En omdat elke pagina een eigen ingang is, hoort er bij elke ingang een slagboom.",
+  "begrippen": [
+    { "term": "Meta Pixel", "uitleg": "een stukje code op de website dat acties van bezoekers, zoals een paginaweergave of aankoop, doorgeeft aan Meta." },
+    { "term": "init", "uitleg": "de regel code waarmee de pixel start. Daarna kan hij events versturen." },
+    { "term": "Event", "uitleg": "een actie die de pixel doorgeeft, zoals PageView (pagina bekeken) of Purchase (aankoop)." },
+    { "term": "AVG", "uitleg": "de Europese privacywet (in het Engels GDPR). Daaronder valt ook toestemming voor het volgen van bezoekers." }
+  ],
+  "uitleg": "Volgens de Meta-documentatie over de pixel en de AVG:\n- Met de consent-opdrachten pauzeer je het versturen van pixelevents naar Meta, en hervat je het zodra er toestemming is.\n- **fbq('consent', 'revoke')** staat in het voorbeeld vóór init en PageView.\n- **fbq('consent', 'grant')** roep je aan zodra er uitdrukkelijk toestemming is gegeven.\n- Je moet revoke **op elke pagina** aanroepen.\n- Regelt een tagmanager of toestemmingstool dit al, dan is deze code volgens Meta optioneel.\n- Elk bedrijf is zelf verantwoordelijk om aan de AVG te voldoen.\n\nIn de praktijk: draait de pixel via Google Tag Manager met een toestemmingstool, controleer dan of de pixeltag echt pas na 'Accepteren' afgaat. Test dat in een incognitovenster: zonder keuze in de banner mag er geen event naar Meta gaan.",
+  "kernpunt": "Laat de pixel standaard dicht beginnen en zet hem pas open na toestemming, op elke pagina.",
+  "toepassing": "Open vandaag de webshop van één klant in een incognitovenster, klik niets aan in de cookiebanner en kijk met Meta Pixel Helper of er al een PageView verstuurd wordt.",
+  "bron": {
+    "titel": "General Data Protection Regulation - Meta Pixel - Meta for Developers",
+    "url": "https://developers.facebook.com/docs/meta-pixel/implementation/gdpr"
+  }
+}

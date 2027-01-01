@@ -1,0 +1,41 @@
+{
+  "id": "20270101-cro-verloren-test-bundelblok-learning",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "CRO",
+  "onderwerp": "Learnings formuleren: wat een verliezende variant je leert",
+  "matrix": ["cro:6.3.2"],
+  "cel": "ecom",
+  "titel": "'Verloren, idee werkt niet': klaar voor het archief?",
+  "intro": "Een webshop in koffiebenodigdheden testte een groot blok 'Vaak samen gekocht' boven de bestelknop. Na de geplande looptijd is de uitslag duidelijk: de variant levert aantoonbaar minder bestellingen op. Er zijn geen meetfouten gevonden. Het team wil de test archiveren met de notitie 'Verloren, idee werkt niet'.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat zet je in het archief bij deze test?",
+    "opties": [
+      "Wat het verlies zegt over de bezoekers, plus een vervolgtest, want ook een verlies leert je iets over hun gedrag.",
+      "Alleen 'verloren' en de cijfers, want een verliezende test levert geen bruikbare kennis op voor later.",
+      "Dat er een bouwfout in moet zitten, want een goed idee verliest niet zonder een technische oorzaak.",
+      "Dat bundelblokken bij alle klanten voortaan worden afgeraden, want één duidelijk verlies is genoeg bewijs."
+    ],
+    "juist": 0
+  },
+  "kern": "Een duidelijk verlies laat zien wat bezoekers hier niet willen. Dat is de bouwsteen voor de volgende test.",
+  "afleiders": [
+    "",
+    "**Alleen 'verloren':** Optimizely zegt juist: let op je verliezende varianten. Vraag je af waarom bezoekers minder kopen; dat levert nieuwe hypotheses op.",
+    "**Bouwfout:** een verlies kan gewoon echt zijn, en er zijn geen meetfouten gevonden. Misschien leidt het blok vlak voor de bestelknop af. Dat is informatie, geen fout.",
+    "**Overal afraden:** één test bij één klant is geen regel voor iedereen. Gebruik het als aanwijzing voor wat je bij andere klanten eerst test."
+  ],
+  "kort": "Denk aan een kok die een nieuw gerecht op de kaart zet, en bijna niemand bestelt het. Hij gooit het recept niet zomaar weg. Hij vraagt zich af: te duur, te vreemd, of verkeerd op de kaart gezet? Dat antwoord bepaalt zijn volgende poging. Bij een verliezende variant werkt het net zo.",
+  "begrippen": [
+    { "term": "Learning", "uitleg": "wat je na een test weet over je bezoekers, los van de vraag of de variant won." },
+    { "term": "Vervolghypothese", "uitleg": "een nieuwe, onderbouwde voorspelling die voortbouwt op wat de vorige test liet zien." }
+  ],
+  "uitleg": "Optimizely geeft na een verliezende variant deze stappen:\n\n- **Let op je verliezers.** Vraag waarom bezoekers minder converteren, en of bepaalde bezoekers het beter of slechter deden.\n- **Gebruik het inzicht** om een nieuwe, gedurfdere test te plannen, of om keuzes te maken over de richting van een redesign.\n- **Soms is een verliezer een winnaar.** Een test voorkomt dat je investeert in iets dat omzet kost.\n- **Opnieuw of verder?** Een duidelijk verlies kun je in een andere vorm opnieuw testen. Is dat deel van de site al goed geoptimaliseerd, ga dan verder: elke herhaling kost tijd die je ook aan iets anders kunt besteden.\n\nIn de praktijk: noteer in het archief wat je verwachtte, wat er gebeurde, wat dat zegt over de bezoeker en welke vervolgstap je kiest. Dan kan een collega over een jaar er nog iets mee.",
+  "kernpunt": "Sluit elke test af met een zin over de bezoeker en een vervolgstap, ook als de variant verloor.",
+  "toepassing": "Open vandaag het testarchief van een webshopklant en zoek een verloren test zonder learning. Schrijf er één zin bij over wat het verlies zegt over de bezoekers.",
+  "bron": {
+    "titel": "Optimizely: Take action based on the results of an experiment",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/take-action-based-on-the-results-of-an-experiment"
+  }
+}

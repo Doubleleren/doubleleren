@@ -1,0 +1,43 @@
+{
+  "id": "20270101-cro-offertecalculator-server-side-test",
+  "type": "basis",
+  "niveau": "gevorderd",
+  "vakgebied": "CRO",
+  "onderwerp": "Testinfrastructuur kiezen: client-side of server-side",
+  "matrix": ["cro:3.2.3"],
+  "cel": "leadgen",
+  "titel": "Een nieuwe prijsformule in de offertecalculator testen: waar?",
+  "intro": "Een leasemaatschappij voor bedrijfsauto's wil twee manieren testen om de maandprijs in de offertecalculator te berekenen. De berekening zit in de backend. Het team werkt nu met een testtool met een visuele editor die in de browser draait. Marketing blijft daarnaast kopteksten testen.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Welke testopzet past bij de nieuwe prijsberekening?",
+    "opties": [
+      "Client-side met de visuele editor, want daarmee past marketing de prijs aan zonder developer.",
+      "Een redirecttest naar een kopie van de calculator, want dan hoeft de developer niets te bouwen.",
+      "Server-side met een SDK in de backend, want de berekening zelf verandert en die draait op de server.",
+      "Client-side met de visuele editor, want server-side testen geeft juist meer flikkering in beeld."
+    ],
+    "juist": 2
+  },
+  "kern": "De visuele editor verandert wat de bezoeker ziet, niet hoe de backend rekent. Een andere berekening test je waar hij draait.",
+  "afleiders": [
+    "**Editor voor de prijs:** de editor past alleen aan wat in de browser staat. De backend rekent door met de oude formule, dus getoonde prijs en berekening lopen uit elkaar.",
+    "**Redirect naar een kopie:** een kopie van de pagina rekent nog steeds met dezelfde backend. Voor een andere formule moet er hoe dan ook code komen.",
+    "",
+    "**Minder flikkering client-side:** het is andersom. Optimizely noemt juist testen in de browser als oorzaak van langzamer laden of lichte flikkering."
+  ],
+  "kort": "Vergelijk het met een restaurant. Met de visuele editor verander je de menukaart, maar de keuken kookt nog hetzelfde. Wil je een ander recept testen, dan moet de keuken het anders doen. De prijsberekening is het recept, en die keuken is de server.",
+  "begrippen": [
+    { "term": "Client-side", "uitleg": "de test draait in de browser van de bezoeker, nadat de pagina is binnengekomen." },
+    { "term": "Server-side", "uitleg": "de test draait op de server, voordat de pagina naar de bezoeker gaat." },
+    { "term": "SDK", "uitleg": "een stuk code van de testtool dat developers in hun eigen software inbouwen." },
+    { "term": "Flikkering", "uitleg": "de oude versie is heel even te zien voordat de variant verschijnt." }
+  ],
+  "uitleg": "Optimizely zet zijn twee producten zo naast elkaar:\n\n- **Web Experimentation** is een client-side tool voor marketing- en growthteams, met een visuele (WYSIWYG) editor. Volgens Optimizely is het de snelste manier om de look en feel te testen: lay-out, boodschap en kleuren, zonder code of releases.\n- **Feature Experimentation** is voor productteams. Het maakt het makkelijk om onderliggende functies, zakelijke transacties en complexe algoritmes te testen. Je volgt dan wel de normale werkwijze voor releases, zoals code reviews en testen.\n\nOver snelheid: testen in de browser kan de laadtijd raken of een lichte flikkering geven. Met Feature Experimentation krijg je volgens Optimizely mogelijk betere prestaties.\n\nIn de praktijk hoeft het geen of-of te zijn: koppen en lay-out blijven in de visuele editor, de prijsformule gaat server-side. Spreek met development af wie de meting van beide tests bewaakt.",
+  "kernpunt": "Test je hoe iets eruitziet, dan kan het in de browser. Test je hoe de site rekent of beslist, dan test je op de server.",
+  "toepassing": "Kijk vandaag in de backlog van een leadgenklant welke ideeën over berekeningen, prijzen of logica gaan. Markeer die als server-side, zodat je ze op tijd met development bespreekt.",
+  "bron": {
+    "titel": "Optimizely: What to expect when you migrate from Optimizely Web Experimentation to Optimizely Feature Experimentation",
+    "url": "https://docs.optimizely.com/experimentation-strategy/docs/what-to-expect-when-you-migrate-from-optimizely-web-experimentation-to-optimizely-feature-experimentation"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "20270101-ls-toont-claude-map-niet",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "Coderen met AI",
+  "onderwerp": "In de terminal zien wat er in een map staat: ook de namen met een punt ervoor",
+  "matrix": ["coderen-met-ai:2.1.1"],
+  "cel": "alle",
+  "titel": "'Er staat al een map .claude in', maar ls laat hem niet zien",
+  "intro": "Je neemt op je Mac het rapportagescript van een collega over. Hij zegt: 'In dat project staat al een map .claude met onze instellingen.' Je gaat in de terminal naar de projectmap en typt ls. Je ziet alleen rapport.py, README.md en de map exports.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat doe je?",
+    "opties": [
+      "Claude een nieuwe map .claude laten maken, want ls toont alles wat in deze map staat, dus hij ontbreekt.",
+      "Het commando dir typen in plaats van ls, want ls toont op een Mac alleen bestanden en geen mappen erbij.",
+      "Eerst cd .. typen en daar ls draaien, want een map met een punt voor de naam staat een niveau hoger.",
+      "ls -a typen in dezelfde map, want ls laat namen die met een punt beginnen standaard weg uit de lijst."
+    ],
+    "juist": 3
+  },
+  "kern": "ls laat bestanden en mappen waarvan de naam met een punt begint standaard weg. Met ls -a zie je ze wel, zoals .claude, .env en .gitignore.",
+  "afleiders": [
+    "**Een nieuwe map laten maken:** als je niets ziet, lijkt het er niet te zijn. Maar ls slaat namen met een punt over. Maak je dan toch een nieuwe map of nieuwe instellingen, dan loop je het risico de afspraken van je collega te overschrijven.",
+    "**dir in plaats van ls:** ls laat mappen gewoon zien, dat zag je al aan de map exports. Het gaat niet om mappen, maar om namen die met een punt beginnen.",
+    "**Een map hoger kijken:** de punt vooraan zegt niets over waar de map staat. Hij hoort gewoon in de projectmap, tussen de andere bestanden. ls laat hem alleen niet zien.",
+    ""
+  ],
+  "kort": "Vergelijk het met een kast met één la die dicht blijft als je de deuren opent. Alles zit erin, maar die la zie je pas als je hem ook opentrekt. Voor ls is een punt vooraan de naam zo'n dichte la. Met -a trek je hem open en zie je alles.",
+  "begrippen": [
+    { "term": "ls", "uitleg": "het terminalcommando dat laat zien welke bestanden en mappen er in een map staan." },
+    { "term": "Optie -a", "uitleg": "een toevoeging achter ls (van 'all') die ook de namen laat zien die met een punt beginnen." },
+    { "term": ".claude", "uitleg": "een map in je project waarin Claude Code onder meer settings.json bewaart, met de instellingen voor dat project." }
+  ],
+  "uitleg": "**Wat de handleiding van ls zegt** (hier die van Linux): ls toont wat er in een map staat, standaard de map waar je nu bent. Met -a (of --all) toont hij ook namen die met een punt beginnen. Met -A zie je die ook, maar zonder de twee vaste regels . (deze map) en .. (de map erboven).\n\n**Waarom dat telt bij Claude Code:** veel instellingen staan in zulke namen. Volgens de pagina met best practices staan in .claude onder meer settings.json met permissies en hooks, en mappen voor skills, subagents en regels. Ook .env en .gitignore beginnen met een punt.\n\n**In de praktijk:**\n- kijk met ls -a voordat je Claude nieuwe instellingen laat maken;\n- met ls -a .claude zie je meteen wat er in die map staat.",
+  "kernpunt": "Zie je met ls een bestand niet dat er wel zou moeten zijn, kijk dan eerst met ls -a.",
+  "toepassing": "Ga vandaag in de terminal naar een project waar je met Claude Code werkt. Typ ls en daarna ls -a, en kijk welke namen er bij de tweede keer bijkomen.",
+  "bron": {
+    "titel": "ls(1) - Linux manual page",
+    "url": "https://man7.org/linux/man-pages/man1/ls.1.html"
+  }
+}

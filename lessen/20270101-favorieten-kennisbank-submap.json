@@ -1,0 +1,43 @@
+{
+  "id": "20270101-favorieten-kennisbank-submap",
+  "type": "basis",
+  "niveau": "basis",
+  "vakgebied": "SEO / AI-search",
+  "onderwerp": "Favorieten in Google Search: wat een site als favoriet oplevert en wat in aanmerking komt",
+  "matrix": ["12.1.1", "12.1.3"],
+  "cel": "leadgen",
+  "titel": "Vaste lezers de kennisbank als favoriet laten kiezen: kan dat?",
+  "intro": "Een installatiebedrijf heeft een kennisbank op installatiebedrijf.nl/kennisbank met uitleg over warmtepompen. Vaste lezers komen er vaak terug. De marketeer las over Favorieten in Google Search. Hij wil lezers de kennisbank als favoriet laten markeren, zodat ze die vaker als bron zien in AI Mode en AI Overviews.",
+  "opdracht": {
+    "soort": "meerkeuze",
+    "vraag": "Wat adviseer je de marketeer?",
+    "opties": [
+      "Laat lezers het hele domein als favoriet kiezen, want een submap als /kennisbank kan geen favoriet worden.",
+      "Zet de knop alleen in de kennisbank, want Google koppelt een favoriet aan de pagina's waarop de knop zelf staat.",
+      "Zet de oude knop 'Preferred Sources' erop, want die naam blijft de officiële knop voor vermelding in AI Mode.",
+      "Begin er niet aan zonder nieuwsberichten, want een favoriet verschijnt alleen in Topverhalen en niet in AI Mode."
+    ],
+    "juist": 0
+  },
+  "kern": "Favorieten werken per domein of subdomein. Een submap kan geen favoriet worden, dus lezers kiezen de hele site.",
+  "afleiders": [
+    "",
+    "**Knop alleen in de kennisbank:** het lijkt logisch dat de plek van de knop bepaalt wat de favoriet is. Maar Google laat alleen hele domeinen en subdomeinen toe. Een gewone link in een nieuwsbrief werkt zelfs ook.",
+    "**Oude knop 'Preferred Sources':** die naam bestond echt. Maar Google heeft de functie omgedoopt tot Favorieten en vraagt eigen knoppen en links met die naam om te zetten naar de tekst 'Add to favorites'.",
+    "**Alleen Topverhalen:** Favorieten komen inderdaad uit de nieuwshoek. Maar Google toont een favoriete site ook in AI Mode en AI Overviews als ondersteunende link, met een label erbij."
+  ],
+  "kort": "Vergelijk het met een winkel die je als vaste zaak in je telefoon bewaart. Je bewaart de hele winkel, niet alleen het schap met gereedschap. Bij Favorieten in Google werkt het net zo: een lezer kiest een hele site. Wie dat doet, krijgt die site vaker te zien als bron, met een klein label erbij.",
+  "begrippen": [
+    { "term": "Favorieten", "uitleg": "een functie van Google Search waarmee een lezer aangeeft dat hij meer van een bepaalde site wil zien." },
+    { "term": "Submap", "uitleg": "een deel van een site achter een schuine streep, zoals /kennisbank. Geen apart domein." },
+    { "term": "Subdomein", "uitleg": "een eigen deel vóór de domeinnaam, zoals kennis.installatiebedrijf.nl." },
+    { "term": "AI Mode", "uitleg": "de zoekstand van Google waarin je een gesprek voert en een AI-antwoord met links naar bronnen krijgt." }
+  ],
+  "uitleg": "**Wat Google meldde (1 december 2026)**\nGoogle voegde Preferred Sources en Volgen in Discover samen tot één functie: Favorieten.\n\n**Wat de documentatie zegt**\n- Kiest iemand je site als favoriet, dan verschijnt je content voor die persoon vaker in Topverhalen, en als ondersteunende link in AI Mode en AI Overviews. Beide keren met het label 'Favorite'.\n- Alleen domeinen en subdomeinen komen in aanmerking. Een submap zoals /blog niet.\n- Een knop is niet verplicht. Je kunt het script van Google gebruiken, een eigen ontwerp, of een gewone link naar de favorietenpagina van Google, bijvoorbeeld in een nieuwsbrief.\n- Voor AI Mode en AI Overviews moet de site in Search Console zijn opgenomen bij de generatieve AI-functies van Search.\n- Wie een eigen knop of link met 'Preferred Sources' heeft, zet die om naar 'Add to favorites'. De standaardknop van Google past zich vanzelf aan.\n\n**Aanpak** (eigen advies)\nZet de knop in de kennisbank, waar vaste lezers komen, maar laat hem naar het hele domein wijzen. Verwacht geen effect bij zoekers die de site niet als favoriet kozen: daarover zegt Google niets.",
+  "kernpunt": "Wil een klant vaste lezers vasthouden in Google, laat ze dan de hele site als favoriet kiezen en verwacht het effect alleen bij die lezers.",
+  "toepassing": "Zoek vandaag bij één klant met een blog of kennisbank het domein op in de favorietentool van Google. Staat het erin, zet de link om de site als favoriet toe te voegen dan in de volgende nieuwsbrief.",
+  "bron": {
+    "titel": "Favorites in Google Search | Google Search Central",
+    "url": "https://developers.google.com/search/docs/appearance/favorites"
+  }
+}
